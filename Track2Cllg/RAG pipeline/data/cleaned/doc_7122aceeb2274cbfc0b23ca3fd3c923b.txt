@@ -1,0 +1,81 @@
+Fullwidth feature with links(289) 2016-text/html
+Admissions
+BOLDLY GO...to a place where you can soar.
+Join our TWU family and the generations of pioneers who have successfully blazed their own paths.
+Applications are now open for Fall and Summer 2027.
+Apply today and start your TWU journey.
+Apply Today
+Visit TWU
+Request more information
+My Texas Future
+Already applied? Take the next step
+Contact your Admissions Counselor
+Check out our Viewbooks
+Español
+/ Fullwidth feature with links(289) 2016-text/html
+4-Up Tiles with Text Below (Fullwidth) #373
+Admission requirements for...
+First-Year Students
+You're a first-year student if you are attending college for the first time and seeking a bachelor's degree.
+Transfer Students
+You're a transfer student if you earned 12 or more college-level credits after earning your high school diploma or GED and seeking a bachelor's degree.
+Graduate Students
+You're a graduate student if you have received a bachelor's degree and are seeking an advanced (master's or doctoral) degree.
+International Students
+You're an international student if you are not a U.S. citizen or permanent resident.
+Dual Credit Students
+You’re a dual credit student if you are taking college courses while in high school. Get a jump start on becoming a Pioneer before graduating from high school.
+Parents & Familias
+Find resources for parents and family members of TWU students.
+Paying for School
+Learn more about how much it costs to attend TWU and how to apply for scholarships and financial aid.
+The Application Process
+Learn everything you need to know about the application process, including checking your application status, submitting transcripts, test scores and more.
+END row
+4-Up Tiles with Text Below (Fullwidth) #373
+Featured Events (General) Content Type #260
+Featured Events
+See all Admissions events
+Sat, Jan 30, 2027
+Basketball Alumni Reunion Game
+/.section
+BEGIN script to remove Featured Events section when it contains no events
+END script to remove Featured Events section when it contains no events
+Welcome to TWU
+END CLEAR CONTENT
+END WRAP
+Fullwidth text feature(271) 2016-text/html
+Find the program for you.
+We have over 75 programs with 91 undergraduate and graduate degrees across campuses in Denton, Dallas and Houston to choose from. Many are offered fully or partially online.
+Find a Program or Major
+/ Fullwidth text feature(271) 2016-text/html
+Feature CTA I(290) 2016-text/html
+Contact Us
+Denton
+Brackenridge Hall (BH)
+Welcome Center – Second Floor
+Physical Address: 402 Administration Drive
+Denton, TX 76204
+Phone: 940-898-3188 (Local), 866-809-6130 (Toll Free)
+Email:
+admissions@twu.edu
+Dallas
+5500 Southwestern Medical Ave, Dallas, TX 75235-7299
+Phone: 214-689-6500
+dallasonestop@twu.edu
+Houston
+6700 Fannin, Houston, TX 77030
+Phone: 713-794-2000
+houstononestop@twu.edu
+Section Link
+Meet the Admissions Team
+External Link
+Media Link
+/ Feature CTA I(290) 2016-text/html
+Feature CTA II (Full-Width) ID #512
+Learn more in our Viewbooks
+Explore TWU – Undergraduate Guide
+Explore TWU – Graduate Guide
+Explore TWU – Accelerated Degrees
+end CTA links
+Feature CTA II (General) ID #512

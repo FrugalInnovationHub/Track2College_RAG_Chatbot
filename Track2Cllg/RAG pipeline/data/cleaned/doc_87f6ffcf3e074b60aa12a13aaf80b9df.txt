@@ -1,0 +1,264 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Associate of Science in Accounting Online
+If you’re fascinated by numbers, a degree in accounting may be right for you. Accounting focuses on the day-to-day operations of an organization’s finances: preparing financial records, making sure the books balance, and adhering to any tax regulations.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Management Division
+End Title
+List
+Title
+Dean of Management
+End Title
+Text
+Dr. Erin Wilkinson Hartung
+ewilkinsonhartung@nec.edu
+603.428.2301
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Online Associate of Science in Accounting?
+What Can You Do With an Associate of Science in Accounting Online?
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Associate of Science in Accounting
+Online Program Overview
+Our online Associate of Science in Accounting degree can help you launch a career in accounting, finance, or related positions and apply specialized knowledge related to navigating the flow of money. Some people may record and post financial transactions as part of a company’s bookkeeping team, or they may be responsible for specific financial tasks, such as accounts payable or accounts receivable.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Associate of Science in Accounting
+Online Program Highlights
+Flexible
+Insightful
+Efficient
+100% online and multiple start times throughout the year to fit with your busy schedule
+Learn from subject matter experts working in the field
+Four-credit, seven-week courses help you earn a degree sooner
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Online
+Associate of Science in Accounting?
+You will gain a solid liberal arts foundation and the knowledge that can help you focus on an organization’s day-to-day financial operations: preparing financial records, ensuring that the books are balanced, and adhering to tax regulations. Through real-world examples and interactive activities in each seven-week course, this program emphasizes practical application that can help you develop valuable communication, problem-solving, and analytical skills.
+Associate Degree in Accounting Online Learning Outcomes
+In the online associate degree in accounting, you will learn about:
+The accounting cycle
+Financial reporting that meets industry standards
+Assessment of the costs of goods and services
+Application of tax regulation
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do With an
+Associate of Science in Accounting
+?
+An
+Associate of Science in Accounting
+can prepare graduates for a variety of different careers in the finance industry. Some career paths may require further education.
+Entry-Level Accountant
+$54,749*
+Accounting Clerk
+$53,083**
+Accounts Receivable Clerk
+$61,545**
+*Approximate salaries from the Bureau of Labor Statistics* and Indeed.com** as of May 2025
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top Online College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best Online Colleges in New Hampshire, as acknowledged by
+Forbes Advisor
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Top Accounting Program in New Hampshire
+New England College in New Hampshire has earned recognition by being ranked #6 among the top ten accounting programs in the state by
+University HQ
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Accounting, AS
+Location(s):
+Online
+Major Requirements
+(28 credits)
+BU 2410 - Leadership Across Borders and Cultures
+Close
+AC 2210 (BU 2210) - Financial Accounting
+Close
+AC 2220 (BU 2220) - Management Accounting
+Close
+AC 3210 - Financial Reporting I
+Close
+AC 3220 - Financial Reporting II
+Close
+AC 3230 - Cost Accounting
+Close
+AC 3290 - Federal Taxation
+Close
+Liberal Arts & Sciences Core Curriculum, Associate's Degree
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+Liberal Arts Courses
+Select 12 credits from the following list:
+(Note: Courses which are being used to fulfill discipline-specific requirements cannot count in the additional 12 credit requirement.)
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+Electives, AA/AS
+Select additional electives to reach the 60 credits for an Associate's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Dr. Reza Jalili
+End Title
+Content
+K. H. William and Andrea Krueger Endowed Faculty Chair in Business Administration with a focus on Accounting
+Email:
+ajalili@nec.edu
+Expertise and Affiliations
+Expertise
+Business economics
+Experimental and behavioral economics
+International accounting
+Internal audit
+Risk management
+Research and publications in areas of managerial economics, quantitative methods, Middle Eastern economies, and behavioral economics
+Affiliations
+Member of nine academic and professional organizations
+Reviewer for six academic journals
+Educational Background
+PhD in Economics, University of New Hampshire
+MSA in Accounting, Bentley University
+MA in Economics, University of New Hampshire
+MBA in Managerial Accounting, James Madison University
+MS in Operation Management, Rensselaer Polytechnic institute
+BS in Accounting and Finance, N.I.O.C., College of Accountancy and Finance, Tehran, Iran
+Bio
+Dr. Jalili’s accounting career includes five years of experience as a staff accountant and supervising auditor, two years as an internal auditor, and three years as a chief financial officer. Beyond his hands-on accounting experience, he has worked as an independent consultant and has taught at the undergraduate, graduate, and executive levels for over 25 years.
+Dr. Jalili is married with two children. His interests include reading, formulating and solving problems, soccer, martial arts, mountain climbing, watching classic movies, opera, and old boxing matches.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the online associate degree in accounting?
+It typically takes up to two years to complete NEC’s Associate of Science in Accounting program.
+How is the Associate of Science in Accounting online program structured?
+NEC’s online associate in accounting program consists of 60 total credits: seven four-credit courses focused on accounting, two four-credit core curriculum courses, and three four-credit elective courses.
+What are the benefits of an online Associate of Science in Accounting?
+Earning an associate of science in accounting degree from NEC allows you to develop the foundational knowledge and skills needed to pursue entry-level positions in a field that will always be in demand. Because the program is 100% online, you can fit coursework in with your busy schedule. The degree can also lay the foundation to pursue further education needed for advanced accounting roles.
+How do I enroll in the Associate of Science in Accounting online program?
+You can begin the enrollment process to NEC’s Associate of Science in Accounting program by applying online and submitting your transcripts. NEC does not charge an application fee.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+When you earn an Associate of Science in Accounting, you prepare yourself for a career in a rewarding and stable field. Learn how NEC’s dynamic program can help you develop the knowledge and skills to start your accounting career with confidence.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

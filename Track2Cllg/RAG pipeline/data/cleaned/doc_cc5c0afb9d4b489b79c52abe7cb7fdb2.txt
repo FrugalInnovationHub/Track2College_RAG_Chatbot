@@ -1,0 +1,14 @@
+Visit with Hogan Taylor Recruiters & Staff |
+Tuesday, Aug 31 • 1:00p–1:40p • COB 207
+Featuring speakers from Hogan Taylor, public accounting firm. Topics include public accounting hiring outlook, accounting career options, interview attire, and meet new faculty. (For zoom options, see faculty advisors or student officers)
+Career in Gear (Accounting Club) |
+Tuesday, Aug 31 • 1:40p–2:30p • COB 206
+Featuring speakers from Hogan Taylor, public accounting firm. Topics include public accounting hiring outlook, accounting career options, interview attire, and meet new faculty. (For zoom options, see faculty advisors or student officers)
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
+ <rdf:Description rdf:about="https://uca.edu/business/2021/08/24/accounting-club-career-in-gear-hogan-taylor-guest-speaker-august-31/"
+ dc:identifier="https://uca.edu/business/2021/08/24/accounting-club-career-in-gear-hogan-taylor-guest-speaker-august-31/"
+ dc:title="Accounting Club &#8220;Career in Gear&#8221; &#8211; Hogan Taylor Guest Speaker: August 31"
+ trackback:ping="https://uca.edu/business/2021/08/24/accounting-club-career-in-gear-hogan-taylor-guest-speaker-august-31/trackback/" />
+</rdf:RDF>

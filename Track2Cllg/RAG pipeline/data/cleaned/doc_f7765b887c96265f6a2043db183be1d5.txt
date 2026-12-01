@@ -1,0 +1,110 @@
+Mobile In This Section
+Financial Aid
+menu
+Financial Aid
+Apply for Financial Aid
+Undergraduate Student Financial Aid
+Undergraduate Scholarships
+Graduate Student Financial Aid
+<li><a href="/financial-aid/apply-for-financial-aid/">Apply for Financial Aid</a></li><li><a href="/financial-aid/undergraduate-financial-aid/">Undergraduate Student Financial Aid</a></li><li><a href="/financial-aid/undergraduate-scholarships/">Undergraduate Scholarships</a></li><li><a href="/financial-aid/graduate-student-financial-aid/">Graduate Student Financial Aid</a></li>
+<li><a href=""></a></li>
+ <li><a href=""></a></li>
+ <li><a href="/research/core-facilities/"></a></li>
+ <li><a href="/research/industry-partnership/"></a></li>
+ <li><a href="/research/student-research/"></a></li>
+ <li><a href="/research/publications--research-excellence/"></a></li>
+ <li><a href="/research/resources-for-researchers/"></a></li>
+ <li><a href="/research/research-news/"></a></li>
+Discover the Value & Quality of a UMass Boston Education
+At UMass Boston, you can have it all—quality education, affordability, and a supportive learning environment.
+With affordable tuition and generous financial aid, UMass Boston ensures access to quality education. The university's rising rankings, celebrated faculty, and groundbreaking research make us a top choice. Graduate responsibly with less debt than the national average. Benefit from a 17:1 student-faculty ratio, smaller classes, and approachable faculty.
+When it comes to financing your education, you are not in this alone. Our team is here to help you make the best financial decisions for your family. We work with students to develop a sound financial plan that keeps the need to borrow student loans to a minimum.
+Current students can access important information and resources through
+WISER
+, our comprehensive student portal. Newly admitted undergraduate students can find all the necessary information and next steps through
+Beacon Gateway
+. If you need assistance navigating WISER, the
+WISER Student Help
+page offers step-by-step guides and helpful instructional videos. Additionally, our
+One Stop
+service is available to address any questions or concerns you may have, offering in-person assistance, chat support, and email communication at
+theonestop@umb.edu
+.
+Financial Aid
+menu
+Financial Aid
+Apply for Financial Aid
+Undergraduate Student Financial Aid
+Undergraduate Scholarships
+Graduate Student Financial Aid
+<li><a href="/financial-aid/apply-for-financial-aid/">Apply for Financial Aid</a></li><li><a href="/financial-aid/undergraduate-financial-aid/">Undergraduate Student Financial Aid</a></li><li><a href="/financial-aid/undergraduate-scholarships/">Undergraduate Scholarships</a></li><li><a href="/financial-aid/graduate-student-financial-aid/">Graduate Student Financial Aid</a></li>
+<div class="frame rounded rounded-stick-left rounded-top-left rounded-bottom-left relative" data-ratio="1:1">
+Navigating the Financial Aid Process
+Completing the FAFSA (Free Application for Federal Student Aid) is the initial step to access financial aid. It's a simple and free process that opens doors to financial assistance for your education.
+Apply for Financial Aid
+<div class="c-feature-panel sidebar" data-direction="rtl">
+ <div data-animation="fade-in-up" data-animate>
+ 
+ 
+
+ <div class="frame rounded rounded-top-right relative" data-ratio="1:1">
+ 
+
+ 
+ <img src="/media/umassboston/content-assets/admissions/First-Year-FASFA-511793899_900x900.jpg" alt="Student working with a financial advisor">
+ 
+ </div>
+ </div>
+ <div class="py-l md:p-l flow flow-space-xs" data-animation="fade-in-up" data-animate>
+ <h3>Navigating the Financial Aid Process</h3>
+ <p>Completing the FAFSA (Free Application for Federal Student Aid) is the initial step to access financial aid. It's a simple and free process that opens doors to financial assistance for your education.</p>
+ <div class="cluster mt-l">
+ <a class="button-cta" href="/financial-aid/apply-for-financial-aid/" dir="rtl">
+ Apply for Financial Aid
+ </a>
+ </div>
+ </div>
+</div>
+<div class="bg-blue invert">
+<div class="pin-scroll pin-scroll--stats">
+<div class="pin-scroll pin-scroll--with-background">
+By the Numbers
+<div class="stat" data-animation="fade-in-up" data-animate >
+ <div class="flow">
+ <div class="stat__number">$135 million </div>
+ <div class="stat__description">available in financial aid to undergraduate students</div>
+ </div>
+ <div class="relative">
+ <div class="frame rounded rounded-top-left static" data-ratio="1:1">
+ <img src="/media/umassboston/editor-uploads/one-stop/StudentsintheOneStop2024-1_900x900.jpg" alt="two students sit in couch in One Stop office looking at screen on laptop" data-animation="fade-in-up" data-animate>
+ </div>
+ </div>
+</div>
+$135 million
+available in financial aid to undergraduate students
+<div class="stat" data-animation="fade-in-up" data-animate data-direction="rtl">
+ <div class="flow">
+ <div class="stat__number">$17,700</div>
+ <div class="stat__description">average financial aid package for full-time undergraduate students</div>
+ </div>
+ <div class="relative">
+ <div class="frame rounded rounded-top-left static" data-ratio="1:1">
+ <img src="/media/umassboston/content-assets/financial-aid/2022.11.2SpiritDay2-11_900x900.jpg" alt="students lining up for swag" data-animation="fade-in-up" data-animate>
+ </div>
+ </div>
+</div>
+$17,700
+average financial aid package for full-time undergraduate students
+<div class="stat" data-animation="fade-in-up" data-animate >
+ <div class="flow">
+ <div class="stat__number">1,700</div>
+ <div class="stat__description">students work on campus</div>
+ </div>
+ <div class="relative">
+ <div class="frame rounded rounded-top-left static" data-ratio="1:1">
+ <img src="/media/umassboston/content-assets/images/admissions/finaid-jobs-2JA01485_900x900-min.jpg" alt="Welcome Day 3 student workers smiling in gym." data-animation="fade-in-up" data-animate>
+ </div>
+ </div>
+</div>
+1,700
+students work on campus

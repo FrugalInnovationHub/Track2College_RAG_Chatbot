@@ -1,0 +1,141 @@
+<i class="fa-sharp fa-solid fa-left fa-xl"></i>
+Back to Degree Finder
+Data Analytics
+College of Arts and Sciences
+Program in Data Analytics
+Learn the tools and techniques to create, manage, and exploit big datasets, extract information, and develop predictive models used by many different industries to make better decisions.
+Campuses:
+Everett
+Global Campus (Online)
+Pullman
+Vancouver
+Degree Types:
+Bachelor's
+Certificate
+<i class="fa-kit fa-xl fa-degree-rfi"></i>
+Request Information
+<i class="fa-kit fa-xl fa-degree-apply"></i>
+Apply
+<i class="fa-kit fa-xl fa-degree-visit"></i>
+Visit
+Highlights
+Multidisciplinary curriculum allows you to customize your degree
+Learning labs equipped with modern security-focused hardware and software systems and cloud-based solutions
+Senior capstone project with an industry sponsor allows you to apply your skills collaboratively
+Curriculum provides a solid technical background in math, science, and engineering
+Industry and university partnerships provide networking and internship opportunities
+Join a math, science, and engineering residence hall, where you can study with your neighbors, get free tutoring, and use the hall’s computer lab
+Options
+Actuarial Science (Pullman | Everett | Vancouver) focuses on risk assessment and asset and investment management.
+Business (Pullman | Everett | Global | Vancouver) focuses on management consulting, data architecture, market research, and supply chain management.
+Computation (Pullman) focuses on large-scale data analytics and architectures and high-performance computing.
+Data Visualization (Pullman | Vancouver) focuses on the representation of data through graphics like charts, plots, animations and more.
+Economics (Pullman) focuses on forecasting, auction design, and e-commerce optimization.
+Environmental Systems (Pullman) focuses on geospatial analysis with geology, soil science, plant science, and ecology.
+General (Pullman | Everett | Global | Vancouver) offers you the flexibility to focus on the topics you’re interested in.
+Life Sciences (Pullman) focuses on bioinformatics and biomedical research and development.
+Physical Sciences (Pullman) focuses on cheminformatics, computational chemistry, and product and process development.
+Social Sciences (Pullman) focuses on adaptive learning, policy research, psychometrics, and program evaluation.
+Sport Management (Pullman) focuses on sport management, ethics, finance, communication, marketing, and data analysis.
+Career
+With a Data Analytics degree, you can work in:
+Data science and database management
+Risk assessment and investment management
+Geographic information systems and precision agriculture
+Management consulting and market research
+E-commerce
+Education
+Biomedical research and development
+Cryptography
+Transfer Students
+WSU accepts
+credit
+from Advanced Placement, International Baccalaureate, and CLEP exams, associate degrees, Running Start and more.
+You’re considered a transfer student at WSU if you’ve received college credit post-high school.
+Use our
+Transfer Course Search Tool
+to determine what courses you need to take at your current institution to transition to WSU smoothly.
+Admission to WSU and admission to your desired major are two separate processes. Contact your academic department for specific requirements and prerequisites unique to your major.
+Scholarships
+Complete the
+General Scholarship Application
+to be eligible for 700+ WSU scholarship programs, including ones specifically for a major you’re interested in. Use our
+search tool
+to find more scholarships outside WSU.
+Fill out the
+FAFSA
+(Free Application for Federal Student Aid) or
+WASFA
+(Washington Application for State Financial Aid) to be considered for scholarships, grants, loans, and other forms of aid.
+Internships, Jobs, and Work-study
+Find hundreds of student-friendly jobs, internships, and work-study opportunities with our WSU student job board,
+Handshake.
+You can also check with departments for internships specific to a major.
+Get advice and learn more at the
+Academic Success and Career Center.
+Dig Deeper
+Find out more about a degree in Data Analytics
+Let’s Go
+Degree Options
+Bachelor's
+Data Analytics
+Pullman
+Vancouver
+Everett
+Global Campus (Online)
+Graduate Certificate
+Responsible Data Science and Analytics
+Global Campus (Online)
+Certificate
+Advanced Data Analytics
+Global Campus (Online)
+Everett
+Pullman
+Vancouver
+Foundations of Data Analytics
+Global Campus (Online)
+Everett
+Pullman
+Vancouver
+Foundations of Data Science
+Global Campus (Online)
+Everett
+Pullman
+Vancouver
+Intermediate Data Analytics
+Global Campus (Online)
+Pullman
+Vancouver
+Everett
+Intermediate Data Science
+Global Campus (Online)
+Everett
+Pullman
+Vancouver
+Contact
+Contact your personal admission counselor
+rep.wsu.edu
+future.coug@wsu.edu
+888-GO-TO-WSU (888-468-6978)
+Related Degrees & Majors
+Chemistry
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+Computer Science
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+General Science
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+Mathematics
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+Physics
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+Social Sciences
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>
+Sociology
+<i class="fa-solid fa-heart fa-xl wsu-degree-grid__favorite-icon-solid"></i>
+<i class="fa-regular fa-heart fa-xl wsu-degree-grid__favorite-icon-regular"></i>

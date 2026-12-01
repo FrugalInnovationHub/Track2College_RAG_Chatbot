@@ -1,0 +1,40 @@
+facebook code
+<div id="fb-root"></div>
+ <script async defer crossorigin="anonymous" src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v10.0" nonce="dduYN8cC"></script>
+main content
+<
+Previous
+Next
+The mission of the Office of Scholarships and Financial Aid (OSFA) is to assist students and families in the application for and receipt of financial resources to help them meet the educational expenses to attend Georgia Tech. We strive to provide excellent service to our applicants and recipients; administer funds and programs effectively and efficiently and in compliance with all regulations, rules, policies, and procedures; exercise good stewardship of all funds entrusted to us; and serve as an advocate for the strategic financial support for students.
+Important Announcement for Students
+Due to building renovations, we will not be able to offer in-person services November 20-25th. During this time, we can be reached via phone at 404-894-4160 or by email at
+finaid@gatech.edu
+. We will resume in-person hours in the Groseclose building starting November 30th.
+The Free Application for Federal Student Aid (FAFSA) 2027-28 and the Georgia Tech Application for Scholarships and Financial Aid (GT App) 2027-28 are now open as of October 1, 2026!
+Updates are coming to federal financial aid guidelines, please be on the lookout.
+While Financial Aid awaits guidance from the U.S. Department of Education, stay up to date on the latest information on our
+updates page
+.
+Learn About Financial Aid
+To help simplify the financial aid process for you, we provide a variety of resources and information below to help you learn about different options for financing your Georgia Tech education.
+Cost of Attendance
+Review Georgia Tech's estimated cost of attendance for the upcoming year and tuition costs for the current and previous academic years.
+Review Costs
+Types of Financial Aid
+Learn about the different types of financial aid available to help cover educational costs. Undergraduate aid is for students pursuing a bachelor’s degree; graduate aid is for students pursuing a master’s degree or higher.
+Undergraduate Aid
+Graduate Aid
+Apply for Financial Aid
+Learn about the different aid applications and review important deadlines and requirements.
+Incoming Undergraduates
+Returning Undergraduates
+Graduate Students
+Check Your Application Status
+Already applied for financial aid? You can check your application status and view your aid awards in
+OSCAR
+. Read instructions on how to use the system.
+Review Instructions
+Contact Our Office
+To provide the best customer service to students, we offer our services in a variety of virtual, online formats. Learn about the various ways you can get in touch with our office.
+When contacting us via email, it is critical to include your GTID# on all correspondence to ensure a timely response.
+Contact OSFA

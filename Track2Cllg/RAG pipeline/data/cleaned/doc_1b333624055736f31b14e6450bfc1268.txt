@@ -1,0 +1,106 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Russian Studies
+The goal of Hamilton’s Russian Studies program is to explore in a deep, interdisciplinary way the language, literature, culture, history, and politics of the Russian-speaking countries of Eurasia.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+With its innovative curriculum and close student-faculty interactions, Hamilton’s Russian Studies Program focuses on the complexities of this fascinating, and at times mystifying, country that has created some of humanity’s greatest artworks and perpetrated some of its bloodiest crimes. Students in many courses read and evaluate Russian sources in translation; majors are required to develop full proficiency in Russian through extensive language courses. The rigorous curriculum in thinking, speaking, and writing is suited to a variety of fields and interests.
+END: WYSIWYG
+Courses
+A Sampling of Courses
+“The Most Important Art”: Russian, Soviet, and post-Soviet Film
+This course will begin by exploring early Soviet masters of montage along with the pioneers of “mass” film who enjoyed greater success with audiences. We will watch films that deal with the experience of World War II and the generational shift that came with Khrushchev’s thaw, as well as arthouse cinema that practiced a more meditative cinematic sensibility. We will consider films that spoke to the excitement and changing values that defined the era of Perestroika and Russia’s post-Soviet experiments with democracy and capitalism before concluding with films that shed light on the neo-authoritarian, neo-imperialist Russia of the present. We will devote attention to films from other countries in the Soviet and post-Soviet world.
+Explore these select courses:
+First-Term Russian
+An introduction to the Russian language in a contemporary cultural context. Focus on development of speaking skills in real-life situations.
+Politics in Russia
+Examines political processes in Russia after the collapse of communism in the former Soviet Union. Central focus on explaining the rise of multi-party democracy in the 1990s and the subsequent consolidation of authoritarian rule under Vladimir Putin. Topics include the creation of political parties, the state’s use of propaganda and the media, the problem of corruption, and the prospects for democracy in the future.
+Russia and the World
+The course will examine Russia’s relations with both its post-Soviet neighbors and the West from the Tsarist era to the present. Topics to be covered include: the formation of the Russian Empire, the Cold War, the evolution of Russian-Western relations since the collapse of communism, Russia’s annexation of Crimea in 2014, and the outbreak of a major war with Ukraine in 2022. A central theme of the course will be the evolution of Russian national identity, especially as it relates to Russia’s status as an empire and its relationship with the West.
+Friendship of the Peoples! The Multi-National Soviet Union
+The USSR claimed to be a revolutionary political form: a state based on the voluntary union of workers from over 100 different nationalities. The Bolsheviks intended to lead Russian peasants, Kyrgyz nomads and Chechen mountaineers together into the bright Communist future. What they actually achieved is another question. This research seminar explores the concepts of nation, empire and modernization in the Soviet context.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Sharon Werning Rivera
+﻿
+Sidney Wertimer Professor for Excellence in Advising and Mentoring, Professor of Government; Director of Russian Studies
+srivera@hamilton.edu
+Areas of Expertise
+Post-communist democratization, the composition of the Russian elite, elite survey research, and the diffusion of ideas
+Ani Abrahamyan
+﻿
+Assistant Professor of Russian Studies
+aabraham@hamilton.edu
+Areas of Expertise
+19th-century Russian literature and culture; history of Imperial Russian ethnography; transgression and criminality in literature; language pedagogy
+Jason Cieply
+﻿
+Assistant Professor of Russian Languages and Literatures
+jcieply@hamilton.edu
+Areas of Expertise
+Soviet and post-Soviet society and culture; film, performance; popular music; contemporary poetry; affect; narrative theory; media; Russian political thought; post-socialism
+Shoshana Keller
+﻿
+William R. Kenan Jr. Professor of History, Director of Middle East/Islamicate Worlds Studies
+skeller@hamilton.edu
+Areas of Expertise
+Russian and Soviet history, Central Eurasian history, and history of the modern Middle East
+David Rivera
+﻿
+Associate Professor of Government by Special Appointment
+drivera@hamilton.edu
+Areas of Expertise
+The international politics of Eurasia, post-communist democratization, and the composition of the Russian elite
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Virtual Tour
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in Russian studies are pursuing careers in a variety of fields, including:
+English Teaching Assistant (Cherepovets, Russian Federation), U.S. Fulbright Program
+Research Specialist, Center for Naval Analysis
+Pediatric Physician, Seattle Children's Hospital
+Senior Attorney, NYS Commission on Judicial Conduct
+Director of Marketing & Communications, World Union for Progressive Judaism
+Occupational Therapist, Mid-Shore Special Education Consortium
+Principal Investment Officer, International Finance Corp.
+Global Health Program Manager, Catholic Medical Mission Board
+END: WYSIWYG
+Explore Hamilton Stories
+Lappalainen ’25, McMahon ’27 Awarded Critical Language Scholarships
+﻿
+Naval Lappalainen ’25 and Xavier McMahon ’27 have been awarded Critical Language Scholarships (CLS) to study Russian this summer. Lappalainen, a double major in history and Russian Studies, from Wilmington, Del., will study in Kyrgyzstan, and McMahon, a double major in world politics and Russian studies from Louisville, Kentucky, will be based in Daugavpils, Latvia.
+Experiential Learning: Education Outside the Classroom
+﻿
+At Hamilton College, learning transcends geographic boundaries and traditional methods, providing students with unique and memorable experiences that bring their material to life.
+2022 Contact Info
+Contact
+Department Name
+Russian Studies Program
+Contact Name
+Sharon Rivera, Program Director
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Email
+srivera@hamilton.edu
+END: 2022 Contact Info

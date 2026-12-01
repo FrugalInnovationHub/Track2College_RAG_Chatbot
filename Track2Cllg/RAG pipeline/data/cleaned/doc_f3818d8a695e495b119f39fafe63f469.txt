@@ -1,0 +1,5 @@
+f--field f--image
+Janetta Benton
+f--field f--cta-title
+Professor Benton’s interests include medieval and Renaissance art history, iconography, fantastic fauna, and gargoyles humor.
+f--field f--description

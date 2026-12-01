@@ -1,0 +1,36 @@
+THEME DEBUG
+COMPONENT: @regions/hero/breadcrumb/hero__breadcrumb.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/regions/hero/breadcrumb/hero__breadcrumb.twig'
+Contact Us
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--breadcrumb.html.twig
+ ✅ region.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--clocktower-breadcrumbs.html.twig
+ ▪️ block--system-breadcrumb-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/blocks/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'breadcrumb'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/breadcrumb/breadcrumb.html.twig'
+THEME DEBUG
+COMPONENT: @components/breadcrumb/breadcrumb.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/breadcrumb/breadcrumb.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/breadcrumb/breadcrumb.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/breadcrumb/breadcrumb.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/blocks/block.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'

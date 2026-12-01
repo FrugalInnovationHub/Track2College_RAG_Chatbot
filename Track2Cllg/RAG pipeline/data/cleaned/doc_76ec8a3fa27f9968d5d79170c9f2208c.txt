@@ -1,0 +1,71 @@
+wp:genesis-blocks/gb-column {"textAlign":"left","paddingLeft":25}
+Undergraduate Admissions
+wp:paragraph
+MORE INFORMATION
+APPLY NOW
+I am a(n)…
+FIRST-TIME FRESHMAN
+TRANSFER STUDENT
+INTERNATIONAL STUDENT
+NURSING STUDENT
+VETERAN
+HOMESCHOOL STUDENT
+Are you a returning student?
+Everyone’s journey looks a little different. If you’re returning to Simpson University, we want to make the process as seamless as possible. We invite you to come back and complete your studies with us.
+See your next steps
+MEET OUR ADMISSIONS COUNSELORS
+Jerry Grimshaw
+Dean of Enrollment & Marketing
+530-226-4610
+jgrimshaw@simpsonu.edu
+Seattle Tubbs
+Assistant Director of Traditional Undergraduate Admissions
+530-782-2423
+sjtubbs@simpsonu.edu
+Marjorie Kennedy
+Assistant Director for Non Traditional Admissions
+530-782-2425
+mkennedy@simpsonu.edu
+Quinn Wright
+Admissions Data Coordinator
+805-536-0957
+qwright@simpsonu.edu
+Deborah Kang
+Program Coordinator and Admissions Counselor for Master of Arts in Counseling Psychology (MACP) Program
+530-338-9761
+dkang@simpsonu.edu
+Isabelle Carter
+Admissions Counselor
+530-722-7186
+icarter@simpsonu.edu
+Hank Dunn
+Admissions Counselor
+530-524-7980
+hdunn@simpsonu.edu
+Isaac Miles
+Admissions Counselor
+530-510-1473
+imiles@simpsonu.edu
+Nicholas Merrill
+Admissions Counselor
+530-782-2308
+nmerrill@simpsonu.edu
+Iliana Solis
+Campus Visit & Event Coordinator
+530-524-5188
+isolis@simpsonu.edu
+Dominic Folks
+School of Education, Admissions & Program Coordinator
+530-440-5232
+dfolks@simpsonu.edu
+Daniel Lemmer
+ASPIRE Degree Completion Program Coordinator / Admissions Counselor
+530-722-5816
+dlemmer@simpsonu.edu
+Take the Next Step Towards Your Future
+VISIT CAMPUS
+Visit our breathtaking campus in person and witness the beauty of Northern California. Schedule the visit that fits your schedule best today.
+REQUEST INFO
+Discover how Simpson University could be the right place for your next chapter. Learn how Simpson can help you grow in knowledge, faith, and purpose.
+APPLY NOW
+Ready to become a Red Hawk? Start your application today. It’s FREE, easy to complete, and the first step toward joining the Simpson University community.

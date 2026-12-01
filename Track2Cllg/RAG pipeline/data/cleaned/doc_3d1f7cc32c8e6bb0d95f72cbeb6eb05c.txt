@@ -1,0 +1,140 @@
+Nursing Major
+About our program
+Get admitted directly to the College of Nursing and start building the foundation for your career from day one. You’ll get lots of hands-on experience here — in class, state-of-the-art simulation and skills labs, clinicals, research, volunteer activities and more.
+You’ll
+learn to be a skilled nursing professional prepared to serve populations of all ages in a variety of health care settings
+. And because we study nursing through the lens of Jesuit values, you’ll understand how to care for the entire person — not just the head but also the heart, not just the body but also the soul. Ultimately, you’ll become a leader of care, able to think critically, make sound decisions and support the entire care team.
+Straz Hall,  College of Nursing
+You might like nursing if you:
+Have a passion for helping other people
+Are interested in the human body and how it works
+Find yourself standing up for other people
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Nursing
+Our College of Nursing has one of the highest-ranked B.S.N programs in the country. And here, our students have a higher pass rate on the nursing certification examination (NCLEX) than the national average. As a graduate of the College of Nursing, you'll join an alumni force of over 8,500 Marquette nurses who offer expert care for the whole person, advocate for the vulnerable and lead courageous careers.
+Image on the right
+What can you do with a major in nursing from Marquette?
+Most
+of our graduates become registered nurses
+.
+Here’s
+where some of
+our
+recent graduates practice.
+Cedars-Sinai
+Children’s Wisconsin
+Cleveland Clinic
+Duke University Hospital
+Loyola Medicine
+Lurie Children’s Hospital of Chicago
+Mayo Clinic
+Rush University Medical Center
+University of Minnesota Physicians
+Zablocki Veterans’ Administration Medical Center
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Spaces to learn
+Clinicals
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Our n
+ew
+home for the
+College of Nursing is an open, airy
+building designed just
+for nursing students.
+A
+student-centered space, the facility features multiple skills laboratories
+and nursing
+simulation areas, as well as plenty of places for you to gather with your peers to study and socialize.
+Clinicals
+Your clinical experience will start in your sophomore year with a guaranteed placement. Experience the full continuum of care in settings that range from hospital critical care units to community clinics for the uninsured.
+Here are just a few of our clinical sites:
+Froedtert
+Ascension
+Children's Wisconsin
+VA
+Undergraduate research
+Conduct research alongside faculty in one of four focus areas: person-centered, community engagement, nursing education, and equity and social justice.
+Read about one
+nursing student’s experience
+as a research assistant.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program sophomore year and you’ll complete a combination of leadership courses and experiences that prepare you to be the driver of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program
+.
+Study abroad
+Expand your education with one of our nursing-specific semesters abroad in Ireland, Australia, Peru or South Africa.
+Other international opportunities are available for nursing students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs
+.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through holistic student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College In Job Placement /#1 in Wisconsin
+Zippia.com
+#55
+#55 in Student Outcomes
+Wall Street Journal
+8%
+Top 8% of undergraduate nursing programs in the country
+U.S. News & World Report
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

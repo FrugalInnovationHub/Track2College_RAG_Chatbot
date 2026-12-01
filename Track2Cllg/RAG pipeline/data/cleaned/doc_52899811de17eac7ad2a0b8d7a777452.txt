@@ -1,0 +1,46 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Welcome to the Department of Chemistry!
+In This Section
+Home
+Chemistry
+Welcome!
+The
+Chemistry Program
+in the
+Department of Natural and Physical Sciences
+offers several programs of study to meet the increasing demand for chemists specializing in areas such as biochemistry and environmental chemistry. In addition to preparing our majors, we also support other majors at Shepherd University such as biology, environmental studies, and nursing. Our goal is to prepare students for professional schools (medical, pharmaceutical, dental), graduate school, or entry directly into the workforce. Class and lab sizes are small to allow for interactions with faculty, group work, and hands-on experience with instrumentation.
+In addition to our classes, faculty lead their own research labs, participate in committees on campus, and help out the community in events such as
+Seeding Your Future
+Conference and Mole Day.
+Are You Visiting This Page After An Open House?
+Click
+here
+to expand on the one-pager from the Open House or click
+here
+for a downloadable copy.
+NEWS
+Check out our
+program news
+!
+The
+Pi Delta
+student chapter of Gamma Sigma Epsilon, a national honors society, initiated 20 new members on April 7th, 2022!
+Check out our recent
+research grants
+!
+Check out the Shepherd University
+Library Guide
+created by our librarians specifically for chemistry!
+START Lightbox Javascript
+END Lightbox Javascript

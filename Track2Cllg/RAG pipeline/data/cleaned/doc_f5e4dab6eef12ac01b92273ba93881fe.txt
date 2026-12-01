@@ -1,0 +1,196 @@
+International Business
+Bachelor of Science
+Minor
+renderPageHero
+In This Section
+Undergraduate Programs
+Explore Undergraduate Degrees
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+Preparing Global Business Leaders
+Saint Vincent's comprehensive international business curriculum prepares students for a career in business, especially working for and with global or multinational companies as well as other government and non-government organizations. The program offers hands-on experience in assisting firms with global marketing plans and export needs and ensures that students develop a high degree of proficiency in at least one foreign language. Students will graduate with the requisite business acumen, cultural awareness, and critical thinking skills to ethically address complex problems in international business dealings.
+Students majoring in international business must also complete a minor in one of the following cognate disciplines:
+Accounting
+Finance
+Economics
+Marketing
+Management
+Operational excellence
+Students majoring in international business are required to complete the equivalent of 2 intermediate-level courses in a foreign language.
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+Program Highlights
+section-intro
+container
+McKenna School Around the World Trip
+International business students are encouraged to travel during their studies. The Global Experience elective course involves a spring break trip where students explore the business environment and culture of a destination country. Past trips have included the Czech Republic, Peru, Portugal, and Germany. Additionally, students can travel to places like Brazil, England, Ireland, Italy, and China through class and campus ministry trips.
+Foreign Languages
+A highlight of the international business program is its emphasis on foreign language proficiency. All students must complete at least two courses in a foreign language at or above the intermediate level. Many students also choose to pursue a minor in a foreign language, enhancing their skills and career readiness. Saint Vincent offers courses in Spanish
+,
+French, German, Italian, and Chinese.
+Valuable Business Certifications
+One of the standout features of the international business program at SVC is the opportunity to earn multiple certifications. All students are prepared to pass the NASBITE Certified Global Business Professional exam through their coursework. Additionally, depending on their chosen minor, students may graduate with certifications such as Lean Six Sigma Greenbelt,
+SAP Business One
+, or various
+other certificates
+offered by the McKenna School.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Careers After Saint Vincent
+In today's global economy, international business knowledge is crucial. Students majoring in international business prepare for diverse careers, both international and domestic. All majors must complete a minor in a complementary field, training them for roles in areas like foreign exchange, global marketing, export-import operations, and more. Many also join the McKenna School’s
+SAP Business One program
+, leading to excellent careers with global companies.
+section-intro
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Alumni will go on to successful careers as
+Bilingual account sales associates
+Consultants in financial services
+Continuous improvement specialists
+Currency traders
+Customer success consultants
+Export compliance officers
+Internal sales
+International customer associates
+International trade specialist
+Product development coordinators
+Sales lead specialists
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Our students have secured jobs and internships at a variety of companies in their field.
+Citibank in Honduras
+Ernst & Young
+Morgan Stanley Wealth Management
+PNC Bank
+PPG
+Qualtrics
+Southwestern Pennsylvania Commission
+Stellar One
+The German Marshall Fund
+Thermo Fisher Scientific
+Third Wave Business Systems
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Student Success Stories
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Caleb Leechalk, C'26
+“Along with minors in Spanish and finance, the international business program provided me with a well-rounded academic foundation that prepared me for my current role as an International Trade Specialist with the Southwestern Pennsylvania Commission, where I support international trade and economic development efforts throughout the region. My time at Saint Vincent was filled with meaningful experiences, lasting friendships, and supportive professors who helped prepare me for the opportunities I have today and a career in international business.”
+International Trade Specialist, Southwestern Pennsylvania Commission
+Alexandra Gerstel, C'21
+"The international business program at Saint Vincent allowed me the opportunity to study advanced-level foreign languages and allowed me to immerse myself in diverse cultures through programs in Taiwan, Mexico, England, Italy, and Spain—all while completing my coursework and the SAP program at Saint Vincent! These experiences, combined with the skills I gained during 4 different internships during my time at Saint Vincent, have paved the way for me to own and operate both a marketing consulting firm and a luxury jewelry brand, Preciosa Jewelry Co."
+Chief Visionary Officer, Preciosa Jewelry Co.;
+Founder, Grace & Honey Consulting
+Julie Zhu, C’24
+“My experience at Saint Vincent College, especially the McKenna school, helped shape my personal and professional growth in many meaningful ways. Choosing international business as my starting major exposed me to a wide variety of courses that later helped me find my strengths and weaknesses, as well as with my decision to a second major in business economics.
+I established great relationships with professors who I know genuinely care for my success during and after graduation.
+SVC will always be home to me. I would not be where I am without the experience and knowledge I gained from there.”
+Implementation Specialist, Stellar One, Inc.
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Curriculum Requirements
+The  international business major is part of the
+Alex G. McKenna School of Business, Economics, and Government
+and supported by our
+core curriculum
+, where students delve into diverse academic subjects at both foundational and advanced levels to explore how different disciplines connect, fostering deeper self-understanding and proficiency in their chosen field of study.
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Major - Required Courses
+Required Courses: 32-43 Credits
+BA 150 Managerial Accounting
+BA 250 Global Business Management
+BA 251 International Business
+BA/EC 353 International Finance
+BA 395 Global Marketing
+Modern Language:
+Two courses in a modern language at the intermediate level or above.
+Choose 1 elective of the following:
+BA 470 International Accounting
+BA 525 Global Experience
+PS 242 International Politics
+PS 244 Comparative Politics
+Students are required to complete a minor in Accounting, Finance, Management, Marketing, Economics, or Operational Excellence. Majors are encouraged, but not required to study abroad for one semester.
+panel-inner
+Minor - Required Courses
+Required Courses
+BA 102 Survey of Accounting (non-business majors only)
+or
+BA 100 Financial Accounting I AND BA 150 Managerial Accounting,
+or
+BA 101 Financial Accounting II
+EC 101 Principles of Microeconomics
+EC 102 Principles of Macroeconomics
+BA 250 Global Business Management
+BA 251 International Business
+BA 395 Global Marketing
+If you are majoring in marketing or management, you must also take one of the following:
+PS 242 International Politics
+PS 244 Comparative Politics
+BA/EC 353 International Finance
+BA 525 Global Experience OE Around the World
+panel-inner
+Key Courses
+International Business:
+This course uses participant-centered learning and guest lectures from public and private sector experts to prepare students for careers in international trade and the CGBP Exam for NASBITE certification. Students learn exporting fundamentals and related topics such as: globalizing a business, export readiness, U.S. export classifications, foreign market evaluation, international marketing data, market entry strategy, product and pricing strategies, global cultures, legal and compliance issues, logistics, documentation, financial risk, payment methods, and trade finance.
+Global Marketing:
+This upper-level course focuses on how to conduct global marketing, enter, and operate in overseas markets. Key topics include the global economic environment, targeting global markets, international sourcing and production,
+global marketing strategies, and implementing global marketing mixes. Students engage with current events from the Wall Street Journal and participate in case studies and simulations.
+International Finance:
+This course covers recent developments in international financial markets, the utilization of foreign exchange and derivative security markets, exchange rate determination, international asset portfolio theory, and financial risk management strategies.
+panel-inner
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Accreditations and Affiliations
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+The McKenna School of Business has eight undergraduate programs and one graduate program accredited by the Accreditation Council for Business Schools and Programs (ACBSP). They are
+accounting, business administration, business data analytics, business economics, finance, international business, management, marketing, sports management, and the Master of Science in management: operational excellence
+graduate program
+.
+Attributable to our ACBSP accreditation, students receive in depth knowledge in 12 business core competency areas: accounting, management, business ethics, marketing, information systems, business finance, the legal environment of business, statistics, business policies, economics, quantitative skills and global dimensions in business.
+With a requirement for faculty professional development (e.g., publications and research) and courses primarily taught by faculty holding doctorates, the ACBSP is the leading business accreditation program devoted to teaching excellence and service to students.
+The McKenna School is also a member of the Middle Atlantic Association of Colleges of Business Administration.
+row
+contained
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Facilities and Resources
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+The James and Margaret Tseng Loe China Studies Center
+The James and Margaret Tseng Loe Center for China Studies
+fosters cross-cultural understanding between China and the United States through cultural exchange and education, inspired by the integration of American and Chinese values. The Center is dedicated to the memory of Professor James Loe and Mrs. Margaret Tseng Loe.
+Office of Global and Community Engagement
+Our
+Office of Global and Community Engagement
+connects students with study abroad programs that enrich their educational journey, align with their career aspirations, and develop skills and experiences to enhance their competitiveness in the global market.
+row
+contained
+Rendering #renderRow_HHProfilesByTag($rowMap $renderRowsLocation)
+Our Faculty
+Mark Kachmar
+Executive in Residence
+Management & Administration
+mark.kachmar@stvincent.edu
+724-805-2191
+|
+Aurelius Hall 211
+📌
+International Business | Alex G. McKenna School of Business, Economics and Government
+Robert Markley
+Instructor
+Management & Administration
+robert.markley@stvincent.edu
+724-805-2815
+|
+Aurelius Hall 208
+📌
+International Business | Alex G. McKenna School of Business, Economics and Government
+<<
+<
+1
+>
+>>
+Viewing: 1-2 of 2 results
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission

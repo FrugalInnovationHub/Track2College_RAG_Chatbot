@@ -1,0 +1,161 @@
+start: cta component
+content
+Estimate your costs
+We make sure all students can afford an exceptional, top-tier college education. Use our tuition estimator tool to get a personalized understanding of your estimated tuition and fees, housing, meals, parking permit fees and more.
+Start a calculation
+image
+end: cta component
+start: Panel component
+component description area
+component title
+2026-2027 academic year
+Undergraduate tuition and fees*
+component description
+start: content-block component
+In-State Freshman
+$11,079
+Includes $9,383 in base tuition
+Includes $1,696 in mandatory student fees
+Explore Nevada resident costs
+Out-of-State Freshman
+$31,268
+Includes $9,383 in base tuition
+Includes $20,189 in non-resident tuition
+Includes $1,696 in mandatory student fees
+Explore out-of-state costs
+In-State Transfer
+$11,079
+Includes $9,383 in base tuition
+Includes $1,696 in mandatory student fees
+Explore transfer costs
+Non-Resident Transfer
+$31,268
+Includes $9,383 in base tuition
+Includes $20,189 in non-resident tuition
+Includes $1,696 in mandatory student fees
+Explore out-of-state transfer costs
+Western Undergraduate Exchange
+$15,770
+Includes $9,383 in base tuition
+Includes $4,691 in WUE tuition
+Includes $1,696 in mandatory student fees
+Explore WUE costs
+Pack Exchange Program
+$20,462
+Includes $9,383 in base tuition
+Includes $9,383 in PEP tuition
+Includes $1,696 in mandatory fees
+Explore PEP costs
+International
+$31,413
+Includes $9,383 in base tuition
+Includes $20,189 in non-resident tuition
+Includes $1,841 in mandatory student fees
+Explore international costs
+Online Students
+Varies
+Tuition and fees vary by program
+Explore online costs
+Summer 2026
+Varies
+See tuition and fees for Summer 2026
+Summer Tuition and Fees
+*
+Based on full-time enrollment of 30 credits across fall (15 credits) and spring (15 credits) before any financial aid packages are applied. Does not include on-campus housing, dining, books or supplies.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+component title
+2026-2027 academic year
+Graduate, Medical and Online education tuition and fees
+component description
+start: content-block component
+Graduate student tuition and fees
+The 2026-2027 per-credit tuition (registration) fee for graduate students is $383.25 per credit. However, graduate programs offer a variety of assistantships (10-hours, 15-hours, and 20-hours) that include varying levels of tuition support. The net cost for a graduate education varies by individual student, graduate program and enrollment status.
+Graduate tuition and fees
+School of Medicine
+Tuition and fees vary by program within the University of Nevada, Reno, including the Physician Assistant Studies Program and the Medical Education (M.D.) Program.
+Medical Education Tuition and Fees
+Physician Assistant Studies Tuition and Fees
+Online program tuition and fees
+Nevada Online offers degrees, programs, minors, certificates and more designed for adult learners who need flexible options. Learn more about the tuition and fees for your selected online program.
+Estimate your online program costs
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+component title
+Is your financial aid on track?
+component description
+start: content-block component
+The Office of Financial Aid and Scholarships administers the varying University-, state- and federal-based financial aid programs that are included in an undergraduate student's financial aid package. These programs include scholarships, loans, grants and work study (i.e., student employment).
+Office of Financial Aid and Scholarships
+Scholarships
+Grants
+Student Loans
+Federal Work-Study
+Apply for aid
+Complete the Free Application for Federal Student Aid (FAFSA) and submit your application to be considered for available scholarships.
+Anything missing?
+If additional documents are required, to-do items will be placed in your MyNEVADA account and you will be notified via email.
+Check for updates
+Check for award updates online via MyNevada.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+component title
+Tuition and fees resources
+component description
+start: content-block component
+Tuition and fees rates
+Get more details in tabular format of the University's tuition and fees, as set by the Nevada System of Higher Education (NSHE) Board of Regents.
+Predictable pricing
+Tuition is set by the Nevada System of Higher Education (NSHE) and yearly per-credit registration fees are set up to the 2028-2029 academic year.
+Cost of attendance
+Review cost of attendance figures, including direct and indirect costs, compiled by the Office of Financial Aid and Scholarships.
+Tuition waivers
+The University supports a variety of tuition waivers, from the Native American Fee Waiver to programs for foster youth.
+Student fees guide
+Learn more about mandatory student fees that cover a range of services and programs at the University.
+Financial aid forms
+Access a menu of financial aid forms, from dependent worksheets to tax forms.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+component title
+We're here to help
+component description
+start: content-block component
+Undergraduate students
+Contact us via email at
+finaid@unr.edu
+, call
+(775) 784-4666
+or
+(877) 666-0014
+(toll-free), or
+book an appointment
+.
+Graduate students
+Contact us via email at
+gradadmissions@unr.edu
+or call
+(775) 784-6869
+.
+International students
+Contact us via email at
+oiss@unr.edu
+or call (
+775) 784-6874
+.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+start: content-block component
+This is an estimate. The above costs are reflective of 2026-2027. Fees are subject to change with approval from NSHE Board of Regents. Additional fees may vary by academic level, program, living and meal arrangements.
+end: content-block component
+end: Panel component

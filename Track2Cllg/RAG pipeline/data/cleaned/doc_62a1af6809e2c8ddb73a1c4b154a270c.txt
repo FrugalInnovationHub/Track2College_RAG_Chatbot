@@ -1,0 +1,47 @@
+Financial
+Aid
+Costs
+Financing your education is a major investment. At Cottey College, we understand and are here to help.
+Much of the financial aid process and offering of financial aid is regulated by federal law, which first supposes that the financial responsibility for post-secondary education lies with the student and family.
+However, due to our strong financial foundation, endowment, and the continued financial support of the P.E.O. Sisterhood, a philanthropic educational organization dedicated solely to furthering education for women, we offer several scholarships and grants to help make a Cottey education affordable.
+Upon admission acceptance, the results of the Free Application for Federal Student Aid (FAFSA) are reviewed and the best financial aid package is offered. Your award offer outlines the types and amounts of financial aid for which you qualify.
+2026-2027
+Tuition
+$28,400
+Room (avg./student)
+$6,200
+Meals
+$6,200
+Required Student Fees
+$2,688
+Total direct costs
+$43,488
+Net Price
+Calculator
+Cottey offers a comprehensive program of merit and need-based financial assistance options, including gift and self-help options, as well as payment plans.
+How much your education will cost depends on your family’s financial circumstances and your academic background. To get an idea of cost at an individual level, a net price calculator may be a good start.
+Net Price Calculator
+?xml version="1.0" encoding="UTF-8"?
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2025/03/Suite-Illinois-73-of-90-R-scaled-e1742571836590.jpg", media_source="https://cottey.edu/wp-content/uploads/2025/03/Suite-Illinois-73-of-90-R-scaled-e1742571836590.jpg", local=false
+DEBUG media.twig: source="", media_source="", local=false
+DEBUG: Skipped rendering - source or media_source is empty
+How to Apply
+?xml version="1.0" encoding="UTF-8"?
+International Student Aid
+?xml version="1.0" encoding="UTF-8"?
+Maintaining Aid
+?xml version="1.0" encoding="UTF-8"?
+FAQ
+?xml version="1.0" encoding="UTF-8"?
+Student Loans
+Grants and Scholarships
+Repaying Loans Info and Resources
+Special Circumstances
+Work on Campus
+Estimated Cost of Attendance
+Military Tuition Assistance
+Rights & Responsibilities
+Office of Financial Aid
+1000 West Austin, Nevada, Missouri 64772
+Phone: (417) 448-1445
+Fax: (417) 448-1045

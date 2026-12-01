@@ -1,0 +1,84 @@
+Your browser does not support the HTML5 video
+Admissions
+Pause Video
+Explore More
+Apply
+Schedule a Visit
+Academic Programs
+Scholarships
+Graduate Admissions
+You Belong
+@ Tech.
+At Louisiana Tech University, your dreams for a quality education can become a reality!
+ Because Louisiana Tech University is a public university, students can look forward
+ to a premium, first-rate education at an affordable rate.
+At a
+Glance
+BEGIN: INTRO CONTENT. HARD CODED PARAGRAPH TAGS AROUND INTRO CONTENT
+Louisiana's best university is in Ruston. Our studios, labs, and classrooms are places
+ of innovation to achieve excellence.
+END: INTRO CONTENT
+BEGIN IF: DISPLAY LINK RADIO BUTTON IS YES
+NOTE: Link HREF and text are dynamic
+Scholarships
+END IF: DISPLAY LINK RADIO BUTTON IS YES
+NOTE: Img src and alt text are dynamic
+NOTE: Img height and width are dynamic and pulled from uploaded image in the CMS
+BEGIN: STAT CONTENT
+NOTE: Text is dynamic and matches stat content in functional requirements
+Fastest time
+END: STAT CONTENT
+BEGIN: SUB CONTENT
+NOTE: Text is dynamic and matches sub content in functional requirements
+to degree completion in Louisiana
+END: SUB CONTENT
+BEGIN IF: SOURCE
+NOTE: Text is optional and dynamic and matches source in functional requirements
+LA Board of Regents
+END IF: SOURCE
+BEGIN IF: DISPLAY LINK RADIO BUTTON IS YES
+NOTE: Link HREF and text are dynamic
+Tuition & Fees
+END IF: DISPLAY LINK RADIO BUTTON IS YES
+NOTE: Img src and alt text are dynamic
+NOTE: Img height and width are dynamic and pulled from uploaded image in the CMS
+BEGIN: STAT CONTENT
+NOTE: Text is dynamic and matches stat content in functional requirements
+#1
+END: STAT CONTENT
+BEGIN: SUB CONTENT
+NOTE: Text is dynamic and matches sub content in functional requirements
+Best Value in Louisiana
+END: SUB CONTENT
+BEGIN IF: SOURCE
+NOTE: Text is optional and dynamic and matches source in functional requirements
+Wall Street Journal, 2026
+END IF: SOURCE
+BEGIN: STAT CONTENT
+NOTE: Text is dynamic and matches stat content in functional requirements
+Highest
+END: STAT CONTENT
+BEGIN: SUB CONTENT
+NOTE: Text is dynamic and matches sub content in functional requirements
+Early Career Earnings in Louisiana
+END: SUB CONTENT
+BEGIN IF: SOURCE
+NOTE: Text is optional and dynamic and matches source in functional requirements
+Georgetown University CEW
+END IF: SOURCE
+BEGIN IF: OPTIONAL MOBILE IMAGE
+END IF: OPTIONAL MOBILE IMAGE
+NOTE: Image src and alt text are dyanmic
+NOTE: Number will be determined by how many cards are added in the CMS. Options are one, two, three
+BEGIN: REPEATING CARD IF MULTIPLE
+Card Title is dynamic
+Who's my admissions recruiter?
+BEGIN: WYSIWYG
+No matter where you're from, there's a recruiter ready to help you discover what Louisiana
+ Tech has to offer. Start the conversation today.
+END: WYSIWYG
+BEGIN: LINK
+NOTE: Link href and text are dynamic
+Find Your Recruiter
+END: LINK
+END: REPEATING CARD IF MULTIPLE

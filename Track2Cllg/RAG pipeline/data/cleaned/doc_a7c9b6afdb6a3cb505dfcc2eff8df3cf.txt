@@ -1,0 +1,84 @@
+com.omniupdate.div label="Content1" group="Everyone" button="707"
+ouc:editor csspath="/_resources/ou/editor/utoledo_main.css" cssmenu="/_resources/ou/editor/utoledo_style.txt" width="1024"/
+The Power To Do
+What Inspires You
+ready
+to
+launch?
+Explore majors and programs
+schedule your visit now
+A campus visit is the best way to find out if UToledo is a great fit for you. Once
+ you explore our beautiful campus and meet our students and faculty, we’re confident
+ you'll find a home here.
+Campus Visits
+for
+all students
+Tour UToledo's historic campus in-person.
+Learn about academic and student life in our admission presentation.
+Add an academic appointment to meet personally with your program of interest.
+Offered weekdays and some weekends.
+schedule
+a
+visit
+Choose UToledo
+for
+admitted students
+Participate in a hands-on activity with your academic college
+Meet fellow admitted Rockets
+Explore student clubs, organizations and success programs
+Say YES to UToledo and confirm your spot in the class!
+register
+for
+choose
+UToledo
+explore more about
+UToledo
+Tuition and Scholarships
+Transferring to UToledo
+International Admissions
+100% Online
+College Credit Plus
+Honors College
+important dates
+August 1 -
+Application opens for 2027!
+Apply now
+.
+October 1-
+Housing application opens. FAFSA opens.
+Donor scholarship
+applications open.
+November 1 -
+Presidential Scholarship
+application deadline.
+January 3 -
+Jesup Scott Honors College
+program application priority deadline. Application deadline for Nursing Direct Admit
+ consideration.
+January 19-
+Application deadline for priority consideration for merit and donor scholarships.
+February 1 -
+FAFSA submission priority deadline.
+March 1-
+Orientation registration opens.
+Pharmacy Direct Admit application priority deadline. Donor scholarship application
+ final deadline.
+May 1 -
+Enrollment deposit priority deadline.
+June through July
+-
+Orientation programs (Rocket Launch and Rocket Transition).
+want more information?
+meet your admission counselor
+Schedule a personal visit with your admission counselor to learn about admissions,
+ academics and financial aid.
+connect
+with
+your counselor
+Ready to be a Rocket - Apply Now
+/com.omniupdate.div
+contact us
+com.omniupdate.div label="Address" button="hide" group="Everyone"
+Connect with Your Counselor
+/com.omniupdate.div
+enroll@utoledo.edu

@@ -1,0 +1,144 @@
+Environmental Engineering Major
+About our program
+Get directly admitted to our College of Engineering and start engineering from your first day of classes. You’ll get lots of hands-on experience here — in class, state-of-the-art labs, internships and co-ops, research, design competitions, club activities and more.
+Learn how to use scientific and engineering principles to protect and sustain the natural world. Whether it's improving water and air quality, managing waste or exploring renewable energy sources, you’ll be prepared to lead efforts that enact real change, ensuring a healthier planet for future generations.
+With a focus on ethical considerations and a commitment to improving the human condition, you'll graduate with a comprehensive foundation in environmental engineering and the moral grounding to make significant positive change in the world.
+The College of Engineering also offers two concentrations to
+all engineering majors
+: aerospace engineering and, in collaboration with the College of Business Administration, applied supply chain, engineering and technology (ASCEnT), if you want to expand your skill set in either of those areas.
+Engineering Hall, College of Engineering
+You might like environmental engineering if you:
+Are strong in math and science
+Enjoy the interplay of biology, chemistry and physics
+Are interested in problem-solving
+Have a creative, imaginative mind
+Are passionate about the environment
+See what classes you'll take
+Benefits you’ll find at Marquette's College of Engineering
+In the College of Engineering, you’ll feel connected — to your classmates, your accessible professors, our alumni mentors and 500+ companies across 30+ states that engage with our college, many of which are involved with our century-old co-op program that provides you opportunities to engineer before you graduate.
+Image on the right
+What can you do with a major in environmental engineering from Marquette?
+Most of our graduates go directly to graduate school or work as environmental engineers with industries, municipalities and consulting firms. Here’s where some of our recent graduates landed.
+Aqua Vitae Engineering
+Atlas Engineering Group
+GHD
+Graef
+HNTB
+Kimley-Horn and Associates
+Lynch & Associates
+RA Smith
+The Sigma Group
+TRC Companies
+Walsh Group
+Wisconsin Department of Transportation
+Hands-on learning for career success
+While you’re here at Marquette, preparing you for what’s next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be The Difference.
+Nav tabs
+Spaces to learn
+Co-ops and internships
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Where
+better
+to learn engineering than a masterpiece of engineering?
+Designed entirely around the needs of the student, Engineering Hall is designated as one of the most innovative places on campus.
+Its five floors are each dedicated to solving complex problems and answering questions that we are faced with today and tomorrow. And with over 30 labs,
+you’ll
+have plenty of inviting spaces waiting for your exploration,
+creativity
+and innovation.
+Co-ops and internships
+For more than 100 years, the College of Engineering has been offering co-ops and internships to offer you employment experience while you are still in school. We work with over 500 leading industry partners to provide you with a head start on your career though real-world work. Here are just a few of our partners:
+ECS Midwest
+Graef
+HNTB
+Jacobs
+Kimberly-Horn
+Milwaukee Metropolitan Sewerage District
+RA Smith
+Explore our co-op and internship experiences.
+Undergraduate research
+As an undergrad, you can team up with a faculty member or research group to discover new information in areas of engineering that really fascinate you. Here are the areas our faculty and students are researching now:
+Microbial and chemical contaminants
+Urban stormwater management
+Green infrastructure
+Environmental monitoring
+Geospatial analysis
+Flood frequency analysis
+Micropollutants
+Antibiotic resistance
+Pyrolysis
+Biological treatment of wastewater
+Contaminated soil, groundwater and waste
+Resource recovery in wastewater
+Read about some of our summer researchers
+.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program as early as your freshman year and you’ll complete a combination of leadership courses and experiences that prepare you to be the drivers of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Expand your engineering education with a semester abroad. Study program course work at prestigious universities around the world. Other international opportunities are available for engineering students through core courses, summer study, Engineers Without Borders, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

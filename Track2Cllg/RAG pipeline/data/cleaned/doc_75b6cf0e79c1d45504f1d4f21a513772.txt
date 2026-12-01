@@ -1,0 +1,26 @@
+Cosmetology Program
+<form action="#">
+ <div class="form-block">
+ <div class="form-group">
+ <div class="form-tags">
+ <select name="faq" id="faq" class="banner-faq">
+ <option value="">Find Your Program</option>
+ <option value="">How can we help you?</option>
+ <option value="">How can we help you?</option>
+ <option value="">How can we help you?</option>
+ <option value="">How can we help you?</option>
+ </select>
+ <button class="banner-submit" type="submit">Go</button>
+ </div>
+ </div>
+ </div>
+ </form>
+Explore our Cosmetology Program
+Diploma
+Cosmetology
+Classes Start Soon!
+Set Appointment
+Request Information
+Remington College is Accredited by the Accrediting Commission of Career Schools and Colleges (ACCSC)
+Every Remington College location is accredited by the Accrediting Commission of Career Schools and Colleges (ACCSC).
+The Accrediting Commission of Career Schools and Colleges (ACCSC) is a recognized accrediting agency by the U.S. Department of Education.

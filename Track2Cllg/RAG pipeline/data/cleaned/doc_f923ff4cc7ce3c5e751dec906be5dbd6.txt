@@ -1,0 +1,148 @@
+start: cta component
+content
+Need assistance?
+Get help from the Office of Financial Aid & Scholarships by visiting us in person in the Fitzgerald Student Services building, calling (775) 784-4666, or emailing us at finaid@unr.edu.
+Email us
+image
+end: cta component
+component description area
+FINANCIAL AID FORMS
+CALCULATE COSTS
+SCHOLARSHIPS
+SEND US AN EMAIL
+Information regarding the One Big Beautiful Bill Act
+The One Big Beautiful Bill Act has not impacted the University of Nevada, Reno's ability to disburse federal financial aid. Federal financial aid, including federal student loans, are disbursing as scheduled starting the week of August 17, 2026 for the Fall 2026 semester.
+Learn about recent changes at the Federal level affecting financial aid.
+start: Panel component
+component description area
+component title
+Getting started with financial aid
+component description
+start: content-block component
+Submit your FAFSA
+Students must complete the Free Application for Federal Student Aid (FAFSA) to apply for financial aid. The University's federal school code for aid is 002568.
+Submit your FAFSA
+Apply for aid
+To be considered for financial aid at the University of Nevada, Reno, you must meet specific requirements. Learn how to apply, review eligibility requirements, and check deadlines.
+How to apply for financial aid
+What to do after receiving an award letter
+There are several steps to complete as you finalize your financial aid. We have organized these steps by month by which to complete them.
+What to do with an award letter
+Financial aid forms
+See a list of forms available from the Office of Financial Aid & Scholarships.
+Financial aid forms
+end: content-block component
+end: Panel component
+Anchor Link
+component description area
+component title
+Oracle Student Financial Aid (SFA) coming in December 2026
+component description
+The University of Nevada, Reno is preparing to launch Oracle Student Financial Aid (SFA) beginning December 2026, with additional functionality being delivered through Spring 2027. This new experience to deliver financial aid is designed to provide students with improved access to financial aid information, expanded self-service capabilities, and a more streamlined process for managing financial aid requirements.
+What is changing with the financial aid platform update?
+Students will have access to new tools and resources that support the following:
+Viewing financial aid information through an updated online experience
+Submitting requested documents electronically
+Tracking outstanding requirements and required actions
+Managing parent or guest access to financial aid information
+What do students need to do right now?
+What resources will be available during Spring 2027 semester?
+What should students expect during the financial aid platform transition?
+start: Panel component
+component description area
+component title
+Types of financial aid
+component description
+start: content-block component
+Financial aid is a term that broadly covers the financial assistance you can use to pay for your education. The most common forms of aid include
+scholarships
+, grants, loans and Work-Study.
+Scholarships
+Scholarships are merit and/or need based awards that do not need to be repaid. Learn about the various scholarship programs our University offers.
+Student loans
+Loans are a form of financial aid that must be repaid and can come from the federal government, the University and private lending sources.
+Grants
+Grants are sources of free money that typically do not have to be repaid and can come from the federal government, the University and other sources.
+Federal Work-Study
+Federal Work-Study is a program that allows students to earn money by working part-time on-campus and in other settings.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+start: content-block component
+Scholarship information
+Students can pursue scholarships from various sources, including external organizations, the State of Nevada, and the University of Nevada, Reno.
+Explore scholarship options
+New freshman scholarships
+External scholarships
+Millennium Scholarship
+College Scholarships
+National Merit Scholars
+Western Undergraduate Exchange
+Pack Promise+
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+component title
+Get support
+component description
+start: content-block component
+In-person
+Fitzgerald Student Services Building
+, Room 319
+By phone
+(775) 784-4666
+Email
+finaid@unr.edu
+end: content-block component
+end: Panel component
+Start grid-x Content-block
+Start a content block row
+<p class="large-body hr-title">Hours available for in-person assistance</p>
+Hours available for in-person assistance
+No appointment necessary.
+start repeatable
+Sunday
+,
+Nov 22
+Closed
+end repeatable
+start repeatable
+Monday
+,
+Nov 23
+9 a.m. – 4 p.m.
+end repeatable
+start repeatable
+Tuesday
+,
+Nov 24
+9 a.m. – 4 p.m.
+end repeatable
+start repeatable
+Wednesday
+,
+Nov 25
+9 a.m. – 4 p.m.
+end repeatable
+start repeatable
+Thursday
+,
+Nov 26
+9 a.m. – 4 p.m.
+end repeatable
+start repeatable
+Friday
+,
+Nov 27
+9 a.m. – 4 p.m.
+end repeatable
+start repeatable
+Saturday
+,
+Nov 28
+Closed
+end repeatable
+End content block row
+End grid-x Content-block

@@ -1,0 +1,313 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--breadcrumb.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-breadcrumbs.html.twig
+ ▪️ block--system-breadcrumb-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'breadcrumb'
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/navigation/breadcrumb.html.twig'
+Costs and Aid
+Tuition and Fees
+c--component c--breadcrumbs
+cc--component-container cc--breadcrumbs
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/navigation/breadcrumb.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-rutgers-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--145--full.html.twig
+ ▪️ node--145.html.twig
+ ✅ node--landing-secondary--full.html.twig
+ ▪️ node--landing-secondary.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--landing-secondary--full.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-singleton--landing-secondary.html.twig
+ ✅ field--node--field-singleton.html.twig
+ ▪️ field--node--landing-secondary.html.twig
+ ▪️ field--field-singleton.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--hero-basic--default.html.twig
+ ▪️ paragraph--landing-secondary--hero-basic.html.twig
+ ▪️ paragraph--hero-basic--default.html.twig
+ ✅ paragraph--hero-basic.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+Tuition and Fees
+f--field f--page-title
+c--component c--hero-basic
+cc--component-container cc--hero-basic
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-components--landing-secondary.html.twig
+ ✅ field--node--field-components.html.twig
+ ▪️ field--node--landing-secondary.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-components.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--heading-description--default.html.twig
+ ▪️ paragraph--landing-secondary--heading-description.html.twig
+ ▪️ paragraph--heading-description--default.html.twig
+ ✅ paragraph--heading-description.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--heading-description.html.twig'
+Tuition and Fees
+f--field f--section-title
+The cost of your tuition is one of the most important considerations when choosing a college. You might not know that a Rutgers education costs significantly less than private universities, while still offering a high-quality academic foundation and unparalleled experiential learning.
+f--field f--description
+c--component c--heading-description
+cc--component-container cc--heading-description
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--heading-description.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--accordion--default.html.twig
+ ▪️ paragraph--landing-secondary--accordion.html.twig
+ ▪️ paragraph--accordion--default.html.twig
+ ✅ paragraph--accordion.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+Rutgers University–Camden
+New Jersey Residents
+Commuter
+On-Campus
+Tuition
+$15,381
+Fees
+$3,829
+Food and Housing
+$6,060
+$21,943
+Total
+$25,270
+$41,153
+Non-New Jersey Residents
+Commuter
+On-Campus
+Tuition
+$36,831
+Fees
+$3,829
+Food and Housing
+$6,060
+$21,943
+Total
+$46,720
+$62,603
+View tuition and fee rates specific to a Rutgers–Camden school or college
+.
+All costs are for the academic year.
+Rutgers University–Newark
+New Jersey Residents
+Commuter
+On-Campus
+Tuition
+***
+$15,381
+**
+$15,381
+**
+Fees
+***
+$3,275
++
+$3,275
++
+Food and Housing
+$6,060
+$21,943
++
+Total
+$24,716
+$40,599
+Non-New Jersey Residents
+Commuter
+On-Campus
+Tuition
+***
+$36,831
+*/**
+$36,831
+*/**
+Fees
+***
+$3,275
++
+$3,275
++
+Food and Housing
+$6,060
+$21,943
++
+Total
+$46,166
+$62,049
++
+Food and Housing costs and fees may vary based on individual choices of on-campus housing and/or dining.
+*
+Students on F-1 and J-1 visas pay the Rutgers Non-New Jersey Residents rate and will incur additional expenses for the following: Rutgers SEVIS administration fee (SAF) of $500; annual medical insurance and health services fee(s); books and supplies each semester; travel to and from the U.S.; and other costs of living.
+** Part-time tuition (per credit cost): New Jersey resident $496 per credit; Non-New Jersey resident $1,197 per credit. (Credit amount subject to change.)
+***
+Tuition and mandatory fee charges are based on School of Arts and Sciences–Newark rates. Amounts will vary according to school or college and personal choices.
+View tuition and fee rates specific to a Rutgers–Newark school or college
+.
+All costs are for the academic year.
+Rutgers University–New Brunswick
+New Jersey Residents
+Commuter
+On-Campus
+Tuition
+$15,381
+**
+$15,381
+**
+Fees
+$4,008
++
+$4,008
++
+Food and Housing
+$6,060
+$21,943
++
+Total
+$25,449
+$41,332
++
+Food and Housing costs and fees may vary based on individual choices of on-campus housing and/or dining.
+View tuition and fee rates for a specific Rutgers–New Brunswick school or college
+.
+**
+Part-time tuition: $496/credit hour for the School of Arts and Sciences.
+All costs are for the academic year.
+Non-New Jersey Residents
+Commuter
+On-Campus
+Tuition
+$36,831
+*/**
+$36,831
+*/**
+Fees
+$4,008
++
+$4,008
++
+Food and Housing
+$6,060
+$21,943
++
+Total
+$46,899
+$62,782
++
+Food and Housing costs and fees may vary based on individual choices of on-campus housing and/or dining.
+View tuition and fee rates for a specific Rutgers–New Brunswick school or college
+.
+*
+Students on F-1 and J-1 visas pay the Rutgers out-of-state tuition rate and will incur at minimum additional expenses for the following: Rutgers SEVIS administration fee (SAF) of $500; annual medical insurance and health services fee(s); books and supplies each semester; travel to and from the U.S.; and other costs of living.
+**
+Part-time tuition: $1,197/credit hour for the School of Arts and Sciences.
+All costs are for the academic year.
+c--component c--accordion
+cc--component-container cc--accordion
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--descriptive-links--default.html.twig
+ ▪️ paragraph--landing-secondary--descriptive-links.html.twig
+ ▪️ paragraph--descriptive-links--default.html.twig
+ ✅ paragraph--descriptive-links.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+New Jersey Tuition Rates Eligibility
+f--field f--section-title
+Find out if you qualify for in-state rates. View Rutgers'
+policy on residency for tuition purposes
+and submit your documentation.
+f--field f--description
+c--component c--descriptive-links
+cc--component-container cc--descriptive-links
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--promo-50-50--default.html.twig
+ ▪️ paragraph--landing-secondary--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+Additional Resources
+f--field f--section-title
+Find Rutgers tuition rates and fees specific to a school or college, and estimate your costs by using the Net Price Calculator.
+f--field f--description
+Comprehensive Cost of Attendance
+f--field f--link
+Fee Descriptions
+f--field f--link
+Net Price Calculator
+f--field f--link
+c--component c--cta-link-list
+cc--component-container cc--cta-link-list
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-components.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--landing-secondary--full.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'

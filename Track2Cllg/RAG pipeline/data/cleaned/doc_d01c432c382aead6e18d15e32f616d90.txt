@@ -1,0 +1,34 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Welcome to Shepherd University Music
+In This Section
+Home
+Shepherd University Music
+Each of Shepherd University’s Music degrees prepares you to be a
+21st-century musician
+through a personalized and student-centered approach.
+Music, B.A.
+Composition | General Music | Performance
+Music Education, B.M.E.
+Vocal | Instrumental
+No matter the program you choose, we will provide you with the musical experience to jumpstart your career and individualized attention from faculty and guest artists to grow your professional network. Cultivate your talents and find your musical community by joining our wind symphony, student orchestra, marching band, or one of our many musical ensembles.
+Student Spotlight
+Isaac Vila ’21 | Broadcast technician, SiriusXM
+Music major
+During his time in the music program, Isaac was exposed to a variety of courses where he was challenged to learn different aspects of the music industry. This benefited him in his professional journey as he was able to experience working with the Shepherd recording project, where he learned all about technology in music. He was also an active member of Phi Mu Alpha Sinfonia, where he was surrounded by a wonderful group of people equally as passionate about music.
+A big part of his journey at Shepherd was the multiple internship opportunities he participated in. He interned with NexGen Music, a local music label in Shepherdstown, where he learned about studio operations and the different parts of a music business. Another internship was with Welsh Sound. There, he learned about all the facets of live sound and how to operate the technology that pertains to getting a show up and running. This internship later brought him a position after graduation as a freelance contractor.
+Upcoming Events
+Join our Mailing List Here
+Fully accredited by the National Association of Schools of Music
+START Lightbox Javascript
+END Lightbox Javascript

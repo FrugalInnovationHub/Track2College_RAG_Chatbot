@@ -1,0 +1,269 @@
+Social Work Degree
+Uplift families, empower individuals, and heal communities with Champlain's Social Work Degree.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Assessment of Learning Outcomes
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BSW)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+School of Social Innovation
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Required Experiences
+On-Campus Employment Opportunities
+Internships
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Assessment of Learning Outcomes
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Transform Lives and Build Communities With In-Demand Professional Skills
+Today’s social service agencies, healthcare systems, and community organizations are actively seeking qualified professionals who can address complex societal challenges.
+At Champlain, you’ll start building practical skills your first semester and graduate with over 400 hours of direct field experience—plus the CSWE accreditation employers recognize and respect.
+What is Social Work?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Turn Your Passion for Helping Into Professional Impact
+Social work professionals create positive change at all levels—from supporting individuals through personal challenges to developing community-wide solutions that address systemic issues.
+This dynamic, growing field offers diverse career paths in mental health, healthcare, child welfare, substance abuse treatment, community development, and advocacy. At Champlain, you’ll gain the practical skills and ethical framework to make an immediate difference in people’s lives while building a rewarding, sustainable career.
+Why Study Social work at Champlain College?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Experience the Champlain Advantage
+At Champlain, our Upside-Down Curriculum puts you in social work courses immediately—no waiting two years to start building professional skills. You’ll benefit from:
+Small classes taught by licensed social work professionals with current field experience
+A social justice framework that employers recognize and value
+Multiple field experiences beginning in your first year
+A supportive campus community that mirrors the collaborative nature of professional social work
+Personalized guidance from faculty who know your name and career goals
+Our Burlington location provides direct access to social service agencies, healthcare facilities, and community organizations where you’ll build professional connections and gain practical experience that employers value.
+What Will I Learn Studying Social Work?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will:
+Apply professional social work practices to help clients navigate complex personal and social challenges
+Develop assessment and intervention strategies that address needs across diverse populations
+Master case management techniques used by today’s leading social service agencies
+Create and implement community-based solutions for systemic social issues
+Build a professional portfolio demonstrating your ability to work effectively with individuals, families, groups, and organizations
+Our Mission Statement
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Grounded in a social justice framework, the mission of the BSW social work program at Champlain College is to prepare students to be generalist social workers who will effectively utilize assessment, engagement, intervention and evaluation skills to collaboratively serve people and communities to address complex challenges related to resources, opportunities and rights. Students’ practices will be firmly rooted in theoretical frameworks, an understanding of human behavior and development, established best practices, sound ethical decision making frameworks and policy practice skills. The BSW Program prepares students to be ready to serve as advocates and leaders to promote community well-being by respecting and celebrating human diversity, engaging in scientifically sound best practices and engaging in professional practice which is anti-oppressive, anti-racist and empowerment focused. The program prepares students to integrate systems thinking, ecological and empowerment, strengths and intersectionality perspectives to navigate the pathways between social policy, social, economic and environmental justice to serve people and communities in rural and urban communities locally, nationally and globally.
+Sign up for more information!
+"
+*
+" indicates required fields
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Accredited by the Council on Social Work Education (CSWE)
+Different by Design
+01
+Accelerated Master’s Pathway
+Our
+CSWE-accredited program
+creates a direct pathway to advanced standing in MSW programs—complete your master’s degree in just one year instead of two, saving valuable time and tuition costs.
+02
+Real-World Practice Environment
+Burlington’s progressive community provides the perfect learning laboratory for developing professional skills in agencies addressing today’s most pressing social challenges.
+03
+Immediate Hands-On Experience
+You’ll apply classroom concepts in real-world settings throughout your education, building professional connections and workplace-ready skills long before graduation.
+Facts & Stats
+100%
+of Social Work majors in the Class of 2025 achieved career success within six months after graduation.
+6%
+Projected growth of overall employment of social work professionals 2024 to 2034, faster than the average for all occupations, according to the
+U.S. Bureau of Labor Statistics
+.
+Sample Courses in the Social Work Degree
+Our curriculum blends theoretical knowledge with practical application, preparing you for immediate career success. You’ll take courses in:
+SWK 250
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Introduction to Antiracist Practice
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+SWK 250
+Introduction to Antiracist Practice
+This course prepares students to engage in anti-racist professional practice across multiple settings. Students are introduced to the fundamentals of anti-racist theory, concepts, and practice. This course also examines the manifestations of systemic oppression, white supremacy, and anti-black racism in American culture. Moving from conceptualization to practice throughout the course, students learn to engage in anti-racist practice through direct action.
+Prerequisites
+Complete 25 credits.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+SWK 305
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Social Justice: Oppression and Empowerment
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+SWK 305
+Social Justice: Oppression and Empowerment
+Students examine historical and societal roots of oppression and discrimination and how power, privilege, and social policy may produce and can disrupt systemic inequalities across dimensions of diversity including race, ethnicity, class, gender identity, sexual orientation, age, and abilities. Through an intersectional lens, students gain critical reflection skills to assess the values, biases, and positionality that form an intentional foundation for anti-racist, anti-oppressive practice. The course equips students to advocate for human rights and work toward social, racial, economic, and environmental justice.
+Prerequisites
+Complete 45 credits before taking this course.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+SWK 470
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Global Social Action
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+SWK 470
+Global Social Action
+With a focus on international awareness, students will optimize their field experience abroad by developing an understanding of the respective cultural, community, economic, social, and political forces that impact on their interactions with professionals, clients, and community members in the local environment. In addition to incorporating the core concepts of social work practice, students will use the international arena to integrate into their field experience the values and ethics of the profession as it is practiced in their host society, the relevant social issues and policies of the region, and the cultural forces of the surrounding community.
+Prerequisites
+Take SWK-300
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+SWK 420
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Trauma and Resilience Families
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+SWK 420
+Trauma and Resilience Families
+Students focus on such social work perspectives as ecological, family systems and strengths-based models of social work practice with families in the context of trauma and resilience. They combine this information with human development, familial trends, and ethical considerations to develop trauma informed and culturally sensitive practice strategies to enhance resilience.
+Prerequisites
+Take SWK-310 & SWK-315 or permission of instructor
+Credits
+1
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Social Work major
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with a Social Work degree?
+You’ll Find a Career In…
+Outreach work
+Case management
+Probation
+Child welfare
+Substance abuse counseling
+Social services
+Behavioral and mental health
+Accelerated Masters Degree in Social Work (MSW)
+Through our
+CSWE
+-accredited Social Work program, you may apply to a Master of Social Work (MSW) program that will allow you to earn a master’s degree in one year instead of two. If accepted, you will save a year of graduate tuition costs.
+You might also be interested in these…
+Based on your interest in the Social Work degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Applied Sustainability Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The way we think about the environment can’t be separated from the way we think about people, and vice versa. Learn the skills to cultivate a career in a growing field.
+Integrative Professional Studies Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Design your own major through Champlain’s Degree Design Lab. You’ll combine courses and real-world learning experiences to personalize your own education.
+Education Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Teaching is the ultimate way to shape the future. At Champlain College, you’ll be in classrooms during your first year, building deep expertise that leads to licensure.
+Psychology Degree (BS, BA)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Develop an understanding of human behavior through professional field experiences, research, and hands-on application.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Conflict Management Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Develop a practical way of mediating conflict in your workplace, community, and personal life with Champlain College’s Conflict Management Minor.
+Criminal Justice Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Justice at all levels is a keystone of a functional society. Learn the criminal justice process at multiple levels and how your knowledge of this system can benefit your career.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Humanities & the Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The born educator, the team player, the change maker, the advocate. Which of these human-centered majors fits you career goals?
+Law & Society
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Want to uphold a system of justice through meaningful public service? Check out these majors that revolve around “doing good.”
+Social Work
+Latest News from The View
+News
+New Podcast by Student-Faculty Pairing Dives into Diversity
+News
+Tony Perriello on Criminal Justice Reform
+News
+Social Impact Scholars Tour Rhino Foods, a Vermont Certified B-Corp Committed to Doing Good
+News
+Social Impact Scholars Create Positive Change and Explore Issues of Social Justice
+News
+New Podcast by Student-Faculty Pairing Dives into Diversity
+News
+Tony Perriello on Criminal Justice Reform
+News
+Social Impact Scholars Tour Rhino Foods, a Vermont Certified B-Corp Committed to Doing Good
+News
+Social Impact Scholars Create Positive Change and Explore Issues of Social Justice
+If we need pagination
+If we need navigation buttons
+<i class="icon fa-sharp fa-regular fa-angle-left" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-angle-right" aria-hidden="true"></i>
+More Inside
+Social Work Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Uplift families, empower individuals, and heal communities with Champlain's Social Work Degree.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Gain real-world experience with Champlain's Upside Down Curriculum.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn more about the experienced professionals leading Champlain College's social work program who are dedicated to teaching and mentoring you.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn to educate, support, and inspire individuals, families, and communities with Champlain's Social Work major.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

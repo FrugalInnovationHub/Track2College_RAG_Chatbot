@@ -1,0 +1,141 @@
+Computer Science Major
+About our program
+Here, you’ll start your computer science courses right away, building expertise that you’ll soon be able to apply directly to your career. You’ll explore current methods, theories and software, as well as principles and foundations of computer science and mathematics. It’s preparation that will enable you to adapt to constantly evolving technologies and lead the development of the next advances in computer technology and applications.
+This major is excellent preparation for careers in computer programming, systems analysis, database administration, consulting, engineering and biomedical sciences. And at Marquette, computer science is infused with ethical considerations, and a focus on how to best use technology for the greater good.
+Sensenbrenner Hall, College of Arts and Sciences
+You might like computer science if you:
+Like playing with computers
+Enjoy the logic of math
+Are a strong problem-solver
+Have a creative and versatile imagination
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Arts and Sciences
+The ability to make significant positive change in the world requires knowing more than one area well. And since our College of Arts and Sciences is the most academically diverse college on campus,
+we're
+the perfect place to prepare for your role as a changemaker.
+So
+broaden your
+expertise
+by adding at least one
+additional
+major or minor to your degree — 73% of our students do.
+Image on the right
+What can you do with a major in computer science from Marquette?
+Most of our computer science graduates go directly into the workforce after graduation. Here’s where some of our recent graduates landed.
+Accenture
+Apple
+Astronautics Corporation of America
+Capgemini
+Direct Supply
+Expedia
+EY (Ernst & Young)
+General Motors
+Microsoft
+Morgan Stanley
+Nissan
+Northwestern Mutual
+Rockwell Automation
+Uline
+WEC Energy Group
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Internships
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Internships
+You’ll be able to apply your expertise through internships, usually beginning in your junior year, in Milwaukee and nationwide. And since Marquette is a founding member of the Northwestern Mutual Data Science Institute, you’ll have access to internships, professional events and networking opportunities through the institute.
+Our students recently completed internships in these areas:
+Data science and analytics
+Data and analytics engineering
+Software engineering in data
+Application development
+Global and cybersecurity
+Mobile solutions
+Network engineering
+Quality assurance
+Explore our computer science internships.
+Undergraduate research
+Here, you'll have the opportunity to work alongside faculty assisting with their research or conduct your own independent research project under the guidance of a faculty mentor.
+Here are some of the areas Marquette faculty and students are researching:
+Data science and text analytics
+Machine learning, optimization and data
+Social and ethical computing
+Systems
+Trustworthy and intelligent computing
+Learn more about computer science research at Marquette.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program sophomore year and you’ll complete a combination of leadership courses and experiences that prepare you to be the driver of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Expand your computer science education with a semester abroad. Study program course work at prestigious universities from around the world. Other international opportunities are available for computer science students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

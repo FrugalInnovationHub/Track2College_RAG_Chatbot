@@ -1,0 +1,12 @@
+Marketing and Communications Specialist – AR Coding Academy
+The Arkansas State Title for this position is Administrative Specialist III. In the past at ArCA, this has been our Administrative and Marketing Specialist. We are shifting the focus on this position to have more of a marketing and PR focus; we want someone with an interest in marketing and PR who can use this position as a launching point.
+Learn more:
+https://jobs.uca.edu/postings/9860
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+ xmlns:dc="http://purl.org/dc/elements/1.1/"
+ xmlns:trackback="http://madskills.com/public/xml/rss/module/trackback/">
+ <rdf:Description rdf:about="https://uca.edu/business/2022/01/10/marketing-and-communications-specialist/"
+ dc:identifier="https://uca.edu/business/2022/01/10/marketing-and-communications-specialist/"
+ dc:title="Marketing and Communications Specialist"
+ trackback:ping="https://uca.edu/business/2022/01/10/marketing-and-communications-specialist/trackback/" />
+</rdf:RDF>

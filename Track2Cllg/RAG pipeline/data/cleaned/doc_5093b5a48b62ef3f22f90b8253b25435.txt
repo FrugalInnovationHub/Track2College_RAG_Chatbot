@@ -1,0 +1,115 @@
+=================================================================
+page-header
+==================================================================
+Law School Bound? Navigating the Journey Ahead
+January 16, 2025 @ 7:00 pm
+to
+8:15 pm
+See the event on Handshake
+=================================================================
+hero
+==================================================================
+=================================================================
+secondary-nav
+==================================================================
+use the above to check in on this and reuse for redundant nav
+=================================================================
+event-details
+==================================================================
+<i class="icon fa-regular fak-regular fa-calendar-days" aria-hidden="true"></i>
+January 16, 2025 @ 7:00 pm
+to
+8:15 pm
+<i class="icon fa-sharp fa-solid fa-ticket" aria-hidden="true"></i>
+FREE
+Alumni of Champlain College’s Law and Legal Studies programs, representing the Classes of 2014 through 2023, share insights about their student experience and the journey applying to and thriving in law school. They’ll also reflect on what they wish they had known as students. All panelists will be virtual; however, we are offering an in-person location on campus for attendees to gather as a group to view the panel and to build community.
+Attendees are invited to submit questions ahead of time to Kamira Peterson, Career Peer Coach and junior Law major, who will be facilitating the panel. Email kamira.peterson@mymail.champlain.edu.
+If you are unable to join the in-person gathering, a link to join virtually will be available after you check in through Handshake on the day of the event.
+Fulfills InSight CAREERtalk milestone.
+See the event on Handshake
+Add to Calendar
+<i class="fa-regular fa-plus icon"></i>
+Add to Google
+<i class="fa-regular fa-plus icon"></i>
+<i class="icon fa-regular fak-regular fa-calendar-days" aria-hidden="true"></i>
+Location
+Room 444, Center for Communication & Creative Media (CCM)
+375 Maple Street
+Burlington, VT
+<i class="icon fa-sharp fa-solid fa-user-gear" aria-hidden="true"></i>
+Organizer
+Event Contact
+Email Us
+<i class="icon fa-regular fak-regular fa-arrow-up-right-from-square" aria-hidden="true"></i>
+Career Collaborative
+Email Us
+<i class="icon fa-regular fak-regular fa-arrow-up-right-from-square" aria-hidden="true"></i>
+<i class="icon fa-regular fak-regular fa-users" aria-hidden="true"></i>
+Audience
+Current Students
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+=================================================================
+related-topics
+==================================================================
+=================================================================
+related-content-type
+==================================================================
+Related
+Career & InSight Events
+TODO: currently this is never shown, as per this discussion: https://3.basecamp.com/3562646/buckets/31895430/documents/5971231124
+<svg class="icon-badge-free">
+ <title>This Event is FREE</title>
+ <use xlink:href="#badge-free-burst" class="badge-free-burst"></use>
+ <use xlink:href="#badge-free-label" class="badge-free-label"></use>
+ </svg>
+Career & InSight
+November Networking Coffee for Women & Gender-diverse Folks at Hula (CAREERtalk)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+December 1 @ 8:30 am
+to
+9:30 am
+TODO: currently this is never shown, as per this discussion: https://3.basecamp.com/3562646/buckets/31895430/documents/5971231124
+<svg class="icon-badge-free">
+ <title>This Event is FREE</title>
+ <use xlink:href="#badge-free-burst" class="badge-free-burst"></use>
+ <use xlink:href="#badge-free-label" class="badge-free-label"></use>
+ </svg>
+Career & InSight
+Pitch Prep Workshop (CAREERtalk)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+December 2 @ 7:00 pm
+to
+8:00 pm
+TODO: currently this is never shown, as per this discussion: https://3.basecamp.com/3562646/buckets/31895430/documents/5971231124
+<svg class="icon-badge-free">
+ <title>This Event is FREE</title>
+ <use xlink:href="#badge-free-burst" class="badge-free-burst"></use>
+ <use xlink:href="#badge-free-label" class="badge-free-label"></use>
+ </svg>
+Alumni & Family Networking, Career & InSight
+Alumni Virtual Office Hours with a Career Coach: Game
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+December 11 @ 12:00 pm
+to
+1:00 pm
+View All Career & InSight Events
+=================================================================
+link-list--redundant-nav
+==================================================================
+More Inside
+The View
+Ideas
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+From the minds of our students, faculty, and alumni.
+News
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+The latest from Champlain College.
+People
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Champlain is more than just a place; it's a community.
+Places
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+On campus, in Burlington, and beyond.
+Events
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Check out our many campus events and get involved! Refine your search by using the filters or monthly view options.

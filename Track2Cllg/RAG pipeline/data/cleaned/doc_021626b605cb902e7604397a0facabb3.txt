@@ -1,0 +1,684 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--clocktower-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'core/modules/block/templates/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--41680--full.html.twig
+ ▪️ node--41680.html.twig
+ ▪️ node--content-page--full.html.twig
+ ✅ node--content-page.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/node--content-page.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-content--content-page.html.twig
+ ▪️ field--node--field-content.html.twig
+ ▪️ field--node--content-page.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Costs & Affordability
+Whether you’re starting your college search or adding the finishing touches to your application essay, there’s good news: financial aid can significantly lower the cost of attending. Cornell’s student aid programs ensure a world-class university experience is accessible and affordable for all eligible students.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Cornell’s estimated cost of attendance, sometimes called the “sticker price,” is an estimate of the total costs to attend,
+before financial aid is applied
+. Your estimated cost of attendance is based on a variety of information provided in your annual aid application materials, including: your undergraduate college, academic program, New York state residency, on- or off-campus housing plans, and other factors.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-tile-blank--default.html.twig
+ ✅ paragraph--card-tile-blank.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/tile-blank/paragraph--card-tile-blank.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/tile-blank/tile-blank.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/tile-blank/tile-blank.twig'
+Try Cornell's Financial Aid Calculators
+Explore Cornell’s Net Price and Quick Cost Calculators
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/tile-blank/tile-blank.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/tile-blank/paragraph--card-tile-blank.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Undergraduate Estimated Cost of Attendance - 2026-27 Academic Year
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--tabpanel--default.html.twig
+ ✅ paragraph--tabpanel.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/paragraph--tabpanel.html.twig'
+THEME DEBUG
+COMPONENT: @components/tabpanel/tabpanel.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/tabpanel/tabpanel.twig'
+Endowed Colleges
+NY STATE CONTRACT COLLEGES:
+NON-NY RESIDENTS
+NY STATE CONTRACT COLLEGES:
+NY RESIDENTS
+Undergraduate Estimated Cost of Attendance - 2025-26 Academic Year
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--tabpanel-panel--default.html.twig
+ ▪️ paragraph--tabpanel-panel.html.twig
+ ▪️ paragraph--default.html.twig
+ ✅ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--paragraph--field-content--tabpanel-panel.html.twig
+ ▪️ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--tabpanel-panel.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+Estimated Expense
+Annual Amount
+BILLED BY CORNELL*
+Tuition
+$73,946
+Mandatory Fees**
+$1,024
+Housing
+$13,744
+Food
+$7,604
+Sub-Total, Billed
+$96,318
+NOT BILLED BY CORNELL*
+Books & Course Materials
+$1,234
+Personal Expenses
+$2,182
+Transportation***
+Varies
+Sub-Total, Non-Billed
+$3,416
+Total, (Billed + Non-Billed)
+$99,734
+*Expenses for housing, food, books, and other supplies may be billed or non-billed costs, depending on housing plans and participation in
+Cornell's Academic Materials Program
+.
+**Includes student activity fee ($424) and Cornell Health fee ($600).
+***Estimated annual transportation costs to and from campus vary by region.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--tabpanel-panel--default.html.twig
+ ▪️ paragraph--tabpanel-panel.html.twig
+ ▪️ paragraph--default.html.twig
+ ✅ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--paragraph--field-content--tabpanel-panel.html.twig
+ ▪️ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--tabpanel-panel.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+Estimated Expense
+Annual Amount
+BILLED BY CORNELL*
+Tuition
+$73,946
+Mandatory Fees**
+$1,024
+Housing
+$13,744
+Food
+$7,604
+Sub-Total, Billed
+$96,318
+NOT BILLED BY CORNELL*
+Books & Course Materials
+$1,234
+Personal Expenses
+$2,182
+Transportation***
+Varies
+Sub-Total, Non-Billed
+$3,416
+Total, (Billed + Non-Billed)
+$99,734
+*Expenses for housing, food, books, and other supplies may be billed or non-billed costs, depending on housing plans and participation in
+Cornell's Academic Materials Program
+.
+**Includes student activity fee ($424) and Cornell Health fee ($600).
+***Estimated annual transportation costs to and from campus vary by region.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--tabpanel-panel--default.html.twig
+ ▪️ paragraph--tabpanel-panel.html.twig
+ ▪️ paragraph--default.html.twig
+ ✅ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--paragraph--field-content--tabpanel-panel.html.twig
+ ▪️ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--tabpanel-panel.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+Estimated Expense
+Annual Amount
+BILLED BY CORNELL*
+Tuition
+$49,816
+Mandatory Fees**
+$1,024
+Housing
+$13,744
+Food
+$7,604
+Sub-Total, Billed
+$72,188
+NOT BILLED BY CORNELL*
+Books & Course Materials
+$1,234
+Personal Expenses
+$2,182
+Transportation***
+Varies
+Sub-Total, Non-Billed
+$3,416
+Total, (Billed + Non-Billed)
+$75,604
+*Expenses for housing, food, books, and other supplies may be billed or non-billed costs, depending on housing plans and participation in
+Cornell's Academic Materials Program
+.
+**Includes student activity fee ($424) and Cornell Health fee ($600).
+***Estimated annual transportation costs to and from campus vary by region.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/field--paragraph--field-content--tabpanel-panel.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/paragraph.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/tabpanel/tabpanel.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/tabpanels/paragraph--tabpanel.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+What's included in Cornell's Estimated Cost of Attendance?
+Cornell’s estimated cost of attendance includes amounts a typical full-time undergraduate student may expect for a traditional academic year (Fall and Spring), before financial aid. The estimated cost of attendance is used to determine your eligibility for need-based grant and scholarship aid. Your actual costs to attend may vary.
+Tuition, Fees, and other components of Cornell’s estimated cost of attendance are subject to approval by the Cornell Board of Trustees or applicable governance bodies, typically in the Spring semester for the upcoming academic year.
+What's not included in Cornell's Estimated Cost of Attendance?
+Your estimated cost of attendance for financial aid only includes mandatory fees charged to all students. Fees not charged to all students are excluded – for example, optional course fees, gym memberships, premium on-campus or off-campus housing options, and the cost of the Cornell Student Health Insurance Plan (SHP). Need-based grant or scholarship aid is not available for these costs.
+Cornell requires all students to have health insurance. If you are not covered by a family policy or your insurance coverage does not meet
+university requirements
+, you will be automatically enrolled in and billed for the Cornell Student Health Plan (SHP). Because the cost of SHP is not charged to all students, it is not included in the estimated cost of attendance for financial aid.
+You may
+request student loan funding
+to cover the cost of optional fees and the Cornell Student Health Insurance Plan (SHP).
+Undergraduate Tuition at Cornell Endowed vs. NY State Contract Colleges and Schools
+Several of Cornell’s undergraduate colleges and schools are established by an act of the New York State Legislature, are operated by Cornell, and receive direct funding under contract with New York State. New York residents attending undergraduate programs in Cornell’s NY State contract colleges and schools are eligible for the NY state contract college tuition rate.
+Cornell’s NY State contract college tuition rate applies to undergraduate programs in:
+College of Agriculture and Life Sciences
+Charles H. Dyson School of Applied Economics and Management*
+College of Human Ecology
+School of Industrial and Labor Relations
+Cornell Jeb E. Brooks School of Public Policy** (Bachelor of Science candidates only)
+Cornell’s endowed college tuition rate applies to undergraduate programs in:
+College of Architecture, Art, and Planning
+College of Arts and Sciences
+Cornell David A. Duffield College of Engineering
+Cornell Jeb E. Brooks School of Public Policy**
+Cornell SC Johnson College of Business
+Peter and Stephanie Nolan School of Hotel Administration
+*The Charles H. Dyson School of Applied Economics and Management is a shared school between the Cornell SC Johnson College of Business and the College of Agriculture and Life Sciences.
+**The Cornell Jeb E. Brooks School of Public Policy is a hybrid academic unit that partners with contract and endowed colleges to offer undergraduate programs.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Graduate & Professional Estimated Costs of Attendance
+Looking for estimated costs of attendance for Cornell graduate or professional schools? Please visit the Graduate and Professional Schools costs of attendance page.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-user-graduate
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-user-graduate" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i> Font Awesome fontawesome.com
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Graduate School
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Visit
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-building
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-building" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i> Font Awesome fontawesome.com
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Johnson Graduate School of Management
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Visit
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-shield-dog
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-shield-dog" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i> Font Awesome fontawesome.com
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+College of Veterinary Medicine
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Visit
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-scale-balanced
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-scale-balanced" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i> Font Awesome fontawesome.com
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Law School
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Visit
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/node--content-page.html.twig'
+END OUTPUT from 'core/modules/block/templates/block.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+COMPONENT: @regions/navigation/resource/menu-resource.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/regions/navigation/resource/menu-resource.twig'
+Top Financial Aid Resources
+Student Center Login
+Secure Upload
+Forms & Resources
+Special Circumstances
+Policies & Disclosures
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/regions/navigation/resource/menu-resource.twig'

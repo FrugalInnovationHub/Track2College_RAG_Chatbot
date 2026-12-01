@@ -1,0 +1,7 @@
+.entry-header
+Dr. Michael Boylan’s
+research and publications include: (a) technology ethics, (b) ancient Greek ethics, (c) environmental ethics, (d) educational ethics, (e) philosophy and literature, (f) the philosophy and history of Western medicine.
+Dr. Adam Kovach
+is a philosopher with broad interests. He has published on theories of truth, the emotions, and most recently on politics and culture in Hungary. His main current research project is interpreting the metaphysical works of the 19th century British idealist philosopher, F. H. Bradley.
+.entry-content
+.entry-footer

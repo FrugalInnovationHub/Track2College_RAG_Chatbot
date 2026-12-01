@@ -1,0 +1,326 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Education—Art Education K–12 Licensure, BA
+Encourage students to find the beauty in art and to express themselves through their own art.
+End Text
+Footer
+Apply Now
+Go to Education, BA
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Education Department
+End Title
+List
+Title
+Interim Dean of Humanities and Education; Professor, Creative Writing
+End Title
+Text
+Maura MacNeil
+mmacneil@nec.edu
+603.428.2304
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your BA in Art Education Studies?
+What Can You Do with an Art Education Degree?
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+BA in Art Education K–12 Licensure Program Overview
+In New England College’s Bachelor of Arts (BA) in Art Education K–12 licensure educator preparation program, you’ll learn how to teach your students to see art as an expression of beliefs, values, and philosophies.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Art Education Bachelor’s Degree Program Highlights
+Comprehensive
+Holistic
+Hands-On
+Study a wide range of traditional and tech-driven methods of artistic expression.
+Liberal arts curriculum designed to nurture a broad perspective.
+Fieldwork practicum and senior exhibition prepare students for real-world settings.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your BA in Art Education Studies?
+By earning your Art Education bachelor’s degree, you can develop instruction competencies to help K–12 students develop their creative skills. You’ll also be able to teach students valuable skills, such as teamwork and attention to detail.
+You’ll not only learn how to become an art teacher, but also further strengthen your artistic skills across a wide range of mediums, including painting, photography, 3D design, and digital imaging. This can help you build expertise that’s applicable in many professional environments.
+BA in Art Education Learning Outcomes
+In NEC’s BA in Art Education K–12 licensure program, you can:
+Sharpen your skills in drawing, photography, painting, and printmaking
+Create art through 3D design and digital tools concepts
+Integrate artistic knowledge with instruction skills
+Design and plan course curricula
+Understand brain-based learning theories
+Use classroom management through the understanding of behavioral issues
+Become familiar with teaching and learning methods
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with an Art Education Degree?
+An art education bachelor’s degree can prepare you to become an art teacher, alongside other careers inside and outside classroom settings. This versatility means you may be able to apply your artistic skills in a field relevant to your interests, such as museum work and mental health support.
+Art Teacher
+$49,280*
+Art Therapist
+$49,820*
+Curriculum Developer
+$72,330**
+*Salary data from Payscale as of April 2024
+**Salary data from Payscale as of February 2024
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Top Education Program in New Hampshire
+New England College in New Hampshire has earned recognition for offering one of the best Education degree programs in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Education: Art Education K-12, BA
+Location(s):
+Henniker Campus
+Education Core
+ED 1100 - Foundations of Education
+with a B- or better required to apply to the major.
+ED 1100 - Foundations of Education
+Close
+ED 1020 - Psychology of Learning and Classroom/School Environment
+Close
+ED 1030 - Introduction to the K-12 Exceptional Learner
+Close
+ED 2010 - Curriculum Design, Planning, Instruction, and Assessment Across the Curriculum
+Close
+ED 2040 - Mental Health and Wellness for Educators and Students
+Close
+ED 3410 - Learning the Art of Classroom Management
+Close
+ED 4000 - Methods of Teaching and Learning
+Close
+ED 4905 - Culminating Clinical Experience
+Close
+Art Education Content Courses
+AR 1110 - Introduction to 2D Design
+Close
+AR 1240 (CO 1240) (WS 1240) - Learning to Look: Contemporary Art and Media
+Close
+AR 1610 - Drawing I
+(meets LAS3 requirement)
+AR 1610 - Drawing I
+Close
+PHO 1010 - Photography I
+or approved AR elective
+PHO 1010 - Photography I
+Close
+AR 2120 - Introduction to 3D Design
+Close
+AHT 2260 - Cross Cultural Connections in Visual Art
+(meets LAS6 requirement)
+AHT 2260 - Cross Cultural Connections in Visual Art
+Close
+AR 2313 - Printmaking I
+Close
+AR 2430 - Imaging with Digital Tools
+Close
+AR 2612 - Painting I
+Close
+ED 3240 - Pedagogy and Assessment in Art Education
+Close
+2 credits in
+ED 3920 - Fieldwork Practicum
+Close
+AR 4110 - Senior Thesis I
+Close
+AR 4985 - Senior Exhibition
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Dr. Jessica Morris
+End Title
+Content
+Associate Professor, Education
+Office: CEI 207
+Phone:
+603.428.2937
+Email:
+jmorris@nec.edu
+Expertise, Awards, and Achievements
+Expertise:
+Curriculum frameworks to support experiential learning and online pedagogy
+Effects of trauma on the adolescent brain and social and emotional curriculum at the K–12 level
+Integrated curriculum writing
+Certifications:
+State Board of Education: New Hampshire Experienced Educator
+Secondary English, Grades 5–12
+General Special Education, Grades K–12
+Awards and Grants:
+2021 Tamar March Fund for Professional Development
+2018 Duncan-Jenkins, National Junior Honor Society Grant
+2015 New Hampshire Humanities Council Grant
+2015 Duncan-Jenkins Trust, Experiential Enrichment Grant
+2014 Duncan-Jenkins Trust, Student Enrichment Grant
+2013 Duncan-Jenkins Trust, Experiential Education Grant
+2012 Duncan-Jenkins Trust, Integrated Education Grant
+2011 Classroom Technology Mini-Grant
+2011 Duncan-Jenkins Trust, Thematic Education Grant
+2010 Duncan-Jenkins Trust, Special Education Grant
+2009 River Valley Community College Educational Partnership Grant
+Educational Background
+EdD in Curriculum, Teaching, Learning, and Leadership; Northeastern University
+MEd in Secondary English Education and Special Education, New England College
+BA in English, New England College
+AS in General Studies, New Hampshire Technology Institute
+Research Interests
+The effects of trauma on the developing brain in conjunction with social and emotional curriculum strategies at the K–12 level
+Communication efforts in rural school districts
+Integrated and experiential curriculum and online pedagogy
+Bio
+Dr. Jessica Morris is an Associate Professor of Education at New England College (NEC), specializing in rural education, experiential learning, and community-engaged teacher preparation. She earned her EdD in Curriculum, Teaching, Learning, and Leadership from Northeastern University, an MEd in Secondary English Education and Special Education from NEC, and a BA in English from NEC, following an AS in General Studies from the New Hampshire Community College System.
+Dr. Morris began her career as a public-school educator, serving as a special education case manager and middle-school English teacher, including work in alternative education settings. She joined NEC as an adjunct faculty in 2012 and became full-time in 2018. Her work spans teacher licensure, accreditation processes, curriculum development, and academic advising. She also serves as the faculty advisor for Kappa Delta Pi/Alpha Kappa Epsilon, the International Honor Society in Education.
+Her professional interests center on rural education, place-based curriculum, and strengthening pre-service teacher preparation through community partnerships. Through a Project Pericles Mellon Faculty Leadership Grant, Dr. Morris led NEC’s engagement work with Washington Elementary School, where teacher candidates completed more than 1,260 hours of field-based learning while examining rural educational equity, staffing shortages, and multiage instructional models.
+Dr. Morris collaborates closely with the Henniker Historical Society on research related to historic preservation. She integrates archival materials, historic schoolhouse and Henniker building research, and oral histories into curriculum design for K–12 classrooms. Her completed sabbatical project,
+Rooted in Place: Rural Stories as Social Studies
+, builds upon this work by developing narrative-based teaching resources using World War II letters from Weare, NH, and other local histories.
+A highlight of her recent work includes leading NEC students on an immersive academic travel experience to Scotland through a partnership with the University of Edinburgh’s Moray House School of Education. Students engaged in cross-cultural dialogue, shared narrative-based fieldwork projects, and explored global perspectives on rural schooling and community identity. The exchange deepened students’ understanding of place-based education and strengthened NEC’s international experiential learning opportunities.
+Outside of her academic work, Dr. Morris enjoys outdoor adventures and travel and is known for “harassing fish” in any season. She is the proud parent of two college-aged children who continually inspire her work, her teaching, and her belief in the transformative power of education.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the BA in Art Education K–12 licensure program?
+NEC’s Art Education bachelor’s degree program typically takes about four years to complete.
+How is the Art Education bachelor’s degree program structured?
+NEC’s BA in Art Education K–12 licensure program consists of 128 credits. These credits are broken down as follows:
+Education Core (40 credits)
+Art Education Content (46 credits)
+Liberal Arts & Sciences Core Curriculum (38 credits)
+Electives (4 credits)
+What are the benefits of completing an Art Education studies degree?
+A BA in Art Education can help you develop the instructional skills needed to be an effective art education teacher. It can also help you bolster your own creative skills, which can help prepare you for a broad range of career options outside a classroom setting.
+How do I enroll in the BA in Art Education K–12 program?
+You can enroll in NEC’s BA in Art Education K–12 program by applying directly on the NEC website. NEC doesn’t charge an application fee or require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Earning a BA in Art Education degree can help you positively impact student creativity. Learn how NEC can help you shape your future.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

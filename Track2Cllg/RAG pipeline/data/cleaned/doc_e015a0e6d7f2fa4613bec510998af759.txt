@@ -1,0 +1,227 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major
+Biology
+Learn about the nature of God as you study His creation through the living world.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Biology
+<div id="contentFullscreen">
+Intro Content
+Abundant life is the focus of biology. By studying living things, their structures, functions, regulation, and interrelatedness, an understanding of the Creator and Designer emerges. Geneva biology affirms Christ's lordship over the natural world through coursework, research, and lab experience that prepares students for faithfulness in life science careers.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Field-study Opportunities
+with Au Sable Institute of Environmental Studies in Michigan
+Urban Medical Experience
+at Lawndale Summer Medical Project in Chicago
+Medical Missions
+Intern at medical centers and research hospitals
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Foundations of Biology Lab
+Continue hands-on study in core concepts in physiology, genetics, and ecology
+Immunology
+How does your immune system work? What causes infections? What’s the difference between allergies and hypersensitivity? Look at fundamental principles and newest advancements in immunology
+Human Anatomy and Physiology
+Look into the gross and microscopic anatomy of the human body, and study of the function, regulation and integration of its organ systems in depth with applications to common pathologies
+Genetics
+Satisfy your curiosity about how genes are inherited and the way they express themselves through genetics and human diseases with experiential lab work
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Donald Little III
+Assistant Professor of Biology
+Sarah Dickinson
+Assistant Professor of Biology
+Marjory Tobias
+Assistant Professor of Biology
+Anthony J. Sadar
+Adjunct Associate Professor of Science
+Angela Johnson
+Associate Professor of Biology and Department Chair
+Donald Little III
+Assistant Professor of Biology
+Sarah Dickinson
+Assistant Professor of Biology
+Marjory Tobias
+Assistant Professor of Biology
+Anthony J. Sadar
+Adjunct Associate Professor of Science
+Angela Johnson
+Associate Professor of Biology and Department Chair
+Donald Little III
+Assistant Professor of Biology
+Sarah Dickinson
+Assistant Professor of Biology
+Marjory Tobias
+Assistant Professor of Biology
+‹
+›
+end carousel
+Tabbed Region
+Christian Perspective
+Learning Objectives
+Biology majors will be better equipped to serve God and neighbor as:
+physicians, physician assistants, physical therapists, and others in allied health careers who respect the image of God in all humans at all stages of development
+biology teachers who are as innocent as doves, yet as cunning as snakes in discussing theories of origin
+naturalists and others in environmental careers who understand how to correctly apply the principles of stewardship
+researchers who excel at understanding the mechanisms of cellular processes, but are able to resist the trap of philosophical and methodological naturalism
+The biology program equips students with the knowledge needed to become thought leaders in their field while maintaining a Christian worldview.
+Students will understand and apply a Christian view of nature, including stewardship of our bodies and our environment.
+Students will exhibit competent factual knowledge of cellular, molecular, organismic, and environmental biology.
+Students will demonstrate the proper use of scientific literature as found in books, journals, and online.
+Students will understand proper experimental design and interpretation of data.
+Students will communicate effectively in oral, visual, and written formats.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+> 80%
+Over 80% of graduates have been accepted to medical school, well above the national average.
+90%
+of students who graduated are employed or entered into graduate school (2022).
+“I see my work as my ministry. I know that most of my patients — from the two-hour-old baby whose heart is malfunctioning to the 100-year-old with peripheral vascular disease — are scared. It’s important to our patients that we fix their hearts, but almost as important is fixing their anxiety and worries and remembering that they are people before they are patients.”
+-Brandy, biology grad
+Be prepared for careers such as...
+Lab Technician
+Pharmaceutical sales
+Park Naturalist
+Epidemiologist
+Researcher
+Further your impact...
+Attend medical school at such places as University of Pittsburgh, Ohio University, Thomas Jefferson University, Southern Illinois University, Temple University and Hershey Medical School
+Become a physical therapist, forensic scientist, or physician assistant
+Pursue work in Genomics, Immunology, and Biomedical Ethics
+Tell Me More
+Discover more about our
+Biology
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Chemistry
+BS
+Major • Minor
+Nursing (BSN)
+BSN
+Major
+Environmental Science
+BS
+Major
+end Related Programs
+Featured Stories
+Biology
+Featured Stories
+Senior Pearl Soundron Organizes Campus Tree Symposium
+The Trees of Life Symposium will be held at Geneva College on April 10-11, 2026. This event, inspired by the trees across Geneva's campus, is organized by biology and literary philosophy major Pearl Soundron '26.
+Donald Little: A Liberal Arts Approach to Biology
+Donald Little III, assistant professor of biology, demonstrates his passion for biology and curiosity for the world in his faith-centered approach to teaching and mentoring.
+Anya Zvorsky: Play, Ministry, and Biopsychology
+In her first year at Geneva College, Anya Zvorsky ‘28 found unexpected opportunities to get involved in the local community while gaining direction and experience for her future.
+Stephen Noell: Microbial Wonders in the Antarctic Unknown
+Stephen Noell '15 explores where few others have gone, discovering the wonders of God's creation in the microbial life on a volcano in Antarctica.
+Abigail de Jong: Studying God's Artistry in Every Leaf
+The studies of visual arts and environmental science collide in newly installed exhibit by Abigail de Jong '25 in S&E.
+The exhibit represents each species of tree found on Geneva's campus, crafted as collagraphs and photograms.
+Savannah Byers: Trusting the Lord in Adversity
+In May 2023, during her senior year, Savannah Byers was diagnosed with Hodgkins Lymphoma. Despite arduous treatments, Savannah remained at Geneva and continued her impressive volleyball career.
+Geneva College Hosts STEM Symposium for Undergraduate Research
+Geneva College hosts the STEM Symposium for Undergraduate Research from 6:30-8 p.m. on Wednesday, April 6, 2022, in Old Main. Chemistry Professor John Stahl, PhD, will speak on “Lessons Learned in Research: Observations from Conducting Chemistry Research for over 40 Years,” followed by a student poster session.
+5 Popular Career Paths for Biology Grads
+A biological science degree will take you on a journey to study the living world that’s all around and within us. Biology is one of the broadest majors you can choose because it encompasses many scientific disciplines, from the study of the very smallest molecules that make up life to the study of plants and animals.
+5 Majors That Can Help Launch a Fun, High-Paying Career
+As you consider your future career, you may be thinking that you want to find an option that not only pays well but is also fun. What jobs pay well but are fun? The answer depends on your major, but these are some excellent choices.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

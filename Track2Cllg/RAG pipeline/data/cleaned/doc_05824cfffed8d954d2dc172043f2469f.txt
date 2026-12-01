@@ -1,0 +1,301 @@
+Your browser does not support the video tag.
+⏸
+<div class="pu-home" style="--pu-visit-photo:url('/_resources/images/home/admission-home-page-1.jpg'); --pu-visit-band-img:url('/_resources/images/textures/pattern-waves-orange.png');">
+Admission & Aid
+Welcome to Pepperdine. We're honored to be part of your college journey. Here, you'll find an education rooted in academic excellence, Christian faith, and a commitment to preparing students for lives of purpose, service, and leadership. We look forward to welcoming you to Malibu and helping you take the next step toward becoming a Wave.
+============ Audience bar ============
+============ Apply carousel ============
+Apply
+Ready to become a Wave? Pick the option that fits you best!
+<i class="fa-regular fa-graduation-cap" style="color:#00205c;"></i>
+I am in high school and applying to college for the first time.
+First-Year
+<i class="fa-regular fa-arrow-left-long" style="color:#00205c;"></i>
+<i class="fa-regular fa-arrow-right-long" style="color:#00205c;"></i>
+I have graduated from high school and have completed college units.
+Transfer
+<i class="fa-regular fa-globe-stand" style="color:#00205c;"></i>
+I am not a US citizen or permanent resident.
+International
+<i class="fa-regular fa-stethoscope" style="color:#00205c;"></i>
+I am in high school and interested in a four-year nursing program.
+BSN - 4 year
+<i class="fa-regular fa-stethoscope" style="color:#00205c;"></i>
+I have graduated from high school and have completed college units and am interested in a two-year nursing program.
+BSN - 2-Year
+<i class="fa-regular fa-award" style="color:#00205c;"></i>
+I want to take courses for credit without formal admission to Pepperdine.
+Non-Degree
+============ Visit campus ============
+Visit Campus
+Photos don't really do it justice. Come walk the campus, meet our students, and see if you can
+ picture yourself here. Can't make it to Malibu yet? Start with the virtual tour.
+Schedule a Campus Visit
+Take a Virtual Tour →
+============ Events ============
+Event data lives in the JSON file named by data-events-src. Edit that file
+ to change what appears here; no markup changes are needed.
+ A second carousel elsewhere can point at a different file.
+Slides are built from the JSON file above; leave this track empty.
+Connect with Pepperdine Wherever You Are
+Wednesday, November 4, 2026 – Wednesday, February 3, 2027
+Connect with our community through live virtual events or explore on-demand recordings to discover what makes Pepperdine special.
+Explore Virtual Events
+Nov
+4
+Feb
+3
+‹
+›
+/.pu-home
+Styles for this component now live in home.css.
+ The url() values below stay inline because OU Campus only expands
+ {{f:...}} tokens in page/widget output, not inside a static .css.
+Band 1 — Affordability
+Affordability
+We know private school sticker prices can be intimidating, but the published number is rarely what families end up paying. Our financial aid counselors will walk your family through scholarships, aid, and deadlines to figure out what Pepperdine actually costs for you.
+Learn more about affordability
+→
+Sketched stat
+1.0
+<svg class="pu-afford__sketch" viewBox="0 0 320 210" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+ <path d="M14 20 C 92 9, 182 15, 268 7 C 297 4, 312 12, 307 36 C 302 80, 310 132, 304 178 C 302 197, 287 203, 260 199 C 178 191, 94 200, 41 204 C 19 206, 8 196, 12 172 C 19 122, 6 68, 13 27 C 15 16, 23 12, 38 12"/>
+ <path d="M30 14 C 108 6, 196 11, 276 4"/>
+ </svg>
+98%
+of new Seaver students will receive institutional merit scholarships and/or Pepperdine need‑based aid.
+Band 2 — Rankings + photo
+#1
+Highest-ranked Protestant Christian University
+U.S. News & World Report
+R2
+Fifth-Highest Ranked R2 University
+Carnegie Classification of Institutions of Higher Education
+Updated Find Your Major component
+Styles for this component now live in home.css.
+Pursue What Inspires You
+46 majors, 52 minors, and no pressure to have it all figured out yet. There are endless opportunities to learn, grow, and lead.
+Discover a comprehensive range of 46 Majors and 52 minors.
+Browse All Programs
+Styles for this component now live in home.css.
+ The url() values below stay inline because OU Campus only expands
+ {{f:...}} tokens in page/widget output, not inside a static .css.
+ROW 1 — Malibu and Los Angeles
+Malibu and Los Angeles
+Living in Malibu means waking up to ocean views, hiking trails in the hills behind campus, and beaches a few minutes from your dorm. And with Los Angeles just 30 miles away, you can spend a semester interning in entertainment, tech, or business, then catch a Lakers game or find the city's best tacos on the way home. Most schools make you choose between a beautiful campus and a big city. Here you get both.
+doodle: wave
+STAT ROW 1
+300+ sunny days per year
+18
+Average Class Size
+DI
+17 Division I Athletic Teams
+ROW 2 — Faith and Service
+Faith and Service
+Guided by our Christian mission, Pepperdine is committed to educating the whole person—mind, body, and spirit. Through meaningful service opportunities, spiritual growth, and a supportive community, students are inspired to live with purpose, lead with integrity, and make a lasting impact wherever they go.
+doodle: theme tower
+STAT ROW 2
+13:1
+Student-Teacher Ratio University wide
+87%
+of students study abroad
+#12
+Study Abroad Programs
+U.S. News & World Report
+ROW 3 — Global Experience (card first)
+Global Experience
+More of our students study abroad than at almost any other university in the country. With residential campuses in Florence, London, Buenos Aires, Heidelberg, and more, going abroad is part of the main adventure here, not just a side quest. Spend a semester, a summer, or a whole year taking classes with Pepperdine professors and traveling on the weekends.
+doodle: plane and flight path
+Styles for this component now live in home.css.
+Find Your Greater Purpose at Pepperdine
+Becoming a student at Pepperdine is more than a pursuit—it’s a calling. It drives us to
+ lead, to serve, and to love, knowing that our work is part of something far greater than
+ ourselves.
+‹
+›
+Catherine Davis
+Catherine Davis shares her unique experiences and valuable insights as a distinguished member of the Seaver College family.
+Play Video
+Hali Orefice
+Hali Orefice shares her inspirational journey as a Seaver College student and highlights the transformative power of mentorship, faith, and community.
+Play Video
+Lucian Himes
+Lucian Himes (’23) advances research of vulnerable ecosystems around the world to promote a harmonious relationship between humans and the environment.
+Play Video
+Showing set 1 of 2
+<p class="pu-social-banner__tag">#Pepperdine2026</p>
+<li> <a class="pu-social-banner__link noicon" href="https://www.linkedin.com/school/pepperdine-university/" aria-label="Pepperdine on LinkedIn">
+ <svg class="pu-social-banner__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+ <rect x="2" y="8.8" width="4.6" height="13.2" rx="0.4"/>
+ <circle cx="4.3" cy="4.4" r="2.7"/>
+ <path d="M9.4 8.8h4.4v1.9c.8-1.4 2.4-2.3 4.3-2.3 3.2 0 5.4 2.1 5.4 6V22h-4.6v-6.6c0-1.9-.9-3-2.5-3-1.5 0-2.5 1.1-2.5 3V22H9.4Z"/>
+ </svg>
+ </a> </li>
+Follow Along
+All Socials
+Instagram
+TikTok
+Curator.io live feed
+@pepperdineadmission
+feeling grateful today & everyday!
+#pepperdine
+#college
+#malibu
+#collegestudent
+#collegelife
+♬ original sound - thanks.forthemusic - por um propósito
+4 days ago
+Share
+End of post.
+@pepperdineadmission
+lots to ponder with a view like this…
+#pepperdine
+#college
+#ocean
+#malibu
+#collegestudent
+♬ original sound - josephhenryofficial - Joseph Henry
+1 week ago
+Share
+End of post.
+@pepperdineadmission
+they had WAY too much fun making this 😭😭😭
+#pepperdine
+#tourguide
+#collegetour
+#photoshoot
+#funny
+♬ original sound - kitty_esberger - kitastrophe
+1 week ago
+Share
+End of post.
+@pepperdineadmission
+Have you been seeing the Pepperdine Admission student workers everywhere? They'll be there... for you ! 💙
+♬ original sound - pepperdineadmission - Pepperdine Admission
+1 week ago
+Share
+End of post.
+@pepperdineadmission
+me when my plane FINALLY took off and I got to see campus from the window🥹✈️
+#pepperdine
+#CapCut
+#faa
+#flight
+#travel
+♬ original sound - igreenscreenthings - I Green Screen Things
+1 week ago
+Share
+End of post.
+@pepperdineadmission
+oh yes pleaseeee 🍵💙
+#pepperdine
+#college
+#matcha
+#collegestudent
+#matchalover
+♬ So Easy (To Fall In Love) - Olivia Dean
+2 weeks ago
+Share
+End of post.
+@pepperdineadmission
+Don't worry all our guides are 10/10 comedians
+#pepperdineuniversity
+#campustour
+#college
+#university
+#plslaugh
+♬ original sound - pepperdineadmission - Pepperdine Admission
+2 weeks ago
+Share
+End of post.
+@pepperdineadmission
+💘💘💘
+#pepperdine
+#college
+#collegestudent
+#collegelife
+#studentlife
+♬ original sound - loucllas - frey ⸝⸝ ♥︎
+2 weeks ago
+Share
+End of post.
+@pepperdineadmission
+has us feeling like celebrities fr 😎
+#pepperdine
+#college
+#tourguide
+#collegeadmissions
+#tourguidelife
+♬ original sound - jeabraham32 - jeabraham32
+2 weeks ago
+Share
+End of post.
+@pepperdineadmission
+living, laughing, and loving!💃♥️
+#pepperdine
+#college
+#dayinmylife
+#collegestudent
+#malibu
+♬ original sound - kryptid_productions - çõłtõņ ðräķë
+3 weeks ago
+Share
+End of post.
+@pepperdineadmission
+it’s November now, so it’s timeeeee🎄♥️
+#pepperdine
+#college
+#christmas
+#collegeadmissions
+#holidays
+♬ original sound - mxrry.christmas.x - ☃️ c o s y - x m a s ☃️
+3 weeks ago
+Share
+End of post.
+@pepperdineadmission
+ITS NOT TOO LATE! Early Action and Early Decision 1 apps are due at 11:59pm pst TONIGHT!!!
+#pepperdine
+#collegeapplications
+#commonapp
+#college
+♬ original sound - pepperdineadmission - Pepperdine Admission
+3 weeks ago
+Share
+End of post.
+@pepperdineadmission
+so many reasons to apply! 🥹♥️ EA/ED 1 deadline is 2 days away!!!
+#pepperdine
+#college
+#collegeapplications
+#campuslife
+#studentlife
+♬ original sound - 10thingsiloveaboutyou_ - 10thingsedits
+4 weeks ago
+Share
+End of post.
+@pepperdineadmission
+Calling all the monsters… to Malibu! 🧟‍♂️🌊 EA/ED1 apps are due Nov 1st! Link in bio to apply! 💙
+#pepperdine
+#callingallthemonsters
+#collegeapplications
+#college
+#halloween
+♬ calling all the monsters - vee
+4 weeks ago
+Share
+End of post.
+@pepperdineadmission
+tour guide energy is always 10/10 here✨don’t forget! EA/ED1 applications are due November 1st! 🌊💙
+#pepperdine
+#collegetour
+#tourguide
+#collegeapplications
+#college
+♬ original sound - amymcdaniel23 - Amy McDaniel
+4 weeks ago
+Share
+End of post.
+Load more
+Powered by Curator.io
+Load More
+Curator embed script

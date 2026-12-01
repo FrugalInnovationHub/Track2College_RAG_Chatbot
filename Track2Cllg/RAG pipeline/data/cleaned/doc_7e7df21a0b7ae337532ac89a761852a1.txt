@@ -1,0 +1,500 @@
+Department of Geography
+Geography is the study of the relationships between people and their environment, relationships that vary from place to place across the Earth. Geography students assess those factors responsible for the variable and changing character of Earth’s systems, which over time have been transformed into human habitat. Geography integrates physical science, social science and the humanities. The department requires that students understand both the physical and human components, and develop the spatial analytical skills to study these systems.
+Physical geography emphasizes a systematic and interdisciplinary approach to the study of landforms, climate, soils and vegetation. Human geography seeks to describe and explain the spatial patterns of human activities on Earth. These range from economic activities such as the distribution of retail sales and industrial production to cultural landscapes, which often have strong historical roots. Geographic Information Systems (GIS), quantitative methods and remote sensing provide geographers with the analytical techniques to study spatial phenomena.
+end #textcontainer
+Bachelor of Science in Geographic Information Science and Technology
+Bachelor of Science in Geographic Information Science and Technology and Master of Science in Geography, 5-Year Degree Program
+Bachelor of Science in Geography
+Bachelor of Science in Geography and Master of Geoscience in Geoscience, 5-Year Degree Program
+Bachelor of Science in Geography and Master of Science in Geography, 5-Year Degree Program
+Geographic Information Science and Technology Minor
+Geography Minor
+Geography (GEOG)
+GEOG 201 Introduction to Human Geography
+Credits 3. 
+3 Lecture Hours.
+(GEOG 1302) Introduction to Human Geography. This course introduces students to fundamental concepts, skills and practices of human geography. Place, space and scale serve as a framework for understanding patterns of human experience. Topics for discussion may include globalization, population and migration, culture, diffusion, political and economic systems, language, religion, gender and ethnicity; also taught at Galveston campus.
+GEOG 202 Geography of the Global Village
+Credits 3. 
+3 Lecture Hours.
+(GEOG 1303) Geography of the Global Village. Survey of world regions; globalization; environmental problems at multiple scales; human-environment interactions; cultural coherence and diversity; population and settlement; geopolitics; social and economic development; place identification; also taught at Galveston campus.
+GEOG 203 Planet Earth
+Credits 3. 
+3 Lecture Hours.
+(GEOG 1301) Planet Earth. Earth’s physical environment including climate, water, landforms, and ecosystems; processes that control these systems and their global distributions; human effects on these processes.
+GEOG 205 Environmental Change
+Credits 3. 
+3 Lecture Hours.
+Systems perspective on important attributes, elements, and connections within earth's physical environment; dynamic nature of environment at multiple spatial and temporal scales.
+GEOG 213 Planet Earth Lab
+Credit 1. 
+
+3 Lab Hours.
+Exercises and maps to illustrate principles of physical geography.
+GEOG 215 Geospatial Cornerstone
+Credit 1. 
+1 Lecture Hour.
+Professional career options, methods, strategies and skills involved in successful career planning in the geospatial sciences; highlights high impact learning opportunities such as study abroad and internships and the development of scientific communication skills.
+Prerequisites:
+GEOG and GIST majors; sophomore classification or approval of instructor.
+GEOG 232 Cartography and Visualization
+Credits 3. 
+2 Lecture Hours. 
+3 Lab Hours.
+Introduction to science and art of map production; principles of thematic map compilation and design; history of thematic mapping; map projections; data management and symbolization; common types and styles of thematic maps.
+GEOG 285 Directed Studies
+Credits 1 to 4. 
+
+1 to 4 Other Hours.
+Individually-supervised research or intensive study on topics not covered in regular courses.
+Prerequisite:
+Approval of department head.
+GEOG 289 Special Topics In...
+Credits 1 to 4. 
+
+1 to 4 Other Hours.
+Selected topics in an identified area of geography. May be repeated for credit.
+Prerequisite:
+GEOG, GIST or USGE majors, or approval of instructor.
+GEOG 291 Research
+Credits 0 to 4. 
+
+0 to 4 Other Hours.
+Research conducted under the direction of faculty member in geography. May be taken 2 times for credit. Registration in multiple sections of this course is possible within a given semester provided that the per semester credit hour limit is not exceeded.
+Prerequisites:
+Freshman or sophomore classification and approval of instructor.
+GEOG 301 Geography of the United States
+Credits 3. 
+3 Lecture Hours.
+This systematic and regional course introduces geographic issues covering the geography of the United States from environmental, political, social/cultural and economic perspectives with a focus on the many ways that culture, politics, economics and social difference are manifested in and through spatial relations and processes. Our case studies will emphasize that the United States is an ever-changing configuration of ideas, institutions, people and objects. This course also aims to develop conceptual tools for critical thinking, rather than an encyclopedic knowledge of the United States’ geographic features. Finally, the course introduces students to a variety of concepts and methods that geographers use to analyze spatial patterns and processes.
+Prerequisites:
+Junior or senior classification; also taught at Galveston campus.
+GEOG 303 Health Geography
+Credits 3. 
+3 Lecture Hours.
+Overview of health-related issues within society, including diseases, healthcare services, access to healthcare, environmental health, food and nutrition, urban health, neighborhood health, climate and health using geographical approaches.
+Prerequisites:
+Junior or senior classification.
+GEOG 304 Economic Geography
+Credits 3. 
+3 Lecture Hours.
+Location of economic activities over the earth; distribution of agriculture, manufacturing, tertiary activities and transportation; economic growth of areas.
+GEOG 305 Geography of Texas
+Credits 3. 
+3 Lecture Hours.
+Exploration into the geographic personality of Texas: past and current physical and biotic environments; cultural pluralism, including ethnic origins and distinctive human ecologies; and the social, economic and political sources of environmental problems.
+GEOG 306 Introduction to Urban Geography
+Credits 3. 
+3 Lecture Hours.
+Reasons humankind tends to congregate in cities. Overview of patterns in the geographic distribution of cities, and in the geographic distribution of peoples and activities within cities, and the dynamics of these distributions.
+GEOG 309 Geography of Energy
+Credits 3. 
+3 Lecture Hours.
+Development of high-energy society; renewable and nonrenewable energy resources and systems; physical and social economies of energy use; geography of energy systems; energy problems and decisions; energy governance; dependence of other resources on energy; decarbonization policies and scenarios; alternative energy futures.
+Prerequisite:
+Junior classification or approval of instructor.
+GEOG 311 Cultural Geography
+Credits 3. 
+3 Lecture Hours.
+Human factors which affect man-land relationship; concept of culture, culture areas; population growth and migrations, types of economic activity, urban and transportation geography.
+GEOG 312 Data Analysis in Geography
+Credits 3. 
+3 Lecture Hours.
+Foundation for collection and analysis of quantitative and qualitative geographic data; emphasis on hands-on, practical experience with commonly used analysis software and qualitative methods including interviewing and archival research; problems commonly encountered in dealing with data.
+Prerequisite:
+STAT 303
+.
+GEOG 324 Global Climatic Regions
+Credits 3. 
+3 Lecture Hours.
+Climatological processes and their consequences for spatial distributions of climates; survey of earth's climates; relationships among climate, landforms, vegetation, soils and humans.
+Prerequisite:
+GEOG 203
+or
+ATMO 201
+or approval of instructor.
+GEOG 330 Resources and the Environment
+Credits 3. 
+3 Lecture Hours.
+Changing demand for land and sea resources; international conditions of population growth, resource depletion and geopolitical control; resource perceptions and decision-making.
+GEOG 331 Geomorphology
+Credits 3. 
+2 Lecture Hours. 
+3 Lab Hours.
+Processes and principles of landscape evolution across Earth’s surface environments; laboratory in landscape evolution, sediment analysis, and field observation.
+Prerequisite:
+GEOL 101
+or
+GEOG 203
+; also taught at Galveston campus.
+GEOG 335 Pattern and Process in Biogeography
+Credits 3. 
+3 Lecture Hours.
+Distribution of organisms across the earth and on environmental and cultural processes that have contributed to these patterns of distribution; dynamic nature of biogeographic patterns; impacts of contemporary and prehistoric humans on plant and animal distributions; methods for exploring biogeographic patterns and detecting change.
+Prerequisite:
+Junior or senior classification.
+GEOG 352/GEOL 352 GNSS in the Geosciences
+Credits 3. 
+2 Lecture Hours. 
+3 Lab Hours.
+Fundamentals of Global Navigation Satellite Systems (GNSS); basic geodesy, figure of the earth; frames of reference, map projection, datums, ellipsoids; GPS accuracy and precision; applications in earth resource mapping and database creation; elementary GPS phase data processing.
+Prerequisite:
+Junior or senior classification or approval of instructor.
+Cross Listing:
+GEOL 352/GEOG 352
+.
+GEOG 360 Natural Hazards
+Credits 3. 
+3 Lecture Hours.
+Introduction to the types and causes of natural events that pose risk to society; an examination of prevailing concepts and theories of human response and vulnerability; characteristics of natural events; natural hazard paradigms; case studies.
+Prerequisites:
+GEOG 203
+or
+GEOL 101
+; junior or senior classification; also taught at Galveston campus.
+GEOG 361 Remote Sensing in Geosciences
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Introduction to the principles, techniques and applications of remote sensing technology in geosciences including the analysis and interpretation of airborne and spaceborne remote sensing data for studying key earth system processes.
+Prerequisite:
+Junior or senior classification.
+GEOG 370 Coastal Processes
+Credits 3. 
+3 Lecture Hours.
+Introduction to the coastal system, waves and wave dominated coasts, shoreline morphodynamics, tidal and lake coasts, long term coastal development, sea level changes, subtidal and beach ecosystems, coastal dunes and wetlands, structures and organizations, coastal management and coastal hazards.
+GEOG 380 Workshop in Environmental Studies
+Credits 2 to 6. 
+
+2 to 6 Lab Hours.
+The study, understanding and solution of human environment problems based on principles learned in the classroom; library, laboratory and field work carried out by individuals and in groups; reports on work accomplished. May be taken three times for credit.
+Prerequisite:
+GEOG 330
+.
+GEOG 390 Principles of Geographic Information Systems
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Basic concepts of design, planning and implementation of geographic information systems.
+Prerequisite:
+Junior or senior classification.
+GEOG 391 Geodatabases
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+GIS data modeling; introductory and advanced spatial SQL (structured query language); spatial database management system (DBMS) server setup, management and maintenance; spatial DBMS design, implementation, tuning, performance analysis and indexing; connecting spatial data services and warehouses to GIS software.
+Prerequisite:
+Junior or senior classification.
+GEOG 392 GIS Programming
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Programming for geographic information science applications; principles of programming syntax and data structures; development of custom GIS programs; integration of programs into commercial GIS platforms.
+Prerequisites:
+GEOG 390
+or equivalent, or approval of instructor; junior or senior classification.
+GEOG 395 Cartography and Geovisualization
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Cartographic and data visualization applications of Geographic Information Systems (GIS); theory and practice of cartographic decisions and design; user interface, map design, and visualization of geospatial, spatiotemporal, 3D, and big data; designed map experiences for different environments and purposes.
+Prerequisites:
+GEOG 390
+.
+GEOG 398 Aerial Imagery Analysis and Geospatial Machine Learning
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Identification and evaluation of natural and cultural features on aerial images; methods for extracting information concerning land use, vegetative cover, surface and structural features, urban/industrial patterns and archaeological sites; image-based geospatial machine learning techniques.
+Prerequisites:
+GEOG 361
+and
+GEOG 390
+; junior or senior classification, or approval of instructor.
+GEOG 401 Political Geography
+Credits 3. 
+3 Lecture Hours.
+The political process at a variety of geographic scales: international, intranational and urban; origins of territorial organization and conflicts over access to and use of space and its resources.
+GEOG 409 Geographies of Decarbonization
+Credits 3. 
+3 Lecture Hours.
+Geographical analysis of decarbonizing energy systems; territorialization and justice processes associated with decarbonization; implications of decarbonization for places and landscapes; influence of path dependencies and institutions on decarbonization.
+Prerequisites:
+GEOG 330
+or
+GEOG 309
+or approval of instructor.
+GEOG 410/OCNG 412 Global Change
+Credits 3. 
+3 Lecture Hours.
+The interaction of the earth, atmosphere, oceans, cryosphere and life, including the impact of human society on the environment and climate; global change modeling; politics, policy and decision making; and personal awareness.
+Prerequisite:
+Junior or senior classification.
+Cross Listing:
+OCNG 412/GEOG 410
+.
+GEOG 420 Geography of Terrorism
+Credits 3. 
+3 Lecture Hours.
+Exploration of global terrorism and counter terrorism; regional conflicts and mass violence; construction of places and regions associated with terror; American reactions to global terrorism.
+Prerequisite:
+Junior or senior classification.
+GEOG 430 Environmental Justice
+Credits 3. 
+3 Lecture Hours.
+This course examines the uneven distribution of environmental benefits and burdens across society, drawing on the scholarly literature referred to as environmental justice research. You will examine historical and contemporary evidence for disparities in exposure to environmental hazards, including but not limited to air and water pollution, as well as disparities in access to environmental amenities, including but not limited to urban greenspace. Topics address variation in environmental conditions and policy outcomes across different demographic and geographic contexts, including those associated with race, gender, ethnicity and class, as these social categories are used in empirical research and policy analysis. The course treats these social categories as analytical descriptors rather than normative or ideological claims. Content includes controversial and contested scholarly perspectives on environmental issues, reflecting multiple explanatory frameworks for understanding the causes of and proposed policy responses to uneven environmental distributions. Drawing on readings from a range of disciplines, such as environmental science, geography and urban planning, you will evaluate proposed explanations for observed patterns, including but not limited to market dynamics, land-use decisions, regulatory enforcement, historical settlement patterns and institutional decision-making processes. You will also compare policy and governance responses discussed in the scholarly literature, such as market-based mechanisms, participatory decision-making arrangements and strengthened regulatory oversight, assessing their assumptions, empirical support and trade-offs. The course emphasizes evidence-based reasoning and civil discourse, preparing you to engage constructively with contentious environmental policy contexts. An independent research project will train you to develop and defend an analytical argument related to an environmental justice issue of your choosing using appropriate evidence. Throughout the course, your work will be evaluated on the quality of analysis and reasoning, not on agreement with any particular political, moral or ideological position.
+Prerequisites:
+GEOG 201
+or
+GEOG 202
+; junior or senior classification.
+GEOG 434 Hydrology and Environment
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Examination of hydrologic processes in relation to climate, soils, vegetation, land use practices, and human impacts; natural scientific perspectives emphasized; field and laboratory included.
+Prerequisite:
+GEOG 203
+or equivalent.
+GEOG 440 History and Nature of Geography
+Credits 3. 
+3 Lecture Hours.
+Summary of classical knowledge of world; development of thought on nature of geography from 1800 to present.
+Prerequisite:
+Junior or senior classification.
+GEOG 442/GEOL 442 Past Climates
+Credits 3. 
+3 Lecture Hours.
+Terrestrial and marine proxy records of past climate variability, including tree rings, coral, and sediments; past climate change events such as the Little Ice Age and Medieval Warm Period; greenhouse gases and global temperature; insight into the nature of climate change and challenges humankind faces in the next few centuries.
+Prerequisites:
+GEOL 101
+,
+GEOL 104
+,
+GEOL 150
+,
+ATMO 201
+,
+GEOG 203
+, or
+OCNG 251
+; junior or senior classification.
+Cross Listing:
+GEOL 442/GEOG 442
+.
+GEOG 443/GEOL 443 Global Biogeochemical Cycles
+Credits 3. 
+3 Lecture Hours.
+Use of biogeochemical cycles to study the Earth system; description of movement and transformation of major elements such as C, N, P and trace elements; flux of material in and out of atmosphere, hydrosphere, pedosphere, and lithosphere; chemical and physical transformations that occur in Earth system.
+Prerequisites:
+CHEM 119
+and
+CHEM 120
+; select two from
+ATMO 201
+, or
+OCNG 251
+, or
+GEOG 203
+or
+GEOG 205
+, or
+GEOL 101
+or
+GEOL 104
+or
+GEOL 150
+.
+Cross Listing:
+GEOL 443/GEOG 443
+.
+GEOG 450 Field Geography
+Credits 3. 
+1 Lecture Hour. 
+6 Lab Hours.
+Introduction to field methods; documenting materials, reconnaissance, the field plan; mapping traverse, base maps and aerial photographs; recording techniques; interview procedures. Fields trips required, some on weekends and/or semester breaks, for which departmental fees may be assessed to cover costs.
+Prerequisite:
+15 hours of geography or equivalent.
+GEOG 458 Urban Climatology and Human Biometeorology
+Credits 3. 
+3 Lecture Hours.
+Comprehensive examination of urban climates and human well-being, with an exploration of urban atmospheric processes, thermal comfort and health impacts; foundational concepts in biometeorology and nature-based solutions are evaluated based on fieldwork, data analysis and applied projects.
+Prerequisites:
+Junior or senior classification.
+GEOG 461 Digital Image Processing in the Geosciences
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Key remote-sensing digital image processing methods; advanced topics in feature extraction, radiometric calibration, image enhancement, pattern recognition and geoscience applications.
+Prerequisite:
+GEOG 361
+or equivalent and junior or senior classification.
+GEOG 467 Dynamic Modeling of Earth and Environmental Systems
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Dynamical systems modeling; key concepts and processes in earth and environmental systems; human impact on these systems; model building and testing; system behavior over time; model validation and sensitivity; examples from the applications in earth and environmental sciences.
+Prerequisite:
+GEOG 203
+or approval of instructor.
+GEOG 474 Drones for Geographic Analysis and Applications
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Current topics in unmanned aerial vehicle (UAVs, also known as drone) operations and their use in geographic information science and technology (GIST); legal and professional certification requirements; laws and regulations of drone-based data collection; platform and payload selection; safe flight planning and operations; data collection and processing; end-product creation, visualization and analysis; and preparation for the FAA Remote Pilot Small Unmanned Aircraft Systems Part 107 Certification Exam.
+Prerequisites:
+GEOG 390
+; junior or senior classification, or approval of instructor.
+GEOG 475 Advanced Topics in GIS (Geographic Information Systems)
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Advanced Topics in Geographic Information Systems. Topics related to GIS implementation, spatial database design, spatial data analysis, and various advanced GIS applications.
+Prerequisite:
+GEOG 390
+or equivalent.
+GEOG 476 GIS Practicum
+Credits 3. 
+
+3 Other Hours.
+Introduction to current topics in Geographic Information Science including ethical and legal issues surrounding spatial technologies, proper GIS management practices and professional certification; development of professional research, technical and communication skills through participation in a coordinated internship or independent research project. Meets writing-intensive course requirements for environmental geosciences, environmental studies and geography majors.
+Prerequisites:
+Senior classification and enrollment in Geographic Information Science and Technology or approval of instructor.
+GEOG 477 Terrain Analysis and Mapping
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Geomorphometry for land surface characterization; fundamentals of terrain analysis; theory of land surface dynamics; application of software for digital terrain modeling and analysis.
+Prerequisites:
+GEOG 361
+and
+GEOG 390
+or equivalents, or approval of instructor; junior or senior classification.
+GEOG 478 WebGIS
+Credits 4. 
+3 Lecture Hours. 
+2 Lab Hours.
+Investigation of web-based geographic information systems; introduction to server-oriented architectures for web-based applications and services; development of web applications; management of web servers, web services and databases.
+Prerequisites:
+GEOG 390
+or equivalent, or approval of instructor; junior or senior classification.
+GEOG 484 Internship
+Credits 0 to 12. 
+0 to 12 Lecture Hours.
+Directed internship in a private firm, government agency or non-governmental organization to provide work experience related to the student's degree program and career objectives.
+Prerequisites:
+Junior or senior classification and approval of internship agency and departmental internship director.
+GEOG 485 Directed Studies
+Credits 1 to 23. 
+
+1 to 23 Other Hours.
+Individually supervised research or advanced study on restricted areas not covered in regular courses.
+Prerequisite:
+Approval of department head.
+GEOG 489 Special Topics in...
+Credits 1 to 4. 
+1 to 4 Lecture Hours. 
+0 to 4 Lab Hours.
+Selected topics in an identified area of geography. May be repeated for credit.
+Prerequisite:
+Approval of instructor.
+GEOG 491 Research
+Credits 0 to 4. 
+
+0 to 4 Other Hours.
+Research conducted under the direction of faculty member in geography. May be repeated for credit. Registration in multiple sections of this course is possible within a given semester provided that the per semester credit hour limit is not exceeded.
+Prerequisites:
+Junior or senior classification and approval of instructor.
+Abdelhady, Hazem U., Assistant Professor
+Geography
+PHD, Purdue University, 2024
+Brannstrom, Christian, Professor
+Geography
+PHD, University of Wisconsin, Madison, 1998
+Breyer, Betsy, Instructional Assistant Professor
+Geography
+PHD, University of Illinois Urbana-Champaign, 2019
+Brysch, Carmen, Instructional Associate Professor
+Geography
+PHD, Texas State University, 2014
+Cai, Heng, Assistant Professor
+Geography
+PHD, Louisiana State University, 2017
+Cairns, David M, Professor
+Geography
+PHD, University of Iowa, 1995
+Casellas Connors, John Patrick, Associate Professor
+Geography
+PHD, Arizona State University, 2015
+Character, Leila, Assistant Professor
+Geography
+PHD, University of Texas at Austin, 2022
+Filippi, Anthony M, Associate Professor
+Geography
+PHD, University of South Carolina, 2003
+Frauenfeld, Oliver, Professor
+Geography
+PHD, University of Virginia, 2003
+Goldberg, Daniel W, Associate Professor
+Geography
+PHD, University of Southern California, 2010
+Guneralp, Burak, Associate Professor
+Geography
+PHD, University of Illinois at Urbana-Champaign, 2006
+Guneralp, Inci, Professor
+Geography
+PHD, University of Illinois at Urbana-Champaign, 2007
+Jean, Christy Roberts, Instructional Assistant Professor
+Geography
+PHD, Kansas State University, 2023
+Jepson, Wendy, Professor
+Geography
+PHD, University of California at Los Angeles, 2003
+Klein, Andrew G, Professor
+Geography
+PHD, Cornell University, 1997
+Lafon, Charles W, Professor
+Geography
+PHD, University of Tennessee, Knoxville, 2000
+Lee, Hwang, Instructional Assistant Professor
+Geography
+PHD, University of Toronto, 2024
+Moodie, Andrew, Assistant Professor
+Geography
+PHD, Rice University, 2020
+Morakinyo, Tobi, Assistant Professor
+Geography
+PHD, City University of Hong Kong, HKSAR, 2016
+O'Brien, Douglas M., Lecturer
+Geography
+MAG, Texas State University, 1994
+O'Reilly, Kathleen M, Professor
+Geography
+PHD, University of Iowa, 2002
+Prout, Erik, Instructional Associate Professor
+Geography
+PHD, Louisiana State University, 2001
+Roark, Erin B, Professor
+Geography
+PHD, University of California at Berkeley, 2005
+Sherman, Elizabeth, Associate Professor Of The Practice
+Geography
+MS, National War College, 2021
+Silva, Daniel, Visiting Lecturer
+Geography
+MA, University of Texas at Austin, 2021
+Torbenson, Max Carl Arne, Assistant Professor
+Geography
+PHD, University of Arkansas at Fayetteville, 2019
+Winata, Fikriyah, Assistant Professor
+Geography
+PHD, University of Illinois Urbana-Champaign, 2022
+Yadav, Shobha, Visiting Assistant Professor
+Geography
+PHD, West Virginia University, 2023
+Zhang, Zhe, Associate Professor
+Geography
+PHD, Aalto University, 2016
+Zou, Lei, Associate Professor
+Geography
+PHD, Louisiana State University, 2017

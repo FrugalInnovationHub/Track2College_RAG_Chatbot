@@ -1,0 +1,17 @@
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+Rutgers University–Camden
+f--field f--sub-title
+Office of Graduate and Undergraduate Admissions
+Rutgers University–Camden
+406 Penn Street
+Camden, NJ 08102
+f--field f--description
+c--component c--news-card

@@ -1,0 +1,60 @@
+Page Header Component
+UNDERGRADUATE ADMISSIONS
+Apply to Charlotte
+Join a community that champions innovation, tackles complex challenges, translates theory into action and drives tangible change. At UNC Charlotte we create solutions that transform lives.
+APPLY NOW
+/component-header
+Block Links Component
+Ways to Apply
+Future 49er Portal
+Available to First-Year, Transfer, Second Degree, Visitor and PEP students.
+/.component-blocklink
+Common App
+Available to First-Year students applying for the fall term.
+/.component-blocklink
+NC College Connect
+Eligible North Carolina public high school students only. Opens Sept. 15, 2026 – Jan. 8, 2027
+/.component-blocklink
+/.component-section-content
+/.container
+/.component-section
+icon Cards Component
+Make the Application Process a Breeze
+Navigate through each step of the application process with confidence. Use information and resources from our Admissions experts.
+First-year students
+Explore the requirements for first-year students and start your journey to Charlotte.
+View Requirements
+/.component-buttons
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+Transfer Students
+Examine the requirements for transferring to Charlotte and take the next step.
+View Requirements
+/.component-buttons
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+International Students
+Explore the requirements for international students and begin your adventure at Charlotte.
+View Requirements
+/.component-buttons
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+Returning Students
+Are you interested in returning to finish your degree at UNC Charlotte? Readmission might be right for you.
+View Eligibility
+/.component-buttons
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+/.component-iconcard-content
+/.container
+/.component-icon-cards
+CTA Component
+Already applied?
+Check the status of your application in your Future 49er Portal. Please allow 7-10 business days for documents received to be processed and reflected within your account. The Future 49er Portal is updated in real-time.
+Future 49er Portal
+/.component-cta
+CTA Component
+¡Aplica hoy y únete a la comunidad de Charlotte!
+Entendemos lo importante que es sentirse respaldado durante el proceso de solicitud. En UNC Charlotte, estamos aquí para ayudarte en cada paso del camino. No dejes que el idioma sea una barrera; nuestro equipo está listo para asistirte y asegurarse de que tu solicitud sea exitosa. ¡Confía en ti mismo y en tu futuro como 49er!
+Aprender Más
+/.component-cta

@@ -1,0 +1,242 @@
+Education Degree
+Teaching is the ultimate way to shape the future. At Champlain College, you’ll be in classrooms during your first year, building deep expertise that leads to licensure.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+The Head of the Class
+Get field experience through our Upside-Down Curriculum, and maximize your experiential learning.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+School of Social Innovation
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Experience in Real Classrooms in Your First Semester.
+Today’s schools need teachers who can prepare students for tomorrow’s challenges.
+At Champlain, you’ll start gaining real classroom experience in your first semester—building the skills employers want while enjoying our campus community.
+With support and expert guidance, you’ll increase your classroom involvement throughout the following semesters until you’re ready to take the lead. Our holistic approach to teacher education will equip you to teach in a variety of settings, and you’ll choose a focus for licensure endorsement.
+What is Education?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Teaching is a career field that will always be in demand. When you study Education at Champlain, you’re taking the first step toward becoming a licensed teacher in public or private schools. You can also pursue careers in colleges, community programs, or private tutoring.
+Why study Education at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, you’ll gain real classroom experience from day one. Our program puts you in local classrooms for observation during your first semester—something most colleges don’t offer until junior year. You’ll quickly discover where your strengths and interests lie through the
+Upside-Down Curriculum
+. With guidance from professors who know your name, you’ll build the skills and confidence to launch your teaching career right after graduation.
+What will I learn while studying Education?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Create inclusive learning environments
+– Design lessons that work for students with different backgrounds and abilities
+Understand how students learn
+– Recognize that learning varies across different areas and create experiences that match students’ needs
+Build positive classroom communities
+– Create spaces where students feel motivated to learn both individually and together
+Apply teaching strategies
+– Use methods that engage students and help them reach their potential
+Measure student progress
+– Assess learning in ways that help students grow and improve
+Sign up for more information!
+"
+*
+" indicates required fields
+Different by Design
+01
+Hands-On Experience From Day One
+While students at other colleges wait years to enter a classroom, you’ll start observing and assisting in real classrooms your very first semester at Champlain. You’ll graduate with both a teaching license and the confidence that comes from
+hundreds of hours of classroom experience
+.
+02
+Choose Your Teaching Path
+Whether you want to teach kindergarten, high school math, or anything in between, our career paths give you the exact training you need for the license you want.
+03
+Personal Faculty Guidance
+Your professors become your mentors, helping you select courses, find field experiences, and build the skills that school districts are looking for in new teachers.
+Facts & Stats
+100%
+of Education majors in the Class of 2025 achieved career success within six months after graduation.
+Licensing
+Vermont offers
+reciprocity for teaching licenses
+through the NASDTEC Interstate Agreement, making it easier to transfer your license to many other states.
+Sample Courses in the Education Degree
+Our curriculum is designed to get you classroom-ready from the start. You’ll gain both teaching theory and practical skills through courses that put you in real classrooms right away.
+EDU 110
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Foundations of Learning and Teaching
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+EDU 110
+Foundations of Learning and Teaching
+Students will examine contemporary learning theories, models, and research-based practices in education which have evolved from historical and psychological perspectives on human development and learning. Working from these theoretical frameworks and approaches students will develop plans for student learning in inclusive, prosocial learning environments using a variety of instructional strategies. Students will explore community-based professional educational contexts.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+EDU 233
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Teaching Diverse Learners
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+EDU 233
+Teaching Diverse Learners
+Course provides students with an understanding of children and youth with disabilities and other special needs. Students learn about the community services, educational programs, and services designed to help children with special needs reach their maximum potential. Emphasis is on the characteristics of various disabilities, their effect on children and their families, strategies for effective intervention, and special needs and strategies that promote the acceptance of diversity in the classroom. Best practices for inclusion including curriculum adaptations and accommodations, and effective strategies for collaboration among professionals will be discussed. (Spring only)
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+EDU 2XX
+Unit Planning and Assessment
+EDU 425
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Reflective Practices in Education
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+EDU 425
+Reflective Practices in Education
+In preparation for completing their final licensure portfolio students will gain practice demonstrating proficiency in education program, Vermont licensure, and national level standards. Students will identify evidence that exhibits proficiency in specific practice behaviors for each standard. Students will describe and analyze the context and rationale for choosing artifacts that demonstrate meeting a standard, analyze the evidence in terms of proficiency of the standard and the theoretical frameworks informing practice, and finally, reflect on how they will continue to develop in each area.
+Prerequisites
+Education major senior level status or permission of the program director.
+Credits
+1
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Education major
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with an Education degree?
+With a Champlain Education degree, you’ll be prepared for careers such as:
+Elementary, Middle, or High School Teacher
+Education Administrator
+Curriculum Designer
+After-School Program Coordinator
+Private Tutor
+Special Education Teacher
+Textbook Editor
+Facts & Stats
+TOP RANKING
+Champlain is ranked as one of the ‘Best Colleges’ by
+U.S. News & World Report
+for 2027.
+The Best
+Named one of
+The Best 392 Colleges
+in America for 2027 by
+The Princeton Review
+.
+The Best
+The Fiske Guide to Colleges 2026 named Champlain College among the 300 “best and most interesting” colleges in the U.S., Canada, Great Britain and Ireland.
+Loan Forgiveness
+Students who complete the education major and become a teacher in Vermont can receive different types of loan forgiveness and assistance, including:
+Public Service Loan Forgiveness (PSLF)
+Student Loan Repayment Assistance Program for Early Childhood Educators
+Vermont Teacher Forgivable Loan Program
+In Classrooms. In Service
+Discover, design, develop, implement, and evaluate a service learning project that’s authentic to a community or local organization in need. Working closely with community partners, you’ll identify issues that can be addressed through hands-on projects, making a difference before you even graduate.
+Licensure That Takes You Places
+Champlain’s Education program leads to a Vermont teaching license, which has reciprocity with many other states through the
+National Association of State Directors of Teacher Education and Certification
+‘s (NASDTEC) Interstate Teacher Mobility Compact. This means your Vermont teaching license can often be transferred to other states, though some additional requirements may apply depending on the state.
+<i class="fa-regular fak-regular fa-arrow-right"></i>
+Learn More About the Interstate Teacher Mobility Compact
+<i class="fa-regular fak-regular fa-arrow-right"></i>
+Learn More About Professional Licensure
+Diverse in Options and Community
+Vermont brings big opportunities to its small, close-knit communities. Our program allows you to apply your skills in multiple settings. Our faculty will help you develop deep relationships with community partners, and bridge education with mental health issues, social justice, resettlement, and accessibility.
+You might also be interested in these…
+Based on your interest in the Education degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Integrative Professional Studies Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Design your own major through Champlain’s Degree Design Lab. You’ll combine courses and real-world learning experiences to personalize your own education.
+Digital Humanities Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Be a digital pioneer. Bring the fullness of your human self to the study of emerging technology, including Artificial Intelligence, and make sure the digital future is humane as well as human.
+Social Work Degree (BSW)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Uplift families, empower individuals, and heal communities with Champlain’s Social Work Degree.
+Psychology Degree (BS, BA)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Develop an understanding of human behavior through professional field experiences, research, and hands-on application.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Global Studies Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Explore current issues, history, and languages of specific regions and countries around the world. Engage with theories and perspectives on political, economic, and social dynamics of globalization.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Humanities & the Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The born educator, the team player, the change maker, the advocate. Which of these human-centered majors fits you career goals?
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Law & Society
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Want to uphold a system of justice through meaningful public service? Check out these majors that revolve around “doing good.”
+More Inside
+Education Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Teaching is the ultimate way to shape the future. At Champlain College, you’ll be in classrooms during your first year, building deep expertise that leads to licensure.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn the skills to teach the next generation of leaders through hands-on learning opportunities and field work. Study Education at Champlain College.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Education majors learn what techniques and methodologies best help students to succeed in the classroom and beyond.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

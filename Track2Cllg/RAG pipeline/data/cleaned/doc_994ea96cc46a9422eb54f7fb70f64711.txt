@@ -1,0 +1,62 @@
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+= = = = = = custom/artsandsciences/main.xsl body = = = = = =
+A&S DEPARTMENTS = = = = = = = = = = = = = = = = = = = = = = = custom-as-departments
+HERO CONTENT GOES HERE
+College of Arts & Sciences Department of
+English
+BODY CONTENT GOES HERE
+ADD MAIN CONTENT BELOW THIS LINE
+Welcome to English at Texas Tech!
+We are a diverse community of thinkers and inventors who are committed to uphold the
+ values of open, respectful discourse and exchange of ideas from the widest variety
+ of intellectual, religious, class, cultural, and political perspectives. Our graduate
+ and undergraduate students enrich their lives and academic experiences by studying
+ creative writing, linguistics, literature, and technical communication.
+Department of English
+Programs
+Undergraduate Programs
+The English Department offers two flexible undergraduate degrees in English and in
+ Writing, Design, and Technical Communication, as well as a variety of minors and Undergraduate
+ Certificates in Writing and in User Experience.
+Explore Undergraduate Programs
+Graduate Programs
+The English Department offers 5 dynamic degree programs and 4 graduate certificate
+ programs that prepare students for academia, writing careers, and industry, and teaching.
+Explore Graduate Programs
+Study Abroad with English
+The English Department offers students—both majors and nonmajors—opportunities to
+ study abroad in Spain, Mexico, and France.
+Explore Study Abroad Programs
+News and Events
+Creative Writing Reading Series
+November 12, 2026: Curtis Bauer and Jacqueline Kolosov
+Read Story
+Creative Writing Reading Series
+November 5, 2026: Ross Gay
+Read Story
+Creative Writing Reading Series
+October 29, 2026: Jennifer Jussel and Damilola Oyedeji
+Read Story
+Creative Writing Reading Series
+September 24, 2026: Elizabeth Vartkessian
+Read Story
+Creative Writing Reading Series
+September 17, 2026: Faculty Reading
+Read Story
+Texas Tech Now
+Dr. William Wenthe Named Horn Distinguished Professor
+Dr. William Wenthe
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/english/includes/contacts.php
+Department of English
+Address
+P.O. Box 43091 Lubbock, TX 79409-3091
+Phone
+806.742.2501
+Email
+english@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Oct 25, 2026
+6:12 PM

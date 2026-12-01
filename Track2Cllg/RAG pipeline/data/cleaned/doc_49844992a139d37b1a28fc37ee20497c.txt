@@ -1,0 +1,75 @@
+Communication Design
+BEGIN: PAGE CONTENT
+BEGIN: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+/
+Academics
+/
+School of Technology & Design
+/
+Departments
+/
+Communication Design
+END: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+BEGIN: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+Communication Design Department Menu
+Apply Now
+<p class="c-padding-b-10"><a href="https://welcome.citytech.cuny.edu/register/?id=fa44d793-f001-4265-bc2f-76d38569d961" >
+
+ <button type="button" class="btn btn-lg col-md-12 c-bg-yellow1 c-btn-uppercase c-margin-t-20">
+
+ <span class="c-font-dark c-font-12 c-font-bold">Request Info <i class="fa fa-chevron-right"></i></span>
+
+ </button></a>
+
+</p>
+Home
+Advisement Information
+Degrees
+Course Listings
+Meet the Chair
+Department Directory
+<li>
+
+ <a href="staff.aspx">Staff and CLT</a>
+
+ </li>
+News/Events
+Student Resources
+Articulation Agreements
+CONTACT US
+300 Jay Street
+Namm Hall 1111 (N-1111)
+Brooklyn, NY 11201
+Email:
+communicationdesign
+@citytech.cuny.edu
+Phone: 718-260-5175
+Fax: 718-254-8530
+<div class="c-border-bottom"></div>
+ <p class="c-padding-t-10"><a href="mailto:DDavis @citytech.cuny.edu">DDavis @citytech.cuny.edu</a></p>
+BEGIN: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+BEGIN: PAGE CONTENT
+Welcome to the Department of Communication Design
+The Emmy award-winning Communication Design department offers the only
+NASAD
+accredited BFA in Communication Design of all CUNY colleges. Our curriculum emphasizes a foundation, skills, strategy, and studio model and prepares students for careers in graphic design, advertising, motion design, illustration, and web design.
+The department is committed to increasing the variety of voices in professions that utilize creativity, technology, and design. The foundation of our program is based on integrating fundamental theory and concepts with applied technology. We believe in building a culture that encourages creativity, collaboration, and conceptual thinking. The department is uniquely positioned to provide a level playing field through a rigorous creative and technical education.
+Questions?
+Visit our
+Student Advisement
+site on OpenLab to talk to an advisor.
+Ready to enroll?
+Complete
+The CUNY Application
+and be sure to select
+NYC College of Technology > Communication Design
+in the Program Major Section.
+Stay connected!
+YouTube
+Instagram
+Twitter
+Facebook
+Behance
+END: PAGE CONTENT

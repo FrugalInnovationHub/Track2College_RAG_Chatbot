@@ -1,0 +1,258 @@
+Applied Mathematics Degree
+Use math to tell stories, crack real-world issues, explore diverse applications, and gain problem-solving skills for future success in many industries.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Math for Real Life
+There’s no better place to study what you love than Champlain College. We don’t just teach you advanced math—we help you put it to work!
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Division of Information Technology & Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Transform Your Math Skills into a High-Paying Career in Today’s Data-Driven Industries
+Businesses are desperately seeking professionals who can solve complex problems with mathematical expertise.
+At Champlain, you’ll learn practical math applications from day one, mastering the exact analytical skills employers need—while building a resume that helps you secure positions in the highest-paying technical fields.
+What is Applied Mathematics?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Applied Mathematics takes math beyond theory into practical, real-world applications that solve real-world problems. Today’s data-driven companies need professionals who can analyze information, optimize processes, and make predictions that drive business success. This high-demand field combines technical skills with problem-solving expertise that employers value across finance, technology, healthcare, and more.
+Why study Applied Mathematics at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, you start solving real math problems immediately. While students at other colleges are still taking basic courses, you’ll already be:
+Working with industry tools that analyze real data sets
+Building practical skills that employers need right now
+Applying mathematical models to actual business problems
+Creating portfolio projects that demonstrate your abilities
+Our curriculum ensures you graduate with both foundational math knowledge and the specialized skills needed for today’s competitive job market. You’ll develop expertise that directly translates to in-demand roles in data analysis, financial modeling, and technology.
+What will I learn studying Applied Mathematics?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will…
+Solve complex business problems
+– Apply mathematical techniques to challenges in finance, technology, and more
+Analyze data for insights
+– Use statistical methods to uncover patterns and make predictions
+Create mathematical models
+– Build algorithms and simulations that optimize business operations
+Use industry-standard tools
+– Master the software and programming languages employers require
+Communicate technical findings
+– Present complex mathematical concepts to non-technical audiences
+Sign up for more information!
+"
+*
+" indicates required fields
+Different By Design
+01
+Learn Through Real Projects
+Apply mathematical concepts to actual problems from day one. Work on client projects and internships that build your resume while you’re still in school.
+02
+Customize Your Career Path
+Choose from specialized electives that align with high-growth career fields like financial modeling, data science, cryptography, and risk analysis. Explore your unique passions with our applied electives. With the freedom to choose from a variety of courses, you’ll have flexibility to tailor your studies and make the most of your applied mathematics major.
+03
+Industry-Ready Skills
+Our curriculum is designed with input from employers, ensuring you learn the exact mathematical applications needed in today’s job market.
+Facts & Stats
+100%
+of Applied Mathematics majors in the Class of 2025 were employed within six months after graduation.
+$82,500
+Median starting salary of Champlain College Applied Mathematics majors graduating in the Class of 2025.
+8% Growth
+Mathematician and statistician jobs are growing faster than average, according to the
+U.S. Bureau of Labor Statistics
+—creating exceptional opportunities for qualified candidates.
+Sample Courses in the Applied Mathematics Degree
+Our Upside-Down Curriculum lets you dive into important courses in your Applied Mathematics major right away, gaining exposure to the interdisciplinary nature of the program. Here are a few highlights of the full Business Administration curriculum.
+CSI 140
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Introduction to Programming
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+CSI 140
+Introduction to Programming
+Students learn the history and basics of computing, as well as the fundamentals of programming. General topics include: the history of computing, number systems and classical computing, Boolean logic, algorithm design and implementation, and modern computer organization. Programming topics include: memory and variables, mathematical operations, basic input and output, decision making, repetitions, functions, and arrays.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MTH 270
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Discrete Mathematics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MTH 270
+Discrete Mathematics
+Students will learn the concepts, techniques, and structures of discrete mathematics necessary for the software engineer, including logic, sets, functions, relations, Boolean algebra, and combinatorics. The course also introduces the concept of mathematical proof.
+Prerequisites
+Complete MTH-125 with a grade of B- or better; OR complete MTH-230
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MTH 340
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Vector Calculus
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MTH 340
+Vector Calculus
+This course is designed to develop the topics of multivariate calculus. Emphasis is placed on multivariate functions, partial derivatives, multiple integration, solid analytical geometry, vector valued functions, and line and surface integrals. Upon completion, students should be able to select and use appropriate models and techniques for finding the solution to multivariate-related problems.
+Prerequisites
+Complete MTH-240
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MTH 380
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Probability and Statistics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MTH 380
+Probability and Statistics
+This course will introduce students with a background in Calculus to the fields of probability and statistics. Topics include discrete and continuous probability, key terms and theorems, and different statistical distributions and models. Students will work with concepts by-hand and with technology in order to develop a greater understanding of the structure and applications of probability and statistics as a whole.
+Prerequisites
+Take MTH-230
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Applied Mathematics major.
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with an Applied Mathematics degree?
+With a Champlain Applied Mathematics degree, you’ll be prepared for high-paying roles such as:
+Data Analyst/Scientist
+Financial Analyst
+Actuary
+Operations Research Analyst
+Risk Management Specialist
+Cryptography Expert
+Statistical Consultant
+You might also be interested in these…
+Based on your interest in the Applied Mathematics degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Digital Forensics Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Release your digital investigation skills. Adopt the investigator’s mindset, solve mysteries, and master artifact discovery with Digital Forensics at Champlain College.
+Computer Networking & Cybersecurity Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Earn real-world experience with real clients in computer networking and cybersecurity at Champlain College, and prepare yourself for a vital role protecting society from cyber threats.
+Game Programming Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Create successful games, build your portfolio, and learn programming within a creative gaming culture when you major in Game Programming at Champlain College.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Actuarial Studies Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn to assess, analyze, and manage risk and liability—a perfect career-building minor for math lovers and problem solvers looking to support a business.
+Computer Science Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Analyze problems, develop software systems, and use a variety of tools to evaluate computer programs and bring your innovations to realization in the Computer Science minor.
+Data Analytics Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The collection and analysis of data is one of the largest markets in the world. Learn how to analyze, manipulate, and integrate this data successfully and become part of the data-driven marketplace.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Business & Analytics
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Drive change at the intersection of information and impact with one of these majors.
+Cybersecurity, Computer Science & Technology
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Solve everyday problems to build a better future with one of these tech-centered majors.
+Humanities & the Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The born educator, the team player, the change maker, the advocate. Which of these human-centered majors fits you career goals?
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Applied Mathematics
+Latest News from The View
+News
+New Home Announced for National Financial Literacy Report Card
+People
+Alum Bringing Financial Literacy to Kids in Vermont and Beyond
+Ideas
+Game of Life: Lessons on What's After Graduation
+News
+New Home Announced for National Financial Literacy Report Card
+People
+Alum Bringing Financial Literacy to Kids in Vermont and Beyond
+Ideas
+Game of Life: Lessons on What's After Graduation
+If we need pagination
+If we need navigation buttons
+<i class="icon fa-sharp fa-regular fa-angle-left" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-angle-right" aria-hidden="true"></i>
+More Inside
+Applied Mathematics Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Use math to tell stories, crack real-world issues, explore diverse applications, and gain problem-solving skills for future success in many industries.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Combine theory and real-world experience with our wide range of electives and hands-on projects, and prepare for endless career paths in applied mathematics.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Our Applied Math faculty go above and beyond to inspire your curiosity, learning, and growth. Small class sizes foster personal connections and mastery.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+As an applied math major, you'll gain advanced math skills to solve real-world problems, analyze data, and make informed decisions.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

@@ -1,0 +1,96 @@
+Undergraduate Admissions
+Sutton Hall, Suite 120
+1011 South Drive
+Indiana, PA 15705
+724-357-2230
+admissions-inquiry@iup.edu
+Contact Us
+Note: This entire component is wrapped in a link, so the whole thing is clickable
+Find Your Major
+Choose your path from more than 100 options.
+Note: This entire component is wrapped in a link, so the whole thing is clickable
+Estimate Tuition and Aid
+Learn about costs, scholarships, and financial aid opportunities.
+Note: This entire component is wrapped in a link, so the whole thing is clickable
+Apply Now
+Submit your application to IUP.
+css_wrapper2: m-bg-white pt-5
+Fast Facts
+css_wrapper: m-bg-white py-4 py-lg-5
+$8,338
+tuition (per semester) for in-state students
+$15,600+
+average student-aid award, including scholarships, grants, and loans, in 2023–24
+$26+ million
+in total scholarships awarded in 2024–25
+World-Class Academics
+Maybe you already feel passionate about what you want to major in. Or maybe you’re exploring your options. Either way, we respect where you are in your journey, and we have resources ready to help you move forward.
+Not only will you have nearly 100 majors from which to choose, you’ll also have at your fingertips opportunities to conduct research, study abroad, and attend conferences and internships. You can rely on career prep or even get a head start on graduate school to shorten your total time for both degrees.
+Learn More about Academics at IUP
+Explore Our Majors
+Every student’s journey at IUP is unique. Our students all have their own career goals, interests, hobbies, and skills. We want you to be able to pursue your passions here, too.
+Use this search function to explore all of IUP’s academic offerings. We’ve got tons of degree programs, minors, certificates, and honors tracks. Chances are good that if you want it, we have it.
+Let’s Find a Major or Degree Program That Fits You
+Choose one of the following ways to explore majors and degrees here at IUP.
+Put Research on Your Résumé
+From kidney regeneration to public opinion on forest use, our students dig in. IUP professors bring students into the work they do—from discovering a new dinosaur species to recording new music, from finding ways to make coffee production more sustainable to finding and naming new species of salamanders, frogs, snakes, and lizards in Honduras.
+Along the way, your professors become your mentors as you apply what you learn to build your résumé.
+And if that isn’t enough, opportunities for hands-on learning, internships, and study abroad are available to expand your horizons and help you explore new places.
+Learn More about Research at IUP
+Personalized Resources and Attention
+You’ll be more than just a number to us. The day you arrive, you will have people there to help guide you. One of those people is your Navigator, someone who will keep tabs on your progress and jump in if you need help. If you don’t, that’s fine, too. You’ll also have an academic advisor to help you stay on track to earn your degree.
+Need to know how to get a parking permit for your car? Or when to register for classes? Find the answers at the
+Hawks Q&A Center
+, where our staff members will either know the answer or help you find it.
+Visit the
+National Achievement Scholarships Office
+. Talk to a counselor at the
+Center for Health and Well-Being
+. Everything we do is geared to help all Crimson Hawks reach their goals.
+Learn More about Student Support at IUP
+Understand Your Tuition and Fees
+The most common reason students shy away from going to college is the cost. But at IUP, we’re committed to making an education not just affordable, but also a great value.
+In 2022, we lowered tuition by nearly 20 percent for in-state undergraduate students, and extended that same reduction to out-of-state students in 2023. And, thanks in large part to our proud alumni, IUP awards millions of dollars in scholarships each year. In 2023–24 alone, our students received more than $26 million in scholarship aid.
+Follow the link below for information about your cost to attend IUP, including tuition, fees, and room and board.
+See Tuition and Fees
+Life at IUP
+A lot more is happening at IUP than just classes. Clubs and organizations are meeting in the HUB. Intramural sports are being played in the field house. Community service is going on everywhere. Students are also working out in the HUB Fitness Center, hanging out in the Oak Grove, and learning about other cultures at International Unity Day.
+All over campus, students of all races, religions, and identities are finding ways to unwind and get to know one another. It’s all happening here, and you’re welcome to join.
+Life at IUP
+Visit and Tour Campus
+If you haven’t visited IUP, you should.
+People tell us that our campus feels like home. Stand in the Oak Grove, and you’ll know what they mean.
+Do it your way. Come to one of our open houses. Make a weekday visit in person or online. Come to one of our events for transfer students. Or take our virtual tour of our beautiful campus. Learn more about each option.
+Visit IUP
+Take Our Virtual Tour
+Request More Info or Apply
+Take the first steps to becoming an IUP student. Request more information or use our easy online application system. You won't need SAT or ACT scores, and you won't need to pay an application fee to get accepted and qualify for scholarships at IUP.
+Request Info
+Apply to IUP
+You’re Admitted to IUP. What’s Next?
+Congratulations, and welcome to the family! Learn about the next steps you should take to explore the campus, commit to IUP, join an Experience IUP admitted student day, pick your housing, and more.
+What's Next for Admitted Students
+Contact Us / Get in Touch
+Call us at 724-357-2230 or fill out the easy online form. You can also reach out to an admissions counselor directly.
+Contact Us
+Admissions Counselors
+Version: 1.66.14074
+https://iup.studentadvisor.ai/virtualadvisor
+This file gets pushed up to blob storage. Making changes here will cause blob storage to be updated with the each deploy.
+Admissions Office
+Sutton Hall, Suite 120
+1011 South Drive
+Indiana,
+PA
+15705
+Phone:
+724-357-2230
+Fax:
+724-357-6281
+admissions-inquiry@iup.edu
+Office Hours
+Monday-Friday
+8:00 a.m.-4:30 p.m.
+Version: 1.66.14074
+https://iup.studentadvisor.ai/virtualadvisor
+This file gets pushed up to blob storage. Making changes here will cause blob storage to be updated with the each deploy.

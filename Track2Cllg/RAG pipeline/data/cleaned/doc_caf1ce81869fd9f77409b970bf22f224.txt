@@ -1,0 +1,322 @@
+We respect your right to privacy. You can choose not to allow some types of cookies. Your cookie preferences will apply across our website.
+Necessary
+These cookies are necessary for the website to function properly and cannot be switched off. They help with things like logging in and setting your privacy preferences.
+Off
+On
+Analytical
+These cookies help us improve the site by tracking which pages are most popular and how visitors move around the site.
+Off
+On
+Advertising
+These cookies provide extra features and personalization to improve your experience. They may be set by us or by partners whose services we use.
+Off
+On
+Our site uses essential cookies to enhance user experience, personalized content, and analyze traffic.
+Privacy Policy.
+Accept all
+Reject non-essential
+Preferences
+Skip Carousel
+hamburger top slide section
+TOP Menu Starts Here
+<button id="close" class="menu-close-icon" aria-label="close"><em class="fas fa-times"></em></button>
+TOP Menu Ends Here
+Primary Menu Starts Here id = 2
+Down Menu Starts Here 107
+<div class="clearfix"></div>
+Down Menu Ends Here
+hamburger top slide section end
+This website has been optimized for use with Google Chrome for increased accessibility and a better user experience.
+Skip to Main Content
+the code below was 2 times so i hide it -SALU on dt: 11 Nov
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+ var searchInput = document.getElementById('s');
+ var suggestionsBox = document.createElement('div');
+ suggestionsBox.setAttribute('id', 'suggestions-box');
+ suggestionsBox.style.position = 'absolute';
+ suggestionsBox.style.border = '1px solid #ccc';
+ suggestionsBox.style.backgroundColor = '#fff';
+ suggestionsBox.style.display = 'none';
+ 
+ searchInput.parentNode.appendChild(suggestionsBox);
+
+ searchInput.addEventListener('input', function() {
+ var searchTerm = searchInput.value.trim();
+ if (searchTerm.length > 2) {
+ // Send AJAX request to get search suggestions
+ fetch(`https://www.montevallo.edu/wp-admin/admin-ajax.php?action=search_suggestions&term=` + searchTerm)
+ .then(response => response.json())
+ .then(data => {
+ suggestionsBox.innerHTML = '';
+ if (data.length > 0) {
+ data.forEach(function(item) {
+ var suggestionItem = document.createElement('div');
+ suggestionItem.style.padding = '5px';
+ suggestionItem.innerHTML = `<a href="${item.link}">${item.label}</a>`;
+ suggestionsBox.appendChild(suggestionItem);
+ });
+ suggestionsBox.style.display = 'block';
+ } else {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+ } else {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+
+ document.addEventListener('click', function(event) {
+ if (!searchInput.contains(event.target) && !suggestionsBox.contains(event.target)) {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+});
+</script>
+<script>
+document.getElementById('closeButton').addEventListener('click', function (event) {
+ event.preventDefault(); // Prevent the default form submission
+ const searchForm = document.getElementById('searchform');
+ searchForm.style.display = 'none'; // Hide the search form
+});
+</script>
+Custom Facebook Feed JS
+Instagram Feed JS
+Home
+/
+Admissions
+/
+Undergraduate Admissions
+Office of Admissions
+Reynolds Hall, Station 6030
+Montevallo, AL 35115
+(205) 665-6030
+admissions@montevallo.edu
+Follow Us
+Facebook
+Instagram
+Admissions + Aid
+Application Management
+Apply Now
+Undergraduate Application
+Applying
+International Admissions
+Health Insurance
+Quick Links
+Request Information
+Returning Students
+Transient and Non-Degree Seeking Students
+Undergraduate Admissions
+Admitted Student Next Steps
+Alumni Legacy Students
+Campus Visits
+Cost
+Dual Enrollment
+Find Your Admissions Counselor
+For Guidance Counselors
+Incoming Freshman Admission Requirements
+New Student Orientation & Registration
+Out-of-State
+Prospective Student and Parent Events
+Request Information
+Scholarships
+Student Aid
+Transfer Student Admission Requirements
+Videos
+<div class="col-lg-9 col-md-12 order-2 order-sm-2 order-lg-1">
+Montevallo Means More
+High school was an exciting time, but with long days of learning and a wide course load, there probably weren’t many opportunities to spread your wings and truly pursue your passions and career goals. In other words, your journey into young adulthood is just beginning, and it’s time to decide what you want to do. At the University of Montevallo, we can help with that. If you want to develop a broad base of wisdom while still focusing on your passions and talents. If you want to expand your education beyond the boundaries of the classroom. If you want to learn from instructors who will quickly become friends and mentors. If you want to earn a degree that’s practical and prestigious, valuable and challenging. If college is more than just “the next step” in your life, then you’ve come to the right place.
+The University of Montevallo has waived the ACT/SAT test score requirement for admission and some scholarships. Students who do not submit ACT/SAT scores will not be disadvantaged in the application or scholarship review process.
+Admission Requirements
+Scholarships
+Living On Campus
+Student Aid
+Visit Campus
+About UM
+Show More
+Show less
+Right side section start
+<div class="col-lg-3 col-md-12 order-1 order-sm-1 order-lg-2 mb-5">
+Office of Admissions
+Reynolds Hall, Station 6030
+Montevallo, AL 35115
+(205) 665-6030
+admissions@montevallo.edu
+Follow Us
+Facebook
+Instagram
+Admissions + Aid
+Application Management
+Apply Now
+Undergraduate Application
+Applying
+International Admissions
+Health Insurance
+Quick Links
+Request Information
+Returning Students
+Transient and Non-Degree Seeking Students
+Undergraduate Admissions
+Admitted Student Next Steps
+Alumni Legacy Students
+Campus Visits
+Cost
+Dual Enrollment
+Find Your Admissions Counselor
+For Guidance Counselors
+Incoming Freshman Admission Requirements
+New Student Orientation & Registration
+Out-of-State
+Prospective Student and Parent Events
+Request Information
+Scholarships
+Student Aid
+Transfer Student Admission Requirements
+Videos
+------------------ end body ------------------
+footer section starts here
+<button id="go-top-btn">
+ <img src="/wp-content/uploads/2024/07/go-top-icon2.png" alt="go to top">
+</button>
+footer section starts here
+Custom Facebook Feed JS
+Instagram Feed JS
+----------------- end footer -----------------
+------------------- js -------------------------
+right accordion menu
+<script type='text/javascript'>
+ // CSS animation maps:
+const rotateH = {
+ transform: 'rotateZ(90deg)',
+ left: 0
+};
+
+const rotateH_Rev = {
+ transform: 'rotateZ(0deg)',
+ top: '50%'
+};
+
+// Helper function to toggle accordion
+function toggleAccordion(evt, keyPressed = false) {
+ const $glyphWrapper = keyPressed ? $(evt.target) : $(evt.currentTarget),
+ $currTarg = $glyphWrapper.closest('li').find('.inactive, .active'),
+ isInactive = $currTarg.hasClass('inactive'),
+ $lineH = $currTarg.find('.line-h');
+
+ if (isInactive) {
+ // Close any open item
+ $('li .active .glyph-wrapper').trigger('click');
+ // Open the clicked item
+ $lineH.css(rotateH);
+ setTimeout(() => {
+ $lineH.parent().css({ transform: 'rotateZ(90deg)' });
+ $currTarg.toggleClass('inactive active');
+ }, 250);
+ } else {
+ // Close the active item
+ $glyphWrapper.css({ transform: 'rotateZ(-90deg)' });
+ setTimeout(() => {
+ $lineH.css(rotateH_Rev);
+ $currTarg.toggleClass('inactive active');
+ }, 250);
+ }
+}
+
+// Wait for DOM content to be loaded:
+$(function () {
+ // Click handler for glyph-wrapper
+ $('li').on('click', '.glyph-wrapper', evt => {
+ toggleAccordion(evt);
+ });
+
+ // Keydown handler for glyph-wrapper (Enter key)
+ $('li').on('keydown', '.glyph-wrapper', evt => {
+ if (evt.key === 'Enter') {
+ evt.preventDefault(); // Prevent default action for Enter key
+ toggleAccordion(evt, true);
+ }
+ });
+
+ $('.default .glyph-wrapper').trigger('click'); // Trigger the default accordion open
+});
+</script>
+right side menu dropwown arrcodion start
+<script type="text/javascript">
+ $(document).ready(function () {
+ if ($(window).width() < 991) {
+ $(".right-section .side-bar-list-item").hide(); // Hide all list items initially
+
+ // Click event for each .right-links-click
+ $(".right-links-click").click(function () {
+ $(this).toggleClass("arrow-up-down"); // Toggle the arrow for the clicked item only
+
+ // Find the corresponding side-bar-list-item within the same right-section
+ $(this).closest(".right-section").find(".side-bar-list-item").slideToggle();
+ });
+ }
+}); 
+</script>
+right side menu dropwown arrcodion end
+menu dropwown arrcodion start
+<script type="text/javascript">
+$(document).ready(function () {
+ if ($(window).width() < 768) {
+ $(".menu-content .mega-menu-columns-3 ul").hide(); // Hide all list items initially
+
+ // Click event for each .right-links-click
+ $(".mega-menu-columns-3 .h3").click(function () {
+ // Remove arrow-up-down class from all other h3 elements and hide their ul
+ $(".mega-menu-columns-3 .h3").not(this).removeClass("arrow-up-down").next("ul").slideUp();
+
+ // Toggle the arrow for the clicked h3 and slide toggle for only the adjacent ul
+ $(this).toggleClass("arrow-up-down").next("ul").slideToggle();
+ });
+ }
+}); 
+</script>
+menu dropwown arrcodion end
+<script>
+ document.addEventListener('keydown', function (e) {
+ if (e.key === 'Tab') {
+ const footer = document.getElementById('footer');
+ if (document.activeElement.closest('footer')) {
+ e.preventDefault(); // Prevent tabbing in footer
+ document.querySelector('.show-btn').focus(); // Move focus elsewhere
+ }
+ }
+ });
+</script>
+<script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ var links = document.querySelectorAll('a');
+ links.forEach(function(link) {
+ var url = link.href;
+ // Check if the link is external (does not contain the same domain)
+ if (url && url.indexOf(window.location.hostname) === -1) {
+ link.setAttribute('target', '_blank');
+ link.setAttribute('rel', 'noopener noreferrer');
+ }
+ });
+ });
+</script>
+<script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ var links = document.querySelectorAll('a');
+
+ links.forEach(function(link) {
+ var url = link.href;
+
+ // Check if the link is external and not a phone number (tel: link)
+ if (url && url.indexOf(window.location.hostname) === -1 && url.indexOf('tel:') !== 0) {
+ 
+ // Add target="_blank" to open the link in a new tab
+ link.setAttribute('target', '_blank');
+ 
+ // Add rel="noopener noreferrer" for security
+ link.setAttribute('rel', 'noopener noreferrer');
+ }
+ });
+ });
+</script>
+------------------- js -------------------------
+</body>

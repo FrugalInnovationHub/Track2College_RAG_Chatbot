@@ -1,0 +1,57 @@
+Component: Intro Banner
+Container
+Inner
+Inner > Box
+Inner > Titile
+Contact Us
+End Inner > Titile
+End Inner > Box
+End Inner
+End Container
+Background
+End Background
+END Component: Intro Banner
+Component: Dinamic Section
+Container
+container
+Box
+Inner
+Dynamic Text
+Content
+.wpforms-container
+Or reach out to us directly via the
+directory
+or the department listings below:
+General Switchboard | 603.428.2000
+Undergraduate On-Campus Admission | 603.428.2223 |
+admission@nec.edu
+Graduate and Undergraduate Online Admission | 603.428.2205 |
+graduateadmission@nec.edu
+Executive Inquiries | 603.506.5512 |
+executive@nec.edu
+International Admission | 603.704.9730|
+internationaladmission@nec.edu
+International Student Advising | 603.428.2241 |
+international@nec.edu
+Registrar’s Office | 603.428.2203 |
+registrarsoffice@nec.edu
+Student Financial Services | 603.428.2226 |
+sfs@nec.edu
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Our Location
+98 Bridge Street, Henniker, NH 03242
+Campus Map
+Virtual Tour
+Interactive campus map
+Campus map (PDF)
+Parking map (PDF)
+End Content
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

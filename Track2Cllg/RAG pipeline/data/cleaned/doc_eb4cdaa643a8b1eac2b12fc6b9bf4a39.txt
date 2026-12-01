@@ -1,0 +1,13 @@
+Make the world a
+brighter
+place
+Social workers make the world a better place. They work with low-income families, children, recovering addicts and the elderly to provide them with housing, food, employment, health care—and most importantly — hope for the future.
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ * links--node.html.twig
+ x links--inline.html.twig
+ * links--node.html.twig
+ * links.html.twig
+BEGIN OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'
+END OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'

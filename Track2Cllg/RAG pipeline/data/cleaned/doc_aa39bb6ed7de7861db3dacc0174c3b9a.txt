@@ -1,0 +1,59 @@
+htdig_noindex
+end #breadcrumb
+/htdig_noindex
+Computer Science
+College of Computer, Mathematical and Physical Sciences
+Brendan Iribe Center for Computer Science and Engineering
+Phone: 301-405-2672
+csadvising-ugrad@umd.edu
+http://cs.umd.edu
+The Department of Computer Science is home to myriad research areas and world renowned faculty. Our faculty work in artificial intelligence (AI) and machine learning, augmented and virtual reality, bioinformatics and computational biology, data science, computer vision and graphics, human computer interaction (HCI), theory of computing, and many more. For a more detailed list, please visit our research page at
+http://cs.umd.edu/research/
+.
+end #textcontainer
+Chair:
+M. Zwicker
+Professors:
+D. Abadi, A. Agrawala, J. Aloimonos, C. Belta, S. Bhattacharjee, J. Boyd-Graber,  A. Childs, H. Daume, A. Deshpande (Assoc Chair), R. Duraiswami, H. Elman, W. Gasarch, T. Goldstein, D. Gottesman, M. Hajiaghayi, J. Hollingsworth, H. Huang, D. Jacobs, J. Katz, M. Lin, D. Manocha, D. Mount, M. Pop, A. Porter, W. Regli, H. Samet (Distinguished University Professor), A. Srinivasan, A. Sussman (Assoc Chair) , A. Varshney
+Associate Professors:
+A. Bhatele, M. Carpuat, S. Feizi, F. Huang, J. Huang, M. Iyyer, P. Keleher, C. Kruskal, D. Levin, M. Mazurek, R. Patro, J. Purtilo, A. Shrivastava, P. Tokekar, D. Van Horn, X. Wu
+Assistant Professors:
+B. Asgari, Y. Chen, L. Dhulipala, R. Gao,  G. Kaptchuk, L. Lampropoulos,, A. Liu, Z. Liu, C. Metzler, I. Miers, E. Molloy, J. Nishida, P. Paredes, H. Peng, N. Roy, R. Rudinger, H. Shao, M. Surbatovich, R. Tao, F. Yang, T. Zhou
+Professor of Practice:
+R. Eastman
+Principal Lecturers:
+F. Emad, E. Golub, N. Padua-Perez, J. Wyss-Gallifent
+Senior Lecturers:
+H. Franceschi, C. Kauffman, A. Mamat, M. Marsh, P. Sadeghian, M. Teli
+Lecturers:
+F. Alam, C. Bakalian, N. Burkhauser, E. Gonzalez, L. Herman, T. Jiang, M. Lee, S. Miller, M. Morawski, I. Yoon
+Professors Emeriti:
+W. Arbaugh, V. Basili, B. Bederson, L. Davis, B. Dorr, M. Hicks, L. Kanal, S. Khuller, D. Nau, D. O'Leary (Distinguished University Professor Emerita), D. Perlis, J. Plane, W. Pugh, J. Reggia, N. Roussopoulos, A. Shankar, B. Shneiderman (Distinguished University Professor Emeritus), G. Stewart (Distinguished University Professor Emeritus), M. Zelkowitz
+Major
+Artificial Intelligence: Computational Structures for AI Systems Major
+Computer Science Major
+Immersive Media Design Major (CMSC)
+Minor
+Computational Finance Minor (CMSC)
+Computer Science Minor
+Data Science Minor (CMSC)
+Robotics and Autonomous Systems Minor (CMSC)
+All CS majors must attend an advising session each semester prior to registering for classes. Additional advising information is available at
+http://undergrad.cs.umd.edu/academic-advising/
+.
+Honors Program
+Students looking for opportunities to enhance their computer science education are encouraged to participate in the Computer Science Undergraduate Honors Program. The program is open to students in the CS major who have earned a GPA of 3.5 in computer science courses and a GPA of 3.25 in overall coursework. Some of the benefits of the program include the following:
+learning how to conduct research,
+working closely with faculty members, and
+increasing preparedness for graduate school.
+For more information about the honors program, please visit the CS Honors website:
+http://undergrad.cs.umd.edu/departmental-honors/
+.
+Scholarships and Financial Assistance
+There are multiple endowed scholarships available to students majoring in computer science. Additional details can be found at
+http://undergrad.cs.umd.edu/scholarships/
+.
+Students may find employment as tutors, as undergraduate teaching assistants, or as members of the department's laboratory staff. Professors may also have funds to hire undergraduates to assist in research. Many students also participate in internship experiences, working in the computing industry during the summer after their sophomore and/or junior years.
+The Office of Student Financial Aid (OSFA) administers all types of federal, state and institutional financial assistance programs and, in cooperation with other university offices, participates in the awarding of scholarships to deserving students. For information, visit:
+http://financialaid.umd.edu
+.

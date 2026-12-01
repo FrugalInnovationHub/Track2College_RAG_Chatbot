@@ -1,0 +1,111 @@
+******************* Begin Logo *******************
+******************* End Site Logo ******************
+******************* Section Title *****************
+******************* Apply Button *****************
+******************* Start Introduction Photo and Title*****************
+Introduction Video Intro include
+******************* Start Introduction Video w/ Background Photo *****************
+******************* End Introduction Video w/ Background Photo ********************
+******************* End Introduction Photo and Title ********************
+******************* Start Introduction Photo *****************
+Contact Us
+******************* End Introduction Photo and Title ********************
+******************* Start Introduction Slideshow *****************
+******************* Start Page Title *****************
+******************* End Page Title ********************
+******************* Start Introduction Slideshow *****************
+******************* End Introduction Slideshow ********************
+end introshell id
+******************* Start Multi-Depth Subnav *****************
+******************* Start Maintext/Maincol Area *****************
+******************* Start Introduction Text *****************
+begin multi file list /
+end multi-file list /
+end introtext
+******************* End Introduction ********************
+start the TOP include file
+******************* Start Page Content 2024 *******************
+start angle text
+Hopson Cottage houses the Office of Admission.
+start expand
+Office of Admission
+Welcome to Hopson Cottage
+Our staff is here to introduce you to Bard and guide you through the application process. Contact our office if you have questions.
+We're here to help!
+Stay informed by joining our mailing list. Complete our prospective student inquiry form and we’ll keep you up to date on campus news and admission deadlines. Contact us by phone at
+845-758-7472
+or by email at
+admission@bard.edu
+.
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start sub head
+start expand
+Join Our Mailing List→
+Meet the Admission Team→
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start three columns
+start expand
+Connect with Bard
+start expand popup
+end padding
+begin multi file list /
+Contact Admission
+PO Box 5000
+30 Campus Road (Physical Address)
+Annandale-on-Hudson, New York 12504
+Phone: 845-758-7472
+admission@bard.edu
+end expand /
+end multitext
+Bard on the Road
+Each fall, members of the Bard admission staff travel around the world to meet with high school students and college counselors to talk about our unique  and distinctive programs.
+Bard on the Road
+end expand /
+end multitext
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start Billboard
+start expand
+Admission Tours
+The best way to get to know Bard is to visit our beautiful campus, either in-person or virtually.
+Learn more and make your plans now.
+start expand popup
+Join Us for a Campus Tour →
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+********** EVERYTHING BELOW HERE ARE SPECIALTY CONTENT AREAS THAT DONT WORK IN THE MAIN TEMPLATE SET UP *********
+******************* Start Bottom Buttons *******************
+Keep
+Exploring
+Campus Tours →
+Apply to Bard →
+Join Our Mailing List
+Graduate Admission
+Early College Admission
+begin multi file list /
+end multi-file list /
+bottombuttons
+******************* End Bottom Buttons ******************
+******************* Start Page-Bottom Include *****************
+end maintext content
+******************* Start Multi-Depth SIDE nav *****************
+end maintext
+end modal-text-shell

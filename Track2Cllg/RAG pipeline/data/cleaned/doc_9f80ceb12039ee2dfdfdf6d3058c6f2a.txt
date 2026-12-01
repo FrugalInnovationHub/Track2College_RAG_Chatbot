@@ -1,0 +1,123 @@
+We use cookies to improve your experience.
+Please read our
+Privacy Policy
+or click
+Accept
+.
+Google Tag Manager (noscript): Additionally, paste this code immediately after the opening <body> tag:
+End Google Tag Manager (noscript)
+Open Search Menu
+Open Menu
+Visit
+Apply
+Give
+<script>
+ var imgAltTagsFix = function() {
+ $('img.gsc-branding-img').attr("alt", "Google Custom Search Branding");
+ $('input.gsc-search-button').attr('alt', "Google Custom Search Button");
+ };
+ window.__gcse = {
+ callback: imgAltTagsFix
+ };
+ (function() {
+ var cx = '012129940173634055446:rwdip4jr7fg';
+ var gcse = document.createElement('script');
+ gcse.type = 'text/javascript';
+ gcse.async = true;
+ gcse.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') +
+ '//www.google.com/cse/cse.js?cx=' + cx;
+ var s = document.getElementsByTagName('script')[0];
+ s.parentNode.insertBefore(gcse, s);
+ })();
+</script>
+Quick Links
+Athletics
+Visit
+Housing
+Title IX
+Academic Calendar
+Alumni
+Development
+Event Calendar
+Directory
+Human Resources
+Campus Map
+Service Catalog
+myGate Login
+Canvas Login
+RacerMail
+RacerNet
+Financial Aid
+Financial Aid at Murray State University
+<h2>*Soft Launch of the 2024&ndash;25 FAFSA&reg; Form</h2>
+<p>On December 31, 2023, Federal Student Aid launched a soft opening of the 2024-25 Free Application for Federal Student Aid (FAFSA&reg;) form at studentaid.gov. The form will be available for periods of time while they monitor site performance and respond to any potential issues, which means that the site will not be available at all times and will be paused for site maintenance. &nbsp;Visit https://StudentAid.gov/announcements-events/fafsa-support for more information on what to expect during the soft launch.</p>
+<p>Please be patient as you complete the 2024-25 FAFSA during this soft launch period. If you visit the site during a pause, check back later to access the form. It is also important to note that Murray State University will not receive student FAFSA information until late January or early February 2024.&nbsp;</p>
+<p><a class="arrowLink" href="https://StudentAid.gov/announcements-events/fafsa-support" target="_blank" rel="noopener">StudentAid.gov</a></p>
+At Murray State University, we believe that no one should be denied an education because
+ of financial need. That's why we work hard to provide a host of financial opportunities
+ such as grants, loans, part-time employment, and scholarships.
+The mission of the Office of Financial Aid is to offer opportunities for students
+ to gain access to higher education through financial assistance from federal, state,
+ and institutional aid. Our office strives to provide the highest quality of service
+ while awarding all possible financial assistance and  supporting the University’s
+ recruitment, enrollment, and retention efforts to enable students the ability to achieve
+ their desired educational goals.
+Complete the FAFSA
+The Free Application for Federal Student Aid (FAFSA) is an annual application that
+ is required to determine a student's eligibility for grants, loans, and Federal Work-Study.
+ *FAFSA applications are now available for the 2025-2026 academic year.
+Complete the FAFSA
+Net Price Calculator
+Get an idea of what it will cost you to attend Murray State University. Our quick
+ and convenient
+Net Price Calculator
+will provide an estimate based on tuition and fees, housing and meals, books and expenses
+ as well as your eligibility for scholarships, grants and financial aid.
+Get a cost estimate
+Important reminders
+Students are encouraged to sign up for direct deposit in order to receive refund checks
+ in a timely manner. Direct deposit sign up is available on the "Money" tab in myGate.
+Students will be allowed to charge books to their student account at the Murray State
+ University Bookstore.
+Students who live off campus may email the Bursar at
+msu.bursar@murraystate.edu
+for an official letter which can be provided to landlords documenting the changes
+ in the availability of refund checks.
+Disbursements
+Federal/state aid and scholarship payments to eligible students’ accounts will begin
+ after the drop/add period, which is after the 5
+th
+day of classes.
+FAFSA requirements
+In order for institutional scholarships or discounts to pay to undergraduate students’
+ accounts, they must complete the
+Free Application for Federal Student Aid (FAFSA)
+.
+If you have additional questions, please contact us at
+msu.sfa@murraystate.edu
+.
+Student Consumer information
+Student Consumer Information
+Contact Financial Aid
+Financial Aid
+Office
+Student Financial Services
+270.809.2546
+msu.sfa@murraystate.edu
+270.809.3116
+500 Sparks Hall, Murray, KY 42071-3312
+Take the next step
+Request Info
+Visit Campus
+Apply Today
+Also of Interest
+Hutson School of Agriculture
+Contact International Student Office
+Earn Multiple Graduate Degrees
+com.omniupdate.ob
+©
+/com.omniupdate.ob
+Murray State University Department of Web Management
+We are Racers.
+Facebook Pixel Code
+End Facebook Pixel Code

@@ -1,0 +1,4 @@
+<div class="news_item_date"><span class="news_item_date_label">Published: </span>
+ <time class="news_item_date_time" datetime="11/19/2026 at 11:25:36 EST" itemprop="datePublished">November 19, 2026</time>
+ </div>
+What to gather, check, and ask as you plan your move to Sacred Heart University

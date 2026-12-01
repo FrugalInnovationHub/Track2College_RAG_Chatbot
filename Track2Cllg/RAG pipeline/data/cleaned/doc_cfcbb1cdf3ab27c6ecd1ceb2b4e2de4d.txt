@@ -1,0 +1,276 @@
+Department Website
+Program Description
+This program was formally titled:
+Integrated Digital Media.
+Our Bachelor of Science program centers around the IDM core, a suite of courses that focus on the areas of Image, Sound, Narrative, and Interactivity. These courses lead to upper-level project-based electives in interactive installations, augmented reality, 3D, game and user experience design, and more. The curriculum is rounded out with courses from the Tandon Engineering core, media studies, and additional courses in math, science, humanities, and social sciences.
+Students will be exposed to a project-based education focused on their development as socially engaged, creative individuals fluent in the use and development of cutting-edge technology. IDM students are encouraged to engage in research and to develop their own work through their classes, capstone projects, the
+Tandon VIP Program
+, the
+NYU
+Entrepreneurial Institute
+, and internships within New York City’s media industry.
+As a research-active program within NYU Tandon School of Engineering, IDM faculty collaborate on projects that integrate media, design, and society in a creative capacity. Our research covers wide range of topics and mediums. These areas include using motion capture technology to reimagine theatrical performance, working with fine arts conservationist on reconditioning historic electronic artwork, development of digital archives to explore the history of natural science, virtual production development of next generation storytelling experiences, electronic sound synthesis with hardware and software, integrating wearable electronics in dance performances, and rethinking STEM education with electronics among many others.
+Admissions
+New York University's Office of Undergraduate Admissions supports the application process for all undergraduate programs at NYU. For additional information about undergraduate admissions, including application requirements, see
+How to Apply
+.
+end #textcontainer
+Program Requirements
+Course List
+Course
+Title
+Credits
+Digital Media Core
+DM-UY 1113
+Audio Foundation Studio
+3
+DM-UY 1123
+Visual Foundation Studio
+3
+DM-UY 1133
+Creative Coding
+3
+DM-UY 1143
+Ideation & Prototyping
+3
+DM-UY 2193
+Intro to Web Development
+3
+DM-UY 2263
+Still and Moving Images
+3
+DM-UY 4003
+Senior Project in Digital Media
+3
+DM-UY 4173
+Professional Practices for Creatives
+3
+Major Electives
+Select 18 credits of DM-UY 2/3/4XXX DM Studio Electives
+1
+18
+Math, Science, Humanities, and Social Sciences
+CS-UY 1114
+Intro To Programming & Problem Solving
+4
+EG-UY 1001
+Engineering and Technology Forum
+1
+EXPOS-UY 1
+Writing as Inquiry
+4
+EXPOS-UY 22
+Advanced Writing for Engineers
+4
+MA-UY 1414
+Basic Practice of Statistics for Social Science
+2,3
+4
+or
+MA-UY 1024
+Calculus I for Engineers
+MD-UY 2014
+Foundations in Digital Culture
+4
+MD-UY 2314
+Interactive Narrative
+4
+Select one course from the following:
+4
+CAM-UY 3004
+Special Topics in Culture, Arts and Media (Art History and Media Studies Through Museums)
+MD-UY 2164
+History and Social Impact of Mass Media Communications
+MD-UY 4914
+Special Topics in Media Studies
+STS-UY 1004
+Science, Technology and Society
+PH-UY 1213
+Motion and Sound
+3
+PH-UY 1223
+Electricity and Light
+3
+Select 25 credits of Humanities/Math/Natural Science Electives
+25
+Free Electives
+Select 18 credits of Free Electives
+18
+Total Credits
+120
+1
+Up to 6 credits of approved internship coursework may apply as DM Studio Elective Credit
+2
+For students who place into
+MA-UY 1024
+Calculus I for Engineers
+. Students who place into
+MA-UY 914
+Precalculus for Engineers
+would follow a different outline, discussed with their Advisor.
+3
+MA-UY 914
+Precalculus for Engineers
+does not count towards degree requirements.
+Sample Plan of Study
+Plan of Study Grid
+1st Semester/Term
+Credits
+DM-UY 1123
+Visual Foundation Studio
+3
+DM-UY 1133
+Creative Coding
+3
+DM-UY 1143
+Ideation & Prototyping
+3
+EXPOS-UY 1
+Writing as Inquiry
+4
+EG-UY 1001
+Engineering and Technology Forum
+1
+Credits
+14
+2nd Semester/Term
+DM-UY 1113
+Audio Foundation Studio
+3
+DM-UY 2193
+Intro to Web Development
+3
+DM-UY 2263
+Still and Moving Images
+3
+EXPOS-UY 22
+Advanced Writing for Engineers
+4
+MA-UY 1414
+or
+MA-UY 1024
+Basic Practice of Statistics for Social Science
+1,2
+or Calculus I for Engineers
+4
+Credits
+17
+3rd Semester/Term
+PH-UY 1213
+Motion and Sound
+3
+MD-UY 2014
+Foundations in Digital Culture
+4
+Math, Science, Humanities Elective
+4
+Math, Science, Humanities Elective
+4
+DM 2/3/4XXX DM Studio Elective
+3
+Credits
+18
+4th Semester/Term
+CS-UY 1114
+Intro To Programming & Problem Solving
+4
+PH-UY 1223
+Electricity and Light
+3
+DM 2/3/4XXX DM Studio Elective
+3
+DM 2/3/4XXX DM Studio Elective
+3
+Math, Science, Humanities Elective
+4
+Credits
+17
+5th Semester/Term
+DM 2/3/4XXX DM Studio Electives
+3
+Math, Science, Humanities Elective
+4
+Free Elective
+4
+Select one course from the following:
+4
+CAM-UY 3004
+Special Topics in Culture, Arts and Media (
+Art History and Media Studies Through Museums
+)
+MD-UY 2164
+History and Social Impact of Mass Media Communications
+MD-UY 4914
+Special Topics in Media Studies
+STS-UY 1004
+Science, Technology and Society
+Credits
+15
+6th Semester/Term
+DM 2/3/4XXX DM Studio Electives
+3
+Math, Science, Humanities Elective
+3
+Math, Science, Humanities Elective
+3
+Free Elective
+4
+Credits
+13
+7th Semester/Term
+DM-UY 4173
+Professional Practices for Creatives
+3
+MD-UY 2314
+Interactive Narrative
+4
+DM 2/3/4XXX DM Studio Electives
+3
+Free Elective
+4
+Credits
+14
+8th Semester/Term
+DM-UY 4003
+Senior Project in Digital Media
+3
+Math, Science, Humanities Elective
+3
+Free Elective
+3
+Free Elective
+3
+Credits
+12
+Total Credits
+120
+1
+For students who place into
+MA-UY 1024
+Calculus I for Engineers
+. Students who place into
+MA-UY 914
+Precalculus for Engineers
+would follow a different outline, discussed with their Advisor.
+2
+MA-UY 914
+Precalculus for Engineers
+does not count towards degree requirements.
+3
+Up to 6 credits of approved internship coursework may apply as DM Studio Elective Credit.
+Learning Outcomes
+Upon successful completion of the program, graduates will:
+Develop conceptual thinking skills to generate ideas and content in order to solve problems or create opportunities. Students will develop a research and studio practice through inquiry and iteration.
+Develop technical skills to realize their ideas. Students will understand and utilize tools and technology, while adapting to constantly changing technological paradigms by learning how to learn. Students will be able to integrate/interface different technologies within a technological ecosystem.
+Develop critical thinking skills that will allow them to analyze and position their work within cultural, historic, aesthetic, economic, and technological contexts.
+Gain knowledge of professional practices and organizations by developing their verbal, visual, and written communication for documentation and presentation, exhibition and promotion, networking, and career preparation.
+Develop collaboration skills to actively and effectively work in a team or group.
+Policies
+NYU Policies
+University-wide policies can be found on the
+New York University Policy pages
+.
+Tandon Policies
+Additional academic policies can be found on the
+Tandon academic policy page
+.

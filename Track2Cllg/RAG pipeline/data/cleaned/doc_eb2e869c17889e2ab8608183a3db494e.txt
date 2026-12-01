@@ -1,0 +1,114 @@
+Fullwidth text feature II(293) 2016-text/html
+College of Nursing
+At the TWU College of Nursing, you’ll be part of a network of health care professionals spanning
+three TWU campuses: Denton, Dallas and Houston
+— all of which offer a BSN program.
+In addition to earning your degree, you will become the best version of yourself, able to provide the best to those entrusted to your care. Graduate having developed competence to safely care for patients, contribute to quality of health systems that employ you, and to lead teams in accomplishing outcomes.
+Earn your BSN in one of three locations:
+Dallas
+Denton
+Houston
+Find out more.
+Fullwidth text feature II(293) 2016-text/html
+4-Up Tiles with Text Below (Fullwidth) #373
+Explore our programs
+Bachelor of Science in Nursing (BSN)
+Earn your BSN from a program with a long-standing reputation across Texas and the nation
+Master's of Science in Nursing (MSN)
+Seven Nurse Practitioner Tracks | Nursing Education | Post-Master's Certificates
+Doctor of Nursing Practice (DNP)
+Become a transformative nursing leader
+Doctor of Philosophy (PhD) in Nursing Science
+PhD | DNP-PhD Bridge
+Certificates
+Grad. Certificate in Health Informatics || Post-Master's: Nurse Practitioner | Nursing Education | Family Nurse Practitioner
+Advising
+Set appointment | FAQ | Speak to an advisor
+TEAS Testing
+Testing Dates | Registration | Policy
+Current Students
+Handbook | Policy | Scholarships | Honor Society
+END row
+4-Up Tiles with Text Below (Fullwidth) #373
+2-Panel Promo (Fullwidth) (459) 2016-text/html
+BSN program expands to Denton
+The College of Nursing has expanded its BSN program to the Denton campus. Apply now!
+Learn more
+/ 2-Panel Promo (Fullwidth) 2016-text/html
+Office of the Dean
+Use programmable layout to add to first instance?
+Number Row 1
+Pass rate on certification tests
+98%
+Number Row 2
+Nurse Practitioner tracks plus an online FNP program
+5
+Number Row 3
+Alumni
+25,000+
+Use programmable layout to add to last instance?
+Mission, Vision & Philosophy
+Three-across tiles with text below (Fullwidth) (ID# 279) 2016-text/html
+Research
+Faculty
+Center for Global Nursing
+Honors Program
+Stay Connected
+Support the College of Nursing
+END row
+/ Three-across tiles with text below (ID# 279) 2016-text/html
+Featured Events (General) Content Type #260
+Featured Events
+See all Nursing events
+No events found
+/.section
+BEGIN script to remove Featured Events section when it contains no events
+END script to remove Featured Events section when it contains no events
+Feature Department News (310) 2016-text/listing-page
+Featured News
+See All News
+^^ Department featured news listing #312 ^^
+News Teaser(308) 2016-text/featured-news
+Nursing professor earns national grant to advance AI literacy
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+U.S. News: TWU again scores high for social mobility
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Nursing grant to expand global learning opportunities
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Texas grant strengthens TWU nursing student readiness
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Nursing faculty member appointed to certification board
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Immersive nursing camp prepares high schoolers
+/ News Teaser(308) 2016-text/featured-news
+^^ End Department featured news listing #312 ^^
+/ Featured Department News (310) 2016-text/listing-page
+Campuses block (275) 2016-text/html
+Denton
+ASB
+216
+1216 Oakland St.
+Suite 216
+Denton, TX 76201
+940-898-2401 phone
+940-898-2437 fax
+Dallas
+5500 Southwestern Medical Avenue
+Dallas, TX 75235-7299
+214-689-6510 phone
+214-689-6539 fax
+Houston
+6700 Fannin Street
+Houston, TX 77030-2897
+713-794-2100 phone
+/ Campuses block (275) 2016-text/html
+** Text for Landing Pages content type 2016-text/html **
+The baccalaureate degree program in nursing, master's degree program in nursing, Doctor of Nursing Practice program, and post-graduate APRN certificate programs at Texas Woman’s University are accredited by the
+Commission on Collegiate Nursing Education
+.
+** Text for Landing Pages content type 2016-text/html **

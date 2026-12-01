@@ -1,0 +1,302 @@
+Writing & Publishing Degree
+Talent is just the beginning. Today's successful writers combine creative skills with industry knowledge and adaptability.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Write Your Own Future
+Become a dynamic thinker and develop irreplaceable writing skills that employers need.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Division of Communication & Creative Media
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Required Experiences
+On-Campus Employment Opportunities
+Study Abroad
+Internships
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Put your words to work.
+Every company, website, and brand needs skilled writers who can create compelling content that connects with audiences and drives results.
+At Champlain, you’ll start writing professionally your first semester and graduate with published work, industry connections, and the exact skills employers are looking for in today’s content-driven world.
+What is Writing & Publishing?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+More Than Just Creative Writing
+Writing & Publishing combines creative writing skills with the practical knowledge needed to succeed in today’s media landscape. You’ll learn not just how to write well, but how to market your work, develop your professional brand, and adapt to changing platforms and audiences.
+This career-focused approach prepares you for jobs in diverse fields including marketing, publishing, communications, and digital media—where employers value writers who understand both craft and business.
+Why study Writing & Publishing at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+The Champlain Advantage
+Our program offers practical benefits you won’t find in traditional English programs:
+Start taking writing classes right away with our Upside-Down Curriculum
+Learn from published authors and industry professionals who bring real-world expertise
+Make connections with visiting editors, agents, and publishers who come to your classes
+Get published before graduation through our student-run publications
+Build a professional portfolio that showcases your range and abilities
+Develop complementary skills in digital media, marketing, and business
+Work directly with real clients on actual writing projects
+Our Burlington campus provides the perfect creative environment with a strong literary community, publishing opportunities, and connections to businesses that need skilled writers.
+What will I learn while studying Writing & Publishing?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will…
+Create professional-quality writing for various platforms and audiences
+Build your personal brand and online presence across social media
+Develop a polished portfolio, resume, and job application materials
+Make connections with industry professionals for job opportunities
+Market yourself and your work effectively to potential employers
+Navigate the business side of writing, including contracts and rights
+Adapt your writing skills to multiple industries and formats
+Sign up for more information!
+"
+*
+" indicates required fields
+Different by Design
+01
+Learn From Working Writers
+Your professors aren’t just teachers—they’re active writers with published books, articles, and scripts who bring current industry insights directly to class.
+02
+Build Your Network Now
+Meet editors, agents, and publishers right in your classroom as guest speakers, giving you the chance to make connections before you graduate.
+03
+Make It Real, Right Away
+Join student-run publications like
+Willard & Maple
+,
+The Crossover
+,
+The Well
+, and
+Chivomengro
+to add published work to your resume before graduation.
+Learn More About Student Publications
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Facts & Stats
+60%
+of Writing & Publishing majors in the Class of 2025 were employed within six months after graduation.
+$101,000
+Median annual salary for technical writers, according to
+Glassdoor.com.
+4%
+Projected job growth for writers & authors between 2024–2034, according to the
+U.S. Bureau of Labor Statistics
+.
+Sample Courses in the Writing & Publishing Program
+Our carefully designed curriculum focuses on teaching the exact technical and creative skills today’s employers are actively looking for, giving you a competitive edge in the job market:
+WRT 200
+WRT 231
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Writing for the Workplace
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+WRT 231
+Writing for the Workplace
+This course introduces students to the fundamental elements of professional writing (clear, concise, and targeted) that are common among seven forms of workplace communication: email correspondence, cover letters, resumes, proposals, long formal reports, oral communication, and team projects. Through peer reviews and writing workshops, students develop the ability to write and edit text that precisely targets its audience. This course emphasizes deepening and broadening students’ writing, speaking, and thinking abilities in a non-lecture-based, hands-on discussion-centered classroom.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+WRT 327
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Seminar in Playwriting
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+WRT 327
+Seminar in Playwriting
+This course explores the fundamentals of playwriting. Students will read and discuss a variety of modem plays and performance texts, respond orally and in writing to what they1ve seen and read, and write dramatic pieces: exercises, scenes, short plays. The class will focus on creating believable and natural dialogue, developing characters, and communicating dramatic tension. By the end of the class, students will have a polished, working draft of a one-act play suitable to be submitted for production.
+Prerequisites
+WRT-120; Must complete 60 credits before taking this course OR have permission of Program Director.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+WRT 346
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Professional Pathways in Publishing
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+WRT 346
+Professional Pathways in Publishing
+This course, open to students from any major, will give students exposure to, and interaction with, a wide variety of potential career pathways in publishing, including writing, editing, screenwriting, copyediting, agenting, digital media, illustration, layout/design, publicity, and marketing. Contemporary developments in publishing are studied and discussed. A publishing professional visits the classroom each week. Students form collaborative working teams to embark on a 10-week publishing project they create and implement together.
+Prerequisites
+Look for 45 completed credits
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Writing & Publishing major
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with a Writing & Publishing degree?
+You’ll Find a Career In…
+Copywriting
+Reporting
+Grant Writing
+Communications
+Advertising
+Public Relations
+Column Writing
+View Our Student Work
+GIRL – Poetic Story
+A Professional Writing Capstone created by Birdie Bergeron titled GIRL: A Poetic History of the Beatles Through the Eyes of Jane, Mo, Patti, and Cyn.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+GIRL – Poetic Story
+Writing & Publishing Degree
+Professional Writing Capstone Project
+GIRL: A Poetic History of the Beatles Through the Eyes of Jane, Mo, Patti, and Cyn.
+Read GIRL
+Created by…
+Birdie Bergeron
+Writing & Publishing Major
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+SENSE – Creative Collection
+A collection of written works and photography by various students.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+SENSE – Creative Collection
+Writing & Publishing Degree
+Team Publishing Project
+A collection of poetry, prose, art, and photography by John Player, Lily Tammik, Joshua Vas, and Kyle Harrison (all ’23).
+Read SENSE
+Created by…
+Various Creators
+Writing & Publishing Majors
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Wylderwood – Interactive Story
+An interactive story created by Sarah Constantine for the Professional Writing Capstone.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+Wylderwood – Interactive Story
+Writing & Publishing Degree
+Professional Writing Capstone Project
+Wylderwood: An Interactive Story–original story, art, design
+Read Wylderwood: An Interactive Story
+Created by…
+Sarah Constantine
+Writing & Publishing Major
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+View More Student Work
+You might also be interested in these…
+Based on your interest in the Writing & Publishing degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Digital Humanities Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Be a digital pioneer. Bring the fullness of your human self to the study of emerging technology, including Artificial Intelligence, and make sure the digital future is humane as well as human.
+Criminology & Criminal Justice Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Don’t just study criminal justice — get experience in the field. Start your career journey at Champlain today, making communities safer and building a more just system.
+Education Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Teaching is the ultimate way to shape the future. At Champlain College, you’ll be in classrooms during your first year, building deep expertise that leads to licensure.
+Social Work Degree (BSW)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Uplift families, empower individuals, and heal communities with Champlain’s Social Work Degree.
+Integrative Professional Studies Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Design your own major through Champlain’s Degree Design Lab. You’ll combine courses and real-world learning experiences to personalize your own education.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Conflict Management Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Develop a practical way of mediating conflict in your workplace, community, and personal life with Champlain College’s Conflict Management Minor.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Creative Arts & Communication
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+With many majors to choose from, you decide how to bring your ideas to life and communicate them to the world.
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Humanities & the Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The born educator, the team player, the change maker, the advocate. Which of these human-centered majors fits you career goals?
+Law & Society
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Want to uphold a system of justice through meaningful public service? Check out these majors that revolve around “doing good.”
+Pre-College Summer Program: Filmmaking & Media Production Exploration Academy
+The Filmmaking & Media Production Exploration Academy offers students the opportunity to learn about many of the different jobs available in creating content for film, television, and streaming – including movies, web series, documentaries, commercials, social media, drama, comedy and more. Students work together in a hands-on, supportive environment under the guidance of industry experts with extensive experience working at major film studios and networks.
+This program is for students entering grades 10–12 and recent high school graduates.
+Learn More on the Pre-College Summer Program Website
+TODO: ONLY display if there is a callout cta
+<div class="row callouts-cta">
+ <div class="col-12 text-center">
+ <a href="#" class="btn btn-tertiary"><span class="btn-tertiary--arrow"><i class="fa-sharp fa-solid fa-arrow-right"></i> </span>Optional Callout Button</a>
+ </div>
+ </div>
+More Inside
+Writing & Publishing Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Talent is just the beginning. Today's successful writers combine creative skills with industry knowledge and adaptability.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Your career in writing and publishing begins now with Champlain’s Upside-Down Curriculum. Discover the difference that doing on day one has on your success.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn more about the experienced professionals leading Champlain College's Writing & Publishing program who are dedicated to teaching and mentoring you.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn the essential skills to build a successful career in the writing field as a versatile and compelling storyteller.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

@@ -1,0 +1,80 @@
+Undergraduate Program
+Data Science
+Request info
+Advising
+Careers
+Tuition
+Transfer Guide
+Apply Now
+Degree Details
+Certificate icon and text.
+Bachelor of Science (BS)
+Degree Details.
+Total Credits
+180
+Start Term
+Any
+Degree Details link.
+Degree Planner (BS)
+Learn more about our academic program
+delivery methods
+School/College
+College of Liberal Arts & Sciences
+Department
+Fariborz Maseeh Department of Mathematics + Statistics
+Earn Your Bachelor’s Degree in Data Science at Portland State University
+Our economy, society and daily life are increasingly dependent on data. Portland State’s Data Science program will teach you to collect, visualize, approximate, optimize, predict and interpret it.
+Develop Core Skills in Programming, Math and Statistics
+Our core curriculum trains you in calculus, linear algebra, computer science and statistical methods and helps you develop programming skills in languages such as Python, R and MATLAB. You’ll also explore your diverse interests through special electives in subjects like artificial intelligence, computer ethics and graph theory.
+Real-World Learning: Practicum, Lectures and Industry Connections
+Our undergraduate degree in data science provides you with real-life experiences through seminars, guest lectures and a practicum. You’ll learn how to apply your knowledge to real-world situations, manage ethical considerations and adapt in an ever-changing industry.
+If you’re interested in data analysis and computing and passionate about problem solving, you’ll find a home in PSU’s
+data science BS program
+and learn how to meet the growing demand for data science professionals in the field.
+Request for Information
+Leverage Portland’s Tech Community for Internships and Careers
+PSU's location in the heart of Oregon’s Silicon Forest gives you access to a vibrant tech community. You’ll have opportunities to do internships, build your network and explore career paths with established companies and startups. PSU’s
+University Career Center
+will also help connect you to Portland-area employers.
+Build a Strong Mathematical Foundation for Data Science Success
+Unlike data science programs that primarily focus on computer science, our program places a strong emphasis on mathematical rigor and integrates expertise from mathematics, statistics and computer science into your coursework. This helps you develop a deep understanding of every data science method you use.
+Explore Interdisciplinary Applications of Data Science
+At PSU, you’ll explore data science within many fields, including environmental science, business analytics, health informatics, urban planning and social sciences. This approach will bring you real-world experience and train you for data science positions in a variety of fields.
+Transferring to PSU? We’ve Got You Covered
+Thinking about transferring? Our
+Data Science Transfer Advising Guides
+make it easy to see how your previous classes fit into PSU’s program. They’ll help you plan ahead, avoid surprises and stay on track to earn your degree.
+Where PSU Data Science Graduates Work
+# Program Widget AI Summary
+Program: Data Science, Undergraduate Degree
+Location: Portland
+Featured career: Web Administrators
+Earnings Potential:
+- Median Hourly Wage: $47/hr
+- Median Hourly Wage Range: $27/hr to $80/hr
+Employment data:
+- Projected outlook: +8%
+- Job Openings: 207
+- Currently Employed: 2,928
+Top related careers: Web Administrators, Business Intelligence Analysts, Clinical Data Managers
+Top skills:
+- Hard skills: Computer Science, HyperText Markup Language (HTML), Web Development, Microsoft SharePoint, Search Engine Optimization
+- Soft skills: Troubleshooting (Problem Solving), Communication, Information Technology, Operations, Planning
+Portland's thriving tech industry provides graduates with opportunities to work with innovative startups and major corporations like:
+Cambia Health Solutions
+City of Portland
+Intel
+Kaiser Permanente
+Nike
+OHSU
+Providence
+These major employers are looking for data science experts to fill specialized positions. Whether you want to work as a data analyst, data scientist or machine learning engineer or find a job in local government, industry or health sciences, PSU's program will give you a competitive edge.
+Continue Your Education: Graduate School Opportunities in Data Science
+Our students also go on to pursue graduate degrees in data science or related fields. Past graduates have earned their master’s or Ph.D. in data science, bioinformatics, mathematics, statistics and computer science.
+Start Your Data Science Journey at PSU
+Learn to code, analyze and solve real-world problems
+Gain hands-on experience through practicum and industry collaboration
+Build a career in healthcare, tech, business or research
+Ready to start your journey?
+Apply now
+to PSU’s data science program.

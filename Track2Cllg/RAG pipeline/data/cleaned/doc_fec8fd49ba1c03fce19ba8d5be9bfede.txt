@@ -1,0 +1,22 @@
+Northwood University Application Homepage
+First-time users:
+Create an account
+to start a new application.
+Existing users:
+Log in
+to continue an application.
+Application types
+Undergraduate (post secondary):
+Students looking to complete an Associate’s or Bachelor’s degree.
+Graduate (post graduate):
+Students looking to complete a Master’s or Doctorate degree.
+Dual Enrollment/Early Middle College:
+Current high school students who are interested in earning college credit before graduation.
+Returning Student:
+Students who have attended Northwood University during a previous term and are wishing to finish the degree they started, but have not yet completed.  If you are a returning student,
+click here
+.  ** This does NOT include students who graduated from Northwood University, and are interested in applying to graduate school.  If you are a Northwood alum, and would like to pursue a graduate degree, please see above definition for the Graduate Application.
+<strong>Non-Degree:</strong> Individuals taking courses for personal enrichment or professional development.<br />
+Looking for the Common App? Incoming freshmen may also apply through the
+Common Application
+.

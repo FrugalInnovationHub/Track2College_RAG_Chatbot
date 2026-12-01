@@ -1,0 +1,30 @@
+An Affordable Choice.
+Concordia University Chicago is one of the most affordable private universities in the Midwest. The University offers a variety of financial assistance whether you plan to enroll as an undergraduate or graduate student or in a specialized program for adults. A Concordia-Chicago education is a valuable investment worth making for your future.
+VIEW: ~/Views/CUC/Blocks/MultiColumnRowBlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Undergraduate
+Financial Aid
+Admission
+Apply
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Graduate
+Financial Aid
+Admission
+Apply
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+END VIEW: ~/Views/CUC/Blocks/MultiColumnRowBlock.cshtml
+VIEW: ~/Views/CUC/Blocks/MultiColumnRowBlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Undergraduate Online Programs
+Financial Aid
+Admission
+Apply
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+International Students
+Admission Requirements
+Academics
+Apply
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+END VIEW: ~/Views/CUC/Blocks/MultiColumnRowBlock.cshtml

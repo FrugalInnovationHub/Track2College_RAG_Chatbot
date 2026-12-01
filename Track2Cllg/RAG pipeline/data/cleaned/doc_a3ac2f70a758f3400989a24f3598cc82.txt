@@ -1,0 +1,15 @@
+.entry-header
+.featured-image
+The Ph.D. degree allows you to individualize your program of study, so in addition to courses in mathematics, you might include courses in computer science, engineering, and other applied areas.
+Request Information
+Specializations
+Pure Math
+Applied Math
+.entry-content
+Course Schedule
+Course Descriptions
+Catalog Information
+.program-links
+Department Website
+Admission Information
+Apply

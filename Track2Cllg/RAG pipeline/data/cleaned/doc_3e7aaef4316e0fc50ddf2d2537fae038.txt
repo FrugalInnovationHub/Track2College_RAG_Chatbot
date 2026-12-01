@@ -1,0 +1,71 @@
+Degree Map
+Computer Science, AS
+Office of Academic Affairs
+»
+Academic Schools
+»
+School of Science and Allied Health
+»
+Physics and Computer Science
+»
+Computer Science, AS
+» Computer Science, AS Degree Map
+Computer Science, AS
+Degree Map
+Total Degree Map Credits 60
+First Year
+Semester 1
+Course
+Credits
+ENGL 112 – College Composition I
+3
+MTH 115* or MTH 202 – Algebra OR Calculus I
+3 (or 4)
+ART 100 – Introduction to World Art
+3
+CS 140 – Computer Science Seminar
+3
+Open Elective (See advisor for additional information)
+3
+Total Credits: 15/16
+Semester 2
+Course
+Credits
+ENGL 150 – College Composition II
+3
+CS 151 – Introduction to Computing
+3
+CS 241 – Discrete Structures
+3
+SSC 101 – Culture, Society, and Social Change
+3
+MUS 100 – Introduction to World Music
+3
+Total Credits: 15
+Second Year
+Semester 3
+Course
+Credits
+CS 244 – Object – Oriented Programming
+3
+MTH 203 – Calculus I
+4
+ENGL 212 or ANTH 201 – World Literature OR The Nature of Culture
+3
+CS 246 – Data Structures
+3
+CS 265 – UNIX Systems Programming
+3
+Total Credits: 16
+Semester 4
+Course
+Credits
+HIST 200 – The Growth and the Development of the U.S
+3
+PHY 211/L/W – University Physics lab and workshop
+4
+CS 281 – Database Systems
+3
+Open Elective (See advisor for additional information)
+3
+Total Credits: 13

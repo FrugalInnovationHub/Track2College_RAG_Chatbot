@@ -1,0 +1,7 @@
+Application Management
+Returning users:
+Log in
+to continue an application.
+First-time users:
+Create an account
+to start a new application.

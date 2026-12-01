@@ -1,0 +1,320 @@
+Mechanical Engineering
+Mechanical engineers design, analyze, and improve mechanical systems across industries
+ like automotive, aerospace, energy, and manufacturing. They apply expertise in physics,
+ mathematics, and materials science, using CAD software and simulations to optimize
+ designs for functionality and efficiency. Involved in every product stage from design
+ to maintenance, they collaborate with teams to address challenges in mechanics, thermodynamics,
+ and fluid dynamics, aiming to create safer, sustainable, and advanced products.
+Apply
+Request Info
+Visit
+Give
+Degrees Offered
+Bachelor of Science in Mechanical Engineering, B.S.M.E.
+Master of Science in Mechanical Engineering, M.S.M.E.
+Doctor of Philosophy, Ph.D.
+Master of Science Engineering, M.S.E. (100% Online)
+12/1
+Student to Faculty Ratio
+600
+Students Enrolled (2024)
+116
+Undergrad Degrees Awarded (2023)
+10
+Grad Degrees Awarded (2023)
+$2.36M
+Research Expenditures
+Career Outlook
+Our personalized approach not only enhances your skills and knowledge but also ensures
+ that your education is relevant and fulfilling, positioning you for success in your
+ engineering career.
+What You Can Do
+Manufacturing Engineer
+Engineering Consultant
+Design Engineer
+Aerospace Engineer
+Industries You Can Work In
+Aerospace
+Transportation
+Manufacturing & Materials
+Consulting
+Design
+Research Areas
+Aerospace
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Aerospace engineers are creating better aircraft to help humans travel around the
+ world and into outer space more easily. Ongoing areas of aviation and space research
+ include materials and coatings, design, processes, modeling, manufacturing, electronics,
+ and logistics.
+Almahakeri, Mohamed
+Huang, Po-Hao (Adam)
+Leylek, Jim
+Majumdar, Neelakshi
+Walters, Keith
+Design
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Faculty is this area focus on integrating theories, such as decision theory, network
+ theory and game theory, to develop explanatory models of individual entities' behaviors
+ in supporting complex systems modeling, analysis and design.
+Campbell, Jenn
+Jensen, David
+Majumdar, Neelakshi
+Energy
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Faculty are researching thermal and energy systems to improve power systems, processing
+ plants, and energy storage and efficiency.
+Hu, Han
+Meng, Xiangbo (Henry)
+Nutter, Darin
+Shou, Wan
+Walters, Keith
+Fluids
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Faculty are researching thermal and energy systems to improve power systems, processing
+ plants, and energy storage and efficiency.
+Huang, Po-Hao (Adam)
+Leylek, Jim
+Millett, Paul
+Tung, Steve
+Walters, Keith
+Zhou, Wenchao
+Manufacturing
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Researchers are using design theory, systems engineering and artificial intelligence
+ to understand failures that affect complex systems like airplanes, manufacturing equipment
+ and power generators in order to design new systems that can adapt to failure.
+Huitink, David
+Shou, Wan
+Zhou, Wenchao
+Materials
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Faculty in this area are researching materials and manufacturing processes relevant
+ to electronic packaging in order to improve reliability, performance, and behaviors
+ within electronic systems. Researchers are also focusing on computational modeling
+ of materials to understand the mechanical and surface properties of different material
+ systems.
+Huitink, David
+Meng, Xiangbo (Henry)
+Millett, Paul
+Shou, Wan
+Zou, Min
+Mechanics and Controls
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Faculty in this area focus on computational modeling of materials to understand the
+ mechanical and surface properties of different material systems. Faculty also research
+ electronic packaging in order to improve reliability, performance and thermal/mechanical
+ behaviors within electronic systems.
+Armand, Mehran
+Gunderman, Anthony
+Huang, Po-Hao (Adam)
+Wejinya, Uchechukwu
+Zou, Min
+Micro/Nano
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Researchers in this area use experiments and computational modeling to design next
+ generation nanoscale materials and fluidic systems, create nanomaterial coatings,
+ improve photovoltaic and thermoelectric technologies, and address problems ranging
+ from everyday products to medical solutions.
+Hu, Han
+Huang, Po-Hao (Adam)
+Huitink, David
+Meng, Xiangbo (Henry)
+Shou, Wan
+Zou, Min
+Research Centers & Labs
+View All College Research Centers & Labs
+Arkansas Center for Space & Planetary Services
+Arkansas High Performance Computing Center
+Engineering Research Center (ENRC)
+High Density Electronics Center (HiDEC)
+Institute for Nanoscience and Engineering
+Our Faculty and Staff
+View All College Faculty
+View All College Staff
+View Our Faculty & Staff
+Show
+10
+25
+50
+100
+entries
+Search:
+Photo
+Name
+Title
+Department
+Phone
+Email
+Mohamed Almahakeri
+Teaching Assistant Professor
+(MEEG)-Mechanical Engineering
+(479) 575-7306
+malmahak@uark.edu
+Mehran Armand
+Professor - Engineering
+(MEEG)-Mechanical Engineering
+marmand@uark.edu
+Hassan Irshad Bhatti
+Postdoctoral Fellow - Mechanical Engineering
+(MEEG)-Mechanical Engineering
+hbhatti@uark.edu
+Jenn Campbell
+Assistant Professor
+(MEEG)-Mechanical Engineering
+(479) 575-3144
+jennc@uark.edu
+Rick Couvillion
+Lecturer
+(MEEG)-Mechanical Engineering
+(479) 466-7964
+rjc@uark.edu
+James Davis
+Teaching Associate Professor
+(MEEG)-Mechanical Engineering
+(479) 575-3603
+jad03@uark.edu
+Ben Fleming
+Scientific Research Technologist
+(MEEG)-Mechanical Engineering
+(479) 575-5506
+bnf@uark.edu
+Anthony Gunderman
+Assistant Professor
+(MEEG)-Mechanical Engineering
+(479) 575-3750
+algunder@uark.edu
+John Hamilton
+Advanced Instructor
+(MEEG)-Mechanical Engineering
+(479) 788-7731
+jhhamil@uark.edu
+Melynda Hart
+Operations Manager
+(MEEG)-Mechanical Engineering
+(479) 575-4153
+melhart@uark.edu
+Han Hu
+Associate Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-6790
+hanhu@uark.edu
+Po-Hao Huang
+Associate Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-4054
+phuang@uark.edu
+David Huitink
+Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-6263
+dhuitin@uark.edu
+Taohedul Islam
+Research Scientist III
+(MEEG)-Mechanical Engineering
+tislam1@uark.edu
+David Jensen
+Associate Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-5679
+dcjensen@uark.edu
+Mike Kyle
+Master Scientific Research Tech.
+(MEEG)-Mechanical Engineering
+(479) 575-7522
+mnkyle@uark.edu
+John Lee
+Lecturer
+(MEEG)-Mechanical Engineering
+jbl003@uark.edu
+Jim Leylek
+Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-4946
+jleylek@uark.edu
+Heather Lynch
+Administrative Support Assistant III
+(MEEG)-Mechanical Engineering
+hlynch2@uark.edu
+Neelakshi Majumdar
+Assistant Professor - Mechanical Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-3366
+neelm@uark.edu
+Luke Mayer
+Instructor - Mechanical Engineering
+(MEEG)-Mechanical Engineering
+lmayer1@uark.edu
+Xiangbo Meng
+Professor - Engineering
+(MEEG)-Mechanical Engineering
+(479) 575-4912
+xbmeng@uark.edu
+Chaz Miller
+Instructor (NTT) - Mechanical Engineering
+(MEEG)-Mechanical Engineering
+cxm066@uark.edu
+Paul Millett
+Associate Professor & Associate Department Head of Curriculum
+(MEEG)-Mechanical Engineering
+(479) 595-5943
+pmillett@uark.edu
+Zubin Mistry
+Post Doctoral Fellow
+(MEEG)-Mechanical Engineering
+zmistry@uark.edu
+Showing 1 to 25 of 38 entries
+Previous
+1
+2
+Next
+Department News
+Mon Nov 23 2026
+Engineering Staff Put AI to Work on Everyday Tasks
+Thu Nov 19 2026
+Carballo, Unnikrishnan, Faifer Win 3 Minute Thesis Finale
+Tue Nov 10 2026
+Researchers Turn Moon Dust Into LEGO-Like Blocks for Settlements
+Mon Nov 02 2026
+Where Engineering Meets Language: Audrey Eoff's Airbus Internship in Germany
+Wed Oct 21 2026
+43 Faculty at
+U of A
+Rank Among World's Most-Cited Researchers
+Tue Oct 13 2026
+Grad Student Gabby Reina Earns Recognition for Advancing Medical Robotics and Maternal Safety
+Wed Oct 07 2026
+Engineering a Heartbeat:
+U of A
+and UAMS Team Wins BioVentures Medical Device of the Year
+Mon Sep 28 2026
+Research Institute to Drive Semiconductor Innovation
+Student Organizations
+American Institute of Aeronautics and Astronautics - Arkansas Student Chapter (Region
+ IV)
+American Society of Mechanical Engineers (ASME) Student Section
+American Society of Heating, Refrigerating, and Air-Conditioning Engineers (ASHRAE)
+Pi Tau Sigma - Mechanical Engineering Honor Society
+Society of Automotive Engineers (SAE)
+<i class="fa-solid fa-user"></i>
+Contact Us
+Email:
+meeg@uark.edu
+Phone:
+479-575-3153
+<i class="fa-solid fa-hashtag"></i>
+Follow Us
+Facebook
+Instagram
+Twitter/X
+LinkedIn
+Explore More
+About Us
+Academy

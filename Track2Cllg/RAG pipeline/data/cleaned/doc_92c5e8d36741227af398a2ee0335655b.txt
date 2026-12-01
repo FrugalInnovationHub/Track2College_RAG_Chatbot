@@ -1,0 +1,78 @@
+cid:604233,sid:54265,ct:449,ly:text/html
+/cid:604233
+cid:1165963,sid:54265,ct:160,ly:text/html
+Main
+General Content
+Financial Aid
+We are committed to helping undergraduate students, graduate students and their families find ways to make Santa Clara University affordable. Our financial aid programs help students and their families meet college costs each year.
+/cid:1165963
+cid:604234,sid:54265,ct:223,ly:text/html
+Undergraduate
+We are committed to helping undergraduate students and their families find ways to make Santa Clara University affordable.
+Graduate
+Students looking to continue their education in a graduate, certificate, summer, or non-degree program can qualify for aid.
+Contact Us
+Connect with the Financial Aid office.
+/cid:604234
+cid:604256,sid:54265,ct:304,ly:text/html
+/cid:604256
+cid:604261,sid:54265,ct:304,ly:text/html
+/cid:604261
+cid:604266,sid:54265,ct:304,ly:text/html
+/cid:604266
+cid:604241,sid:54265,ct:449,ly:text/html
+/cid:604241
+cid:671004,sid:54265,ct:449,ly:text/html
+/cid:671004
+cid:671005,sid:54265,ct:223,ly:text/html
+Financial Aid Resources
+Our financial aid programs help students and their families meet college costs each year.
+Federal Student Loan Changes for 2026-2027
+Cost of Attendance
+Appeals and Special Circumstances
+Student Resources
+Students Right to Know Act
+Forms
+Financial Aid Basics
+Financial Literacy
+FAQ
+FAFSA FAQs
+83% of Santa Clara University students receive financial aid.
+The Free Application for Federal Student Aid (FAFSA) and the CSS Profile are constructed to generate an idea of a family’s ability to pay for college. With so many factors to consider, and the rapidly changing economic circumstances of today, your family's results may not be an accurate representation of your family’s current financial situation. If your family is experiencing hardship or have had a change in circumstance, please go to this link for further information regarding options you may have to appeal:
+Special Circumstances
+.
+/cid:671005
+cid:671008,sid:54265,ct:224,ly:text/html
+/cid:671008
+cid:671009,sid:54265,ct:224,ly:text/html
+/cid:671009
+cid:671010,sid:54265,ct:449,ly:text/html
+/cid:671010
+cid:671081,sid:54265,ct:447,ly:text/html
+Apply for FAFSA
+Free Application for Federal Student Aid Available Oct 1.
+SCU's school code is: 001326
+File Online
+/cid:671081
+cid:674182,sid:54265,ct:476,ly:text/html
+Alert icon
+Updates
+/cid:674182
+cid:604250,sid:54265,ct:449,ly:text/html
+/cid:604250
+cid:647738,sid:54265,ct:160,ly:text/html
+Main
+General Content
+Update to any documents with personal identifiable information, such as verification:
+When emailing sensitive documents, such as income information, taxes, or social security numbers, please send them password protected. Please follow these instructions to password protect your information  until our new updated system is in place. Below are instructions on how to password protect a document:
+Open the PDF and choose Tools > Protection > Encrypt > Encrypt with Password. If you receive a prompt, click Yes to change the security. Select Require a Password to Open the Document, then type the password in the corresponding field. Save the document. If you are prompted to verify that you want to save the document, click Yes.
+You will need to send an additional email with student name and ID and the password so that we can open the file.
+/cid:647738
+cid:604251,sid:54265,ct:449,ly:text/html
+/cid:604251
+cid:607620,sid:54265,ct:447,ly:text/html
+The Office of Equal Opportunity and Title IX
+: Santa Clara University does not discriminate in its employment practices or educational programs or activities on the basis of sex/gender. SCU also prohibits retaliation against any person opposing discrimination or participating in any discrimination investigation or complaint process internally or externally. Reports of misconduct, questions regarding Title IX, and concerns about noncompliance should be directed to
+Kassandra Alberico, Director of Equal Opportunity and Title IX Coordinator
+. For a complete copy of the university's policy and more information, contact the university Director of Equal Opportunity and Title IX Coordinator or the Assistant Secretary of Education within the Office for Civil Rights (OCR).
+/cid:607620

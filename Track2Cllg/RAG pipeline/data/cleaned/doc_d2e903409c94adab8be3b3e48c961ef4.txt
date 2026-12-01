@@ -1,0 +1,5 @@
+f--field f--image
+Laura Tamman
+f--field f--cta-title
+A scholar of American and Urban Politics, Laura uses quantitative methods to study political persuasion in the context of race and ethnicity.
+f--field f--description

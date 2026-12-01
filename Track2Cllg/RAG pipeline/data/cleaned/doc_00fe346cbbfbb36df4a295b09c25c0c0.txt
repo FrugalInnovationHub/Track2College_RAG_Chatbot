@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2021/11/mkumar.jpg", media_source="https://cottey.edu/wp-content/uploads/2021/11/mkumar.jpg", local=false
+Dr. Manjira Ghosh-Kumar
+Associate Professor of Biology and Chemistry

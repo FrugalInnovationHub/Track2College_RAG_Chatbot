@@ -1,0 +1,577 @@
+******************* Begin Logo *******************
+******************* End Site Logo ******************
+******************* Section Title *****************
+******************* Apply Button *****************
+******************* Start Introduction Photo and Title*****************
+Introduction Video Intro include
+******************* Start Introduction Video w/ Background Photo *****************
+******************* End Introduction Video w/ Background Photo ********************
+******************* End Introduction Photo and Title ********************
+******************* Start Introduction Photo *****************
+Admission
+******************* End Introduction Photo and Title ********************
+******************* Start Introduction Slideshow *****************
+******************* Start Page Title *****************
+******************* End Page Title ********************
+******************* Start Introduction Slideshow *****************
+******************* End Introduction Slideshow ********************
+end introshell id
+******************* Start Multi-Depth Subnav *****************
+******************* Start Maintext/Maincol Area *****************
+******************* Start Introduction Text *****************
+begin multi file list /
+end multi-file list /
+end introtext
+******************* End Introduction ********************
+start the TOP include file
+******************* Start Page Content 2024 *******************
+start callout/quote
+start expand
+You love to
+learn
+.
+You've always asked the difficult questions. Now you wonder where college can take you.
+Bard will give you a home to refine your talents and find what inspires you. Pursue diverse academic offerings and take part in vibrant campus life.
+Early Decision and Early Action applications are due November 1.
+See every deadline →
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start three columns flex or mosaic
+******************* Start Three Column *******************
+Your
+Bard
+journey begins here.
+end padding
+begin multi file /
+end multi img shell
+Inquire
+Tell us a little about yourself and we’ll send you information about Bard’s academics, student life, and how to apply.
+Inquire Now
+end multi text
+end multi col
+end multi img shell
+Visit
+Campus
+Explore the campus on a tour and get a feel for life at Bard, whether you can make the trip or want to start from home.
+Plan Your Visit
+end multi text
+end multi col
+end multi img shell
+Apply
+Find application options, deadlines, and everything you need to submit your application to Bard.
+Start Your Application
+end multi text
+end multi col
+end multicolumns
+end multibuttons
+end words
+******************* End Three Column ******************
+end content area /
+end CMS Type /
+start expand
+A
+Bard
+Experience expands what is possible.
+Explore Our Campus
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start highlight/billboard
+start expand
+Bard by the
+Numbers
+A closer look at the Bard community.
+1,900
+undergraduates
+8:1
+student–faculty ratio
+$73M
+distributed in Bard aid
+14.5%
+international students / dual citizens
+Student Class Profile
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start section head
+start expand
+ㅤ
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start three columns flex or mosaic
+******************* Start Three Column *******************
+Learn at
+Bard
+Small seminars, dedicated faculty, and work that matters.
+end padding
+begin multi file /
+end multi img shell
+Academics
+A first-year core curriculum, then faculty-guided research across the arts, sciences and humanities.
+Explore Academic Programs
+end multi text
+end multi col
+end multi img shell
+Faculty
+Bard has no graduate teaching assistants, so you learn directly from faculty who teach and advise you.
+Meet Our Faculty
+end multi text
+end multi col
+end multi img shell
+Engaged
+Learning
+First-year experiences and the Senior Project, plus programs in New York City and around the world.
+The Bard Curriculum
+end multi text
+end multi col
+end multicolumns
+end multibuttons
+end words
+******************* End Three Column ******************
+end content area /
+end CMS Type /
+start angle text
+start expand
+Hear from
+students
+Small seminars, first-year research, and faculty advising.
+Hear directly from current students about what it’s like to learn, live and get involved at Bard.
+Chat with Our Students
+Student Stories →
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start expand
+A Community, Not an Institution
+Danika '26, Fulbright Scholar
+"This community doesn't value one specific type of person, but
+embraces everyone who wants to be part of it
+. My confidence, perspective, and curiosity grew exponentially at Bard."
+Learn more about our Alumni/ae Network
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start highlight/billboard
+start expand
+Admission &
+Financial Aid
+Applying is simple, and Bard works with families to make it affordable.
+$0
+application fee
+50+
+years test-optional
+100%
+need met, early round
+~$10K
+average merit award
+Apply through the
+Common Application
+,
+Coalition with Scoir
+, or the
+Bard Entrance Exam
+.
+Apply Now
+Learn About Bard Financial Aid
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start section head
+start expand
+ㅤ
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start 4 columns mosaic
+******************* Start Four Columns *******************
+Important
+Deadlines
+end padding
+begin multi file /
+November 1
+Early Decision, Early Action, Bard Entrance Exam, and Immediate Decision Plan
+end expand /
+end multitext
+end multi col
+December 1
+U.S. early financial aid
+end expand /
+end multitext
+end multi col
+January 15
+Early Decision II and Regular Decision
+end expand /
+end multitext
+end multi col
+February 1
+U.S. financial aid and FAFSA
+end expand /
+end multitext
+end multi col
+end multicolumns
+end multibuttons
+end words
+******************* End Three Column ******************
+end content area /
+end CMS Type /
+start expand
+See
+Bard
+for Yourself
+Take a virtual tour and experience our campus from anywhere.
+Start Virtual Tour
+start expand popup
+end padding
+begin multi file list /
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+start section head
+start expand
+Get Social @BardAdmission
+0
+bardadmission
+Come with Lena back to Bard from NYC! 🚊🚞🚉
+#bardcollege
+#campuslife
+#train
+#nyc
+Read more
+@bardadmission
+3 days ago
+Share
+bardadmission
+Fall is our favorite time of the year 🍁 Don't forget that the Regular Decision deadline is January 15 :)
+📸: Anna Bilyk '27
+Read more
+@bardadmission
+1 week ago
+Share
+1
+bardadmission
+Don't forget to cast your vote today! Bard students have been fighting for the right to vote since 1976, securing a polling place on campus in 2020, and statewide legislation in 2022 for on-campus polling site for colleges and universities with 300 or more registered voters!
+📸: Olya Borovets '27
+Read more
+@bardadmission
+3 weeks ago
+Share
+bardadmission
+Today we’re asking students why they chose Bard ❣️ this is a reminder that the early application deadline is just two days away!! Happy Halloween 👻 we looking forward to hearing from you.
+Read more
+@bardadmission
+3 weeks ago
+Share
+2
+bardadmission
+Our favorite time of the year 🍁 3 days left till our early round application deadline!
+Read more
+@bardadmission
+4 weeks ago
+Share
+bardadmission
+Throwback to our admitted students day :) 5 days left till our early round application deadline!! 🎃
+📸: Anna Bilyk '27
+Read more
+@bardadmission
+Oct 26, 2026
+Share
+3
+bardadmission
+Less than 2 weeks left before our Early Round Application deadline! More in our bio :) 🧡🎃
+📸: Shavonne Farley '28, Olya Borovets '27
+Read more
+@bardadmission
+Oct 20, 2026
+Share
+bardadmission
+It’s that time of year! 🍁🍂☕️🧣There’s still spots available for IDP! Don’t forget to sign up—link in bio!
+🎞️: Annabelle Rhodes ‘28
+Read more
+@bardadmission
+Oct 17, 2026
+Share
+4
+bardadmission
+Don't forget to apply! We meet 100% of demonstrated financial need in the early application round :)
+📸: Matheus Sanvido '27
+Read more
+@bardadmission
+Oct 14, 2026
+Share
+bardadmission
+What a beautiful time to be on campus 🍂 Early Round deadline is less than 3 weeks away! Don't forget to apply :)
+📸: Shavonne Farley '28
+Read more
+@bardadmission
+Oct 13, 2026
+Share
+5
+bardadmission
+Fall Open House was so fun! Don't forget that the Early Application Round deadline is November 1st :) We meet 100% of demonstrated need in the early round!
+📸: Olya Borovets '27, Shavonne Farley '28
+#bardcollege
+#fallopenhouse
+#liberalarts
+Read more
+@bardadmission
+Oct 6, 2026
+Share
+bardadmission
+Bard, it's Different.
+Read more
+@bardadmission
+Sep 30, 2026
+Share
+6
+bardadmission
+Follow along Jackson '28 who's on the baseball team!
+#bardcollege
+#college
+#baseball
+#ncaa
+#diml
+Read more
+@bardadmission
+Sep 25, 2026
+Share
+bardadmission
+There's still time to sign up for Fall Open House (September 26)! You can register via the link in bio 🍁
+📸: Annabelle Rhodes '28
+Read more
+@bardadmission
+Sep 23, 2026
+Share
+7
+bardadmission
+Our lovely Bard Farm and Bard Farm Stand!!! How lovely are these flowers? 💐✨Don’t forget to stop by Thursdays near the Kline parking lot from 1-5, and DEFINITELY don’t forget to register for our Fall Open House! Link in bio 😉
+#bard
+#bardcollege
+#campuslife
+#liberalarts
+#upstateny
+Read more
+@bardadmission
+Sep 17, 2026
+Share
+bardadmission
+Apply Boldly was a blast! There's still time to sign up for Fall Open House (September 26). 🍂 Register with link in bio!! 🍁
+📸: Zach Butler '29
+Read more
+@bardadmission
+Sep 16, 2026
+Share
+8
+bardadmission
+Don't miss the chance to try our famous fall donuts, and make sure to attend our Fall Open House on September 26th!! Register via link in bio!! 🍂🍁🍃
+📸: Annabelle Rhodes '28
+#bardcollege
+#fallopenhouse
+#admission
+Read more
+@bardadmission
+Sep 9, 2026
+Share
+bardadmission
+Applications are open, make sure to get your application in to join the next gen of Bardians!
+📸: Olya Borovets '27
+#bardian
+#bardcollege
+#bardianandproud
+#classof2031
+Read more
+@bardadmission
+Aug 19, 2026
+Share
+9
+bardadmission
+Registration is open for Bard's Summer Immersion: A Guided Experience. Spend a day on campus with a tour, Q&A, lunch and interactive workshops! Sign up with the link in our bio!
+🗓️ August 13, 14 & 17
+#bardcollege
+#college
+Read more
+@bardadmission
+Jul 30, 2026
+Share
+bardadmission
+From the first snowfall to the first spring bloom, Bard is here for you :)
+#bardcollege
+#campuslife
+#liberalarts
+Read more
+@bardadmission
+Jul 27, 2026
+Share
+10
+bardadmission
+The answer is yes...
+also yes we do watch Love Island :)
+#bardcollege
+#loveisland
+#doublemajor
+#brinity
+#sincere
+Read more
+@bardadmission
+Jul 15, 2026
+Share
+bardadmission
+Incoming class❗️Get ready to call this place your home in August! 🏡
+#bardcollege
+#campuslife
+#upstateny
+#liberalarts
+#collegedorm
+Read more
+@bardadmission
+Jul 13, 2026
+Share
+11
+bardadmission
+Annie Korzen '60 shares her thoughts on the Bard Prison Initiative, and on how education can change outcomes for incarcerated individuals!
+#bardcollege
+#krispykreme
+#collegelife
+#bpi
+#bard
+Read more
+@bardadmission
+Jul 7, 2026
+Share
+bardadmission
+Bard College is very excited to announce a new Laureate Full-Tuition Scholarship to support outstanding young scholars in pursuing a liberal arts education starting in academic year 2026-2027!
+📸: Olya Borovets '27
+#bardcollege
+#scholarships
+#liberalarts
+#college
+Read more
+@bardadmission
+Jul 6, 2026
+Share
+12
+bardadmission
+Tours are happening all summer :) Come hang out with us! 🚗 Link for the tours are in our bio :)
+#bardcollege
+#bensonboone
+#backflip
+#campuslife
+#collegelife
+Read more
+@bardadmission
+Jun 29, 2026
+Share
+bardadmission
+From the counselor's corner: what would you like to see in the extracurricular section of an application?
+#bardcollege
+#college
+#collegeadmissions
+#upstateny
+#
+Read more
+@bardadmission
+Jun 29, 2026
+Share
+13
+bardadmission
+A little style inspiration for the incoming class 👒💘🌻
+#bardcollege
+#styleguide
+#styleinspo
+#collegelife
+#upstateny
+Read more
+@bardadmission
+Jun 12, 2026
+Share
+bardadmission
+Class of 2030: We are so excited to welcome you to campus in August! 🌺
+#bardcollege
+#campuslife
+#collegelife
+#upstateny
+#hudsonvalley
+Read more
+@bardadmission
+Jun 5, 2026
+Share
+14
+bardadmission
+Asking college students to describe their major to a 5th grader 🖍️📚… comment if you think they did a successful job!
+#bardcollege
+Read more
+@bardadmission
+May 20, 2026
+Share
+bardadmission
+Graduating seniors in the Science, Mathematics & Computing division presented their posters on Thursday! We are so proud of you!
+📸: Zach Butler ‘29
+Read more
+@bardadmission
+May 18, 2026
+Share
+Powered by Curator.io
+start expand popup
+Follow @bardadmission on Instagram
+→
+end padding
+begin multi file list /
+Follow @bardadmission on TikTok →
+end expand /
+end multitext
+end multi-file list /
+end words
+end content area /
+end CMS Type /
+********** EVERYTHING BELOW HERE ARE SPECIALTY CONTENT AREAS THAT DONT WORK IN THE MAIN TEMPLATE SET UP *********
+******************* Start Bottom Buttons *******************
+Keep
+Exploring
+Campus Tours →
+Apply to Bard →
+Join Our Mailing List
+Graduate Admission
+Early College Admission
+begin multi file list /
+end multi-file list /
+bottombuttons
+******************* End Bottom Buttons ******************
+******************* Start Page-Bottom Include *****************
+end maintext content
+******************* Start Multi-Depth SIDE nav *****************
+end maintext
+end modal-text-shell

@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2023/08/Theresa-Spencer-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2023/08/Theresa-Spencer-scaled.jpg", local=false
+Theresa Spencer
+Professor of Music, Voice/Choral

@@ -1,0 +1,163 @@
+Schools & Colleges
+Bulletin
+Degree Programs
+Policies
+Search Academics
+/#pnb
+Home
+CDS
+Courses
+Data Science
+/.breadcrumbs-wrapper
+Data Science
+The listing of a course description here does not guarantee a course’s being offered in a particular term. Please refer to the published schedule of classes on the MyBU Student Portal for confirmation a class is actually being taught and for specific course meeting dates and times.
+View courses in
+Data Science
+All Departments
+Bioinformatics
+Data Science
+Data Science Online
+Enterprise AI Online
+CDS DS 100: Data Speak Louder Than Words
+This course teaches students to use data to build and communicate arguments about the world that are harder to dismiss than words. Students can use what they learn to pursue their own interests with data, whether that means judging a team's season, checking a claim in the news, or seeing who a city's bus routes serve. The course develops three ways of reasoning with data: critical, inferential, and computational thinking. It assumes no programming experience. Students learn Python and use it to explore and visualize real data, reason about uncertainty, and build and check prediction models such as linear regression. Many examples come from civic and social questions, and the course examines how data analysis can mislead or cause harm.
+
+Students use generative AI (GenAI) as a learning partner. Before lecture in most weeks, they work through a guided exploration with a GenAI tool, so class time goes to applying and discussing the material. Students then show what they have learned on their own, through short checks in class and by talking through their project work with course staff.
+
+This is also a good first course for students considering a major or minor in data science.
+
+Effective Summer 2026, this course fulfills a single unit in each of the following BU Hub areas: Digital/Multimedia Expression, Research and Information Literacy, Social Inquiry 1.
+BU Hub
+Learn More
+Digital/Multimedia Expression
+Research and Information Literacy
+Social Inquiry I
+CDS DS 109: Data Science First Year Seminar
+Through activities and discussions, DS109 is designed as an introduction to academic and personal success at BU as a Data Science Major. Topics includes advising, curriculum planning, time management, personal finance, wellness and safety, building academic pathways, and understanding available resources.
+CDS DS 110: Introduction to Data Science with Python
+CDS DS 110 is the first in a two-course sequence (leading to CDS DS 210) that builds students' competence in computing techniques central to data science. Students will use Python to explore fundamental CS concepts and processes used in data science with a focus on descriptive data analysis, including data structures, development of functions and more advanced recursion, object- oriented programming, data processing and data visualization. Numpy, pandas, and matplotlib will be used to analyze real-world data. Prior experience with Python is not required.
+BU Hub
+Learn More
+Quantitative Reasoning I
+Teamwork/Collaboration
+CDS DS 120: Foundations of Data Science
+The first in a 3-course sequence (with CDSDS 121 and CDSDS 122) that introduces students to theoretical foundations of Data Science. Introduction to key concepts from Calculus (differentiation and integration), Probability (discrete and continuous random variables) and Linear Algebra (vector spaces, matrices, and linear systems). The course links mathematics and computational thinking through problem sets requiring students to answer mathematically-posed questions using computation.
+BU Hub
+Learn More
+Quantitative Reasoning I
+CDS DS 121: Foundations of Data Science 2
+Enrollment Requirements: Undergraduate Prerequisite: CDSDS 120 or (CASMA 124 and CASMA 293) - Grade of C or higher required in all courses; 
+Undergraduate Corequisite: CDSDS 110
+DS 121 is the second in the three-course sequence (CDSDS 120, 121, 122) that introduces students to theoretical foundations of Data Science. DS 121 covers an introduction to key concepts from Linear Algebra (vector space, independence, orthogonality and matrix factorizations). The DS theme running through the course is exploratory data analysis, enabling a better understanding of the data at hand. The course will link mathematical concepts with computational thinking, specifically through the use of problem sets that require students to answer mathematically-posed questions using computation. Effective Fall 2021, this course fulfills a single unit in each of the following BU Hub areas: Quantitative Reasoning I, Digital/Multimedia Expression, Critical Thinking.
+BU Hub
+Learn More
+Critical Thinking
+Digital/Multimedia Expression
+Quantitative Reasoning I
+CDS DS 122: Foundations of Data Science 3
+Enrollment Requirements: Undergraduate Prerequisite: CDSDS 120 or (CASMA 124 and CASMA 293) - Grade of C or higher required in all courses; 
+Undergraduate Corequisite: CDSDS 110
+DS DS 122 is the third in a three-course sequence (with CDSDS 120 and CDSDS 121) that introduces students to theoretical foundations of Data Science. DS 122 covers topics in probability (including common probability distributions, conditional probability, independence, Bayes Theorem, prior and posterior distributions, sampling, and the central limit theorem), statistics (including maximum likelihood), basic numerical optimization (including gradient descent methods), and topics in calculus (including sequences and series). Knowledge of a programming language (such as Python) is expected. Effective Spring 2022, this course fulfills a single unit in each of the following BU Hub areas: Quantitative Reasoning II, Critical Thinking.
+BU Hub
+Learn More
+Critical Thinking
+Quantitative Reasoning II
+CDS DS 200: Undergraduate Internship in Data Science
+Enrollment Requirements: Cumulative GPA of 2.0 required
+This course is intended for undergraduate students interested in completing a summer internship in a data science industry company. For international students, this course is required to use CPT. This course comes with a tuition fee and is not repeatable. Please note that this course does not count toward major requirements, but the 1 credit received from the course does count toward the graduation requirement of 128 credits. A 2.0 GPA is required to participate in DS 200. This course may be repeated for credit with CDS approval.
+CDS DS 210: Programming for Data Science
+Enrollment Requirements: Undergraduate Prerequisite: CDSDS 110 or CASCS 111 or ENGEK 125 or (ENGEK 121 and ENGEK 122) - Grade of C or higher required in all courses
+This course builds on DS110 by expanding on programming language, systems, and algorithmic concepts introduced in the prior course. The course begins by exploring the different types of programming languages and introducing students to important systems level concepts such as computer architecture, compilers, file systems, and using the command line. It then moves to introducing a high performance language (Rust) and how to use it to implement a number of fundamental CS data structures and algorithms (lists, queues, trees, graphs etc). Then it covers how to use Rust in conjunction with external libraries to perform data manipulation and analysis. Students are expected to propose and complete an independent project on a large dataset using Rust. Effective Spring 2022, this course fulfills a single unit in each of the following BU Hub areas: Quantitative Reasoning II, Digital/Multimedia Expression, Creativity/Innovation.
+BU Hub
+Learn More
+Creativity/Innovation
+Digital/Multimedia Expression
+Quantitative Reasoning II
+CDS DS 219: Software Engineering Career Prep Workshop
+Enrollment Requirements: Undergraduate Prerequisite: Sophomore Standing or higher
+Taught by industry software veterans who serve as Spark! Engineers in Residence in CDS, this 2-credit course presents students with an unadulterated view of what they need to know as they take on software engineering projects, in preparation for careers as full-stack software/data engineers. From a brass tacks perspective, the course covers a number of tactical topics. The course covers the language of modern software development including patterns, source control, pull requests, open source, containerization, virtualization, and agile vs waterfall development methods. Additionally, the course introduces students to a few of the specialized professional software engineering and DevOps roles in industry.
+CDS DS 280: Spark! UX/UI Design
+Enrollment Requirements: Undergraduate Prerequisite: Sophomore Standing or higher
+User experience (UX) design encompasses the holistic journey of the end-users interactions with a company, its services, and its products. UX designers focus on maximizing usability, accessibility, and the overall user experience. The course will cover the basic steps of the UX process starting with the discovery of user insights and leading to a problem definition based around personas, journey maps, and user stories. Students will then design an application that responds to this problem by creating low-fidelity wireframes and evolving them into high fidelity prototypes for user testing. Through this process, students will complete a series of activities using Figma or similar design tools. While this course involves developing design artifacts, the foundational learning outcome is focused on the process of creating a design that responds to the needs of real people as identified through user research.
+BU Hub
+Learn More
+Digital/Multimedia Expression
+CDS DS 291: Spark! Exploring DEI in Tech
+Enrollment Requirements: Undergraduate Prerequisite: Sophomore Standing or higher
+This workshop will explore topics related to diversity, equity, inclusion, and justice (DEIJ) in the technology sector. The course will implement the theory and practice of DEIJ across the tech sector. Students will start by gaining a foundational understanding of the concepts of identity, intersectionality, and inclusive dialogue. They will then apply this framework to understand issues of DEIJ in the tech sector in Academia and business, and the different technology domains from AI to hardware. The second part of the course will be focused on allyship and action and includes a final project where students will use an intersectional lens to assess a problem they are passionate about and develop solutions they believe can have impact. Through this course, students will learn how to engage in and facilitate impactful discussions about diversity, equity, inclusion and justice. Effective Spring 2022, this course fulfills a single unit in the following BU Hub area: The Individual in Community.
+BU Hub
+Learn More
+The Individual in Community
+CDS DS 310: Data Mechanics
+Enrollment Requirements: Undergraduate Prerequisite: CDSDS 210 or CASCS 112 or ENGEC 327 or ENGEC 447 - Grade of C or higher required in all courses
+Course focused on developing students' capacity to design and implement data flows and the computational workflows meant to inform online/offline decision- making within large systems. Students explore the data science lifecycle, including question formulation, data collection and cleaning (data wrangling), exploratory data analysis and visualization, statistical inference and prediction, and decision-making. Relational (SQL) and MapReduce (noSQL) paradigms used to assemble analysis, optimization, and decision-making algorithms to track and scale data. Effective Fall 2023, this course fulfills a single unit in each of the following BU Hub areas Quantitative Reasoning II, Critical Thinking.
+BU Hub
+Learn More
+Critical Thinking
+Quantitative Reasoning II
+CDS DS 320: Algorithms for Data Science
+Enrollment Requirements: Undergraduate Prerequisite: (CDSDS 121 or CASCS 132 or CASMA 242 or ENGEK 102 or ENGEK 103) and (CDSDS 110 or CASCS 111 or ENGEK 125 or (ENGEK 121 and ENGEK 122)) - Grade of C or higher required in all courses
+This course covers the fundamental principles underlying the design and analysis of algorithms. We will walk through classical design methods, such as greedy algorithms, design and conquer, and dynamic programming, focusing on applications in data science. We will also study algorithmic methods more specific to data science and machine learning. The course places a particular emphasis on algorithmic efficiency, crucial with large and/or streaming data sets, for which multiple scans of data are infeasible, including the use of approximation and randomized algorithms. Effective Spring 2022, this course fulfills a single unit in each of the following BU Hub areas: Quantitative Reasoning II, Critical Thinking.
+BU Hub
+Learn More
+Critical Thinking
+Quantitative Reasoning II
+CDS DS 340: Introduction to Machine Learning and AI
+Enrollment Requirements: Undergraduate Prerequisite: (CASCS 112 or CDSDS 210 or ENGEK 125 or (ENGEK 121 and ENGEK 122)) and (CASCS 132 or CDSDS 121 or ENGEK 103) and (CASCS 237 or CDSDS 122 or ENGEK 381) - Grade of C or higher required in all courses
+DS 340 covers the most important concepts and algorithms in AI and machine learning, ranging from search to deep neural networks, with an eye toward conceptual understanding and building a final project. Important topics include varieties of search (for lookahead), probabilistic reasoning, gradient descent applied to neural networks, applying regularization, reinforcement learning, the role of embeddings in natural language processing, and the role of attention in transformer architectures (eg, BERT and GPT4). Applications include image classification, sentiment analysis, game playing, and recommender systems, as well as a cursory introduction to generative AI. A background in Python programming is necessary, while multivariable calculus, linear algebra, and probability allow a deeper understanding of the material. Effective Fall 2022, this course fulfills a single unit in each of the following BU Hub areas: Ethical Reasoning, Quantitative Reasoning II, Critical Thinking.
+BU Hub
+Learn More
+Critical Thinking
+Ethical Reasoning
+Quantitative Reasoning II
+CDS DS 380: Data, Society, and AI Ethics
+Enrollment Requirements: Undergraduate Prerequisite: Junior Standing or higher
+This course develops students' ability to critically examine and question the interplay between artificial intelligence (AI), data science, and computational technologies on the one hand, and society and public policy on the other. Students will complete exercises to demonstrate their facility with key ethics tools and techniques, and analyze a series of real-world case studies presented alongside ethical tools and analyses that are useful both for staying alert to emerging ethical challenges and responding to them as they arise in both employment settings and everyday life. Effective Fall 2022, this course fulfills a single unit in each of the following BU Hub areas: Ethical Reasoning, Social Inquiry II, Research and Information Literacy.
+BU Hub
+Learn More
+Ethical Reasoning
+Research and Information Literacy
+Social Inquiry II
+CDS DS 381: Social Justice for Data Science
+Enrollment Requirements: Undergraduate Prerequisite: Junior Standing or higher
+Society is becoming increasingly digitized and datafied. Important decisions impacting criminal justice, housing, finance, labor, healthcare, and education are frequently determined by or are aided by artificially intelligent algorithmic technologies that are built and trained on large datasets. The rise in these technologies presents a challenge for social justice. Though often presented as neutral decision aids, these technologies often produce harmful predictions that operate to reinforce old legacies of racial, class, gender, and heteropatriarchal subordination. Datafication practices, computational techniques, legal doctrine, and policy play a key role in facilitating these disparate outcomes. This course will center on the complicated relationship between social justice and data science. The course will introduce students to the historical and current role of datafication and computation practices in social subordination. Students will leave the course having developed the skill set needed to identify and critically engage with the social justice challenges posed by these new technologies.
+CDS DS 453: Crypto for Data Science
+Enrollment Requirements: Undergraduate Prerequisite: CDSDS 122 and CDSDS 320 - Grade of C or higher required in all courses
+CDS DS 453 investigates techniques for performing trustworthy data analyses without a trusted party, and for conducting data science without data. The first half of the course investigates cryptocurrencies, the blockchain technology underpinning them, and the incentives for each participant, while the second half of the course focuses on privacy and anonymity using advanced tools from cryptography. The course concludes with a broader exploration into the power of conducting data science without being able to see the underlying data.
+CDS DS 457: Law for Algorithms
+Algorithms - those information-processing machines designed by humans - reach ever more deeply into our lives, creating alternate and sometimes enhanced manifestations of social and biological processes. In doing so, algorithms yield powerful levers for good and ill amidst a sea of unforeseen consequences. This crosscutting and interdisciplinary course investigates several aspects of algorithms and their impact on society and law. Specifically, the course connects concepts of proof, verifiability, privacy, security, trust, and randomness in computer science with legal concepts of autonomy, consent, governance, and liability, and examines interests at the evolving intersection of technology and the law. Grades will be based on a combination of short weekly reflection papers and a final project, to be completed collaboratively in mixed teams of law and computer and data science students. This course will include attendees from the computer science faculty, students and scholars based at Boston University and UC Berkeley.
+CDS DS 481: Spark! Data Science for Good: Topics in Civic Tech
+This course enables students to tackle real world data challenges related to a more equitable and just society. Students will work in teams on projects addressing pressing societal challenges in the public sphere, provided by partners from the public sector. Course emphasizes teamwork, client/project management, data collection/engineering, analytics and/or software development, testing and delivery of technical artifacts, and research and presentation of final deliverables
+CDS DS 488: Spark! UX Design X-Lab Practicum
+Enrollment Requirements: Undergraduate Prerequisite: Junior Standing or higher and CDSDS 280 - Grade of C or higher required in all courses
+This course gives students an opportunity to apply methods and practices of user experience design to real-world projects. Students work in teams to address needs of industry partners for applying interactive software to solve practical problems. Addresses all phases of the user experience design process from user research and discovery to design and validation, with a focus on mastering techniques and methods for learning about users, applying design thinking methods to conceive and iterate on solutions, and validating designs through user testing and feedback.
+1
+2
+3
+4
+/.container
+Related Bulletin Pages
+Abbreviations and Symbols
+Beyond the Bulletin
+Faculty of Computing & Data Sciences
+Data Science for Good
+BU Spark!
+Impact Labs & Co-Labs
+/.content-links-container
+/.main
+Programs
+Courses
+Bioinformatics
+Data Science
+Data Science Online
+Enterprise AI Online
+Policies
+Terms of Use
+Note that this information may change at any time.
+Read the full terms of use
+.
+Accreditation
+Boston University is accredited by the
+New England Commission of Higher Education
+(NECHE).
+/.sub
+/.container

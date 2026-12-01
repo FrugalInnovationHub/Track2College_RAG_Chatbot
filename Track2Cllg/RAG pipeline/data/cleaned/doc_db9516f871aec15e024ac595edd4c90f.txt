@@ -1,0 +1,68 @@
+Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Skip to content
+Bachelor of Science in
+Data Science
+What is Data Science?
+Data Science is an interdisciplinary field and incorporates tools and techniques from statistics, computer science, and business. We focus on real-world applications, providing students with hands-on experience analyzing large datasets and developing data solutions to solve problems in healthcare, transportation, finance, and other industries. Our rigorous yet flexible curriculum, experienced faculty, and access to massive datasets prepare students with the skills and experience to step into data science roles after graduating.
+Apply now
+Request Info
+Format
+On-Campus
+Department
+Data Science & Business Analytics
+Credit Hours
+120
+Program Start
+Every Fall and Spring Semester
+Distinctions
+Admissions
+Financial aid
+Courses
+Core courses include data visualization, data mining, machine learning, statistics, and database systems.
+Students learn to clean, integrate, and analyze complex data to gain actionable insights and tell data-driven stories. Elective tracks allow students to specialize in fields like Big Data Analytics, Econometrics, or Autonomous Systems. In the final capstone course, students apply their skills to solve a real challenge for a company or nonprofit. Recent projects include optimizing supply chain management for a retailer, identifying risk factors for hospital readmissions, and designing a recommendation system for an online education platform.
+Become the Architect of Change
+Data Science is an interdisciplinary field and incorporates tools and techniques from statistics, computer science, and business. We focus on real-world applications, providing students with hands-on experience analyzing large datasets and developing data solutions to solve problems in healthcare, transportation, finance, and other industries.
+Careers in Data Science
+The B.S. in Data Science combines applied mathematics, computer science, statistics, optimization, data mining, and machine learning to give you a broad and much desired skill set. You will gain hands-on experience with tools such as Excel, Python, R, SQL Databases, and Tableau, and be prepared for emerging careers in Data Science and future advanced study.
+Potential Careers
+Data Analyst
+Data Engineer
+Data Scientist
+Database Analyst
+Research Analyst
+Job Growth
+According to the U.S. Bureau of Labor Statistics (BLS) Data, the employment of data scientists is projected to grow 36 percent from 2023 to 2033, much faster than the average for all occupations.
+About 20,800 openings for data scientists are projected each year, on average, over the decade. Many of those openings are expected to result from the need to replace workers who transfer to different occupations or exit the labor force, such as to retire.
+Salary Ranges
+The median annual wage for data scientists was $112,590 in May 2024. The median wage is the wage at which half the workers in an occupation earned more than that amount and half earned less. The lowest 10 percent earned less than $63,650, and the highest 10 percent earned more than $194,410.
+Why Florida Poly?
+At Florida Poly, our small campus environment fosters a unique approach to STEM education.
+Through a curriculum that progresses from freshman to senior year, emphasizing project-based learning, individualized mentorship with faculty, required internships in high-tech industries, and culminating in a senior capstone design project, students are equipped with comprehensive skills and experiences, uniquely preparing them for success in the rapidly advancing tech landscape.
+Internships
+Capstone
+Alumni
+The Internship Experience
+At Florida Poly, internships aren’t just encouraged—they’re a fundamental part of the educational experience. Mandatory for all students, these internships provide direct engagement with high-tech industry leaders. This immersive experience not only provides practical skills but also fosters crucial connections within the industry, frequently paving the way to future employment opportunities for our graduates.
+Explore Internships
+Capstone Design
+Florida Poly’s capstone design course is the pinnacle of each students’ academic journey, consolidating their four years of learning into a single project. During their senior year, students in this course collaborate with peers from various fields to tackle real-world challenges supported by industry sponsors. Through this interdisciplinary approach, students not only apply theoretical concepts but also gain practical experience, preparing them for successful careers in their respective fields.
+Learn More
+Alumni Making an Impact
+Armed with the knowledge and skills gained at Florida Poly, especially through internships and capstone projects, our alumni smoothly entered thriving careers in high-tech industries. These hands-on experiences offered invaluable insights and practical expertise, enabling our alumni to innovate and excel in dynamic, leading-edge settings, influencing the trajectory of technology.
+Alumni Highlights
+Program Learning Outcomes
+Student outcomes describe what students are expected to know and be able to do by the time of graduation. Upon completion of the Bachelor of Science in Data Science, graduates will have the ability to:
+Demonstrate foundational knowledge of data science grounded in mathematics, statistics, computing, decision analysis, and ethics.
+Apply established data science concepts, models, techniques, and responsible practices appropriately to clearly specified problems across application domains.
+Analyze complex, open-ended situations by framing useful data science problems, questions, or hypotheses; determining relevant data and research designs; selecting suitable methods and evaluation criteria; and developing defensible models, causal inferences, conclusions, or solutions.
+Communicate data science reasoning, findings, limitations, and recommendations effectively to technical and nontechnical audiences through clear explanations, appropriate visualizations, and relevant evidence.
+Collaborate effectively in teams by contributing relevant expertise, engaging constructively with differing perspectives, fulfilling individual responsibilities, and supporting shared goals.
+Meet the Faculty
+Faculty to be listed here.
+Want to be a Phoenix?
+Get in touch with Admissions.
+Apply Now
+Request Info
+Schedule Visit

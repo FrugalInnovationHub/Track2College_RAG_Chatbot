@@ -1,0 +1,170 @@
+Computer & Digital Forensics Minor
+Analyze digital information, navigate the realm of digital security, and form a strong foundation working with computers in the Computer & Digital Forensics minor.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Minor
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Division of Information Technology & Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Why Minor in Computer & Digital Forensics?
+Mobile phones, tablets, GPS, cameras, car management systems, security camera systems: digital information is everywhere. This minor imparts the basic skills needed to respond to security incidents, hacking, breaches, and internal investigations as well as the ability to understand and execute data preservation orders, understand legal issues around digital data, and gain a foundational understanding of digital forensic practices.
+Courses in the Computer & Digital Forensics Minor
+This curriculum is an example of possible courses in this minor. Always check the college catalog for the exact requirements.
+FOR 100
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Introduction to Cybercrime & Digital Forensics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 100
+Introduction to Cybercrime & Digital Forensics
+Students in this course will be presented concepts from white collar and cyber crime arena. The topics may include identify theft, fraud, cyber terrorism, hacking, cyber bullying, child pornography and sexual exploitation, testimony, civil and criminal litigation. Students will learn best practices with hands-on experience in identifying and preserving digital evidence.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 120
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Introduction to Digital Forensic Analysis
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 120
+Introduction to Digital Forensic Analysis
+This course will examine digital forensics as it relates to both civil and criminal investigations. The course content includes best practices in examining and reporting on digital evidence. Students will be exposed to current technologies and methods as well as leading edge techniques with practical based projects. Students will utilize various popular commercial and free/open-source tools to test and cross-validate results.
+Prerequisites
+Complete SEC-110 with a minimum grade of C.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 230
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Operating System Forensics I
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 230
+Operating System Forensics I
+This course explores more advanced topics and methodologies for examining digital evidence. Topics taught in this class include File System Forensics, Computer Operating System Forensics and Mobile Device Forensics. Students are challenged to work individually and in groups to examine and prepare detailed reports showing the relevance of digital evidence to mock cases. This course presents a higher level of technical detail and will balance theory and hands-on aspects for conducting digital forensic examinations.
+Prerequisites
+Complete FOR-120 with a grade of C or better
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 350
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Malware Analysis & Incident Response
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 350
+Malware Analysis & Incident Response
+Students will learn various techniques to study malware working with real commodity malware as well as specially crafted advanced malware. We study various techniques of malware propagation, methods of detection-evasion and how to respond to a malware outbreak. Students will learn how to acquire system memory and forensically analyze memory dumps. Finally, students will learn about best practices and techniques for responding to security incidents.
+Prerequisites
+(FOR-230 with C or better) OR (Complete (NET-225, SEC-250 and NET-255) with a grade of C)
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+Select two of the following:
+CRJ 120: Criminal Law
+CRJ 225: The Law of Searching, Seizing and Using Digital Evidence
+CSI 140: Introduction to Programming
+CSI 160: Python Programming
+CSI 240: Advanced Programming
+CSI 260: Advanced Python
+FOR 210: Operating Systems Fundamentals
+FOR 440: Network Forensics and Threat Hunting
+FOR 450: Malware Analysis & Reverse Engineering
+NET 150: Network Fundamentals
+SEC 250: Computer & Network Security
+SYS 140: Systems Fundamentals
+You might also be interested in these…
+Based on your interest in the Computer & Digital Forensics minor, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Digital Forensics Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Release your digital investigation skills. Adopt the investigator’s mindset, solve mysteries, and master artifact discovery with Digital Forensics at Champlain College.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Cybersecurity, Computer Science & Technology
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Solve everyday problems to build a better future with one of these tech-centered majors.
+More Inside
+Academics
+On-Campus Degrees & Programs
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+With dozens of professional areas of study and career-relevant work experiences built into every program, a Champlain degree offers a huge advantage when marketing yourself to prospective employers.
+Different by Design
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Fueled by purpose, our future-focused education is relevant today and years ahead of its time.
+Our Learning Approach
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Champlain College is different by design. Our innovative academic model breaks down traditional barriers to give you the skills, experience, and flexibility to help shape our rapidly changing world.
+Areas of Study
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Areas of Study match your interests to our majors and programs, while exploring related careers, course highlights and campus organizations.
+Study Abroad
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Become a globally engaged professional. Our study abroad programs provide many pathways to life-changing experiences.
+Academic Support
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+At Champlain College, we've built a support system where someone always has your back—from day one through graduation.
+Graduate School Pathways
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Options for Champlain undergraduate students to obtain an advanced degree through simplified admissions processes and articulation agreements.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

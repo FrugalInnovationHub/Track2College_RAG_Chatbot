@@ -1,0 +1,431 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Bachelor’s Degree in Creative Writing, BA
+The Bachelor of Arts in Creative Writing at New England College offers a distinctive curriculum. It blends a workshop-focused classroom approach with a wide-ranging set of hands-on and individually guided practicum opportunities.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Creative Writing Department
+End Title
+List
+Title
+Interim Dean of Humanities and Education; Professor, Creative Writing
+End Title
+Text
+Maura MacNeil
+mmacneil@nec.edu
+603.428.2304
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your BA in Creative Writing?
+What Can You Do with a Bachelor’s Degree in Creative Writing?
+Why Choose NEC?
+Recognition and Rankings
+Jennifer Militello Named New Hampshire's Next Poet Laureate
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Creative Writing BA Program Overview
+Emphasizing the creative community as a vital element of any creative endeavor, the Creative Writing Department boasts an energetic and engaging award-winning faculty. Published and active in their fields, they are dedicated to providing the one-on-one availability that distinguishes an NEC education. With a focus on individual transformation, the Bachelor’s degree in Creative Writing program bolsters and broadens existing areas of interest, rather than guiding students toward a singular aesthetic. The result is a knowledge-based, experiential course of study with an eye on blossoming rather than funneling.
+The goal of the Creative Writing BA at New England College is to prepare students for a professional writing career or graduate work in the creative arts.
+Students will approach creative writing as a craft‐based discipline rooted in the study of literature and writing. Through genre workshops and literature courses, students will develop the analytical, critical, and creative skills necessary to cultivate an informed practice of craft, resulting in the production of original works grounded in the historical and theoretical knowledge of the discipline. In this context, the Creative Writing curriculum emphasizes the authenticity and integrity of public voice.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your BA in Creative Writing?
+Earning a bachelor’s degree in creative writing will help you approach writing as a discipline—one that enables you to explore the world through your own unique style and voice as you develop. It can also immerse you in a tight-knit community of creatives who are aiming for the same goals as you. Additionally, a creative writing program can potentially connect you with professional writers, including your own professors.
+BA in Creative Writing Learning Outcomes
+Through the Creative Writing BA, you can learn to:
+Explore different creative writing genres.
+Understand how literary analysis informs the writing process.
+Develop a broad approach to writing that encourages personal creative growth.
+Break down the elements of effective feature writing in journalism.
+Fortify an appreciation of the cultural significance of fiction writing.
+Examine the different professional applications of creative writing.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Jennifer Militello Named New Hampshire’s Poet Laureate
+New England College proudly announces that Jennifer Militello, accomplished poet and director of the College’s Master of Fine Arts in Creative Writing, has been named New Hampshire’s next Poet Laureate after the State’s Executive Council confirmed Gov. Chris Sununu’s nomination of Militello.
+Militello’s five-year term as Poet Laureate begins in April 2024. She will serve as an ambassador for poets in the Granite State, elevating the visibility and value of poetry in New Hampshire.
+“I am absolutely thrilled to have the opportunity to serve poetry and poets here in New Hampshire,” stated Militello. “I can’t wait to connect with writers and readers, students and teachers, as I move into this incredible role. And I feel fortunate to have the continued support of New England College as an institution that values the creative arts.”
+In this inspiring video interview,
+Militello reflects on her journey as a poet, what it’s meant to serve the State, and how NEC’s Creative Writing programs are cultivating the next generation of literary voices.
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Resource.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor’s Degree in Creative Writing?
+Journalist
+$48,370*
+Editor
+$63,350*
+Marketing Manager
+$133,380*
+*Salary data from the U.S. Bureau of Labor Statistics (BLS) as of May 2021
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Creative Writing Bachelor’s Degree Program Highlights
+Transformative
+Expertise
+Forward-Thinking
+Approach writing as an experiential craft that encourages idea exploration.
+Study under esteemed professionals active in the writing field.
+Gain the perspective to effectively pursue a career as a professional writer.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Creative Writing, BA
+Location(s):
+Henniker Campus
+Requirements
+(56 credits)
+Grades of C‐ or better are required for any course credit to count toward the major in Creative Writing.
+CW Core Courses:
+CW 1100 - Introduction to Creative Writing
+Close
+CW 2000 - Reading as Writer
+Close
+CW 4300 - Senior Seminar and Topics
+Close
+EN 1930 - Survey of American Literature
+Close
+Genre Workshops:
+Take three (3) courses from the following list:
+CW 2100 - Fiction Workshop
+Close
+CW 2110 - Poetry Workshop
+Close
+CW 2120 - Creative Nonfiction Workshop
+Close
+CW 2990 - Special Topics in Creative Writing
+Credits: 4
+Advanced Genre Workshops:
+Take two (2) courses from the following list:
+CO 3120 - Journalism: Feature Writing Workshop
+Close
+CW 3100 - Advanced Fiction Workshop
+Close
+CW 3110 - Advanced Poetry Workshop
+Close
+CW 3120 - Advanced Nonfiction Workshop
+Close
+CW 3990 - Advanced Special Topics in Creative Writing
+Credits: 4
+CW 3140 - Graphic Novel Storytelling
+Close
+Literary Movements:
+Take three (3) courses from the following list:
+EN 2000 - Topics in Literary Movements
+Close
+EN 2070 (WS 2070) - Comparative Mythology
+Close
+EN 3000 - Advanced Topics Literary Movements
+Close
+EN 3070 (PL 3070) - Dystopian Literature
+Close
+EN 3950 (TH 3950) - Shakespeare
+Close
+TH 3420 - Play Analysis
+Close
+Contemporary Literature Electives
+Take 8 credits in:
+EN 2002 - Topics in Contemporary Literature
+Close
+Credits: 4
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Andrew Morgan
+End Title
+Content
+Professor, Creative Writing
+Office: Spaulding
+Phone
+603.428.2349
+Email:
+amorgan@nec.edu
+Bio
+Andrew Morgan is a poet and fiction writer who has been teaching at New England College for the last 15 years. He has been the recipient of a Slovenian Writer’s Association Fellowship which sponsored a month long writing residency in the country’s capital city of Ljubljana and his recent work can be found in magazines such as
+Conduit
+,
+Stride
+,
+Fairy Tale Review
+,
+Pleiades
+,
+Divine Magnet
+,
+Post Road
+, and
+New World Writing
+. His first book,
+Month of Big Hands
+was published by Natural History Press in 2013. Morgan teaches in both the undergraduate as well as graduate creative writing programs.
+End Content
+Title
+Dr. Jennifer Militello
+End Title
+Content
+Photograph © Beowulf Sheehan
+Professor of Creative Writing
+Program Director, MFA in Creative Writing
+Office: Spaulding 202
+Phone: 603.428.2309
+Email:
+jmilitello@nec.edu
+Professional Website:
+jennifermilitello.com
+Publications
+Identifying the Pathogen: An Inquiry
+, Tupelo Press, 2026
+The Pact
+, Tupelo Press, 2021
+Knock Wood: A Memoir in Essays
+, Dzanc Books, 2019
+A Camouflage of Specimens and Garments
+, Tupelo Press, 2016
+Body Thesaurus
+, Tupelo Press, 2013
+Flinch of Song
+, Tupelo Press, 2009
+Anchor Chain, Open Sail
+; Finishing Line Press, 2006
+Other Notable Press
+New Hampshire State Poet Laureate, 2024–2029
+Knock Wood
+featured on NHPR
+“Opinion” in
+The Nation
+Reading at Georgetown University
+“The Punishment of One Is the Love Song of Another” in
+Best American Poetry
+2020
+Educational Background
+PhD, Bath Spa University
+MFA, University of North Carolina Greensboro
+BA, University of New Hampshire
+Bio
+Jennifer Militello is the author of seven books of poetry and nonfiction, including, most recently,
+Identifying the Pathogen
+, named a finalist for the FC2 Ronald Sukenick Innovative Fiction Prize,
+The Pact
+, and
+Knock Wood
+, winner of the Dzanc Nonfiction Prize. Her work has been called “positively bewitching” by
+Publishers Weekly
+and “contemplative and fascinating” by
+Booklist
+, and Pulitzer Prize-winning poet Charles Simic has called her “one of the best poets of her generation.”
+Her work appears in such journals as
+American Poetry Review
+,
+The Nation
+,
+The New Republic
+,
+The Paris Review
+,
+Ploughshares
+,
+Poetry
+, and
+Tin House
+, as well as in
+Best American Poetry
+,
+Best New Poets
+, and
+Poem-a-Day: 365 Poems for Every Occasion
+. She has been awarded the Barbara Bradley Award, the Yeats Poetry Prize, the Ruskin Art Club Poetry Award, the Betty Gabehart Prize, and the 49th Parallel Award, as well as grants and fellowships from the New Hampshire State Council on the Arts, the Barbara Deming Memorial Fund, Writers at Work, and the Millay Colony for the Arts.
+Militello taught at Brown University, University of Massachusetts Lowell, and Rhode Island School of Design before joining the faculty at New England College. She lives in Goffstown, New Hampshire.
+End Content
+Title
+Maura MacNeil
+End Title
+Content
+Professor, Creative Writing
+Office: Spaulding 204
+Phone
+603.428.2304
+Email:
+mmacneil@nec.edu
+Expertise, Awards, and Recent Press
+Awards:
+NEC Kilgore Faculty of the Year Award, 2007
+New Hampshire College and University Council’s Outstanding Teaching in Postsecondary Education Award, 2013
+Periclean Faculty Leadership Grant from the Lang Foundation for the development of the course titled “Community in Our Towns: The NH Town Meeting” with Professor Inez McDermott
+Books:
+This Last Place
+, Dancing Girl Press, 2019
+Lost Houses
+, Kelsay Books, 2016
+A History of Water
+, Finishing Line Press, 2007
+Founder/Editor: off the margins,
+offthemargins.com
+Educational Background
+MFA, Vermont College of the Arts
+BA, New England College
+Research Interests
+Hybridity-Nonfiction
+Contemporary American Poetry, and Poetics
+Comparative Mythology
+Bio
+Maura MacNeil is a professor, writer, and editor. She is the author of three books of poetry, and her poetry, prose, and critical writing have been published and anthologized both nationally and internationally in over 100 publications. Her poetry has been nominated four times for the prestigious Pushcart Award. She is the founder and editor of Off the Margins, an online literary site that champions women writers who break language barriers and blend genres to give voice to truth. A founding member of the Stone Bridge Poetry Project and co-founder and editor of
+Entelechy International: A Journal of Contemporary Ideas
+, she currently serves on the board of the Monadnock Writers’ Group. She is committed to community-based creative collaboration and is an active presenter for the NH Humanities to Go Program with her program titled “Family, Memory, Place: Writing Family Stories.”
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the Creative Writing bachelor’s degree program?
+NEC’s bachelor’s degree in creative writing program typically takes four years to complete.
+How is the BA in Creative Writing program structured?
+The creative writing BA offered by NEC is an on-campus program structured to be completed in four years. The program requires the completion of 120 credits, which is broken down as follows:
+56 credits: Creative Writing major
+42 credits: Liberal Arts & Sciences core curriculum
+22 credits: Electives
+What are the benefits of a bachelor’s degree in creative writing?
+Earning a creative writing bachelor’s degree helps you develop a more holistic approach to writing built on an integration of creativity, analytical skills, and historical perspective. The degree also prepares you to pursue a professional writing career in industries directly relating to writing and those indirectly related, such as marketing. These careers can offer solid pay for those entering the field. According to the compensation website Payscale, the median base salary for those with a BA in creative writing is $61,000 as of August 2023.
+How do I enroll in the Creative Writing BA program?
+You can apply to NEC’s creative writing bachelor’s degree program by directly applying on the NEC website. NEC does not charge an application fee, and we do not require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Writing has the power to inform, entertain, and expose people to new ideas and perspectives. A bachelor’s degree in creative writing can equip you with the knowledge and skills to find your voice and effectively expand your writing’s potential in many different ways.
+Learn how enrolling at NEC can help you use the written word to make a significant impact.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

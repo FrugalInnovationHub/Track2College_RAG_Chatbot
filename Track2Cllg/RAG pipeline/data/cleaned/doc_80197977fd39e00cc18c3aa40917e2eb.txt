@@ -1,0 +1,10 @@
+Art Department
+[
+Faculty
+|
+Major
+|
+Minor
+|
+Courses
+]

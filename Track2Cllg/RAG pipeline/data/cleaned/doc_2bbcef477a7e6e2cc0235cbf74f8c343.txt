@@ -1,0 +1,130 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Art History
+The goal of the Art History Department is to equip students with a critical understanding of the historical and theoretical concerns that have shaped the production, circulation, and reception of art, visual culture, and architecture over time and around the world.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+Art History encompasses the study of visual and material culture, performance, and the built environment across geographies, media, and technologies. The transdisciplinary nature of art and architectural history allows students to draw upon a broad range of subjects and approaches that span the humanities, social sciences, and sciences. Concentrators hone skills in visual literacy, critical thinking, written and oral communication, and engage with innovative digital technologies. Many of our courses provide students with opportunities for experiential and project-based learning, from working with collections at the Wellin Museum and Burke Library, to field trips to regional museums and historical sites, to creating virtual exhibitions and digital visual narratives.
+Students Will Learn To:
+Analyze material and visual culture and/or the built environment as a form of visual literacy
+Apply art historical and interdisciplinary methods of analysis to the study of material and visual culture and/or the built environment
+Draw connections between the past and present to illuminate the relevance of both
+Identify how particular scholarly discourses and practices have contributed to social, structural, and institutional hierarchies in art history’s own history
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Ways of Seeing: Vision, Technology, Media
+An introduction to the study of media with a focus on visual media and experience. Students will learn about key moments in media history, from the invention of print to the rise of broadcasting/mass media and the entrenchment of digital/social media. Students will engage with foundational concepts in media and visual studies, and develop tools to critically analyze, discuss, and write about the images that come to us through physical and virtual networks. Topics include: photojournalism, infographics, screen cultures, public relations and advertising, social media, AI, and the effects of digital media on the environment and mental health.
+Explore these select courses:
+The Divine Body: Sculpture in South and Southeast Asia
+This class involves the study of the formless divine and the corporeal nature of the body in South and Southeast Asian art. We will examine representations of the Buddha, the Jina, gods and goddesses, queens and kings, and an array of apotropaic motifs in sacred art and architecture from India, Sri Lanka, Cambodia, and Indonesia. Case studies are chosen from a period spanning over two thousand years, beginning with the third century BCE and ending with portrayals of the divine in contemporary art.
+Visual Culture of the Medieval World
+This course surveys the art and architecture of Europe during the Middle Ages from ca. 500-1400. We will focus on key artworks and monuments made and built in Europe from the Visigoths and Vikings to the Valois court, as well as examine cross-cultural interactions across religious and political boundaries in medieval Africa, the Arctic, and the Mediterranean. Students will develop an awareness of the production, function, and social context of medieval visual culture through the close study of architecture, manuscript, metalwork, mosaic, painting, sculpture, and textile. Despite our historical distance from the Middle Ages, we will also consider how medieval imagery remains relevant to our current visual world.
+Art & Social Change
+Art & Social Change explores the history of artistic production as political activism. From the early efforts of painters, sculptors, and photographers in the nineteenth century to more recent developments in experimental media, artists have offered not only social critique but also attempted direct political intervention. Whether addressed to issues of race, class, gender, globalization, or ecological precarity, this course grapples with art’s ability to affect social change.
+Avant Garde: Cinema as Theory and Critique
+A history of alternatives to commercial movies, focusing on surrealist and dadaist film, visual music, psychodrama, direct cinema, the film society movement, personal cinema, the New American Cinema, structuralism, Queer cinema, feminist cinema, minor cinema, recycled cinema and devotional cinema. While conventional entertainment films use the novel, the short story and the stage drama as their primary instigations, experimental and avant-garde films are analogous to music, poetry, painting, sculpture and collage.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Nathan Goodale
+﻿
+William R. Kenan Jr. Professor of Anthropology, Associate Provost, Co-Director of Geoarchaeology, Chair of Art History
+ngoodale@hamilton.edu
+Areas of Expertise
+complex hunter-gatherers in the interior Pacific Northwest; the forager/farmer transition in Southwest Asia; rural coastal adaptations in western Ireland
+Nadya Bair
+﻿
+Associate Professor of Art History, Acting Director of Jewish Studies
+nbair@hamilton.edu
+Areas of Expertise
+History of photography; photojournalism and news media; modern and contemporary visual culture; media studies; digital humanities; World War II and the Holocaust; Jewish Studies
+Mitchell Herrmann
+﻿
+Visiting Assistant Professor of Art History
+mherrman@hamilton.edu
+Areas of Expertise
+Global modern and contemporary art, ecology and the environment, aesthetic theory, decolonial theory, performance, Black diasporic art, conceptualism, science and technology in art
+Susan Jarosi
+﻿
+Associate Professor of Art History
+sjarosi@hamilton.edu
+Areas of Expertise
+Art and visual culture since 1950; performance art; trauma studies; gender in visual studies; economic histories of the arts
+Arathi Menon
+﻿
+Associate Chair and Associate Professor of Art History
+amenon@hamilton.edu
+Areas of Expertise
+South Asian art; visual culture of Indian Ocean trade; churches, mosques, synagogues, and temples in Kerala; syncretism; religious iconography; artistic agency; digital art history
+Laura Tillery
+﻿
+Assistant Professor of Art History
+ltillery@hamilton.edu
+Areas of Expertise
+Medieval and early modern art; Scandinavian studies; German studies; economics and trade; religious iconography; object-based learning; history and methods of art history
+Theodore Van Loan
+﻿
+Visiting Assistant Professor of Art History
+tvanloan@hamilton.edu
+Areas of Expertise
+Islamic art and architecture, art historiography and methodology, postcolonial theory, Late Antiquity and Early Islam, urban studies and art history, contemporary/historical interfaces
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Art History Department is located in the Molly Root House, Designed by noted New York architects McKim, Meade and White, the structure was built in 1915-16.
+The house originally was a summer home, then a year-round residence for the Root family. It became the home of the Art History Department in 2006.
+Prof. Arathi Menon in the Classroom
+Virtual Tour of Wellin Museum
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in art history are pursuing roles in a variety of fields, including:
+Account Manager, Sotheby’s
+Art and Museum Law Counsel, Wiggin and Dana LLP
+Cataloguer, Lang Antiques
+Operations, Fanatics Collectibles
+Sales Manager, NBC News
+AVP, Logistics Manager, Christie’s
+Director of Fine Arts, DOYLE Auctioneers & Appraisers
+Presidential Innovation Fellow, The White House
+President, Nye & Co. Auctioneers
+Communications Associate, The Metropolitan Museum of Art
+END: WYSIWYG
+Explore Hamilton Stories
+Bringing 250 Years of U.S. History to Life at the Smithsonian
+﻿
+Art history student Lily Watts ’26 spent her summer on the National Mall working as a curatorial exhibition development intern at the Smithsonian’s National Museum of American History.
+Piersall ’27 Works to Preserve the Story of 9/11 at Library of Congress
+﻿
+For Olivia Piersall ’27, history is not simply confined to textbooks. This summer, she’s helping to preserve one of the nation’s most significant historical archives at the world’s largest library. Piersall is serving as a junior fellow in the Serial and Government Publications Division at the Library of Congress, where she is processing the library’s 9/11 newspaper collection.
+2022 Contact Info
+Contact
+Department Name
+Art History Department
+Contact Name
+Nathan Goodale, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4258
+Email
+arthistory@hamilton.edu
+END: 2022 Contact Info

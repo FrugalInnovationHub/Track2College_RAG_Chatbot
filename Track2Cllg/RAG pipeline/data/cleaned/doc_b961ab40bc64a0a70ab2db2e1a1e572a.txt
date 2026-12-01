@@ -1,0 +1,55 @@
+Google Tag Manager (noscript) snippet added by Site Kit
+End Google Tag Manager (noscript) snippet added by Site Kit
+Contact Us
+Departments:
+Admissions and Potential Students
+:
+(816) 708-0795
+or
+newstudents@cityvision.edu
+or
+Live Chat
+Financial Aid or Tuition/Billing
+:
+(816) 568-0567
+or
+financialaid@cityvision.edu
+Existing Student Support
+:
+(816) 708-0794
+or
+support@cityvision.edu
+or
+Live Chat
+(includes technical support & degree planning)
+Student Records & Transcripts:
+registrar@cityvision.edu
+Partnerships
+(for current and prospective partner organizations)
+:
+partnerships@cityvision.edu
+If you have academic questions (grading decisions, clarifying assignment instructions), you should email the professor who is grading your assignments. You can find your professor’s email address on the Meet Your Instructors page inside your course in Canvas.
+Address:
+City Vision University
+1100 E 11th Street
+Kansas City, MO 64106-3028
+USA
+Fax:  (816) 760-2084
+Map and Directions
+(Google Maps)
+Hours of Operation
+City Vision staff are typically available for phone, chat and email support from
+9 am to 5 pm Central time
+.
+begin olark code
+end olark code
+react-empty: 5
+Need Help?
+We're not around right now, but we'd love to chat another time.
+* indicates a required field
+Name*
+Email*
+We're not around but we still want to hear from you! Leave us a note:*
+Next
+powered
+by

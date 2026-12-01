@@ -1,0 +1,41 @@
+Breadcrumbs = = = = = = = = = = = = = = = = = = = = = = =
+Texas Tech
+Huckabee College of Architecture
+End Breadcrumbs = = = = = = = = = = = = = = = = = = = = = = =
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+ADD MAIN CONTENT BELOW THIS LINE
+Why TTU
+From the
+Dean
+Lecture
+Series
+Graduate
+Programs
+Undergrad
+Programs
+Certificates
+Apply
+Financial Aid
+Alumni
+Giving
+A bunch of randomizers
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+CTA Buttons = = = = = = = = = = = = = = = = = = = = = = = = =
+Sign Up for HCOA News
+Apply to HCOA
+Giving
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/architecture/includes/contacts.php
+Huckabee College
+of
+Architecture
+Address
+Texas Tech University, 1800 Flint Avenue, Lubbock, TX 79409
+Phone
+806.742.3136
+Email
+architecture@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Dec 23, 2025
+9:52 AM

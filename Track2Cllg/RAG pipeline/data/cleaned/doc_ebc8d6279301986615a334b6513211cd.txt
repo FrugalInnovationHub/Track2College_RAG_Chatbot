@@ -1,0 +1,132 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+C5 Wrapper Start
+.btn-navbar is used as the toggle for collapsed navbar content
+Be sure to leave the brand out there if you want it shown
+Everything you want hidden at 940px or less, place within here
+.nav, .navbar-search, .navbar-form, etc
+Future Students
+Freshmen
+Transfer Students
+Re-Admit Students
+Future Comet Athlete
+International & Canadian Students
+Graduate Students
+Adult Learners/Non-Degree Seekers
+Dual Credit Students
+Veterans & Military
+See the 2026-27 Viewbook
+Scholarships
+Campus Tours & Virtual Visits
+Admissions
+Make It Mayville State!
+Request Information
+Contact us ... we're here to help!
+Admitted to MSU ... Next Steps!
+Apply for On Campus Housing
+Academics
+Majors & Minors
+Accreditation
+Teacher Education
+Graduate Studies
+MSU Online
+Study Abroad
+Office of Academic Records
+Catalog & Calendar
+Schedules, Dates & Deadlines
+Class Attendance and Participation
+Starfish
+Center for Teaching and Learning
+Summer School 2026
+Paying for School
+Tuition & Fees
+Financial Aid
+Scholarships
+Business Office
+Net Price Calculator
+Exceptional Value
+Federal Tax Benefits
+Inceptia/Return to Student Loan Repayment
+Life on Campus
+Campus Living
+Residence Halls
+Apply for On Campus Housing
+Questions about Housing
+Dining Services
+Things To Do
+On-Campus Employment
+Report a Concern
+MSU Online
+Online and Distance Programs
+Getting Started with Online Classes
+Online Course Schedule
+A&P Registration
+Contact Us
+Distance & Online Admissions
+Distance Student Services
+FAQs
+Instructional Technology
+State Authorization & Professional Licensure Information
+Student Complaint Process
+Student Resources
+Academic Advising
+Bookstore
+Campus Connection
+Career Services
+Counseling
+Disability Support Services
+Hazing
+Health Services
+Information Technology Services
+Library
+Mailroom
+Preparing to Graduate
+Sexual Violence & Substance Abuse Prevention Resources
+SharePoint
+Student Success Center
+Testing
+Veterans & Military
+Writing Center
+Report a Concern
+Financial Aid
+Home
+Paying for School
+Financial Aid
+Financial Aid doesn't have to be complicated, and we're here to help!
+Financial aid helps students and their families pay for college. This financial assistance covers educational expenses including tuition and fees, room and board, books and supplies, and transportation. There are several types of financial aid, including grants and scholarships, work-study, and loans. Financial aid awards may include a combination of the various types of aid.
+We know that applying for financial aid can be rather intimidating, so we try to make the process run as smoothly as possible for our students. Our goal is to educate and guide students through the financial aid process. Here at Mayville State University, you can always count on personal service. We will work with you to select the right combination of aid available according to your needs, and then guide you through the process.
+Questions?
+Please
+contact us
+with any questions or concerns you may have.
+Providing requested documents
+Electronic Delivery
+In an effort to protect your sensitive data, please DO NOT submit W-2s or tax forms to our general email, unless using an encrypted email with password. All verification documents and forms can be safely submitted electronically using the secure document upload.
+Student Resources
+Understanding Financial Aid Terms
+Master Promissory Note (MPN) and Loan Entrance Counseling for Students
+Additional Funding Sources
+Parent PLUS Loans Master Promissory Note (MPN)
+Loan Exit Counseling
+sidebar default
+Eligibility/How to Apply
+Cost of Attendance
+Summer Financial Aid
+Special Circumstance Review
+Unusual Circumstance (Dependency Status) Review
+Satisfactory Academic Progress (SAP)
+Verification
+Accept/Decline Financial Aid
+How Funds Are Disbursed
+Scholarships
+Grants
+Loans
+The One Big Beautiful Bill Act and Important Updates to Federal Financial Aid
+Student Employment
+Forms and Student Resources
+Withdrawal Procedures
+Policies and Consumer Information
+Contact Us
+C5 Wrapper End
+Hotjar Tracking Code for http://www.mayvillestate.edu/
+SERVER['HTTP_X_FORWARDED_PROTO']:<pre></pre>

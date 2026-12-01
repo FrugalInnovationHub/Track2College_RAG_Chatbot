@@ -1,0 +1,129 @@
+The University of Kansas
+There’s something about KU that’s hard to explain until you experience it. It’s the beauty of the Hill, the soar of the Rock Chalk Chant and traditions passed down through generations of Jayhawks. As a major research university in a top 25 college town, KU gives you the opportunity to explore big ideas, ask bigger questions and discover what’s possible.
+Explore KU
+<i class="fas fa-arrow-right"></i> Font Awesome fontawesome.com
+Get started
+Ready to apply? We only require GPA — not SAT or ACT scores — for general admission and institutional scholarships. If you want more information, join our mailing list or contact your admissions rep.
+Request info
+<i class="fas fa-chevron-right"></i> Font Awesome fontawesome.com
+Request info
+Apply
+<i class="fas fa-chevron-right"></i> Font Awesome fontawesome.com
+Apply
+Visit
+<i class="fas fa-chevron-right"></i> Font Awesome fontawesome.com
+Visit
+Say yes to KU
+If you’ve been accepted to KU, you have a short list of things to do before your first day of classes. We’re here to help you make the transition successfully.
+Freshmen next steps
+<i class="fas fa-arrow-right"></i> Font Awesome fontawesome.com
+Transfer next steps
+<i class="fas fa-arrow-right"></i> Font Awesome fontawesome.com
+Fall admission deadlines
+Dec. 1
+Freshman scholarship deadline
+Feb. 1
+FAFSA priority deadline
+Aug. 1
+Transfer scholarship deadline
+Make a plan
+You might be early in your high-school career or in the middle of a degree path at another institution — but if you’ve set KU as the next destination, you can take steps right now.
+Important steps for all students
+No matter where you are in your college search, you can inform and prepare yourself.
+<i class="far fa-arrow-alt-circle-right"></i> Font Awesome fontawesome.com
+Learn More
+Steps for juniors
+During this crucial time, set yourself up for success and scholarships.
+<i class="far fa-arrow-alt-circle-right"></i> Font Awesome fontawesome.com
+Learn More
+Steps for seniors and transfer students
+Key deadlines and exciting decisions are right around the corner.
+<i class="far fa-arrow-alt-circle-right"></i> Font Awesome fontawesome.com
+Learn More
+Swipe to see more
+Consideration for our merit-based aid no longer requires an SAT or ACT score
+Consideration for our merit-based aid does not require an SAT or ACT score
+In the 2025 academic year, KU awarded more than $121 million in institutional scholarships and grants to undergraduate students. Along with other forms of aid and
+family savings, scholarships can serve as a key to affording your degree, making it easier to invest in your future.
+Freshman Scholarships
+KU ADMISSIONS — AUDIENCE PATHWAYS (v3) — SINGLE-PASTE SELF-CONTAINED BLOCK
+ Target URL: https://admissions.ku.edu/
+ Replaces the deployed #ku-pathways-v2 block (block-borzoi-getspecificfinishyourbachelorsdegreeonlineatku).
+ Paste this entire file into that KUTE HTML paragraph body field (Full HTML / Source).
+ No Asset Injector required. Every CSS rule is scoped under #ku-pathways-v3.
+
+ ─────────────────────────────────────────────────────────────────────────────
+ V3 REVISION — RESPONDS TO DESIGN FEEDBACK ("feels like clutter / like an ad"):
+ 1. ONLINE FOLDED INTO THE AUDIENCE GRID — the standalone "Finish Your Bachelor's
+ Degree Online" promo banner is REMOVED. Its audience now lives as a sixth
+ pathway tile ("Online & Adult Learners" -> online.ku.edu/undergraduate-programs),
+ equal in visual weight to the other five. Its SEO/AEO value is preserved in:
+ - the intro lede (keyword surface: "fully online bachelor's degree completion"),
+ - the existing FAQ item "Can I finish my bachelor's degree online at KU?",
+ - the EducationalOccupationalProgram schema entity (unchanged, still truthful).
+ 2. DESIGN-SYSTEM ALIGNMENT (the four standards from our GradWhy revision):
+ - PADDING: root clamp(3rem,6vw,4.75rem); section gap clamp(3.25rem,6vw,5rem)
+ to match Drupal's native py-5 rhythm.
+ - FONTS: H2s and tile names now use Roc Grotesk / Halyard Display
+ (--kp-f-head); United Sans reserved for the small eyebrow only.
+ - BOLDING: already light here; with the promo gone, one <strong> remains
+ (the transfer assured-admission criteria in the FAQ).
+ - TILES: cards on mobile, CONNECTED PANEL on desktop — per-tile borders,
+ shadows, and radius dissolve at >=900px into one bordered grid with
+ shared hairline dividers, a single container shadow, and a hover
+ accent-rail + wash instead of a lift. Same markup, two layouts.
+ 3. RESILIENCE FIXES (our shipped standards):
+ - NO-JS SAFETY: reveal states gated behind a JS-added .kpj class; without
+ JS everything is visible — including the FAQ answers, which are now
+ readable with JS off (collapse is applied only when .kpj is present).
+ - INLINE SVG -> CSS-MASK icons applied via JS (this CMS lowercases
+ viewBox on save; the deployed v2 already shows "viewbox").
+ - display:contents defense for editor-injected <p> wrappers.
+ - FAQ buttons carry type="button"; addEventListener only; reduced-motion
+ honored (WCAG 2.1 SC 2.3.3).
+ 4. LINKS: all six tiles point to ku.edu subdomains -> same tab per our
+ external-link standard (no non-ku.edu domains in this block).
+
+ MONITORING CONTINUITY: the old promo CTA click was the block's conversion
+ signal. Its replacement is the Online tile — add a GTM click trigger on
+ .kp-tile[href*="online.ku.edu"] as "online_pathway_click" (page runs
+ GTM-K75HJX66; gtag GT-PBGB2XSX + AW-16597283126; Clarity vgdvbeyanm).
+═══════════════════════════════════════════════════════════
+ JSON-LD SCHEMA — JSON-LD is the format AI engines prefer
+ ═══════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════
+ SCOPED CSS — every rule prefixed with #ku-pathways-v3
+ ═══════════════════════════════════════════════════════════
+═══════════════════════════════════════════════════════════
+ HTML
+ ═══════════════════════════════════════════════════════════
+════ AUDIENCE PATHWAYS ════
+Find your path
+Get Specific to Your Background
+Your unique interests, experiences, and goals are what make you a great addition to the Jayhawk community. Find tailored admission information for your background — including fully online bachelor's degree completion for transfer students and adult learners.
+════ FAQ (AEO target + FAQPage schema match) ════
+Admission Questions, Answered
+Quick answers to common questions about applying to KU.
+How do I apply to KU as a transfer student?
+Review tailored requirements and apply on the
+KU transfer admissions page
+. Transfer students with
+24+ transferable credit hours and a 2.5 GPA or higher
+from a regionally accredited institution are assured admission to KU.
+Can I finish my bachelor's degree online at KU?
+Yes. KU offers fully online bachelor's degree completion programs for transfer students and working adults. Transfer earned credits, study 100% online with flexible scheduling, and get support from KU advisors.
+Explore online degrees
+.
+Does KU have admission information for international students?
+Yes. International students can find tailored admission requirements, English proficiency information, and enrollment guidance through
+KU International Support Services
+.
+Does KU offer admission resources for military-affiliated students?
+Yes. KU provides dedicated admission information and support for
+military-affiliated students
+, including veterans, active-duty service members, and their families.
+/.kp-wrap
+/#ku-pathways-v3
+═══════════════════════════════════════════════════════════
+ JAVASCRIPT — scoped IIFE, addEventListener only
+ ═══════════════════════════════════════════════════════════

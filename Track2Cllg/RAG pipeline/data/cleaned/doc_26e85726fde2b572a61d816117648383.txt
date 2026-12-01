@@ -1,0 +1,77 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript) change to bluffton GTM id feb 22 2021
+<?pcf-stylesheet path="/_resources/xsl/_widgets/header.xsl" title="Mobile" alternate="no" publish="yes" extension=".mobile.html"?>
+Steps to apply
+Transfer Students – Join Bluffton University
+Purdue to OSU to Bluffton
+“Now that I’ve been here, Bluffton’s been the best fit of the three schools education-wise
+ and preparing me for my career.”
+A Guide to Building your Greater Purpose
+If you’ve started college elsewhere and are exploring a new path, welcome. At Bluffton
+ University, we value your experience, credit hours, and future goals, and we’re here
+ to make the transition smooth. Whether you’re coming in with a semester completed
+ or a full associate degree, we’ll work with you to build your next chapter.
+Why Transfer to Bluffton?
+Your existing credits matter.
+Full credit is normally given for all courses completed at accredited institutions
+ with a grade of C‑ (or better).
+Clear pathways to finish your degree.
+We hold
+a
+rticulation agreements with two‑year colleges
+and are part of the
+Ohio Consortium for Transfer Pathways to the Liberal Arts.
+Personal support for your transfer.
+A dedicated admissions transfer counselor will work with you individually through
+ the application process.
+Rolling admission and flexible terms.
+Apply for fall or spring; we welcome transfer students each term.
+Application Steps for Transfer Students
+Submit your application.
+Choose the
+online transfer application
+or
+Common App.
+Send official transcripts
+from all colleges/universities attended and your high school.
+Maintain academic standing.
+Applicants should typically have at least 12 transferable credit hours and a C average
+ or better.
+Apply early before your desired term
+to maximize housing, financial aid, and course registration options.
+Evaluate how your credits transfer.
+We’ll review your coursework and map out your path to completing your bachelor’s
+ degree. See how your courses and exams transfer to Bluffton University using
+Transferology
+.
+Transfer Credit & Pathways
+We give “junior standing” to students who complete an associate degree at a partner
+ institution.
+Coursework carrying grades of C‑ or higher from accredited colleges is typically eligible
+ for full credit.
+Through the Ohio Transfer 36 and other statewide pathways, many two‑year college credits
+ align with our bachelor’s degree requirements.
+Financial Aid & Scholarships for Transfers
+We believe cost shouldn’t stop you from completing your degree. Transfer students
+ at Bluffton have access to scholarships and financial aid designed just for you. If
+ you haven’t already, submit the FAFSA® and speak with our financial aid office about
+ your overview.
+Net Price Calculator for Transfer Students
+Ready to Make the Move?
+When you’re prepared to take the next step, begin the transfer application process
+ today. Let us help make your transition to Bluffton University purposeful and streamlined.
+Apply as a Transfer Student
+Have questions?
+Contact Bluffton University admissions department at
+419-358-3257
+or by email at
+admissions@bluffton.edu.
+below is the duplicate, "mobile-only" section to hold the left column content below the "main content"
+Should I transfer?
+Not everyone chooses the best fit right off the bat when they start college. Luckily,
+ you can transfer to a new college where you feel more comfortable or have more opportunities.
+Top
+footcode include / Optional JavaScript
+jQuery first, then Popper.js, then Bootstrap JS
+Insert google analytics here
+Global Site Tag (gtag.js) - Google Analytics

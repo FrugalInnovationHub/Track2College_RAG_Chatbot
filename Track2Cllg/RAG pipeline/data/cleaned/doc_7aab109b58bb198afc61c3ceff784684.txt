@@ -1,0 +1,28 @@
+<link href="assets/styles/global-header.css" rel="stylesheet"/>
+Skip to content
+Tier Page Secondary Header
+Rose-Hulman Site Search
+search
+breadcrumbs
+Breadcrumbs
+Home
+Search
+"Content side" area
+Please accept our apologies!
+We can't seem to find the page you're looking for.
+What should I do?
+Please use the Search Box above to find what you were looking for, or;
+Visit the Home Page and try to browse to the page again.
+Still no luck?
+You can also contact
+webmaster@rose-hulman.edu.
+Please include the URL you tried to visit and the page with the referencing link.
+"Search results" region
+Search Results
+Custom Search
+Sort by
+Relevance
+Date
+Go to www.addthis.com/dashboard to customize your tools
+script src="//s7.addthis.com/js/300/addthis_widget.js#pubid=ra-5756f4304186bd48"></script
+Back to top

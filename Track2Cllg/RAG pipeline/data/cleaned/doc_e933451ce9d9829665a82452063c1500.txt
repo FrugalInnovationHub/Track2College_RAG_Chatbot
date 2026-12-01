@@ -1,0 +1,73 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+[if lte IE 9]>
+ <p class="browserupgrade">You are using an <strong>outdated</strong> browser.</p>
+ <![endif]
+Skip to Main Content
+Visit
+Apply
+Afford
+Pay Deposit
+Request Information
+About Wabash
+Majors & More
+Admissions & Aid
+Student Life
+Athletics
+Give to Wabash
+News
+Event Calendar
+Directories
+MyBash
+Wabash Employment
+Alumni & Friends
+Parents & Families
+Contact and Office Hours
+Admissions & Financial Aid
+Admissions
+Pay Deposit
+Apply
+Prospective Student Resources
+Admitted Student Resources
+Majors
+See Our Campus
+For Counselors
+Meet The Staff
+Request Information
+Transfer Students
+ROTC
+Contact
+Visit Us
+Financial Aid
+International
+./academic-list-items
+sh
+checkpoint1
+The Enrollment Office (Admissions & Financial Aid) is located in
+Trippet Hall
+is ready and available to meet your needs and answer any questions. The office is open year round (excluding holidays) from 8:00 AM to 4:30 PM, Monday through Friday. During the academic year, Saturday visits can be scheduled by appointment to accommodate special circumstances. Arrangements can be made
+on-line
+, by emailing the Admissions Office at
+admissions@wabash.edu
+or calling 1-800-345-5385.
+checkpoint2
+checkpoint3
+checkpoint4
+Wabash College Enrollment Office
+410 West Wabash Avenue
+Crawfordsville, IN 47933-0352
+1-800-345-5385
+1-765-361-6225
+Fax: 765-361-6437
+e-mail:
+admissions@wabash.edu
+/.row
+sf
+Video Player
+×
+Back to Top
+Google tag (gtag.js)
+start custom footer code
+twoocean start
+twoocean end
+end custom footer code

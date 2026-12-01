@@ -1,0 +1,53 @@
+Cybersecurity
+Need Help with Your Cybersecurity Class? We've Got You Covered!
+Cybersecurity Tutoring
+Location:
+Joyce RM 310
+Walk-In Hours
+(No Appointment Needed)
+Wednesday: 5:00–8:00 PM
+Questions?
+Email us at
+academicsupport@champlain.edu
+or give us a call at
+802-865-6422
+.
+Our Cybersecurity Tutor Can:
+Help you understand how Open Systems Interconnection (OSI) and Transmission Control Protocol/Internet Protocol (TCP/IP) works
+Explain that confusing homework you’ve been staring at for hours
+Get you ready for exams
+Help you figure out lab assignments
+Learn basic cybersecurity skills to understand computer systems, find security weaknesses, and stop cyber attacks
+Our tutors are upper-class students recommended by the CNCS faculty and trained by our Peer Tutor Coordinator.
+Stop struggling alone! Come check us out
+View dates & times for all Cybersecurity sessions
+alignment class below was originally text-_________ changed to type-header_________
+Meet Your Cybersecurity Tutor
+<div class="row people-listing justify-content-md-between align-items-md-center" data-aos="slide-up" data-person_id="">
+Elio Sullivan
+Class of 2027
+Academic Coaching & Peer Tutoring
+View Profile
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Main Profile Modal
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+Elio Sullivan
+Class of 2027
+Programs
+Computer Networking & Cybersecurity Degree
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Class
+2027
+Pronouns
+He/They
+Why do you want to be a tutor?
+I’m passionate about making technology and cybersecurity accessible and easy to understand for anybody from any background.
+Fun Fact
+I like collecting comic books!
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Person’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>

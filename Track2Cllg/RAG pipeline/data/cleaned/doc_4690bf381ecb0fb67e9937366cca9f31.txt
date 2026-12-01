@@ -1,0 +1,7 @@
+.entry-header
+SAS coordinates communication access services for academically-required courses, programs, and activities to include:
+Meetings with professors and advisors
+Professor-guided study sessions
+Professor-assigned group project meetings
+.entry-content
+.entry-footer

@@ -1,0 +1,76 @@
+/End Page Layout: Full Width 2023 Beta New Menu - Head Code
+CARD 1
+Attention: Upcoming federal aid changes effective July 1, 2026
+These changes will affect Federal Direct student loans for undergraduates, graduates and parents. Please visit our
+Federal Student Aid Changes FAQ
+for more information.
+Federal Student Aid Changes FAQ
+/CARD 1
+CARD 2
+/CARD 2
+CARD 3
+/CARD 3
+CARD 4
+/CARD 4
+Content Type #38 (text/html)
+The Office of Financial Aid is here to assist students and families apply for and receive aid that will help make a degree from Longwood a reality. We strive to offer excellent service that is delivered with compassion and respect for all we serve. Our job is to support your success!
+/end Content Type #38 (text/html)
+CARD 1
+Contact Us
+Call (434) 395-2077 or email
+finaid@longwood.edu
+/CARD 1
+CARD 2
+Meet With A Counselor
+Schedule a Virtual Appointment
+/CARD 2
+CARD 3
+Need to send us a document?
+Financial Aid Document Upload
+/CARD 3
+CARD 4
+/CARD 4
+Content Type #137 (text/html)
+/end Content Type #137 (text/html)
+FAFSA - How to Apply
+To be considered for financial aid, you must complete the Free Application for Federal Student Aid (FAFSA).
+Longwood’s priority filing date is
+March 1
+. Grant funds are limited, so file on time to ensure full consideration.
+Federal School Code: 003719
+Apply
+FAFSA FAQ
+Content Type #137 (text/html)
+/end Content Type #137 (text/html)
+Types of Aid
+Undergraduate
+Scholarships
+Grants
+Undergraduate Loans
+Work-Study
+Summer School Aid
+Graduate
+Grants
+Graduate Loans
+Cost Calculator
+Content Type #131 (text/html)
+Additional Resources
+Financial Aid and Consumer Information
+Cost of Attendance
+Eligibility & Criteria
+FAFSA Verification
+Financial Aid Appeals
+Forms
+Paying Your Bill
+SCHEV uAspire Help Desk
+Satisfactory Academic Progress & Withdrawing
+Staff
+Veterans
+/end Content Type #131 (text/html)
+Content Type #91 (text/sidebar)
+Timeline
+Need to know what to do and when?
+New Students
+Current Students
+/end Content Type #91 (text/sidebar
+Page Layout: Full Width 2023 Beta New Menu - Footer Code

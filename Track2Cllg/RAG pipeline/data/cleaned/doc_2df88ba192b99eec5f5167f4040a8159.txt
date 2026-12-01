@@ -1,0 +1,52 @@
+Google Tag Manager (noscript) snippet added by Site Kit
+End Google Tag Manager (noscript) snippet added by Site Kit
+How to Apply
+Become a Blue Raider Today. Start Your Application.
+MTSU offers academic quality, affordable
+tuition
+, and student-centered learning. With more than 300 undergraduate and graduate
+programs of study
+, there is a major for you! Find out what it means to be True Blue!
+Take the next step and
+apply now
+!
+Apply Now
+Explore Scholarships
+Undergrad
+Admissions
+Graduate Admissions
+International Admissions
+Dual Enrollment
+Tour Campus & Hear from Students!
+/#post-2
+/.main-content or .col-md-12
+Follow Us!
+Facebook
+Instagram
+YouTube
+X
+Apply Now!
+Check My Status
+Join Our Email List!
+Undergraduate Admissions Virtual Resources
+Full Virtual Campus Tour
+Freshman Info Session Video
+Transfer Info Session Video
+Contact Admissions
+E-mail |
+admissions@mtsu.edu
+Phone | 615-898-2111
+Ask Admissions
+Student Services & Admissions Center, Room 120
+1301 E. Main St.
+Murfreesboro, TN 37132
+/.right-column
+/.main
+/.col
+/.row
+/#main
+/#footer
+/div
+GTM Container placement set to footer
+Google Tag Manager (noscript)
+script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script

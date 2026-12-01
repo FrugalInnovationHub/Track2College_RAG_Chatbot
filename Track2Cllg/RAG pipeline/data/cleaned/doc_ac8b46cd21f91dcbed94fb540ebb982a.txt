@@ -1,0 +1,157 @@
+OU Search Ignore Start Here
+<p>This is the header include.</p>
+Start Header Wrapper
+End Top Header
+Start search_row
+OU Search Ignore End Here
+Computer Science Bachelor of Science (BS)
+Degree
+Prepare for the technologies of the future with a foundation in software development
+ and web design.
+Launch Your Tech Career with a Degree in Computer Science
+The mission of the Computer Science program at Madonna University is to promote intellectual
+ growth by providing students with a sound foundation in both applied and theoretical
+ computer science concepts, preparing them for the constantly changing technologies
+ of the future.
+With small class sizes, students interact directly with faculty who teach from real-world
+ computer science experience. Students are challenged and stimulated by several courses
+ in software development and web design and have the opportunity to gain work experience
+ through cooperative opportunities. Students are required to meet with their Computer
+ Science faculty advisor multiple times a year to ensure they are on track for graduation.
+Alumni of the Computer Science program have pursued graduate degrees and others have
+ careers in highly regarded technology companies.
+Program Features
+Provides a solid foundation in software development as well as theoretical and algorithmic
+ foundations.
+Offers elective courses in cutting-edge technologies such as web design and mobile
+ applications development as well as coursework that provides cooperative employment
+ opportunities enabling students to gain experience in computer operations, software
+ development, and practical software projects.
+By complementing technical courses with a solid liberal arts education, a Madonna
+ Computer Science graduate obtains not only the solid technical skills but also the
+ strong interpersonal, writing, and presentation skills that are a necessity in the
+ business world today.
+Alumni of the Computer Science program have successfully pursued graduate degrees
+ and most graduates have found sustainable employment including some who have jobs
+ at highly regarded technology companies such as Google and Microsoft.
+The Computer Science Major is part of an exclusive partnership with
+RIZE Education
+and delivered in a hybrid format. You will be learning alongside other Madonna University
+ students as well as students from a selective consortium of schools across the country.
+ This will allow you to build a national network in the computer science industry.
+Degrees
+Offered
+Bachelor of Science
+- Plan of Study
+Minor
+- Plan of Study
+Associate
+- Plan of Study
+Career Outlook with a Computer Science Degree
+Computer science is a broad discipline that deals with the analysis, design and synthesis
+ of computer systems and their applications. Computer scientists develop the programs
+ that run computers, from the small ones in your pocket to the large ones on space
+ shuttles and Mars rovers.
+A wide array of areas utilize computer scientists among them the entertainment industry,
+ engineering, government, medicine, manufacturing, science, space exploration, education
+ and communication. From its theoretical and algorithmic foundations to cutting-edge
+ developments in robotics, computer vision, intelligent systems, bioinformatics and
+ other exciting areas, a comprehensive foundation in computer science allows graduates
+ to adapt to new technologies and new ideas. Computer scientists solve complex problems
+ in order to make the world a better place.
+Currently, there's a huge demand for Computer Science graduates. In
+U.S. News & World Report's 2026 Best Jobs rankings
+, four of the top 10 jobs are technology-related, including software developer, information
+ security analyst, and data scientist.
+According to the U.S. Bureau of Labor Statistics, employment of
+software developers, quality assurance analysts, and testers
+is projected to grow 10% from 2025 to 2035, much faster than average.
+Computer systems analysts
+are projected to grow 8% over the same period.
+Careers
+Madonna University's Computer Science program equips students with the technical skills
+ and problem-solving abilities to excel in today's digital age. Our graduates are prepared
+ for a wide range of high-demand careers, including:
+Software Developer
+Computer Systems Analyst
+Information Systems Manager
+Chief Technology Officer
+Database Administrator
+Web Developer
+Cyber Security Analyst
+Computer Science Teacher
+Employers
+Our alumni have secured positions at leading tech companies such as:
+Microsoft
+Google
+Ford
+General Motors
+Quicken Loans
+Student Success Spotlight
+Sarmad is a cloud data solution architect at Microsoft Corporation in the Microsoft
+ Technology Center in Southfield, Mich., where he leads executive briefings, architecture
+ design decisions, proof of concepts and hands-on workshops with Microsoft’s largest
+ customers.
+Since graduating from Madonna University, Istephan continued his education by completing
+ a master’s degree and PhD in computer science.
+“As a student at Madonna, you get a strong sense that all faculty and staff are there
+ to help you succeed. It is easy to gain practical job experience by working as a student
+ in various career related jobs across campus.”
+Certificate of Completion
+Applied Artificial Intelligence (AI)
+The Applied AI program focuses specifically on the practical and ethical application
+ of AI technologies, going beyond the general CS curriculum. While a standard Computer
+ Science degree provides broad computing foundations, this program delves into specialized
+ topics like predictive and prescriptive modeling, multiagent coordination, hyperparameter
+ optimization, and LLM deployment. This prepares students for specific, high-demand
+ roles – including the 5,123 unique AI Engineer postings active in February 2026 alone.
+Learn more about Applied AI
+RELATED
+PROGRAMS
+Cybersecurity
+Prepares students in modern cybersecurity challenges that threaten our privacy, security,
+ and safety.
+Students will gain both the knowledge and hands-on technical skills to protect digital
+ assets from cyber criminals.
+Learn More About Cybersecurity
+Mathematics
+Learn to apply your mathematical knowledge to real world problems.
+Mathematics Program
+Have Questions?
+Ivan Gappy
+Program Director, Assistant Professor
+igappy@madonna.edu
+Ivan Gappy
+Bio
+Tanner Snyder, M.S.
+Adjunct Professor
+M.S. Oakland University
+B.S. Madonna University
+tssnyder@madonna.edu
+Tanner Snyder, M.S.
+Tanner Snyder works as a technology consultant for large financial firms. He has led
+ teams on large software projects, designed technology architecture, and directed support
+ efforts for live products. He has a special interest in Machine Learning (ML) and
+ Artificial Intelligence (AI).
+Tanner earned his Bachelor's Degree from Madonna University with a major in Mathematics
+ and a minor in Computer Science. He completed his Master's Degree in Applied Industrial
+ Mathematics at Oakland University.
+contact
+us
+ADMISSIONS
+(734) 432-5339
+admissions@madonna.edu
+REQUEST INFO
+APPLY NOW
+GIVE NOW
+36600 Schoolcraft
+Livonia MI 48150
+734-432-5300
+OU Search Ignore Start Here
+bootstrap.min.js 3.4.1
+Meta Pixel Code
+End Meta Pixel Code
+begin CBE code
+end CBE code
+Insert google analytics here
+OU Search Ignore End Here

@@ -1,0 +1,64 @@
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+= = = = = = custom/artsandsciences/main.xsl body = = = = = =
+A&S DEPARTMENTS = = = = = = = = = = = = = = = = = = = = = = = custom-as-departments
+HERO CONTENT GOES HERE
+College of Arts & Sciences Department of
+Economics
+BODY CONTENT GOES HERE
+ADD MAIN CONTENT BELOW THIS LINE
+Welcome to the
+Department of Economics
+The Department of Economics at Texas Tech University is committed to rigorous theoretical
+ and quantitative analysis in both teaching and research. We offer programs a comprehensive
+ set of undergraduate and graduate programs designed to prepare students for careers
+ in academia, industry, government, and the nonprofit sector.
+Learn More About The Department
+Join the Department of Economics at Texas Tech University for the Midwest Macroeconomics
+ Conference!
+Get More Information
+The Department of Economics
+Programs
+Undergraduate Programs
+Texas Tech University’s Department of Economics offers a rigorous undergraduate program
+ with a strong foundation in economics and flexible options to tailor studies to individual
+ goals.
+Explore Undergraduate Programs
+M.S. in Economics
+The STEM-designated Master of Science in Economics provides rigorous training in economic
+ theory, econometrics, and quantitative analysis.
+Explore M.S. in Economics Program
+Ph.D. in Economics
+The STEM-designated Ph.D. program in Economics trains skilled economists for careers
+ in research, teaching, and applied analysis across public and private sectors.
+Explore Ph.D. in Economics Program
+Job Market Candidates
+Discover top talent ready to make an impact in academia and industry. View the Department
+ of Economics job market candidates now.
+View Job Market Candidates
+This Slide Is To Repeat Using Modern Campus Element Group
+BS in Economics and Mathematics
+BS in Economics and Mathematics combines the precision of mathematics with the strategic
+ thinking of economics, equipping you with the tools needed to excel in today’s competitive
+ job market.
+Explore Program
+Discover Europe while shaping the future of energy and sustainability!
+This study abroad program combines hands-on learning in Environmental and Energy Economics
+ with unforgettable experiences, including a visit to the world-renowned Gemasolar
+ Thermosolar Plant in Seville and weekend adventures to Lisbon, Córdoba, and iconic
+ landmarks like the Royal Alcázar.
+Learn More About Studying Abroad
+End of Cell
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/economics/includes/contacts.php
+Department of Economics
+Address
+Texas Tech University, Department Of Economics, P.O. Box 41014, Lubbock, TX 79409
+Phone
+806.742.2201
+Email
+economics.webmaster@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Jun 24, 2026
+4:29 PM

@@ -1,0 +1,70 @@
+googleoff: all
+This website uses cookies to ensure you get the best experience on our website.
+Learn more
+Got it!
+googleon: all
+Facebook Pixel Code / 2060, added 8-4-2020
+End Facebook Pixel Code
+/end HFCM by 99 Robots
+Cookie consent banner https://cookieconsent.insites.com
+/.wrapbox start
+TOP AREA ==================================================
+Apply Now
+Contact Us
+<li>
+ <a href="">
+ Presidential Search Updates
+ </a>
+ </li>
+About
+Newsroom
+Give
+Library
+my.rockford.edu
+/.toparea end
+NAV
+/NAV end
+Schedule Your Financial Aid Appointment
+Rockford.edu
+/
+Admission
+/
+Afford
+/
+Schedule Your Financial Aid Appointment
+SAS - Financial Aid Appointment Request
+/.wrapsemibox end
+ROCKFORD UNIVERSITY
+5050 East State Street
+Rockford IL 61108
+815.226.4000
+Faculty & Staff Directory
+Campus Map & Directions
+Virtual Tour - Visit Campus Today
+<i class="icon-location-arrow"><a href="/sitemap/"></i> &nbsp;Site Map</a>
+Library
+Majors and Minors
+my.rockford.edu
+Online Interactive Academic Catalog
+Employment Opportunities
+Lang Wellness Center
+Compliance and Title IX
+Emergency Information
+Give
+News
+Event Calendar
+About Rockford University
+President’s Office
+Privacy Policy
+IBHE Feedback
+Scheduling Services and Rentals
+Copyright © 2026 Rockford University, all rights reserved
+/footer section end
+/.wrapbox ends
+Custom Feeds for Instagram JS
+2060 Digital? Google Code for Remarketing Tag
+------------------------------------------------
+Remarketing tags may not be associated with personally identifiable information or placed on pages related to sensitive categories. See more information and instructions on how to setup the tag on: http://google.com/ads/remarketingsetup
+-------------------------------------------------
+Monsido tracking code
+2060 Digital Pixel tracking code

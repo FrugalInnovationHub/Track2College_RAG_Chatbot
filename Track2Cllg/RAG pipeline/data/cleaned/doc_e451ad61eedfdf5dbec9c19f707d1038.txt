@@ -1,0 +1,107 @@
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+Overlay and content MUST be inside .hero
+Electrical & Computer
+Engineering
+Advance your future with hands-on electrical and computer engineering degrees in
+ Texas focused on robotics, semiconductors, embedded systems, power electronics, and
+ wireless communications.
+About the Department
+About the College
+Request Info
+Electrical & Computer Engineering at the
+Edward E. Whitacre Jr. College of Engineering
+From microchips to megawatts, our programs equip students to power modern life.
+ You’ll study everything from circuits and control systems to robotics, computing,
+ and communications — all while gaining real-world experience in cutting-edge labs
+ and industry-driven research. Whether you're interested in hardware, software, or
+ systems design, our curriculum prepares you to lead innovation across the tech landscape.
+Undergraduate
+Graduate
+Civil Ticker
+Power What’s Possible
+DRIVE REAL-WORLD INNOVATION
+Develop next-generation technologies in robotics, power systems, and embedded computing
+ with one of the most versatile and impactful engineering degrees.
+$105K/yr.
+Average Starting Salary
+State-of-The-Art
+Evelyn Davies Robotics Lab
+94%
+Job Placement At Graduation
+Research Areas
+Pulsed Power and Power Electronics (P3E)
+The Center for Pulsed Power and Power Electronics (P3E) has three primary research
+ areas:High Voltage Plasmas, Pulsed Power, and Power Electronics with applications
+ ranging from pulsed electric field, PEF, treatment of agricultural product to high
+ power microwaves, HPM.
+Learn More Here
+Computer Vision and Image/Signal Analysis
+Computer Vision and Image/Signal Analysis is an area advancing computational technologies
+ to extract or recover meaningful information from various data sets with unwanted
+ noises.
+Learn More Here
+Nanophotonics and Nanotechnology
+Nanophotonics research explores fundamental science in optics and their light-matter
+ interactions at the nanoscale, and it develops various small-scale photonic devices.
+ Nanotechnology is providing the required fabrication and measurement technologies
+ for developing such nanoscale photonic and electronic components.
+Learn More Here
+Microelectronics and MEMS
+Microelectronics and MEMS research investigates semiconductor materials, integrated
+ circuits, energy-efficient solar cells, light-emitting diodes (LEDs), sensor systems,
+ micro-actuators, and RF systems.
+Learn More Here
+See More Research
+Latest News
+Texas Tech Receives $19 Million Grant to Further Semiconductor Innovation
+The grant will support Texas Tech’s next-generation computing cluster as the university pushes and transforms semiconductor development.
+Read More Here
+Texas Tech’s Ranadip Pal Blazes Research Trails
+This Electrical & Computer Engineering professor tackles problems through a multidisciplinary approach.
+Read More Here
+NSF Awards $450,000 to Electrical Engineering Researchers to Advance Radiation-Hardened Electronics
+Read More Here
+Texas Tech Receives $4.5 Million Grant to Advance Semiconductor Research
+Engineering faculty will pursue development of wide/ultrawide bandgap semiconductors for use in harsh environments, to improve communications and more.
+Read More Here
+View All News
+Department Events
+Upcoming Events
+Dec 1:
+SWE Tutoring Study Night
+See All Events →
+Upcoming Seminars
+View Seminars Here
+Research Labs
+View Labs Here
+Faculty Openings
+View Openings Here
+With this degree, I can be a
+Renewable Energy Engineer
+and more!
+Apply Today!
+Start Your Application
+Explore Our Programs
+Schedule a Tour
+Support Our Mission
+Discover how your contribution can change the lives of students who are engineering
+ a global future!
+Support Today!
+Back to Top ↑
+Jarallax
+Include it if you want to use Video parallax
+Include it if you want to parallax any element
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/ece/includes/contacts.php
+Electrical & Computer Engineering
+Address
+Texas Tech University, Box 43102, 910 Boston Ave., Lubbock, TX 79409
+Phone
+806.742.3533
+Email
+ece@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Nov 16, 2026
+12:09 PM

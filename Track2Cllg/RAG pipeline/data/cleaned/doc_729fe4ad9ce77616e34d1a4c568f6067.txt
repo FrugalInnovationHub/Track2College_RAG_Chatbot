@@ -1,0 +1,49 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Google Tag Manager (noscript) snippet added by Site Kit
+End Google Tag Manager (noscript) snippet added by Site Kit
+Skip to content
+Give
+Apply
+BACK TO TOP
+Hero without featured image
+Sporty stripes
+Display breadcrumbs if the page has a parent.
+Admissions & Aid
+We’re Silicon Valley’s Business School. Find out how affordable Menlo College can be by exploring our Admissions and Financial Aid programs. Build your professional network through interactions with guest speakers in the classroom who represent today’s business rock stars. Taking advantage of our proximity to San Francisco, San Jose, and all points in between, you will visit top Silicon Valley companies, such as Google and Facebook. And you will garner job experience—and possibly a job offer—with Menlo College’s award-winning internship program. Ignite Your Potential.
+Apply to Menlo
+Afford Menlo
+14:1
+Student to Faculty Ratio
+2025
+Carnegie Opportunity College – Recognized for Student Access and Earnings
+99%
+of Menlo College Students Receive Institutional Grants or Scholarships
+Undergraduate Programs
+Graduate Programs
+Already Admitted to Menlo College?
+Newly Admitted Students
+MyMenlo Student Portal
+Academic Calendar
+Admitted Students Financial Aid Portal
+Admissions Events
+Contact Menlo
+Contact Admissions
+Hours: Monday-Friday
+9AM to 5PM
+(excluding college holidays)
+650.543.3753 phone
+admissions@menlo.edu
+Contact Financial Aid
+650.543.3880
+financialaid@menlo.edu
+Book an Appointment
+Form Column
+Learn More About Menlo
+Ready to explore Menlo College? Take the first step towards a rewarding academic journey. Fill out the form below to receive more information about our programs, campus life, financial aid options, and admissions process. We’re excited to connect with you and help you discover your future.
+FORM: HEAD SECTION
+THIS SCRIPT NEEDS TO BE LOADED FIRST BEFORE wforms.js
+FORM: BODY SECTION
+Images Column
+#colophon
+#page

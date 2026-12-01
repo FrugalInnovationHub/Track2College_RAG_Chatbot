@@ -1,0 +1,36 @@
+.entry-header
+Submit An Event
+« All Events
+Notices
+This event has passed.
+SMC ONLINE: Tuition & Fees Due For EP1 Start
+August 11, 2023 @ 8:00 am
+-
+5:00 pm
+Event header
+Navigation
+#tribe-events-header
+Event featured image, but exclude link
+Event content
+.tribe-events-single-event-description
+Add to calendar
+Google Calendar
+iCalendar
+Outlook 365
+Outlook Live
+Event meta
+Details
+Date:
+August 11, 2023
+Time:
+8:00 am - 5:00 pm
+Event Category:
+Enrollment Period 1
+#post-x
+Event footer
+Navigation
+#tribe-events-footer
+#tribe-events-content
+This calendar is powered by The Events Calendar.
+http://evnt.is/18wn
+.entry-content

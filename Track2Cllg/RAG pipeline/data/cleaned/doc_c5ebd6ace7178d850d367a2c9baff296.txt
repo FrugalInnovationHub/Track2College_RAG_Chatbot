@@ -1,0 +1,243 @@
+Finance
+Bachelor of Science
+Minor
+renderPageHero
+In This Section
+Undergraduate Programs
+Explore Undergraduate Degrees
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+Become a Financial Powerhouse
+Finance is the art and science of managing money. When studying finance, you gain an understanding of how capital markets and systems interact and use that information to make sound financial decisions. The finance major provides students with strong finance fundamentals but allows them to deepen their studies in one of four academic tracks: corporate finance, investment management, behavioral finance and computational finance. By their senior year, students refine their focus toward areas such as data analytics, the psychology of investing, or the mathematics of investing. Students looking for careers in investment, financial analysis, or financial planning can also prepare for the SIE (Securities Industry Essentials) exam, CFA (Chartered Financial Analyst) exam, or the CFP (Certified Financial Planner) exam. Rooted in the Benedictine value of stewardship, the program emphasizes responsible financial leadership by preparing students to help individuals, businesses, and communities manage resources wisely and sustainably.
+The major has several academic tracks to help clarify your path into the wide world of finance. Available advisement tracks:
+Behavioral Finance (includes psychology minor)
+Computational Finance (includes mathematics minor)
+Corporate Finance
+Investment Management (with CFA and CFP* certification)
+*The CFP track requires 9 additional finance and accounting credits.
+“Saint Vincent's Finance Department prepared me for my career by teaching me how to think critically, offering the opportunity to pursue a specialized finance track, and surrounding me with supportive professors. I graduated not only with a strong foundation in finance but also with lifelong friendships.”
+Justina Sirohman C’25
+Finance Analyst, Avient Corporation
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+Program Highlights
+section-intro
+container
+100% Job Placement for Finance Graduates
+Since 2012, every Saint Vincent College finance major has secured employment in the field of finance upon graduation. This track record reflects the strength of our curriculum, the dedication of our faculty, and the real-world preparation of our students.
+Certified Financial Planning Certification
+The Finance program at Saint Vincent College is a Certified Financial Planning (CFP) Registered Program meaning students may take the CFP exam upon graduation without needing additional courses. We are one of only two schools in Western PA with this distinction. SVC finance students who take the CFP exam have an 83% pass rate versus a national average of 65%.
+Exceptional Certification Exam Success
+Saint Vincent finance students consistently outperform national averages on professional certification exams. Both graduating seniors and alumni pass the Chartered Financial Analyst (CFA) and Certified Financial Planner (CFP) exams at significantly higher rates. For example, approximately 80% of our finance seniors who sit for the CFA Level I exam pass—compared to a national average in the mid-30% range.
+State-Ranked Program
+College Raptor ranks SVC’s computational finance track #1 in Pennsylvania and #15 in the U.S.A. based on the program’s academic rigor.
+SAP Business One Certification
+The McKenna School offers
+SAP Business One Certification
+. SAP’s comprehensive business software suite is utilized by thousands of prominent world-class companies such as Kennametal Inc., Heinz Corporation, KPMG, Latrobe Specialty Steel Co. and Siemens.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Careers after Saint Vincent
+A finance degree opens the door to a wide range of career opportunities. Some graduates choose commercial banking, while others in the corporate finance track join the finance departments of major corporations. Those specializing in investment management or behavioral finance often find roles at large wealth management firms or boutique investment shops.
+section-intro
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Alumni will go on to successful careers as
+Capital markets analysts
+Derivatives operations associates
+Financial analysts
+Financial advisors
+Risk management specialists
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Our students have secured jobs and internships at a variety of companies in their field such as:
+Baird
+BNY Mellon
+Covington Investment Advisors
+Federated Investors
+First National Bank
+Gaskey & Associates
+Koch Industries
+PNC
+PPG
+Stanley, Black & Decker
+U.S. Steel
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Required Curriculum
+The finance major is part of
+the Alex G. McKenna School of Business, Economics, and Government
+and supported by
+our core curriculum
+, where students delve into diverse academic subjects at both foundational and advanced levels to explore how different disciplines connect, fostering deeper self-understanding and proficiency in their chosen field of study.
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Major: Course Requirements
+The finance major offers four possible advisement tracks (and two sub-tracks), which are custom-designed for differing career paths. The program has a strong core that combines courses in corporate finance, investments, financial institutions, and international finance. Students then choose concentrations in corporate finance or financial management. Finance students work closely with their advisor to determine which path is most suitable and preferable. Students completing one of the four following tracks will graduate with a B.S. in finance.
+Corporate Finance Track (31 credits):
+BA 101 Financial Accounting II
+BA 200 Intermediate Accounting I
+BA 321 Corporate Finance II
+BA 324 Advanced Personal Financial Planning
+BA 325 Analysis of Financial Statements
+BA/EC 353 International Finance
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivatives
+BA 385 Financial Institutions
+BA 351/A Statistics and Analytics II  & Excel II Lab
+Investment Management CFA Track (31 credits):
+BA 101 Financial Accounting II
+BA 324 Advanced Personal Financial Planning
+BA/EC 353 International Finance
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivatives
+BA 367 Investment III: Alternative Assets
+BA 385 Financial Institutions
+BA 485 Financial Planning and Analysis
+BA 488 Portfolio Theory
+BA 351/A Statistics and Analytics II 4 & Excel II Lab
+Investment Management CFP Track (40 credits)
+BA 101 Financial Accounting II (Freshman year)
+BA 310 Taxes I
+BA 311 Taxes II
+BA 324 Advanced Personal Financial Planning
+BA 353/EC 353 International Finance
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivatives
+BA 367 Investment III: Alternate Assets
+BA 385 Financial Institutions
+BA 484 Risk Management
+BA 485 Financial Planning and Analysis
+BA 488 Portfolio Theory
+BA 351/A Statistics and Analytics II  & Excel II Lab
+Computational Finance Track (+Mathematics Minor) (43 credits):
+BA 101 Financial Accounting II
+BA/EC 353 International Finance
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivatives
+BA 367 Investment III: Alternative Assets
+BA 385 Financial Institutions
+BA 488 Portfolio Theory
+MA 112 Analytical Calculus II
+MA 211 Analytical Calculus III
+MA-231 Methods of Proof
+MA 251 Linear Algebra
+MA 421 Real Analysis I
+BA 351/A Statistics and Analytics II & Excel II Lab
+Behavioral Finance Track (+ Psychology Minor) (46 credits):
+BA 101 Financial Accounting II
+BA 324 Advanced Personal Financial Planning
+BA 351/A Statistics and Analytics II & Excel II Lab
+BA/EC 353 International Finance
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivatives
+BA 367 Investment III: Alternative Assets
+BA 385 Financial Institutions
+BA 488 Portfolio Theory
+PY 100 Intro to Psychology
+PY 243 Abnormal Psychology
+PY 260 Social Psychology
+PY 308 Cognitive Psychology
+PY 309 Learning
+PY 382 Psychological Assessment
+panel-inner
+Minor: Course Requirements
+Required courses
+BA 100 Financial Accounting I
+BA 320 Corporate Finance I
+BA 362 Investments I: Securities
+BA 363 Investments II: Derivative
+In addition to the above, any two of the following:
+BA 321 Corporate Finance II
+BA 324 Advanced Personal Financial Plan
+BA 325 Analysis of Financial Statements
+BA/EC 353 International Finance*
+BA 385 Financial Institutions
+BA 367 Investments III. Alt. Assets
+BA 484 Risk Management
+BA 485 Financial Planning and Analysis
+BA 488 Portfolio Theory
+* International Business majors cannot count this class toward the finance minor.
+panel-inner
+Key Courses
+Investment I:
+Securities Explore the fundamentals of investing and financial markets in this introductory course. Topics include the time value of money, investment principles, market structures, and techniques for analyzing and valuing bonds and stocks. You'll also learn about interest rates, duration, and both fundamental and technical analysis—building a solid foundation for smart financial decision-making.
+Financial Institutions
+This course explores the role financial institutions play in the economy, focusing on how they manage assets and liabilities, navigate regulations, and operate within financial markets. You'll examine interest rate structures and gain insight into how theory connects with real-world financial practices.
+Investments III:
+Alternative Assets Gain an introduction to alternative investments and their role in portfolio management. You'll explore asset classes like hedge funds, private equity, private debt, and real assets, along with their performance, fee structures, and valuation techniques. The course also covers asset class-based portfolio strategies and the rationale behind diversifying beyond traditional investments.
+panel-inner
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Accreditations and Affiliations
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+The McKenna School of Business has eight undergraduate programs and one graduate program accredited by the Accreditation Council for Business Schools and Programs (ACBSP). They are
+accounting, business administration, business data analytics, business economics, finance, international business, management, marketing, sports management, and the Master of Science in management: operational excellence
+graduate program
+.
+Attributable to our ACBSP accreditation, students receive in depth knowledge in 12 business core competency areas: accounting, management, business ethics, marketing, information systems, business finance, the legal environment of business, statistics, business policies, economics, quantitative skills and global dimensions in business.
+With a requirement for faculty professional development (e.g., publications and research) and courses primarily taught by faculty holding doctorates, the ACBSP is the leading business accreditation program devoted to teaching excellence and service to students.
+The McKenna School is also a member of the Middle Atlantic Association of Colleges of Business Administration.
+row
+contained
+Rendering #renderRow_HHProfilesByTag($rowMap $renderRowsLocation)
+Our Faculty
+Robert DePasquale
+Professor Emeritus
+Finance & Accounting
+rob.depasquale@stvincent.edu
+Aurelius Hall 310
+📌
+Faculty Emeriti | Alex G. McKenna School of Business, Economics and Government
+Martha Fusco
+Instructor
+Finance & Accounting
+martha.fusco@stvincent.edu
+724-805-2194
+|
+Aurelius Hall 311
+📌
+Alex G. McKenna School of Business, Economics and Government
+Christina Gibson
+Instructor
+Finance & Accounting
+christina.gibson@stvincent.edu
+724-805-2145
+|
+Aurelius Hall 309
+📌
+Alex G. McKenna School of Business, Economics and Government
+Thomas Holowaty
+Professor Emeritus
+Finance & Accounting
+tom.holowaty@stvincent.edu
+📌
+Faculty Emeriti | Alex G. McKenna School of Business, Economics and Government
+Christian Kalhöfer
+Professor
+Finance & Accounting
+christian.kalhofer@stvincent.edu
+724-805-2645
+|
+Aurelius Hall 213
+📌
+Alex G. McKenna School of Business, Economics and Government
+Nicholas Racculia
+Professor | Department Chair
+Finance & Accounting
+nicholas.racculia@stvincent.edu
+724-805-2899
+|
+Aurelius Hall 200
+📌
+Alex G. McKenna School of Business, Economics and Government
+<<
+<
+1
+>
+>>
+Viewing: 1-6 of 6 results
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission

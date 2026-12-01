@@ -1,0 +1,145 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+BEGIN:SKIP TO SECTION NAV
+***BEGIN: SKIP TO SECTION NAV***
+Skip To Top Navigation
+Skip To Section Navigation
+Skip To Content
+Skip To Left Navigation
+Skip To Search
+Skip To Footer
+***END: SKIP TO SECTION NAV***
+END:SKIP TO SECTION NAV
+BEGIN: Mobile Left navigation
+END: Mobile Left navigation
+***BEGIN: Mobile Navigation***
+***END: Mobile Navigation***
+CAMPUS CLOSED: Wednesday, November 25 – Sunday, November 29
+Campus will be closed from Wednesday, November 25, through Sunday, November 29, in observance of Thanksgiving.
+***BEGIN: HEADER***
+***END: HEADER***
+*** BEGIN: INTERIOR PAGE IMPACT GRAPHIC ***
+prev
+next
+*** END: INTERIOR PAGE IMPACT GRAPHIC ***
+***BEGIN: CONTENT***
+BEGIN:CONTENT
+Request Info button
+Request More Information
+Contact card
+Admissions Office
+Phone:
+719.549.2462
+Contact Admissions
+Home
+Admissions
+Find Your Place at CSU Pueblo
+Mobile Only
+EXPLORE THIS SECTION
+END Mobile Only
+WYSIWYG Text
+Your World, Your Way.
+We want
+YOU
+to join our PACK!
+Your future. Your goals.
+Your World. Your Way.
+At
+Colorado State University Pueblo
+, you'll find an affordable education, hands-on learning, and a supportive community ready to help you succeed. Visit campus for a tour or Discover Day and discover why so many students choose CSU Pueblo to build their future.
+Apply to CSU Pueblo
+Find Your Counselor
+Schedule A Tour
+Prefer to explore on your own?
+View the CSU Pueblo Digital Viewbook
+Whether you're beginning college for the first time, transferring from another institution, pursuing an advanced degree, or looking for a flexible way to learn, CSU Pueblo is here to help you take your next step.
+WYSIWYG Text
+Explore Your Admissions Path
+Choose the student type that best fits your journey.
+First-Year Students
+Explore admissions information for first-year students
+Transfer Students
+Explore admissions information for transfer students
+Graduate Students
+Explore admissions information for graduate students
+Online Students
+Explore admissions information for online students
+International Students
+Explore admissions information for international students
+Military & Veteran Students
+Explore admissions information for military and veteran students
+WYSIWYG Text
+Explore Our Colleges, Schools & Learning Options
+Discover the academic areas and flexible learning options available at CSU Pueblo.
+College of Science, Technology, Engineering, and Mathematics
+Explore the College of Science, Technology, Engineering, and Mathematics
+College of Health & Education
+Explore the College of Health and Education
+College of Humanities, Arts and Social Sciences
+Explore the College of Humanities, Arts and Social Sciences
+Hasan School of Business
+Explore the Hasan School of Business
+School of Education
+Explore the School of Education
+School of Engineering
+Explore the School of Engineering
+School of Nursing
+Explore the School of Nursing
+CSU Pueblo Online
+Explore CSU Pueblo Online
+Extended Studies
+Explore Extended Studies
+WYSIWYG Text
+Cost & Financial Aid
+A CSU Pueblo Degree May Be More Affordable Than You Think
+Explore tuition, scholarships, financial aid, and other resources designed to help make college more accessible. Our team can help you understand your options and plan your next step with confidence.
+Explore Financial Aid
+View Tuition & Costs
+Free Tuition Opportunity
+Pack Promise
+CSU Pueblo's Pack Promise Scholarship is designed for eligible Colorado residents who are first-time undergraduate or transfer students pursuing their first bachelor's degree.
+Qualifying students may receive free tuition for one year, with the opportunity to continue for up to four years by meeting enrollment and academic requirements.
+Learn More About Pack Promise
+Experience CSU Pueblo
+Visit campus, explore our spaces, meet members of the Pack, and see what makes CSU Pueblo feel like home.
+Schedule a Tour
+Explore Virtual Visits
+WYSIWYG Text
+Small Classes. Big Possibilities. One Pack.
+At CSU Pueblo, your education is personal. You'll learn in a supportive community where faculty and staff are invested in your success, hands-on experiences prepare you for what comes next, and every student has the opportunity to make their mark.
+Personal Support
+Build meaningful connections with faculty, staff, and resources designed to help you succeed.
+Hands-On Learning
+Turn classroom knowledge into real-world experience through practical learning and opportunities.
+A Community That Knows You
+Join a welcoming campus community where you can grow, connect, and belong.
+WYSIWYG Text
+Ready to Take the Next Step?
+Start your CSU Pueblo journey today. Apply, request more information, or plan a visit to see what it means to become part of the Pack.
+Apply to CSU Pueblo
+Request Information
+Schedule a Tour
+Admissions Office
+Questions? Call
+719.549.2462
+or
+contact Admissions
+.
+Discover CSU Pueblo
+Request more information about our degree programs, activities, sports, application process, and more!
+Request Information
+Advising
+The PACK Center and HSB Advising are available to assist you. Stop by or call for support. PACK: 719-549-2584, HSB: 719-549-2142, & Online: 719-549-2200.
+END:CONTENT
+***BEGIN: CALL-TO-ACTION WIDGET***
+Request Info button
+Request More Information
+Contact card
+Admissions Office
+Phone:
+719.549.2462
+Contact Admissions
+***END: CALL-TO-ACTION WIDGET***
+Back to Top
+BEGIN:GLOBAL-SCRIPTS-END
+END:GLOBAL-SCRIPTS-END

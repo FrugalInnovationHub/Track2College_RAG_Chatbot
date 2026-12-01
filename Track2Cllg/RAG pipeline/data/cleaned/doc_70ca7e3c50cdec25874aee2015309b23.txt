@@ -1,0 +1,84 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+Department of Biology
+Drury University
+>
+Department of Biology
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Courses in the department of biology are designed to provide a broad cultural education and prepare students for graduate studies, the teaching profession, medical and allied health professions and positions in resource management, environmental science and research.
+Students planning to pursue graduate studies in biology (for research or professional degrees) are strongly encouraged to consult with faculty advisors in biology to determine the best curriculum for the chosen career path.
+Opportunities to Present Your Work
+The Drury Biology program encourages students to research within their desired field. Research abstracts may then be submitted for the annual
+Science Undergraduate Research Symposium (SURS)
+. Each presentation will be eligible for up to three awards for best student research based on project quality and communication skills.
+Contact Us:
+Dr. Kevin Jansen
+Associate Professor of Biology
+Department Chair of Biology
+Mercy Science Center 113
+Office: (417) 873-7770
+kjansen@drury.edu
+Meet the Faculty
+Explore Your Options
+Our Programs
+Biology
+B.A. MAJOR
+B.S. MAJOR
+MINOR
+Environmental Biology
+MAJOR
+Exercise Physiology
+MAJOR
+MINOR
+Medical Technology
+MAJOR
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

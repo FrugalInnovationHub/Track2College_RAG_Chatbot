@@ -1,0 +1,2805 @@
+THEME DEBUG
+THEME HOOK: 'layout__inner_singlecol_section'
+FILE NAME SUGGESTIONS:
+ ✅ layout--inner-singlecol-section.html.twig
+ ✅ layout--inner-singlecol-section.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/layouts/layout--inner-singlecol-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--hero--full.html.twig
+ ✅ block--hero.html.twig
+ ▪️ block--inline-block--hero.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--hero--full.html.twig
+ ▪️ block--block-content--type--hero.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--hero.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/hero/title-above-image-full/hero~title-above-image-full.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/hero/title-above-image-full/hero~title-above-image-full.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/hero/hero.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/hero/hero.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-title--hero.html.twig
+ ▪️ field--block-content--field-title.html.twig
+ ▪️ field--block-content--hero.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Interior Architecture
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-media--hero.html.twig
+ ✅ field--block-content--field-media.html.twig
+ ▪️ field--block-content--hero.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-media.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--hero--image.html.twig
+ ▪️ paragraph--media-select--hero.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--wide.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--wide.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-media.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/hero/hero.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-body--hero.html.twig
+ ▪️ field--block-content--field-body.html.twig
+ ▪️ field--block-content--hero.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+At the intersection of architecture, conservation and design, Interior Architecture takes an innovative approach to the reuse and transformation of existing buildings. Studios focused on adaptive reuse are central to both the undergraduate and graduate programs. And unlike interior design and decoration, Interior Architecture aims to understand the design of buildings from inside out.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/hero/title-above-image-full/hero~title-above-image-full.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--hero.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ✅ block--menu-block--main--sub-navigation.html.twig
+ ▪️ block--menu-block--main.html.twig
+ ▪️ block--menu-block.html.twig
+ ▪️ block--system-menu-block.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--menu-block--main--sub-navigation.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--menu-block--main--sub-navigation.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--curated-custom--full.html.twig
+ ✅ block--curated-custom.html.twig
+ ▪️ block--inline-block--curated-custom.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--curated-custom--full.html.twig
+ ▪️ block--block-content--type--curated-custom.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-custom.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+Degree programs
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-list.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-list.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-list-rich-items--curated-custom.html.twig
+ ✅ field--block-content--field-list-rich-items.html.twig
+ ▪️ field--block-content--curated-custom.html.twig
+ ▪️ field--field-list-rich-items.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-list-rich-items.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Bachelor of Fine Arts (BFA)
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Emphasizing social and environmental responsibility, Interior Architecture’s BFA in Interior Studies teaches the spatial design skills you need to make transformative interventions for a wide variety of architectural forms.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Master of Design (MDes) in Adaptive Reuse
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Through a focus on the alteration of existing structures, the Adaptive Reuse MDes program offers deep understanding of and experience in the practice of interior interventions.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Master of Design (MDes) in Exhibition and Narrative Environments
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+In providing a clear framework for designing within museum and other storytelling spaces, the Exhibition and Narrative Environments MDes equips you to create compelling, communicative interior interventions.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-list-rich-items.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-list.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-custom.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--layered-image-community-carousel--full.html.twig
+ ✅ block--layered-image-community-carousel.html.twig
+ ▪️ block--inline-block--layered-image-community-carousel.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--layered-image-community-carousel--full.html.twig
+ ▪️ block--block-content--type--layered-image-community-carousel.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--layered-image-community-carousel.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+In the studio
+THEME DEBUG
+COMPONENT: @risd_base_theme/community-carousel/community-carousel.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/community-carousel/community-carousel.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-description--layered-image-community-carousel.html.twig
+ ▪️ field--block-content--field-description.html.twig
+ ▪️ field--block-content--layered-image-community-carousel.html.twig
+ ▪️ field--field-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+In Interior Architecture you use digital and manual means to research and recommend design alterations and renovations that give existing buildings new life. Studios focus on a wide range of approaches, from domestic to retail design, theater/production design to issues of preservation and conservation.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--full.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--full.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--full.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--full.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--full.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--full.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+Previous slide
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+Next slide
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/community-carousel/community-carousel.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--layered-image-community-carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--media-carousel--full.html.twig
+ ▪️ block--media-carousel.html.twig
+ ▪️ block--inline-block--media-carousel.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--media-carousel--full.html.twig
+ ▪️ block--block-content--type--media-carousel.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--media_carousel.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+Student work
+THEME DEBUG
+COMPONENT: @risd_base_theme/media-carousel/media-carousel.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media-carousel/media-carousel.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Daeun Kim MDes 2023
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Dongyang Chen MDes 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Vivani Uberoy BFA 2026
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Holden Rappuhn BFA 2025
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Patharin (Minnie) Suponthana BFA 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Andrea Porras BFA 2020
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-media-slides--media-carousel.html.twig
+ ✅ field--block-content--field-media-slides.html.twig
+ ▪️ field--block-content--media-carousel.html.twig
+ ▪️ field--field-media-slides.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-media-slides.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Daeun Kim MDes 2023
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Dongyang Chen MDes 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Vivani Uberoy BFA 2026
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Holden Rappuhn BFA 2025
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Patharin (Minnie) Suponthana BFA 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Andrea Porras BFA 2020
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-media-slides.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Daeun Kim MDes 2023
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Dongyang Chen MDes 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Vivani Uberoy BFA 2026
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Holden Rappuhn BFA 2025
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Patharin (Minnie) Suponthana BFA 2024
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--media-carousel--image.html.twig
+ ▪️ paragraph--media-select--media-carousel.html.twig
+ ▪️ paragraph--media-select--default.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--media-with-caption-box.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--media-with-caption-box.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Show Information
+i
+Close Information
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_close.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_close.svg'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-caption-description--image.html.twig
+ ▪️ field--media--field-caption-description.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-caption-description.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Andrea Porras BFA 2020
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--media-with-caption-box.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+image
+6
+/
+6
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media-carousel/media-carousel.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--media_carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--wysiwyg--full.html.twig
+ ✅ block--wysiwyg.html.twig
+ ▪️ block--inline-block--wysiwyg.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--wysiwyg--full.html.twig
+ ▪️ block--block-content--type--wysiwyg.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--wysiwyg.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+Alumni
+THEME DEBUG
+COMPONENT: @risd_base_theme/wysiwyg/wysiwyg.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/wysiwyg/wysiwyg.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-body--wysiwyg.html.twig
+ ▪️ field--block-content--field-body.html.twig
+ ▪️ field--block-content--wysiwyg.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Interior Architecture alumni go on to find creatively satisfying work around the world. Some launch their own practices while others join larger firms or smaller studios. In addition to practicing as interior architects, alumni make a mark as sustainability specialists, set designers, educators, home furnishings designers and more.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/wysiwyg/wysiwyg.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--wysiwyg.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--curated-custom--full.html.twig
+ ✅ block--curated-custom.html.twig
+ ▪️ block--inline-block--curated-custom.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--curated-custom--full.html.twig
+ ▪️ block--block-content--type--curated-custom.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-custom.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-list.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-list.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-list-rich-items--curated-custom.html.twig
+ ✅ field--block-content--field-list-rich-items.html.twig
+ ▪️ field--block-content--curated-custom.html.twig
+ ▪️ field--field-list-rich-items.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-list-rich-items.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Yunni Cho BRDD 21 — designer/engineer
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+A RISD|Brown Dual Degree Program alum, Yunni Cho merges knowledge of architectural principles, urban theory, and neuroscience towards designing spaces that respond to human perceptual and emotional experience. Since graduation, she has worked professionally in lighting design, exhibited internationally, and earned a PhD in civil and environmental engineering from the École Polytechnique Fédérale de Lausanne in Switzerland. Her doctoral research has led her to launch a project uniting psychiatric hospitals, cultural organizations, and academic partners across several European nations in synthesizing natural and built environments to reduce patient stress and hospital readmission.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Junho Choi MDes 14 — studio founder
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Understanding how memory and narrative shape space and place, Junho Choi and his NYC-based firm Two Point Zero imbue existing structures with an atmospheric energy that gestures to history and invites communal activity in the now. Focusing primarily on the hospitality sector, he employs adaptive reuse principles to frame guest experiences within fundamentally sound, environmentally responsible, and joyous aesthetic contexts. Take the 2023 restaurant project Moono, a transformation of the long-ago home of NYC’s first public book club into what
+Forbes
+lauds as a “timeless yet new” architectural achievement.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--list-rich-item--default.html.twig
+ ✅ paragraph--list-rich-item.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/curated-list/curated-item/curated-item.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media--list-rich-item.html.twig
+ ▪️ field--paragraph--field-media.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-media.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--media-select--list-rich-item--image.html.twig
+ ▪️ paragraph--media-select--list-rich-item.html.twig
+ ▪️ paragraph--media-select--curated-list-item.html.twig
+ ✅ paragraph--media-select.html.twig
+ ▪️ paragraph--curated-list-item.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-media-selector--media-select.html.twig
+ ▪️ field--paragraph--field-media-selector.html.twig
+ ▪️ field--paragraph--media-select.html.twig
+ ▪️ field--field-media-selector.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ✅ media--image--curated-list-item.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--curated-list-item.html.twig
+ ▪️ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/media/media.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Image
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/media/media.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/media/media--image--curated-list-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--media-select.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-title--list-rich-item.html.twig
+ ▪️ field--paragraph--field-title.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-title.html.twig
+ ▪️ field--text.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Colin Stief MDes 14 — studio principal
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-body--list-rich-item.html.twig
+ ▪️ field--paragraph--field-body.html.twig
+ ▪️ field--paragraph--list-rich-item.html.twig
+ ▪️ field--field-body.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+In co-leading Brooklyn-based design firm General Assembly, Colin Stief creates home interiors that harmonize objects, space, and the people who inhabit and interact with them. With expertise in product and spatial design and the practice of adaptive reuse—the focus of his studies at RISD—he expresses his interest in the human scale through attention to material, detail, and texture, while centering his clients’ stories and lived experiences. Alongside fellow studio partner Sarah Zames, Stief has helmed acclaimed projects in NYC, throughout New York State, and internationally.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-item/curated-item.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/paragraph/paragraph--list-rich-item.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-list-rich-items.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/curated-list/curated-list.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-custom.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--curated-cards-stories--full.html.twig
+ ✅ block--curated-cards-stories.html.twig
+ ▪️ block--inline-block--curated-cards-stories.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--curated-cards-stories--full.html.twig
+ ▪️ block--block-content--type--curated-cards-stories.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-cards-stories.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+Featured stories
+THEME DEBUG
+COMPONENT: @risd_base_theme/card-list/card-list.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card-list/card-list.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--block-content--field-pages--curated-cards-stories.html.twig
+ ▪️ field--block-content--field-pages.html.twig
+ ▪️ field--block-content--curated-cards-stories.html.twig
+ ▪️ field--field-pages.html.twig
+ ▪️ field--entity-reference.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-pages--curated-cards-stories.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--93761--card.html.twig
+ ▪️ node--93761.html.twig
+ ✅ node--story--card.html.twig
+ ▪️ node--story.html.twig
+ ▪️ node--card.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/card/card.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-image-card--story.html.twig
+ ▪️ field--node--field-image-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-image-card.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--card.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--card.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+RISD Architecture Departments Advance Sustainable Design Via Envision Resilience Challenge
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-body-card--story.html.twig
+ ▪️ field--node--field-body-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-body-card.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Students in an interdepartmental architecture “superstudio” are exploring climate impact, affordability, regenerative design, and economic resilience in Maine.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--93238--card.html.twig
+ ▪️ node--93238.html.twig
+ ✅ node--story--card.html.twig
+ ▪️ node--story.html.twig
+ ▪️ node--card.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/card/card.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-image-card--story.html.twig
+ ▪️ field--node--field-image-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-image-card.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--card.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--card.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Life After RISD: Checking in with Alum Nada Debs
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-body-card--story.html.twig
+ ▪️ field--node--field-body-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-body-card.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+The Levantine interior designer discusses her love of craft and collaboration and how her style combines Asian and Middle Eastern influences to reflect a modern Arab identity.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--93230--card.html.twig
+ ▪️ node--93230.html.twig
+ ✅ node--story--card.html.twig
+ ▪️ node--story.html.twig
+ ▪️ node--card.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/card/card.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-image-card--story.html.twig
+ ▪️ field--node--field-image-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-image-card.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'media'
+FILE NAME SUGGESTIONS:
+ ▪️ media--source-image.html.twig
+ ▪️ media--image--card.html.twig
+ ▪️ media--image.html.twig
+ ▪️ media--card.html.twig
+ ✅ media.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--media--field-media-image--image.html.twig
+ ▪️ field--media--field-media-image.html.twig
+ ▪️ field--media--image.html.twig
+ ▪️ field--field-media-image.html.twig
+ ▪️ field--image.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image_formatter'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image-formatter.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/media.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+RISD’s Sustainability Design Lab Focuses on Sheep’s Wool and Other Waste Fibers
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-body-card--story.html.twig
+ ▪️ field--node--field-body-card.html.twig
+ ▪️ field--node--story.html.twig
+ ▪️ field--field-body-card.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+Students traveled to Ocean Hour Farm in Newport, RI as part of their yearlong investigation into earth-friendly materials like wool.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card/card.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/content/node--story--card.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-pages--curated-cards-stories.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/card-list/card-list.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-link--curated-cards-stories.html.twig
+ ✅ field--block-content--field-link.html.twig
+ ▪️ field--block-content--curated-cards-stories.html.twig
+ ▪️ field--field-link.html.twig
+ ▪️ field--link.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-link.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/call-to-action/call-to-action.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/call-to-action/call-to-action.twig'
+more stories
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/call-to-action/call-to-action.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/field/field--block-content--field-link.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--curated-cards-stories.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ✅ block--risd-social-feeds-block.html.twig
+ ▪️ block--risd-social-feeds.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--risd-social-feeds-block.html.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/block/block-base.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+THEME DEBUG
+COMPONENT: @risd_base_theme/social-feature/social-feature.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/social-feature/social-feature.twig'
+Latest from @risdintar
+View all
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+1
+/
+6
+THEME DEBUG
+COMPONENT: @risd_base_theme/icons/assets/icon_ui_arrow.svg
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/icons/assets/icon_ui_arrow.svg'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/patterns/components/social-feature/social-feature.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block-base.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/block/block--risd-social-feeds-block.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/risd_base_theme/src/templates/layouts/layout--inner-singlecol-section.html.twig'

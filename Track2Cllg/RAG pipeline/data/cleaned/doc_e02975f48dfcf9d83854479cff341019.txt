@@ -1,0 +1,153 @@
+Hospitality Management
+BEGIN: PAGE CONTENT
+BEGIN: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+/
+Academics
+/
+School of Professional Studies
+/
+Departments
+/
+Hospitality Management
+END: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+BEGIN: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+Hospitality Management Department Menu
+Apply Now
+<p class="c-padding-b-10"><a href="https://welcome.citytech.cuny.edu/register/?id=fa44d793-f001-4265-bc2f-76d38569d961" >
+
+ <button type="button" class="btn btn-lg col-md-12 c-bg-yellow1 c-btn-uppercase c-margin-t-20">
+
+ <span class="c-font-dark c-font-12 c-font-bold">Request Info <i class="fa fa-chevron-right"></i></span>
+
+ </button></a>
+
+</p>
+Home
+Advisement Information
+Degrees
+Course Listings
+Meet the Chair
+Faculty/Staff
+Student Resources
+Scholarships
+Internships
+Lab Information
+Lab Uniform and Toolkit
+Uniform Ordering Steps
+Toolkit Ordering Steps
+Advisory & Partners
+Advisory Commission
+Industry Partners
+News/Events
+<li>
+
+ <a href="articulation-agreement.aspx">Articulation Agreements</a>
+
+ </li>
+<li class="c-dropdown">
+
+ <a href="#" class="c-toggler">Faculty Initiatives <span class="c-arrow"></span></a>
+
+ <ul class="c-dropdown-menu">
+
+ <li> <a href="chips.aspx">Christian Helps In Park Slope (CHIPS)</a> </li>
+
+ <li> <a href="esuth.aspx">Tourisme et Hotellerie (ESUTH)</a> </li>
+
+ </ul>
+
+ </li>
+social icons
+Follow Us On:
+CONTACT US
+300 Jay Street
+Namm Hall 220 (N-220)
+Brooklyn, NY 11201
+Email:
+HospitalityMgmt@citytech.cuny.edu
+Phone: 718-260-5630
+BEGIN: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+BEGIN: PAGE CONTENT
+Welcome to the Department of Hospitality Management
+Include jQuery and Owl Carousel
+YouTube API
+First video
+Second video
+Image
+Welcome to the Department of Hospitality Management (HMGT). For over 75 years, we have
+ been
+ providing quality service to the hospitality industry, preparing students for fulfilling
+ careers in the hospitality industry and for an ever-changing world.
+The hospitality management degree program is nimble enough to offer students the ability
+ to
+ choose electives that satisfy their interest and address their curiosity, yet focused
+ enough
+ to provide students with a specialty, should they want it. Students earn an associate in
+ applied science and a bachelor of technology with areas of focus that include food and
+ beverage management, culinary arts, pastry arts, tourism, and lodging operations.
+ Through
+ our co-curricular activities, led by our esteemed faculty members, students have
+ additional
+ opportunities to hone their professional skills and knowledge outside the classroom.
+With our partners and advisory council members, we continue to serve the needs of the
+ hospitality industry, graduating students who can identify and demonstrate skills
+ relevant
+ to the operational areas of hospitality management while also exhibiting the analytical
+ and
+ social skills essential for success in the global workplace. We utilize the dynamics of
+ collaboration in diverse settings, celebrating that we are among the most diverse
+ colleges
+ of technology in the country.
+Students are offered a combination of in-person and virtual learning and advising
+ opportunities to tap into the benefits provided by both formats in a deliberate manner.
+I invite you to explore our
+sample course of study
+, review the
+clubs
+we offer, read about
+ our dedicated
+faculty and staff
+, and to check out some recent
+news
+about
+ the
+ program.
+Follow us
+LinkedIn
+and
+Instagram
+Our Mission
+The Hospitality Management Department of New York City College of Technology educates students for careers in the hospitality industry through foundational knowledge of hospitality operations and experiences that cultivate diverse perspectives, lifelong learning, collaboration, and community engagement.
+<ul>
+ <li>Offer a comprehensive applied management curriculum</li>
+ <li>Provide students with the necessary professional and communications skills for successful careers</li>
+ <li>Foster an understanding of social responsibility through involvement in community service</li>
+ </ul>
+Our Vision
+To create an innovative learning environment that shapes leaders for a dynamic hospitality industry and an ever-changing world.
+Program Learning Outcomes
+To graduate students who:
+identify and demonstrate skills relevant to the operational areas of hospitality management.
+utilize the dynamics of collaboration in diverse settings.
+demonstrate effective communication skills.
+exhibit the analytical and social skills essential for success in the global workplace.
+value and integrate lifelong learning, civic engagement, ethical reasoning, and social responsibility.
+<p class="c-margin-t-20"> <a href = "https://www.acpha-cahm.org/" target="_blank">The Baccalaureate program is accredited by the Accreditation Commission for Programs in Hospitality Administration (ACPHA). </a></p>
+ <p>Information on enrollment trends, one year retention rates, and degree conferral can be found at following links of CityTech's Office of Assessment, Institutional Research and Effectiveness (AIRE): </p> 
+ <ul>
+ <li> <a href="https://www.citytech.cuny.edu/aire/fall-enrollment-trend.aspx" target="_blank"> Enrollment </a> </li>
+ <li> <a href="https://www.citytech.cuny.edu/aire/one-year-retention.aspx" target="_blank">Retention</a> </li>
+ <li> <a href="https://www.citytech.cuny.edu/aire/graduation-rates-assoc.aspx" target="_blank">Associate Graduation Rates</a> </li>
+ <li> <a href="https://www.citytech.cuny.edu/aire/graduation-rates-bac.aspx" target="_blank">Bachelor's Graduation Rates</a> </li>
+ </ul>
+ <p> Recent information regarding professional placement after graduation is not currently available. </p>
+The Hospitality Management Department invites you to explore for yourself the possibility of first-rate practical training combined with theoretical and liberal arts education – at an affordable cost – in the world's most dynamic city.
+<p>For more information, please contact us at <a href="mailto:HospitalityMgmt@citytech.cuny.edu"> HospitalityMgmt@citytech.cuny.edu.</a></p>
+Are you seeking academic advising? Visit the Department of Hospitality Management's
+Academic Advising Website
+, a resource for students to plan their path to graduation. For more information, please contact us at
+HospitalityMgmt@citytech.cuny.edu
+.
+END: PAGE CONTENT

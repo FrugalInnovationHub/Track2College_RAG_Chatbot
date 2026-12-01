@@ -1,0 +1,44 @@
+googleoff: all
+This website uses cookies, which are necessary to its functioning and required to achieve the purposes illustrated in the Privacy Policy. By using this website you agree to the use of the Privacy Policy, which includes the use of cookies.
+Learn more
+Close
+googleon: all
+Welcome to OU!
+Hi, I'm SoonerBot. I'm a virtual assistant and can help with your most common questions.
+How can I help you?
+OU Homepage
+Search OU
+The University of Oklahoma
+Skip Navigation
+Apply
+Code component. Use to include scripts, css, or html.
+Facebook Pixel Code
+End Facebook Pixel Code
+Code component. Use to include scripts, css, or html.
+target of accessibility skip nav
+Join the OU Family
+At the University of Oklahoma, we seek smart, motivated, and service-orientated students who will enhance our academic community.
+Code component. Use to include scripts, css, or html.
+Aplicación Para Estudiantes de Primer Año
+Por favor haz clic en el enlace de abajo para leer información en español para estudiantes de primer año.
+En español
+¿Preguntas? ¡Contáctanos!
+Admissions & Recruitment
+550 Parrington Oval
+Norman, OK 73019
+(405) 325-2151
+Accessibility
+Sustainability
+HIPAA
+OU Job Search
+Policies
+Legal Notices
+Copyright
+Resources and Offices
+OU Report It!
+Updated 8/21/2025 by
+Admissions & Recruitment
+:
+admissions@ou.edu
+Code component. Use to include scripts, css, or html.
+<sly data-sly-call=""/>

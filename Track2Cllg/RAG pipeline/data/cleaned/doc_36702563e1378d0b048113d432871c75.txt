@@ -1,0 +1,246 @@
+Modal
+Modal/Dialog Content
+Hey, Don't Go!
+Your Education Is Here.
+Take the first step. Our knowledgeable advisors will contact you within 24 hours.
+Request Information
+Apply Now
+Continue Exploring Degrees
+Home
+Admissions
+HERO
+Step Towards Your Education
+Follow this start guide for a streamlined path to earning your degree.
+Ready to Apply Now
+AIU Admissions Process
+Connect
+Apply
+Submit
+Financial Aid
+Transfer Credits
+To navigate to other tabs, use the arrow buttons or shortcut keys
+Admission page update - Add FAQs 09.06.23
+1st tab - Connect
+Connect with us
+Undergraduate, Graduate, Transfer, International Students
+An AIU admissions advisor will:
+Ask about your goals and interests
+Guide you through the admissions process
+Assist with answering your questions
+Provide information to help you choose a degree program
+Describe what to expect from your classes
+Explain the next steps to take
+Call
+855-377-1888
+, or
+request information
+to take the first step.
+Returning AIU Students
+If you previously attended AIU but didn’t graduate, you may be eligible for AIU’s re-entry process.
+Returning students can work with our dedicated re-entry teams to assist them with the necessary steps to complete to return to school.
+Call
+877-701-3800
+, or
+click here to send an email
+to talk to our Re-entry Advisors.
+Military Students
+First, speak to your Education Services Officer about your reasons for pursuing a degree as well as the details of your Tuition Assistance (TA) paperwork, Top-up benefits eligibility, and GI Bill
+®
+benefits eligibility. Then, connect with a Military Admissions Advisor who will:
+Ask about your goals and interests
+Guide you through the admissions process
+Assist with answering your questions
+Provide information to help you choose a degree program
+Describe what to expect from your classes
+Explain the next steps to take
+Call
+855-377-1888
+to take the first step.
+GI Bill
+®
+is a registered trademark of the U.S. Department of Veterans Affairs (VA). More information about education benefits offered by VA is available at the official U.S. government Web site at
+www.benefits.va.gov/gibill
+.
+MILITARY CAROUSEL
+<ol class="carousel-indicators">
+ <li class="active" data-slide-to="0" data-target="#smallCarousel"></li>
+ <li data-slide-to="1" data-target="#smallCarousel"></li>
+ <li data-slide-to="2" data-target="#smallCarousel"></li>
+ <li data-slide-to="3" data-target="#smallCarousel"></li>
+ </ol>
+College level credits
+AIU military students can earn college-level credits through the ACE program, CLEP exams, DSST exams and transfer credit review.*
+Reduced tuition
+AIU offers a 45% tuition reduction to active military undergraduate students.
+DoD MOU
+AIU is a signatory of the Department of Defense Memorandum of Understanding for Post-Secondary Educational Institutions (DoD MOU).
+Executive orders
+AIU complies with all requirements of the President’s Executive Order “Establishing Principles of Excellence for Educational Institutions Serving Service members, Spouses and Other Family Members.”
+Previous Slide
+Next Slide
+*Transfer credit is evaluated on an individual basis. Not all credits are eligible for transfer. See the University Catalog for transfer credit policies.
+AIU does not accept applications from residents of Massachusetts, New York, and certain foreign countries.
+2nd tab - Apply
+white section
+How to apply
+Our online application is designed to be quick and easy, and there is no application fee. Filling it out takes 10-15 minutes to complete, and our admissions advisors can guide you through the process if needed.
+Be ready to tell us basic information about yourself, where you’ve gone to high school and/or college, and which degree program you’re interested in.
+blue section - full width
+What’s needed if you’re a…
+Military Student
+You’ll need to complete the VA Shopping Sheet.
+Re-entry Student
+You’ll need to complete an Enrollment Agreement, General Student Disclosure Form, and Programmatic Disclosure Form (if applicable). If you were previously dismissed, contact your student management specialist to discuss whether we can assist you with your return.
+International Student
+Please also provide a college transcript or other written verification, if applicable.
+blue section #2 - full width
+Apply now! You can start now and return later to finish if necessary. Simply create an account so you can save your progress.
+Apply to AIU's Online Campus
+Apply to AIU's Atlanta Campus
+Apply to AIU's Houston Campus
+section
+white section
+FAQs
+Why do students choose American InterContintental University?
+We cater to adult students who have more than just school on their plates. We understand that our students work, have family obligations, or just need a little time for themselves occasionally. At AIU, you build your course schedule around real life, so you can pursue your degree with flexibility and convenience. We also employ industry professionals as faculty, so students can gain access to real-world knowledge and insights that are relevant to their course of study.
+Is there an application fee?
+There is no application fee for re-entry or new students.
+What is the admissions process?
+All students must complete a university application. Prospective students are encouraged to visit the AIU campus that interests them and speak with an Admissions Advisor to learn about our application process and about the academic programs best suited to their needs.
+How long does the admissions process take?
+After completing an application to the university, most students receive an admissions decision within 48 hours.
+What is the graduate admissions process?
+All graduate students must complete a university application. Students will also have the opportunity to participate in an interview with an AIU Admissions Advisor. Prospective graduate students must submit an official undergraduate transcript verifying an earned baccalaureate degree from an accredited institution with a minimum GPA of 2.0.
+3rd tab - Submit
+Submit (returning students skip to the next step)
+Supply proof of high school graduation or equivalent, as well as any college or undergrad transcripts.
+section
+Undergraduate, Military, and Transfer Students
+Proof of High-School Graduation
+You’ll need to provide proof that you graduated from high school or an equivalent program:
+High school transcript or diploma
+GED transcript or certificate
+Assist with answering your questions
+If applicable, please also provide college transcripts or military transcripts
+Proficiency in English & Math
+We require proficiency in English and math for all undergraduates, military, and transfer students. If you haven’t shown that you’re a proficient English speaker, we’ll provide an assessment of one or both of those skills. This will help us determine your proper academic placement and whether you’ll need additional support services.
+Homeschooled Students
+Homeschooled students and those who attended a high school not recognized per our admission policy must provide additional educational experience documentation.
+You will have the opportunity to submit these documents during the online application process.
+section
+International Students
+AIU will review earned credits from:
+U.S.-accredited international institutions
+Accredited Title-IV eligible institutions located abroad
+Credits evaluated by acceptable International Credential Evaluators
+Institutions accredited by an agency recognized by the U.S. Department of Education
+You will have the opportunity to submit these documents during the online application process.
+International students must have transcripts or academic records translated into English, at their own cost. Most U.S. Embassies and consulates can facilitate the process by evaluating your documents for U.S. equivalency.
+Have your school send the documentation directly to the address listed below. See our Transcript Evaluation for more details.
+If English isn’t your first language, you’ll need to provide TOEFL exam results or education records that show you’re proficient in English. See the English Proficiency page for full details.
+section
+Graduate Students
+College GPA
+Your undergraduate transcript must show a GPA of 2.0 or higher on a 4.0 scale. AIU will verify your college GPA prior to your official acceptance into your Master’s degree program of study.
+College Accreditation
+Your bachelor’s degree must have been earned at one of the following:
+An institution accredited by an agency recognized by the U.S. Secretary of Education
+An internationally-recognized foreign institution of higher education
+Non-Matriculating Graduate Admissions
+You can take graduate-level AIU courses as a non-matriculating student for one session while your official baccalaureate transcript is pending. Once we verify your documentation, you’ll be given regular student status.
+See the
+University Catalog
+for more information.
+section
+Hardware and Software Requirements
+Once you’re enrolled at AIU, as an online student, you’ll be required to use a computer as part of your studies. Having reliable access to a computer and the internet are required to be successful in your program.
+Please view our
+Hardware and Software Requirements
+for more details.
+section
+white section
+FAQs
+Where should I have my proof of high school graduation or official college transcript mailed?
+AIU Online, AIU Atlanta and AIU Houston
+Mail to:
+American InterContinental University Online, Attention: Registrar, 1750 E Golf Rd, Schaumburg, IL 60173
+What are the federal school codes?
+Online:
+014720
+Atlanta:
+E01743
+Houston:
+E01051
+4th tab - Financial Aid
+Financial Aid Resources
+There are a variety of options available for eligible students to help fund their education, including federal loans, grants, and scholarships. Start your Free Application for Federal Student Aid (FAFSA) application as soon as possible so you can be ready when the new term begins.
+Note for international students:
+Most types of financial aid in the U.S.—such as federal loans, grants, and scholarships—require students to be U.S. citizens or legal residents.
+Note for returning students:
+To help ensure that you are able to receive loans for the upcoming year, please check with Financial Aid that your most up-to-date FAFSA is on file.
+section
+Undergraduate, Transfer, Returning AIU, and Graduate Students
+View all of our financial aid resources in one place
+AIU Tuition & Financial Aid
+Walk through each step of applying for financial aid
+Step-by-Step Financial Aid Process
+See the assortment of grants and scholarships AIU offers
+Grants and Scholarships
+For help, contact Student Finance at
+877-221-5800
+, Option 4.
+Military Students
+See what AIU has to offer for U.S. Military students
+Grants and Scholarships
+View all of our financial aid resources in one place
+AIU Tuition & Financial Aid
+See the assortment of grants and scholarships AIU offers
+Grants and Scholarships
+View programs to help military spouses pay for a degree
+MyCAA Benefits for Military Spouses: A Guide
+section - only left side
+International Students
+Taking the time to learn about your options can help put an AIU education within reach.
+View all of our financial aid resources in one place
+AIU Tuition & Financial Aid
+Get answers with financial aid FAQs
+Financial Aid Guide for International Students
+5th tab - Transfer Credits
+Transfer Credits
+While you prepare for classes to begin, one of our Prior Learning Assessment Evaluators will review what credits you may be eligible to receive toward your degree requirements* and will personalize your degree plan and course sequence.
+section
+Credit Transfer Maximums
+Associate & Bachelor’s Degree Programs
+Transfer in up to 75% of the degree program’s credit requirements
+Master’s Degree Programs
+Transfer in up to 12 credit hours
+section
+Learn More About Prior Learning Credit
+General Resources
+See how you can utilize your prior learning experiences for credit
+AIU’s Prior Learning Credit Guidelines
+Walk through how transfer credits work
+Transfer Credit Guide
+See how your knowledge and skills can be applied towards your degree
+4 Ways to Earn College Credit for Life Experience
+What to know when transferring from a county college
+6 Things to Know About Transferring Credit from Community College
+Military Resources
+See how you can receive transfer credits for qualifying military training
+AIU’s MOS Pledge
+See how AIU supports U.S. Air Force students
+AU-ABC business Degree for CCAF Graduates
+Get an overview of prior learning credit for Military students
+Military Credits at AIU
+section
+FAQs
+Does AIU support the transfer of undergraduate credit from other colleges or universities?
+In applicable academic programs and pending academic review, eligible transfer undergraduate credit may be accepted by AIU from any United States institution accredited by an agency recognized by the U.S. Secretary of Education. In addition, AIU will review requests for transfer credit from international higher education institutions.
+See the Transfer Student Admissions section of this website for further information related to transfer of undergraduate credit, and for information related to the assessment of prior learning for degree completion programs. Acceptance of transfer credit is at the sole discretion of AIU*.
+Does AIU support the transfer of graduate credit from other colleges or universities?
+In applicable academic programs and pending academic review, eligible transfer credit may be accepted by AIU from any United States institution accredited by an agency recognized by the U.S. Secretary of Education. In addition, AIU will review requests for transfer credit from international higher education institutions. Academic graduate credit from other institutions may be accepted, but cannot exceed 12 credits. Acceptance of transfer credit is at the sole discretion of AIU.*
+*Transfer credit is evaluated on an individual basis. Not all credits are eligible to transfer. See the University Catalog for transfer credit policies.
+What Students Are Saying About Their AIU Experience
+Honestly, the reason that I picked AIU is because this university took all of my credits that I previously had. I already had an associate's and a couple certificates, and they took every single credit.
+Roniesha C.
+2024 Graduate, Bachelor of Business Administration

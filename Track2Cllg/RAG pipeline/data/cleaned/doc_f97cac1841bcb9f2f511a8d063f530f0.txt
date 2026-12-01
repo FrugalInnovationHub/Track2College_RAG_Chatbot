@@ -1,0 +1,26 @@
+.entry-header
+.featured-image
+Primarily a research-oriented program, the Ph.D. offers a wide variety of specializations in electrical, computer, and biomedical engineering.
+Request Information
+Specializations
+Acoustics and underwater acoustics
+Biomedical engineering
+Circuits and devices
+Communication theory
+Computer architectures and digital systems
+Computer networks
+Digital signal processing
+Embedded systems and computer applications
+Fault-tolerant computing
+Materials and optics
+Systems theory
+Entry Term
+Fall/Spring/Summer
+.entry-content
+Course Schedule
+Course Descriptions
+Catalog Information
+.program-links
+Department Website
+Admission Information
+Apply

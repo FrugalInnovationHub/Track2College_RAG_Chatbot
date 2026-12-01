@@ -1,0 +1,61 @@
+Undergraduate Admissions
+Welcome to Baylor! We’re so glad you’re here. Whether you’re just starting to explore your college options, or you’re a lifelong Baylor fan, we hope you’ll find what you’re looking for as you take the next step in your education. Take a look around and reach out if you have any questions.
+Sic ‘Em Bears!
+Explore
+<i class="fa-regular fa-check"></i>
+Apply
+Apply now to experience the excellence, traditions and community as a Baylor Bear!
+Learn More
+<i class="fa-regular fa-envelope-circle-check"></i>
+Request Information
+Whether you're the world's biggest Baylor Fan, just getting to know us, or somewhere in between, sign up here to receive more information.
+Learn More
+<i class="fa-regular fa-location-dot"></i>
+Visit
+Virtual and in-person options to see everything that Baylor has to offer.
+Learn More
+<i class="fa-regular fa-diploma"></i>
+Scholarships
+Explore the many ways to make a Baylor education fit your family's budget.
+Learn More
+.uiWidget-cards-container-no-gradient
+Academics
+At Baylor, students are challenged to think beyond the classroom by actively participating in domestic and global research, engaging in study abroad opportunities, and utilizing the resources of the university to lay the groundwork for a successful future.
+.uiWidget-cards-container-no-gradient
+Research/R1
+Learn more about the ways research by Baylor’s faculty impacts the world. Their work, enhanced by a culture of collaboration across the disciplines, is fully aligned with the aspirations of a Christian research university dedicated to unleashing faculty and students alike to discover meaningful solutions for the betterment of the world.
+.uiWidget-cards-container-no-gradient
+Athletics
+Baylor is a charter member of the Big 12 Conference and offers the thrill and excitement of Division 1 athletics! Learn more about our national championship-winning teams along with our club and intramural sport offerings.
+.uiWidget-cards-container-no-gradient
+Student Life
+From deep-rooted traditions to 375+ student organizations, Baylor has a vibrant campus culture that cares deeply for one another and helps to foster leadership skills, lasting friendships and deep affinity for our university home.
+.uiWidget-cards-container-no-gradient
+Spiritual Formation
+Baylor holds firmly to the conviction that the world needs a preeminent research university that is distinctly Christian. However, we welcome students from any or no faith background, including those from about 40 different religious affiliations as part of our undergraduate student body.
+.uiWidget-cards-container-no-gradient
+Waco Community
+Located in the heart of Texas, Waco is the perfect mid-size city which offers the exciting amenities and attractions of a large city with the familiar comfort of a smaller town. Learn more about why Waco is an essential piece of the Baylor experience!
+<i class="fa-regular fa-address-card"></i>
+Meet Your Counselor
+<i class="fa-regular fa-money-bill-transfer"></i>
+Deposit
+<i class="fa-regular fa-calculator"></i>
+Cost Planner
+<i class="fa-regular fa-window"></i>
+Virtual Tour
+<i class="fa-regular fa-graduation-cap"></i>
+Majors
+<i class="fa-light fa-building-columns"></i>
+13
+Most sought after Colleges and Universities in the United States from Bold.org Scholarship Blog
+<i class="fa-light fa-users"></i>
+27
+Average Class Size
+<i class="fa-light fa-briefcase"></i>
+94
+Of students find jobs or start graduate school within six months of graduation
+<i class="fa-light fa-books"></i>
+10
+Consistently ranked in the top 10 entrepreneurship programs in the U.S. by U.S. News & World Report
+/content

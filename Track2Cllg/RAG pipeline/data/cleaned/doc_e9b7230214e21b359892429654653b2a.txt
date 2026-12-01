@@ -1,0 +1,66 @@
+Output current section Name
+Visual Arts
+.main .section
+** End T4 Header **
+** Start T4 live content **
+Meet Us
+Student painting a mural on campus, ACT Building
+The Division of Visual Arts at Texas Woman’s University, will educate and empower you to become a leader through excellence in the Visual Arts. We offer a variety of ways for you to engage in art making through practical experience with materials, the study of art theory and history, and critical thinking. As a student in our program, you will generate new viewpoints within your chosen art discipline, and you will be encouraged to contribute to your community by utilizing new dialogues developed through visual art.
+Our dedicated
+faculty and staff
+will build your awareness of creative and aesthetic inquiry, historical and contemporary trends, and professional practices while empowering you to create a personal voice in the Visual Arts. In addition to serving as mentors and educators, our faculty and staff are active in the pursuit of excellence within their disciplines.
+We offer
+exhibitions and programming
+, supportive student communities and numerous opportunities for you to engage with professionals and peers in the Visual Arts.
+Three-across tiles with text below (General) (ID# 532) 2016-text/html
+Explore our Programs
+MA - Art History & Visual Culture
+MFA - Studio Art
+Art Education - BFA
+Graphic Design - BFA
+Studio Art - BFA
+Art History & Visual Culture - BA
+END row
+/ Three-across tiles with text below (General) (ID# 532) 2016-text/html
+Featured Events (General) Content Type #260
+Featured Events
+See More Events
+Dec 4
+THE ART OF AMYLOID | Emma Camp
+Tue, Feb 16, 2027
+Fine Arts Building Tours
+/.section
+BEGIN script to remove Featured Events section when it contains no events
+END script to remove Featured Events section when it contains no events
+Feature Department News (310) 2016-text/listing-page
+News
+More news & events
+^^ Department featured news listing #267 ^^
+News Teaser(308) 2016-text/featured-news
+Alumna’s mural brings new life to Oak Cliff
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+TWU professor Sheli Petersen wins U.K. book award
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+National arts group recognizes TWU professor, alumna
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+TWU celebrates Circle of Light Dec. 4
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Griffiths manifests A Yellow Rose into the world
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+A Yellow Rose Project opens Aug. 11
+/ News Teaser(308) 2016-text/featured-news
+^^ End Department featured news listing #267 ^^
+/ Featured Department News (310) 2016-text/listing-page
+Careers in Visual Arts
+Our programs are designed to prepare visual artists, scholars and educators who are well grounded in studio art practices, art history, art criticism and professional art practices. Graduates of our degree programs serve as teachers, leaders and art professionals in a variety of fine art, educational and commercial art fields. From graphic designer to photographer to museum curator, we can help you transform your future into a masterpiece!
+Request more information
+navigation object : Date Modified
+Page last updated 10:22 AM, November 9, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

@@ -1,0 +1,157 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Physics
+We aspire to help students forge tools to reveal the stunning quantitative vistas on our universe. Given the various trajectories of Hamilton students, this education prepares students for physics graduate school; supports students in their pursuit of different quantitative interests including engineering, chemical physics, and careers where quantitative analysis is employed; fulfills the one-year introductory physics requirements for students pursuing health professions, chemistry, and graduate work in other sciences; and includes courses accessible to students across the campus with a wide variety of interests and mathematical backgrounds.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At Hamilton, physics students learn in small classes with faculty members who offer one-on-one encouragement, personal direction, and research opportunities suited to their needs. Lab work is central to their studies, and senior projects often produce results that are presented at conferences or published in journals.
+Prospective engineers
+will be interested in Hamilton’s five-year, combined-degree programs with Columbia University, the Thayer School of Engineering at Dartmouth College, Rensselaer Polytechnic Institute, and Washington University in St. Louis. Astronomy is a minor within the department.
+Students Will Learn To:
+Exhibit broad understanding in foundational physics
+Use foundational physics to analyze a diverse set of complex problems
+Demonstrate skills for experimental physics
+Demonstrate skills in technical communication
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Introduction to Astronomy
+A description of the universe, starting with the appearance and organization of the solar system and working outward. Development of the heliocentric view. Observational deduction of properties of stars. Stellar evolution and its relation to pulsars and black holes. Galaxies and the structure and history of the universe.
+Explore these select courses:
+Physics and Art
+This course is a survey of some of the interesting ways in which fine art intersects math and physics. The curriculum consists of six topics in which some juxtaposition of physics and art is present; in some cases physics is relevant to the context of the art, in some case to the content of the art, and in some cases, both. We begin with some of the earliest works of art and proceed chronologically, including cave paintings and radiocarbon dating, the Archimedes palimpsest and imaging techniques, and the drip paintings of Jackson Pollock and their connection to chaotic motion and fractals.
+The Mechanical Universe
+The first semester of a sequence of physics courses for students interested in physical sciences, math or engineering. Normally the first course for students who plan to major or minor in physics. Introduction to principles governing the motion of a particle and of systems of particles. Kinematics and dynamics; energy, linear momentum, angular momentum and conservation laws. Introduction to the laws of special relativity.
+Quantum Physics
+Wave-particle duality, the nuclear atom, the development of Schrödinger’s wave mechanics and the quantum theory of atoms.
+General Relativity
+An introduction to the physics and mathematics of space-time geometry including Einstein’s special and general theories of relativity with applications to black holes, gravitational waves, and cosmology.
+Electromagnetic Theory
+Intensive study of Maxwell’s equations in both differential and integral form; electrostatics and electro-dynamics; special relativity; and the transformation of electromagnetic fields. Introduction to electromagnetic waves and dielectric and magnetic materials.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Mike McCormick
+﻿
+Joel W. Johnson Family Professor of Environmental Science, Professor of Biology, Chair of Physics
+mmccormi@hamilton.edu
+Areas of Expertise
+Environmental geomicrobiology, specifically cell/mineral interactions; fate of environmental contaminants; solid-state respiration by bacteria; and molecular microbial ecology
+Katherine Brown (Jones-Smith)
+﻿
+Professor of Physics
+kjonessm@hamilton.edu
+Areas of Expertise
+fractal analysis of Jackson Pollock drip paintings; theoretical cosmology; and non-Hermitian quantum mechanics
+Charles Collett
+﻿
+Assistant Professor of Physics
+cacollet@hamilton.edu
+Areas of Expertise
+Experimental condensed matter, electron spin resonance spectroscopy and related electronics, computations and simulations to improve both research and teaching
+Viva Horowitz
+﻿
+Associate Professor of Physics, Director of Chemical Physics
+vhorowit@hamilton.edu
+Areas of Expertise
+Experimental condensed matter
+Theodore Jacobson
+﻿
+Visiting Assistant Professor of Physics
+tjacobso@hamilton.edu
+Areas of Expertise
+Nonperturbative aspects of quantum field theory, theoretical particle physics, lattice gauge theory
+Gordon Jones
+﻿
+Stone Professor of Natural History, Director of Chemical Physics
+gjones@hamilton.edu
+Areas of Expertise
+neutron spin filters and angular correlations in neutron decay
+Adam Lark
+﻿
+Associate Professor of Instruction for Physics
+alark@hamilton.edu
+Areas of Expertise
+Exoplanet detection, physics education research, and electronics
+Seth Major
+﻿
+Litchfield Professor of Astronomy
+smajor@hamilton.edu
+Areas of Expertise
+quantum gravity, quantum geometry, general relativity and quantum gravity phenomenology
+Ariel Rock
+﻿
+Visiting Assistant Professor of Physics
+arock@hamilton.edu
+Areas of Expertise
+Particle physics, particle phenomenology, supersymmetry, neutrino mixing
+Megan Marshall Smith
+﻿
+Assistant Professor of Instruction in Physics
+mdsmith@hamilton.edu
+Areas of Expertise
+computational physics, black holes, and astrophysical plasmas
+Wren Vetens
+﻿
+Visiting Assistant Professor of Physics
+wvetens@hamilton.edu
+Areas of Expertise
+Particle physics, flavour physics, hadronic physics, future detectors
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Taylor Science Center houses the offices for faculty members in physics. The complex contains an atrium with a coffeehouse, an auditorium, and more than 100 teaching and student research laboratories.
+Virtual Tour
+﻿
+Assistant Professor of Physics Viva Horowitz (center) with summer researchers Maya Kannan ’25 (left) and Sara Conti ’27.
+Clare Munroe in a Chemical Physics lab in the Taylor Science Center.
+Left to right, Caitlyn Altermatt ’22, James Adler ’22 and Bess Lawrence ’23, work on a thermal evaporator in the Burson physics lab in the Taylor Science Center.
+Peters Observatory
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in physics are pursuing careers in a variety of fields, including:
+Optical Physicist, NASA Headquarters
+Mechanical Engineer, U.S. Navy
+Professor of Physics, University of Michigan
+Materials Science Engineer, United Technologies Carrier Corp.
+Associate Editor, McGraw-Hill
+Engineer, General Motors
+Senior Scientist, Lawrence Berkeley National Laboratory
+Director, Global Financial Systems, Foster Wheeler Corp.
+Physics Teacher, Natick Public Schools
+END: WYSIWYG
+Explore Hamilton Stories
+Physics Students Contribute Research on a Microscopic Level
+﻿
+“This project really taught us that to answer the big questions, sometimes you have to ask a bunch of little questions,” said Sara Cont ’27, who, with Maya Kannan ’25 and Madeleine Petro ’25 embarked on a trailblazing physics project this summer under the guidance of Assistant Professor of Physics Viva Horowitz.
+Pearle Publishes Paper Extending an Old Theory
+﻿
+“Relativistic collapse model with quantized time variables,” co-authored by Professor of Physics Emeritus Philip Pearle, was recently published in Physical Review A 112.
+2022 Contact Info
+Contact
+Department Name
+Physics Department
+Contact Name
+Mike McCormick, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Email
+physics@hamilton.edu
+END: 2022 Contact Info

@@ -1,0 +1,64 @@
+Apply to Molloy
+We're excited you're taking the next step. Whether you're a first-year student, transfer, or graduate applicant, we've made the application process as straightforward as possible. Find your path below and get started today.
+First-Year Student Application
+Apply directly through the Common App, Molloy Portal or through Direct Admissions. No matter how you apply, you'll need to create your admissions account with Molloy. Once it is created, can log in at any time to complete or update your application, view status and decision updates and much more.
+Use the Common App
+Molloy Application Portal
+Niche Direct Admissions
+Already Applied?
+Log in at any time to complete or update your application, view status and decision updates and much more.
+Log Into Your Account
+Transfer Application
+Thinking about transferring to Molloy? We welcome students from community colleges and four-year institutions alike. Review our transfer requirements and apply through the Molloy Portal.
+Transfer Application
+Already Applied?
+Log in at any time to complete or update your application, view status and decision updates and much more.
+Log Into Your Account
+Graduate + Doctoral Application
+Ready to advance your career? Molloy offers graduate and doctoral programs programs across a range of disciplines. Apply through the Molloy Portal to get started.
+Start Your Application
+Already Applied?
+Log in at any time to complete or update your application, view status and decision updates and much more.
+Log Into Your Account
+macro: getLeftNavLinks
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFolderLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+Contact Us
+Office of Admissions
+Wilbur Arts Center, Room 226
+1000 Hempstead Avenue
+Rockville Centre, New York 11570
+516.323.4000
+admissions@molloy.edu
+Mia - AI Recruiter
+Call Anytime - 24/7/365
+Speaks dozens of languages
+516.219.0178

@@ -1,0 +1,81 @@
+#main_content
+Main Content will go here: regions[content]
+Template file: sites/all/themes/custom/uicrec/templates/region/region.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/block/block.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/node/landing_page_-_paneled/ds-reset- -node-paneled-landing-page-full.tpl.php
+What type of applicant are you?
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+First Year
+Current high school students (including those with college credit) or high school graduates who have not attended a college/university.
+Deadlines
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-unformatted- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Spring 2027 First Year -
+October 1, 2026
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Fall 2027 First Year Regular Decision -
+February 1, 2027
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-unformatted- -deadlines.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view- -deadlines.tpl.php
+First Year Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Transfer
+Students who have earned college credit since graduating from high school.
+Deadlines
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-unformatted- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Spring 2027 Transfer -
+October 15, 2026
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Fall 2027 Transfer Nursing -
+January 15, 2027
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+Fall 2027 Transfer -
+April 1, 2027
+*
+Online programs
+may have different deadlines and more admission terms. Check with your program directly.
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-fields- -deadlines.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view-unformatted- -deadlines.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/views/deadlines/views-view- -deadlines.tpl.php
+Transfer Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+International
+Students who have studied at a foreign secondary school or university or require a visa to study in the U.S.
+Deadlines
+Same as First Year or Transfer
+International Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Readmission
+Former degree-seeking undergraduate students returning after two or more terms away from the university.
+Deadlines
+Same as Transfer
+Readmission Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Second Bachelor's Degree
+Applicants who have already earned a bachelor’s degree and want to pursue a second degree in a different field.
+Deadlines
+Same as Transfer
+Second Bachelor's Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+Nondegree
+Applicants wishing to take UIC courses without working towards a UIC degree.
+Deadlines
+Same as Transfer
+Nondegree Requirements
+/Template file: sites/all/themes/custom/uicrec/templates/field-collection/ds-reset- -field-collection-item-field-six-panel-content.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/node/landing_page_-_paneled/ds-reset- -node-paneled-landing-page-full.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/block/block.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/region/region.tpl.php
+/#main_content

@@ -1,0 +1,84 @@
+Hi, I'm Roscoe!
+Hi! I'm Roscoe! I'm a virtual assistant here to answer your questions.
+How can I help you?
+Apply
+Visit
+Give
+|
+Alumni
+Parents
+Offices
+TCNJ Today
+UberMenu [Configuration:main] [Theme Loc:ubermenu] [Integration:api]
+Skip Navigation
+Admissions Menu
+End UberMenu
+Undergraduate
+Admissions
+Request Info
+Undergraduate
+Admissions
+Request Info
+<a href="https://admissions.tcnj.edu/admissions_deadlines/summer-campus-tours/">
+</a>
+Early Action Now Available for First-Year Applicants! Deadline: November 1, 2026
+Welcome to TCNJ
+Come make connections, explore your passions, and forge a bright future at The College of New Jersey. Here on our beautiful, tree-lined campus, you’ll find an inclusive community of diverse learners who balance rigorous academics with full social and extracurricular schedules. This is a place to get inspired, build meaningful friendships, and gain the mentorship and guidance to help prepare you for a world of career options.
+START video embed REVOLUTION SLIDER 6.7.12
+Runtime Modification - Img tag is Still Available for SEO Goals in Source - <img src="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="Slide" title="Early Action Now Available for First-Year Applicants! Deadline" class="rev-slidebg tp-rs-img rs-lazyload" data-lazyload="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/transparent.png" data-bg="c:#ffffff;" data-no-retina="">
+END REVOLUTION SLIDER
+Choose from 160+ programs
+or design your own experience
+Explore Academics
+Browse Programs
+Apply
+START visittcnj REVOLUTION SLIDER 6.7.12
+Runtime Modification - Img tag is Still Available for SEO Goals in Source - <img src="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="campus tour" title="site-admissions-home-parallax-tour-FINAL-090821-min" width="1920" height="1280" class="rev-slidebg tp-rs-img rs-lazyload" data-lazyload="//admissions.tcnj.edu/wp-content/uploads/sites/186/2021/09/site-admissions-home-parallax-tour-FINAL-090821-min.jpg" data-parallax="5" data-no-retina="">
+Visit TCNJ
+Our scenic campus is located in suburban Ewing and near Trenton, the state capital. Here, you’ll find an idyllic mix of historic buildings and cutting-edge facilities. You’ll also find a warm welcome from the faculty you’ll learn from — and students you’ll learn with.
+Campus Tour
+TCNJ Virtual Tour
+Lions Day Open Houses
+END REVOLUTION SLIDER
+Our numbers speak volumes
+Meeting student needs academically, financially, and socially is our top priority, so we can support student success. The outcome? TCNJ has a very high four-year graduation rate — and students who finish in four years pay less, borrow less, and launch careers more quickly.
+START stats REVOLUTION SLIDER 6.7.12
+Runtime Modification - Img tag is Still Available for SEO Goals in Source - <img src="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="Slide" title="Early Action Now Available for First-Year Applicants! Deadline" class="rev-slidebg tp-rs-img rs-lazyload" data-lazyload="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/transparent.png" data-bg="c:#fdd700;" data-no-retina="">
+450+
+4-year graduation rate among the nation’s traditional, four-year public universities — IPEDS, 2023
+—
+Integrated Postsecondary Education Data System (IPEDS)
+employers recruiting TCNJ students
+9th highest
+*
+5-year average
+91%
+of students return sophomore year
+83%
+on-campus first-year students
+END REVOLUTION SLIDER
+START connect REVOLUTION SLIDER 6.7.12
+Runtime Modification - Img tag is Still Available for SEO Goals in Source - <img src="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="counselor" title="site-admissions-home-parallax-counselors-FINAL-090821-min" width="1920" height="1280" class="rev-slidebg tp-rs-img rs-lazyload" data-lazyload="//admissions.tcnj.edu/wp-content/uploads/sites/186/2021/09/site-admissions-home-parallax-counselors-FINAL-090821-min.jpg" data-parallax="5" data-no-retina="">
+Our team is here to help
+Ready to apply? Let us know if you need any assistance. Getting started can be overwhelming, but our admissions team is here to support you at every step. If you have any questions about TCNJ or your application, please reach out. We love getting to know our future students.
+Start your Application
+Register for a Virtual Info Session
+Connect with a Counselor
+END REVOLUTION SLIDER
+We can’t wait to meet you
+TCNJ offers boundless opportunities for students to grow, connect, explore, and succeed. We foster a lively, accepting community that prepares students both academically and experientially as they pursue their interests—in the classroom, abroad, or in one of our 200+ clubs and organizations. People often say that the minute they step on campus, they feel at home here. We want students to find their place at TCNJ—and thrive.
+<p style="text-align:center"><img alt="Grecia" style="width:100px;height:100px" src="https://admissions.tcnj.edu/wp-content/uploads/sites/186/2020/06/grecia-head-shot.png" /></p>
+Grecia Montero
+Executive Director of Admissions
+START nextsteps REVOLUTION SLIDER 6.7.12
+Runtime Modification - Img tag is Still Available for SEO Goals in Source - <img src="//admissions.tcnj.edu/wp-content/plugins/revslider/sr6/assets/assets/dummy.png" alt="" title="academics-site-home-parallax-next-steps-FINAL-092719-min.jpg" width="1920" height="1280" class="rev-slidebg tp-rs-img rs-lazyload" data-lazyload="//admissions.tcnj.edu/wp-content/uploads/sites/186/revslider/next-step-2020/academics-site-home-parallax-next-steps-FINAL-092719-min.jpg" data-parallax="14" data-no-retina="">
+Take the next step
+Request Info
+Apply
+Visit
+END REVOLUTION SLIDER
+More choices for you
+Graduate Admissions
+Summer Programs
+Winter Programs
+Pre-College Programs

@@ -1,0 +1,176 @@
+Chemistry
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Science and Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_2934217985b2c096e6039c (end)
+#section_6014018695b2c096e60398 (end)
+.widget-area (end)
+#element_20583551315b2c096e6039e (end)
+Chemistry at Adams State University
+<i class="fas fa-film"></i>
+Meet Coleton Haight
+The chemistry degree program at Adams State prepares you to succeed in advanced degree programs, for jobs in industry, or to teach in secondary schools. You’ll begin with a study of the principles and applications of chemistry before delving into advanced topics. You’ll get hands-on experience working with state-of-the-art laboratory instruments, as you design scientific experiments, conduct research, analyze data and interpret results.
+As you complete your coursework, you’ll have opportunities to work independently and with your classmates as productive members of a group. Upon graduation, you’ll understand the connections between chemistry/biochemistry and society, the environment, and technology.
+Bachelor of Science
+with areas of emphases in
+Chemistry
+Biochemistry
+Bachelor of Arts
+with areas of emphases in
+Chemistry
+Chemistry for Allied Health Professions
+Chemistry (Science Education – Secondary Teacher Licensure)
+#block_2599751225b2c096e64bad (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_20783885835b2c096e65bb4 (end)
+Degree Maps
+Academic Catalog
+Learning Outcomes
+#block_13528746055b2c096e65bb7 (end)
+.col-sm-3 (end)
+.row (end)
+#element_12856075865b2c096e6039f (end)
+#section_13116512315b2c096e6039d (end)
+.tb-loader (end)
+.parallax-figure (end)
+Chemistry Department Highlight
+.tb-headline (end)
+#element_14384371685b2c096e603a1 (end)
+Hands-On Experience
+The Chemistry Department is committed to providing students with significant hands-on experience using modern instrumentation and techniques. Thus, all equipment and instrumentation is available for student use.
+Major items of equipment include:
+Thermo Nicolet Fourier transform infrared spectrometer; Perkin-Elmer FT-IR spectrometer; Shimadzu ultraviolet-visible spectrometer; Perkin-Elmer and Varian capillary gas chromatographs; Varian gas chromatograph-mass spectrometer with auto-sampling; Varian fast sequential atomic absorption spectrometer with graphite furnace and auto-sampling; Hewlett-Packard quaternary high performance liquid chromatograph; BAS cyclic voltammeter; Anasazi EFT-60 nmr spectrometer; Varian fluorescence spectrophotometer; Napco ultracentrifuge; Nitrogen and Nd-YAG lasers.
+#block_21294267015b2c096e6b608 (end)
+.col-sm-9 (end)
+<i class="fas fa-fire-extinguisher" style="width: 100px"></i>
+Opportunities
+Adams State focuses on student experience and student outcomes by offering internships and independent research.
+.content (end)
+.tb-icon-box (end)
+#block_16896205525b772c02a8b3c (end)
+.col-sm-3 (end)
+.row (end)
+#element_16086672515b2c096e603a2 (end)
+#section_3086859505b2c096e603a0 (end)
+Chemistry Department Outcomes
+.tb-headline (end)
+#element_13427453615b2c096e603a4 (end)
+.col-sm-1 (end)
+75
+%
+Pharmacy school acceptance rate for Chemistry majors
+.tb-milestone (end)
+#block_2207876695b995c404844e (end)
+.col-sm-5 (end)
+80
+%
+Graduate school acceptance rate for Chemistry majors
+.tb-milestone (end)
+#block_4125750445b995c7b43e6f (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_7255786775b2c096e603a5 (end)
+Small class sizes combined with a state of the art instrumentation laboratory provide students with ample opportunities to master their subject matter. With a chemistry degree you can head to graduate or medical school, work in industrial or government positions or teach. A degree in chemistry from Adams State University opens the door to a wide selection of careers.
+#element_5815354535b2c096e603a6 (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 110px"></i>
+Preparation for
+Graduate school
+Pharmacy school
+Medical school
+Dental school
+Veterinary school
+Other professional schools
+.content (end)
+.tb-icon-box (end)
+#block_11227610935b2c096e76d7c (end)
+.col-sm-5 (end)
+<i class="fas fa-briefcase" style="width: 100px"></i>
+Careers
+Research and development
+Forensic science
+Chemical engineering
+Chemical technology
+Medical technology
+Environmental chemistry
+Chemical and instrument sales
+Toxicology
+.content (end)
+.tb-icon-box (end)
+#block_6278433405b2c096e781e3 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_2319333185b2c096e603a7 (end)
+#section_1944851045b2c096e603a3 (end)
+SACNAS Society
+Advancement of Chicanos/Hispanics and Native Americans in Science
+#block_8188643155b993a0593dec (end)
+.col-sm-4 (end)
+Adams Atoms
+Chemistry Club
+Affiliated with the American Chemical Society
+#block_8012779715b2c096e7daa6 (end)
+.col-sm-4 (end)
+Chemistry Magic Show
+This entertaining show helps build interest in the sciences
+#block_1477222725b2c096e7edf0 (end)
+.col-sm-4 (end)
+.row (end)
+#element_75147205b2c096e603a9 (end)
+Porter Scholars in Science & Mathematics
+Competitive Scholarship
+#block_21408948875c6c755d40539 (end)
+.col-md-6 (end)
+Pre-Health Programs
+#block_5163643475c6c75602ad5c (end)
+.col-md-6 (end)
+.row (end)
+#element_10813886015c6c7510ee30f (end)
+#section_13763124285b2c096e603a8 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Chemistry Department Faculty
+.tb-headline (end)
+#element_14017907435b2c096e603ab (end)
+Christina Miller, Ph.D.
+Professor of Chemistry
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9448286925b2c096e83adc (end)
+.col-md-3 (end)
+Frank Novotny, Ph.D.
+Professor of Chemistry
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_14000243055b2c096e84c74 (end)
+.col-md-3 (end)
+Chris Adams, Ph.D.
+Program Chair, Professor of Chemistry and Physics
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_18107214935b2c096e85c26 (end)
+.col-md-3 (end)
+Umesh Bhattarai, Ph.D.
+Associate Professor of Chemistry
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_14334121475b2c096e86be4 (end)
+.col-md-3 (end)
+.row (end)
+#element_6102795425b2c096e603ac (end)
+#section_1176407375b2c096e603aa (end)

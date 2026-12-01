@@ -1,0 +1,22 @@
+.page-header
+Admissions
+Manor is where you can thrive. We offer all you need to build the life you want: great instructors, great programs, great facilities, and a future without limits. With more than 50 programs led by a dedicated faculty, our students leave here with market-ready skills and the confidence to make their mark on the world. We offer personalized attention, not only in the classroom, but also with admissions, financial aid, course selection, and registration.
+YOU BELONG HERE.
+.col-1-of-2
+.col-2-of-2
+.column-container
+Request Information
+.col-1-of-3
+Schedule a Tour
+.col-2-of-3
+Meet a Blue Jay
+.col-3-of-3
+.column-container
+Degrees and Programs
+.col-1-of-3
+Submit Your Application
+.col-2-of-3
+Pay For College
+.col-3-of-3
+.column-container
+full-content

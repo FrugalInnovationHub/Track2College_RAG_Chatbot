@@ -1,0 +1,188 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+History
+The goal of the History Department is to introduce students to the histories of a broad range of cultures, peoples, places, and times while honing their skills in writing, speaking, and research.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At Hamilton, the study of history engages every dimension of the past, from the human experience to the natural world. It is the study of change and continuity, of what was different and what was shared, of what was believed and what was done. Concentrators develop original research projects, drawing on Hamilton’s rich library resources and on collections from around the globe. Many students conduct research independently or collaborate with faculty members. Graduates have pursued careers as teachers, lawyers, journalists, medical professionals, curators, and professors, among others, and have received degrees from renowned graduate programs.
+Students Will Learn To:
+Summarize historiographical debates within and across disciplinary subfields
+Select and analyze historical evidence
+Create a clear, specific, coherent historical argument
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Race, Science, and the Origins of the Modern World
+This historiographical seminar traces theories of race from their origins in the Renaissance to the present. It examines how race, in conjunction with sex and gender, developed as an idea through the natural sciences in the context of Europe’s global imperial expansion. Subjects include natural history, breeding livestock, taxonomy, racial typology, evolutionary theory, and genetics.
+Explore these select courses:
+Capturing Light and Time: Europe in Photographs, 1815-1968
+This course explores European history through a photographic lens. In the aftermath of the Napoleonic wars, Europeans experienced momentous changes driven by the new politics of liberty and rights, the rise of nationalism, and industrialization. Photography, a new industrial technology and a revolution in sight, enabled Europeans not only to chronicle these changes but also to reconceive time and their place in the world. This course addresses photographs as windows upon the past and as texts and objects requiring historical scrutiny.
+Making Modern Cities
+This course examines the design of buildings and cities by professional architects, urban planners, and developers in the nineteenth and twentieth centuries. It also addresses utopian projects and theoretical texts that have influenced modern design. We will furthermore illuminate in western and non-western contexts the relationships between the architecture of cities and economic and political processes.
+Listen! Sound Histories and Imaginaries
+This course thinks critically about sound, listening not only to sound recordings but to the resonances of silence, voice, and noise in literary and historical texts. How do sounds come to mean what they do? What happens when sonic concepts travel? How are the soundscapes of daily life, both past and present, structured by race, gender, class, and other social formations? How have writers and artists reconceptualized sound and music to contest hierarchies? We will study James Baldwin, Frantz Fanon, and Zora Neale Hurston, among others. Topics include the relationship of sound to built/natural environments; (de)colonization and the ‘listening ear’; global, diasporic, and local soundscapes; and technologies of sound production and listening
+Global Environmental History
+A survey of topics, themes, and methods in environmental history, focusing on Africa, Asia, and Latin America. Provides a foundation and prepare students for advanced coursework and research in history and environmental studies. Examines major events and trends through an environmental framework, illustrating connections over time. Major course themes include biological exchange between regions, the industrial revolution, climate change, and linking historical environmental issues to contemporary concerns.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+John Eldevik
+﻿
+Chair and Professor of History, Director of German Studies
+jeldevik@hamilton.edu
+Areas of Expertise
+social and economic history of the early Middle Ages; history of law and mechanisms of conflict resolution; the perceptions of non-Christian peoples and lands in medieval manuscript culture
+Douglas Ambrose
+﻿
+Christian A. Johnson Excellence in Teaching Professor of History
+dambrose@hamilton.edu
+Areas of Expertise
+U.S. history; the old South; Christianity in American history; American colonial history; the American founding era and proslavery thought
+Mackenzie Cooley
+﻿
+Associate Professor of History, Director of Medieval and Renaissance Studies
+mcooley@hamilton.edu
+Areas of Expertise
+History of science; early modern world; Colonial Latin America; environmental history; intellectual history; digital humanities; history of gender and sexuality; animal studies; genetics and history
+Nahomi Esquivel
+﻿
+Assistant Professor of History
+nesquive@hamilton.edu
+Areas of Expertise
+Law, labor history, Latinx/e studies, racial capitalism, modern Latin America, US political history
+Kevin Grant
+﻿
+Edgar B. Graves Professor of History
+kgrant@hamilton.edu
+Areas of Expertise
+the British Empire; modern Britain and Ireland; international humanitarianism
+Rebecca Gruskin
+﻿
+Assistant Professor of History
+rgruskin@hamilton.edu
+Areas of Expertise
+Environmental history, social history, political economy, modern North Africa, modern Middle East, global history
+Maurice Isserman
+﻿
+Publius Virgilius Rogers Professor of American History
+misserma@hamilton.edu
+Areas of Expertise
+20th century American radical movements; history of the 1960s; the history of mountaineering and exploration
+Shoshana Keller
+﻿
+William R. Kenan Jr. Professor of History, Director of Middle East/Islamicate Worlds Studies
+skeller@hamilton.edu
+Areas of Expertise
+Russian and Soviet history, Central Eurasian history, and history of the modern Middle East
+Celeste Day Moore
+﻿
+Associate Professor of History
+cdmoore@hamilton.edu
+Areas of Expertise
+African-American history; diasporic and transnational history; race and empire in 20th-century U.S. and France
+Chao Ren
+﻿
+Visiting Assistant Professor of History
+cren@hamilton.edu
+Areas of Expertise
+Southeast Asia, South Asia, global history, environmental history, legal history, history of capitalism
+Ty Seidule
+﻿
+David H. and Ann L. Hinchcliff Professor of History, Executive Director of Common Ground
+tseidule@hamilton.edu
+Areas of Expertise
+Military history, Civil War memory, African American military history
+Caleb Smith
+﻿
+Visiting Assistant Professor of History
+csmith4@hamilton.edu
+Areas of Expertise
+20th century United States history, U.S. political history, the Civil Rights Movement, the Black Power Movement, multiracial democracy, neoliberalism, urban history, municipal politics, and public policy
+Lisa Trivedi
+﻿
+Jane D. and Ellis E. Bradford ’45 Distinguished Writing Chair
+ltrivedi@hamilton.edu
+Areas of Expertise
+cultural and social history of modern South Asia, specializing in the history of nationalism, colonialism, and women
+Thomas Wilson
+﻿
+Bates and Benjamin Professor of Classical and Religious Studies
+twilson@hamilton.edu
+Areas of Expertise
+Chinese history, culture and religion; Confucian ritual and the imperial cults devoted to Heaven and to Confucius
+Suvaid Yaseen
+﻿
+Visiting Assistant Professor of History
+syaseen@hamilton.edu
+Areas of Expertise
+Histories of South Asia, intellectual history, Islamic movements, anticolonial thought, history and film, Kashmir.
+Christian Goodwillie
+Lecturer in History, Lecturer in Literature and Creative Writing
+cgoodwil@hamilton.edu
+Peter Simons
+﻿
+Lecturer in History
+psimons@hamilton.edu
+Areas of Expertise
+U.S. environmental history, history of food and agriculture, and historical geography
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Kirner-Johnson Building, also known as KJ, houses the offices for faculty members in history. The building features an atrium, team rooms for working on group projects, and five case-method classrooms with the latest technology to support teaching and learning.
+Virtual Tour
+﻿
+Open Doors: KJ. Video by Dave Yi and music by Nick Ng '23
+Watch
+﻿
+Kirner-Johnson
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in history are pursuing careers in a variety of fields, including:
+Congressman, U.S. House of Representatives
+Director of Education & Interpretation, National Museum of American History
+Editor,
+New York Post
+Environmental Policy Analyst, U.S. Environmental Protection Agency
+Physician, Texas Oncology
+Professor of Military History, U.S. Army
+Executive Director, JPMorgan Chase Bank
+Director, Information Technology, RBS Global Banking & Markets
+Special Agent, Federal Bureau of Investigation
+END: WYSIWYG
+Explore Hamilton Stories
+Jacob Shulman ’26: Investing in the Liberal Arts
+﻿
+“Liberal arts-affiliated startups are underrepresented and outperform. We’re here to unlock that potential.” That’s what Jacob Shulman’26 says about the Trivium Venture Network, a business he launched out of his Kirkland Residence Hall room last year. Shulman is a passionate believer in the transformative potential of a liberal arts education and its transferability to entrepreneurship.
+Trivedi Curates Retrospective of Indian Textile Artist Shelly Jyoti
+﻿
+Lisa Trivedi, the Jane D. and Ellis E. Bradford '45 Distinguished Writing Chair and Professor of History, celebrated the opening of Indigo: The Blue Gold II, a retrospective of Indian contemporary textile artist Shelly Jyoti in New Delhi, India's, Bikaner House.
+2022 Contact Info
+Contact
+Department Name
+History Department
+Contact Name
+John Eldevik, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4404
+Email
+history@hamilton.edu
+END: 2022 Contact Info

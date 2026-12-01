@@ -1,0 +1,209 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Undergraduate Programs
+First Year
+International
+Transfer
+Nursing
+Online Program
+Dual Enrollment
+Professional Certificates
+Wesleyan's 4+1 Program
+See What Wesleyan Can Offer YOU!
+During your visit, a Wesleyan student guide will provide a genuine, firsthand perspective on campus life while strolling with you through our stunning grounds. Take in breathtaking views from historic marble-clad buildings and magnolia tree -lined pathways to our tranquil lake and fountain. Explore modern facilities, including entrepreneurship labs, art studios, advanced nursing simulators, and beautifully renovated Banks Hall residence. Along the way, meet professors, peek into engaging classes, and experience true Southern hospitality by joining us for lunch. Reserve your tour now, including our popular Sunset Tours, or
+explore campus virtually
+if you're unable to visit in person.
+Begin Accordion
+Majors
+School of Applied Sciences and Nursing
+Applied Mathematical Science, BA
+Biology, BS
+Environmental Studies and Sustainability, BA
+Neuroscience, BA
+Nursing, BSN
+Psychology, BA
+School of Global and Professional Studies
+Accounting, BA
+Business Administration, BA
+Concentrations available in: Accounting, Digital Marketing, Economics, Healthcare Administration, Organizational Behavior, Strategic Management
+Elementary Education, BA
+Global Business, BA
+History, Politics and Global Cultural Studies, BA
+Concentrations available in: Comparative Worldviews; Global Systems; History and Cultural Heritage; Politics, Governance and Policy
+Secondary Education, BA
+Concentrations: Biology; English; History; Math
+School of Media, Arts and Culture
+Advertising, Marketing, and Communication, BA
+Arts Management, BA
+Concentrations: Art, Music, or Theatre
+Creative Arts, BA
+Concentrations: Art, Music, or Theatre
+Culture, Literature and Media, BA
+Concentrations: Cross-Cultural Communication; Literature and Creative Writing; Media and Society; Women, Gender, and Sexuality
+Minors
+Accounting
+Applied Psychology
+Arts Management
+Biology
+Business
+Chemistry
+Communication and Media Studies
+Culture, Literature, and Media
+Digital Marketing
+Economics
+Educational Studies
+English
+Environmental Science
+Finance
+Forensic Science
+Healthcare Administration
+History
+Mathematics
+Music
+Neuroscience
+Organizational Behavior
+Political Science
+Pre-Law
+Psychology
+Public History
+Religious Studies and Philosophy
+Secondary Education
+Spanish
+Strategic Management
+Studio Art
+Theatre
+Visual Studies
+Women, Gender & Sexuality
+Pre-Professional Concentrations
+Find out more about our Pre-Professional programs
+here
+.
+Allied Health
+Athletic Training
+Dentistry
+Law
+Medicine
+Pharmacy
+Veterinary Medicine
+Graduate Degrees
+Master of Arts in Teaching (Elementary Education)
+Master of Arts in Music
+Master of Business Administration (with concentrations in Artificial Intelligence, Business Analytics, Cybersecurity, Finance, healthcare Administration, and Nonprofit Management)
+Graduate Certificates
+Artificial Intelligence
+Business Analytics
+Cybersecurity
+Finance
+Healthcare Administration
+Music
+Nonprofit Management
+End Accordion
+Skylar Torres
+Interim Manager of Undergraduate Recruitment
+Bibb County, Middle Georgia and South Georgia
+Email Me:
+storres@wesleyancollege.edu
+Book a Virtual Meeting:
+calendly.com/storres-wesleyancollege
+Text Me: (478) 202-3951
+Mackie Wallace
+Regional Admissions Counselor:
+Metro Atlanta Area, North Georgia and Out of State
+Email Me:
+mwallace@wesleyancollege.edu
+Book a Virtual Meeting:
+calendly.com/mwallace-wesleyancollege
+Text Me: (478) 202-3914
+Yasmin Pineda Segura
+Senior Director of International Admissions and Student Engagement/PDSO
+All Other International Regions
+Email Me:
+ypineda@wesleyancollege.edu
+Click Here to Book a Virtual Meeting with Me
+Calendar of Events
+Wesleyan College is privileged to steward many arts and cultural events and share them with the community. Most are free and open to the public. Wesleyan art galleries are open M-F 1-5PM and on Wesleyan Market Saturdays from 10AM-2PM.
+Event listing
+Wesleyan Athletics
+Wesleyan competes in intercollegiate athletics with teams in soccer, softball, basketball, hockey, beach volleyball, indoor volleyball and flag football.
+View More
+Visit our Campus
+Tour our beautiful 200-acre campus featuring Georgian architecture, lush green spaces, recreational facilities, residence halls, and worship center.
+Vist Wesleyan Virtually
+Join our email list
+Enter your name
+Enter your email address
+Select email list type to join
+Select One
+Admission
+Community
+Alumnae
+Subscribe
+beg (1) PrimaryResources
+end (1) PrimaryResources
+beg (2) SecondaryResources
+end (2) SecondaryResources
+beg (3) CustomFoot
+end (3) CustomFoot
+beg (4) TertiaryResources
+end (4) TertiaryResources
+============ Global Inquiry element. Version: 20251009 ===============
+<div class="modal fade InquiryForm-Modal-Container in" style="display: block;">
+class="short-inquiry"
+×
+Request More
+Information
+Student Type
+First Year
+Transfer
+International
+Nursing
+Online
+Graduate
+Select a program
+pronouns dropdown
+Pronouns
+She/Her/Hers
+He/Him/His
+They/Them/Theirs
+These do not apply to me
+Prefer not to answer
+First Name
+Last Name
+Postal Code
+Street Address
+City
+State/Province"
+High School
+<i class="fa fa-search"></i>
+Email
+Not interested
+General Athletic Interest
+Basketball
+Competitive Cheer
+Club Ice Hockey
+Flag Football
+Rugby
+Soccer
+Softball
+Volleyball/Beach Volleyball
+Wrestling
+Varsity Sport Interest
+What is the highest level of competition you have competed in?
+Do you have any accolades you wish to share?
+Do you have any recruiting film you would like to link to submit?
+Mobile Phone
+Opt-in SMS
+By selecting this option, you agree to receive text messages from Wesleyan College about higher education. Message frequency may vary. Message and data rates may apply. You can opt out at any time by replying "STOP" or get help by replying "HELP". 
+ View our
+Privacy Policy
+.
+Highlighted fields are required.
+<a href="javascript:void(0)" onclick="SendInquiry(this); event.preventDefault();" class="Global InquiryForm-Subscribe-Btn">Learn More</a>
+Learn More
+Thank You for your submission.
+Someone will be in contact with you soon.
+close
+End of InquiryForm-InputBody
+End of InquiryForm
+End of InquiryForm-Container
+============ END Global Inquiry element ===============

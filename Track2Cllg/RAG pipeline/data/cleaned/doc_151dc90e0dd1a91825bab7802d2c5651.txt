@@ -1,0 +1,323 @@
+Department Links
+Dean’s Scholars
+About Us
+Meet with an Academic Advisor
+Academic Tools & Resources
+Toggle menu
+Academic & Faculty Advising Directory
+Appeals & Dismissals
+DegreeWorks
+Degree Maps
+Faculty Advisors
+Forms
+Registration Resources
+Student Success Roadmap
+2+2 Transfer Degree Maps
+Transfer Student Success Roadmap
+Ready, Set, Register!
+New Student Advisement
+Toggle menu
+New Freshman Advising
+New Transfer Advising
+FYS 1000 Assignment
+Journalism & Creative Writing BA
+Flexible Content Grid
+HIDES ACF FIELDS for use with WP password protect feature
+3 Across Grid
+3 across with hover or vertical based on class
+The degree map is a suggested term by term sample course schedule.
+<div class="three-across-wrapper">
+USED FOR IMAGE WITH TEXT GRID
+120 TOTAL CREDITS
+42
+Pathways Credits
+9
+Pre-Weissman Credits
+3
+Program Prerequisite Credits
+30
+Major Credits
+36
+Elective Credits
+NOT BEING CURRENTLY USED
+USED FOR IMAGE WITH TEXT GRID
+120 Credits
+minimum required for the Bachelor of Business Arts (BA) degree
+90 Liberal Arts Credits
+minimum required for the BA
+2.0 GPA
+required to remain in good academic standing and to graduate
+Liberal Arts Minor
+required to graduate (part of College Option) – Psychology majors cannot minor in Psychology
+NOT BEING CURRENTLY USED
+Degree Map
+Use the Degree Map along with DegreeWorks as tools to assist you in planning your academic path to graduation. You should customize your Degree Map to fit your individual needs
+FIRST YEAR
+FALL
+15 Credits
+SPRING
+15 Credits
+ENG 2100
+Writing I
+English Composition I
+3 CR
+ENG 2150
+Writing II
+English Composition II
+3 CR
+MTH 2140
+or
+MTH 2160
+Math and Quantitative Reasoning or
+Ideas in Math and Applications
+3CR
+Life and Physical Sciences
+Natural Sciences Lab Course
+Pathways Requirement
+3 CR
+FYS 1000*
+First Year Seminar
+Degree Requirement
+0 CR
+COM 1010
+Speech Communication
+Pre-Weissman Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Foreign Language I
+1st Semester of Foreign Language
+Pre-Weissman Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+*FYS 1000 is required for the first term & MUST be completed to graduate.
+SOPHOMORE YEAR
+FALL
+16 Credits
+SPRING
+15 Credits
+JRN 2500
+The Individual and the News in the
+Information Age
+Program Prerequisite
+3 CR
+JRN 3220
+Media Ethics
+Major Requirement
+3 CR
+JRN 3050
+Journalistic Writing
+Major Requirement
+4 CR
+JRN 3500
+or
+JRN 3510
+Advanced Reporting and Writing: Cyberspace, Databases, and Other Sources or Multimedia Reporting
+Major Requirement
+3 CR
+Foreign Language II
+2nd Semester of Foreign Language
+Pre-Weissman Requirement
+3 CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+*Free electives can be any business, liberal arts, or public affairs course.
+JUNIOR YEAR
+FALL
+15 Credits
+SPRING
+15 Credits
+Liberal Art Minor Course
+Pathways College Option Requirement
+3 CR
+ENG 2800
+,
+CMP 2800
+,
+ENG 2850
+, or
+CMP 2850
+Great Works of Literature I or II
+Pathways College Option Requirement
+3 CR
+Major Elective
+Major Requirement
+3 CR
+Major Elective
+Major Requirement
+3 CR
+Major Elective
+Major Requirement
+3 CR
+Major Elective
+Major Requirement
+3 CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+Liberal Art Minor Course
+Pathways College Option Requirement
+3 CR
+*Free electives can be any business, liberal arts, or public affairs course.
+SENIOR YEAR
+FALL
+15 Credits
+SPRING
+12 Credits
+Major Elective
+Major Requirement
+3 CR
+JRN 5050
+,
+5051
+,
+5052
+, or
+4920
+Media Internship or Narrative
+Writing
+Major Requirement
+3 CR
+Liberal Art Minor Capstone
+Pathways College Option Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Free Elective*
+Elective Requirement
+3 CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+Free Elective*
+Elective Requirement
+2 CR
+*Free electives can be any business, liberal arts, or public affairs course.
+Accordion
+Important Notes
+Be sure to consult with your faculty advisor regarding specific major requirements.
+Major courses must be approved by the faculty advisor
+Liberal Arts Elective
+The following subjects are considered liberal arts and can be taken at any level to satisfy liberal arts electives:
+AAS
+ANT
+ART
+BIO
+BLS
+CHM
+COM
+CMP
+ECO
+ENG
+ENV
+FLM
+FPA
+GLS
+HED
+HIS
+HSP
+IDC
+JRN
+LACS
+LIB
+LTS
+MSC
+MTH
+NMA
+PHI
+PHY
+POL
+PSY
+REL
+SOC
+THE
+WSM
+ALL MODERN LANGUAGES
+Non-Liberal Arts
+The following courses are
+not
+considered liberal arts:
+ART 5010
+ART 5011
+COM 4059
+ECO 5010
+ECO 5011
+FPA 5070
+FPA 5071
+HED 1810
+HED 2920
+MSC 2061
+MSC 2062
+MSC 2063
+MSC 2064
+MSC 5050
+MSC 5051
+SOC 4085
+SOC 4086
+ART/MSC/THE Studio Elective Courses
+Career Exploration
+Journalism majors learn how to find information and communicate their findings through writing, audio, video and photography.  Journalism is good preparation not only for news reporting and writing, but for editing, public relations and new-media production.  Journalistic research, interviewing and writing skills are useful across a broad range of careers, including law, business and social services. Competition for entry-level journalism jobs can be keen, especially for prestigious publications and media outlets. Expect to start in a smaller operation and move on as you build your career. At the Weissman School of Arts and Sciences, two specializations are offered: Journalism and Creative Writing, and Business Journalism.
+5 Career Options for Business Communication Majors
+5 Top Skills for Business Communication Majors
+Newscaster/Narrator
+Written Communication
+Reporter
+Public speaking
+Communications Specialist
+Active listening
+Public Relations Coordinator
+Delegation skills
+Journalist
+Conflict resolution
+MAJOR CAREER GUIDES
+CAREER OUTCOMES BY MAJOR
+/Accordion
+/Flexible Content Grid
+Advisement Presentation
+Insert documents here
+Peer Advisors
+Meet with a
+Peer Advisor
+for help with creating your 2-semester plan &  much more!
+Faculty Advisor
+Coming Soon!
+Review the Weissman Website for Major Requirements
+Business Communications: Corporate Communication BA

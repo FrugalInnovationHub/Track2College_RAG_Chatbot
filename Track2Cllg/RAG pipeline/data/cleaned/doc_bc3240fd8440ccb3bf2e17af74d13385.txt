@@ -1,0 +1,19 @@
+.entry-header
+The study of mathematics introduces students to mathematical abstraction as well as how mathematics can be used to solve practical problems. Many courses in this discipline provide the basic foundations necessary to support study in all majors. Whenever possible, mathematics courses introduce concepts using applications, analytical solutions (equation solving), numerical approximations, and graphical interpretations.
+MINOR REQUIREMENTS
+MINOR REQUIRED COURSES
+MA 171
+Calculus with Precalculus A
+4
+AND
+MA 172
+Calculus with Precalculus B
+4
+OR
+MA 181
+Calculus I
+4
+MINOR ELECTIVE COURSES
+At least twelve (12) additional credits from MA courses numbered 200 or above.
+.entry-content
+.entry-footer

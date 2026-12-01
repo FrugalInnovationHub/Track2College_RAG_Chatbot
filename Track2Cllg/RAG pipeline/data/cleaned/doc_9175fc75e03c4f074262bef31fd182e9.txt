@@ -1,0 +1,251 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+School of Education & Child Development
+Drury University
+>
+School of Education & Child Development
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+The central goal of the School of Education and Child Development is to add value to the lives of children and youth by preparing highly effective teachers and leaders for work in schools throughout the Ozarks and beyond.
+The central goal of the School of Education and Child Development (SECD) is to add value to the lives of children and youth by preparing highly effective teachers and leaders for work in schools throughout the Ozarks and beyond. The SECD is
+accredited
+by the the Missouri Department of Elementary & Secondary Education and the Higher Learning Commission.
+Our Degree Programs
+Day School
+Ready to Apply? Start Here
+Elementary Education Major
+Middle School Language Arts Education Major
+Middle School Mathematics Education Major
+Middle School Science Education Major
+Middle School Social Science Education Major
+Secondary Education Major
+Special Education Minor
+View Admission Procedures
+Evening & Online
+Ready to Apply? Start Here
+A.S. Foundations in Education
+B.S. Elementary Education
+B.S. Middle School Language Arts Education
+B.S. Middle School Science Education
+B.S. Middle School Social Science Education
+B.S. Secondary Education
+Special Education Minor
+Graduate
+Ready to Apply? Start Here
+Master in Education Curriculum and Instruction
+Master in Education Integrated Learning
+Master in Education Special Education
+Master in Education Special Reading
+Drury University – Special Education Certification
+Contact Us:
+Natalie Precise
+Associate Professor of Education & Dean
+Lay Hall 102
+Office:
+(417) 873-7874
+nprecise@drury.edu
+Meet the Faculty
+4 + 1 Program
+Earn your masters degree in one year.
+Tweets by DrurySECD
+Admission & Applications
+Admission Procedures
+Teacher Education Program Application
+Application for Student Teaching
+DU-SPED Student Teaching Application
+State Certification
+Post-Baccalaureate Certification
+Student
+Resources
+Drury Student Teacher Association
+Kappa Delta Pi
+Lesson Plan Templates
+Canvas Login for Online Classes
+Study Resources
+Substitute Teaching Certificate
+Watermark
+Exams & Workshops
+Praxis Exam
+Practicum and Workshops
+Scholarships
+TEACH Grant
+Ozarks Teaching Corps
+Professional Development Grant Application
+Beginning Teacher Assistance
+Cox Family Drury University Elementary Education Scholarship
+CENTER FOR GIFTED EDUCATION
+HEM SHEELA MODEL SCHOOL
+STRANMILLIS UNIVERSITY
+Resources for Faculty
+APA Formatting
+APA (American Psychological Association) style is most commonly used to cite sources within the social sciences, to include the field of education. The Drury School of Education and Child Development requires use of APA formatting in all undergraduate and graduate courses. All education students are expected to follow the most current APA guidelines as presented by the
+Purdue OWL (Online Writing Lab)
+.
+Important Forms and Links
+Disposition Concern Form
+MACTE
+Faculty Advising Handbook
+Syllabi Templates for Faculty
+Undergraduate Syllabus Template (.docx)
+Graduate Syllabus Template  (.docx)
+For current course descriptions and prerequisite lists, consult the current
+academic catalog.
+Utilize the current
+academic calendar
+for including important dates.
+Consult the SECD Adjunct Canvas Hub for updated Syllabi Statements and Course Learning Outcome charts.
+Cooperating Teachers & University Supervisors
+The following provides support for Drury University cooperating teachers & University Supervisors for Practicum Students and Student Teachers.
+Educator Disposition Assessment
+The Educator Disposition Assessment must be completed for the following practicums & student teaching:
+EDUC 200
+EDUC 208
+EDUC 303
+EDUC 401
+EDUC 402
+EDUC 476
+EDUC 477
+EDUC 478
+EDUC 611
+EDUC 654
+EDUC 660
+EDUC 689
+EDUC 699
+Admission to Teacher Education
+Educator Disposition Concern
+Educator Disposition Assessment
+When completing the EDA, be sure to complete all forms and include the name of the student being evaluated.
+Practicum Evaluations
+Practicum Evaluations must be completed for the following practicums:
+EDUC 303
+EDUC 401
+EDUC 402
+EDUC 660
+EDUC 661
+Hourly Log
+Students must complete the following number of hours for their practicum placements. Cooperating Teachers will need to verify the number of hours logged.
+EDUC 208 (30 contact hours)
+EDUC 303 (45 contact hours)
+EDUC 401 (25 contact hours)
+EDUC 402 (25 contact hours)
+EDUC 654 (Full semester in K-12 Setting)
+EDUC 655 (Full semester in K-12 Setting)
+EDUC 660 (25 contact hours -Elementary focused)
+EDUC 661 (25 contact hours – MS/Secondary focused)
+Upon completion of practicum hours, the Cooperating Teacher must upload a file of the hourly log with their verification of hours as complete or incomplete.
+Time Verification Form: Coming Soon!
+Missouri Educator Evaluation System (MEES)
+The MEES must be completed for the following practicums & student teaching:
+EDUC 476 – Elementary Education Majors
+Formative Assessment Observation #1
+Formative Assessment Observation #2
+Formative Assessment Observation #3
+Formative Assessment Observation #4
+Midterm
+Summative
+EDUC 477 – Middle School Education Majors
+Formative Assessment Observation #1
+Formative Assessment Observation #2
+Formative Assessment Observation #3
+Formative Assessment Observation #4
+Midterm
+Summative
+EDUC 478 – High School Education Majors
+Formative Assessment Observation #1
+Formative Assessment Observation #2
+Formative Assessment Observation #3
+Formative Assessment Observation #4
+Midterm
+Summative
+EDUC 654
+Mid-Term Student Self Evaluation
+Summative
+EDUC 699
+Formative Assessment Observation #1
+Formative Assessment Observation #2
+Formative Assessment Observation #3
+Formative Assessment Observation #4
+Midterm
+Summative
+Thank you for your willingness to assist Drury University in the preparation of our pre-service teachers.
+If you have any questions, please email our School of Education & Child Development at
+education@drury.edu
+Community Advisory Board
+The Community Advisory Board to Education meets each semester to discuss the initiatives of the School of Education and Child Development. Members of the Springfield community and beyond meet to collaborate and share insights on education on behalf of the children and youth in our community. Meetings take place each fall and spring.
+Board Members
+David Harrison
+Peter Herschend
+Ron Snodgrass
+Tim Zeigler
+James Grandon
+Sara Shevchuk
+Ben Hackenwerth
+Yolanda Lorge
+Emily Fox
+Betty Parnell
+Susie Gasser
+Rosanne Bentley
+Susan Kirby-Elayer
+Linda Barboa
+Jennifer Beuerlein
+Rob Baird
+Ferba Lofton
+Karen Scott
+Denise Bredfeldt
+Bill Vaughan
+Norm Ridder
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back
+1
+/
+1
+Facebook
+Twitter
+Pinterest

@@ -1,0 +1,199 @@
+Theology
+Bachelor of Arts
+Minor
+renderPageHero
+In This Section
+Undergraduate Programs
+Explore Undergraduate Degrees
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+A Benedictine Approach to Faith and Understanding
+The medieval Benedictine monk, St. Anselm of Canterbury, defined theology as “faith seeking understanding.” Guided by that definition, a theology major or minor at Saint Vincent College exposes students to thoughtful and comprehensive scholarship on the Catholic theological tradition in a Benedictine context. With a focus on Scripture, classic theological texts, and ethical application, students majoring in theology will not just learn about the Catholic theological tradition; they will also be able to relate it to contemporary life and issues. Indeed, studying on a Benedictine campus means you will get to experience first-hand what it means to live a life in faith while also seeking an understanding of that faith.
+Stay connected with us on the SVC Theology
+Instagram
+and
+Facebook
+pages for the latest updates and upcoming events.
+Dom Oto, C'24
+Learn about Dom Oto’s experience working toward a theology degree at Saint Vincent College.
+Watch now!
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+Program Highlights
+section-intro
+container
+Vocational Discernment
+The SVC Theology Department helps you explore how you can best serve the Church and make a real impact in the world. Through the
+St. Gregory Pastoral Ministry Program
+, you can earn a
+Certificate in Pastoral Ministry
+that combines specialized coursework, hands-on ministry experience, and dedicated mentorship. Looking ahead? Our annual theology pro-seminars help you chart your future path—whether that leads to graduate school, leadership roles, or a career in service.
+Deep Theological Dives
+Advanced theology seminars, offered every semester, are taught by full-time faculty on topics of their specialties and student interests. Past seminars include the theology of Joseph Ratzinger, Thomas Merton's writings, and the Book of Job. These seminars encourage close reading, discussion, and research, fostering fellowship and lively theological conversations.
+Faculty Experts
+The SVC theology faculty excel as teacher-scholars, publishing acclaimed books and articles, winning prestigious awards from College Theology Society and Catholic Media Association, and contributing to top theology journals and popular Catholic publications like America Magazine and Give Us This Day. Above all, they care deeply about their students, offering dynamic pedagogy and attentive advising.
+Community of Friends
+Inspired by the Benedictine tradition, the theology department views theology as a communal endeavor. Events like the St. Hildegard Mass and dinner, the festive Saint Nicholas Dinner with a bake-off, and the end-of-year Theta Alpha Kappa celebration dinner integrate theological study with community, fostering community both within and beyond the classroom.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Careers After Saint Vincent
+Earning a degree in theology at Saint Vincent can lead to a range of opportunities. Equipped with broad theological knowledge and sharp research skills, graduates thrive in top-ranked graduate theology programs. With a love of learning and a passion for theology, they teach in elementary and high schools as well as serve in educational leadership and administration. Driven by a love for the Church and concern for the vulnerable, they work in various ministerial settings, from social work to the priesthood. Their curiosity and desire to broaden their horizons help them deepen their faith and explore religious questions in diverse fields like medicine and physics.
+section-intro
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Alumni will go into successful careers as:
+College professors
+Development workers
+Diocesan communication coordinators
+Doctors
+Military and hospital chaplains
+Priests
+Principals
+Psychologists
+Youth minister
+High school teachers
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Our students have also enrolled in prestigious graduate schools:
+Angelicum (Rome)
+Boston College School of Theology and Ministry
+The Catholic University of America
+Harvard Divinity School
+Princeton Theological Seminary
+University of Notre Dame
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Student Success Stories
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Fr. Brian Norris, C'17
+"My time in the Saint Vincent theology program helped me find a love for the Church Fathers who are central to the theology of Eastern Christianity. This influenced my decision to write my STL thesis on Deification, a prominent theme in the Church Fathers, at Saint Mary’s Seminary and University (Baltimore, Maryland) and this continues to shape my preaching and teaching in my parish ministry as a diocesan priest in the Diocese of Altoona-Johnstown.”
+Myrissa Donaldson, C'23
+“My theology classes and professors have allowed me to confidently create discussion groups, Bible studies, and theological lessons for the parish. My communication classes and professors have prepared me to make flyers and social media content for events, create short videos of events for community members. My professors have had open conversations with me and prepared me for not only the good of parish work but also for the difficulties that come.”
+Dr. Michael Thomas, C'18
+"My theology education at Saint Vincent rooted in the Benedictine tradition has given me a strong foundation in several core values that has enhanced my medical education. The theology faculty emphasized community and hospitality in many of my classes, and this influenced me to pursue a specialty where I can be a cornerstone of my community. I also learned valuable self-reflective skills which enable me to better relate to patients.”
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Curriculum Requirements
+The theology major is part of the
+School of Arts, Humanities, and Social Sciences
+and is supported by our
+core curriculum
+, where students delve into diverse academic subjects at both foundational and advanced levels to explore how different disciplines connect, fostering deeper self-understanding and proficiency in their chosen field of study.
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Major - Required Courses
+Required Courses - Bachelor of Arts (30 Credits)
+TH 110 Biblical Foundations
+TH 120 Basics of Catholic Faith
+3 TH 400-level Seminars
+Electives
+5 additional theology courses other than the courses listed above.
+panel-inner
+Minor - Required Courses
+Minor Requirements (18 Credits)
+TH 110 Biblical Foundations or TH 120 Basics of Catholic Faith
+2 TH 400-level Seminars.
+Electives
+3 additional theology courses other than those listed above
+panel-inner
+Key Courses
+Our theology major provides a strong, general foundation in Scripture and tradition. So too does it offer students opportunities to explore theological topics in greater depth through electives and advanced seminars.
+Gospel of Life, Gospel of Creation:
+This course considers why Christianity considers being human and living within creation as “good news.” Along the way, inspired by
+Pope John Paul II and Pope Francis
+, students examine the relationship between faith and science, the meaning of the Genesis creation accounts, and other key questions about the human person today.
+Mariology:
+This course offers a theological and historical study of the Church’s devotion to Mary, the Mother of Jesus. Investigating areas like Scripture, patristic and medieval theology, and art, students encounter Marian devotion through the ages with an eye toward the present day.
+Psalms and Wisdom Literature:
+Students will ponder ageless questions like the meaning of suffering in Old Testament Wisdom books like the Book of Job. And they will plumb the prayerful depths of the Psalms that daily nourish the Church’s life through the present day, especially in our Benedictine community.
+panel-inner
+Rendering #renderRow_HHProfilesByTag($rowMap $renderRowsLocation)
+Our Faculty
+Lucas Briola
+Associate Professor | Department Chair | Endowed Chair, Catholic Thought and Culture | Director, Saint Vincent Center for Catholic Thought and Culture
+Theology, Center for Catholic Thought and Culture
+lucas.briola@stvincent.edu
+724-805-2723
+|
+Placid Hall 309
+📌
+School of Arts, Humanities, and Social Sciences
+Rabbi James Gibson
+Rabbi Jason Edelstein Endowed Chair in Catholic-Jewish Dialogue
+Theology
+james.gibson@stvincent.edu
+📌
+School of Arts, Humanities, and Social Sciences
+Matthew Lambert, O.S.B.
+Assistant Professor
+Theology
+matthew.lambert@stvincent.edu
+Placid Hall 302
+📌
+School of Arts, Humanities, and Social Sciences
+Christopher McMahon
+Professor
+Theology
+christopher.mcmahon@stvincent.edu
+724-805-2841
+|
+Placid Hall 307
+📌
+School of Arts, Humanities, and Social Sciences
+Fr. Thomas More Sikora, O.S.B.
+Director of Campus Ministry | Lecturer
+Theology, Campus Ministry
+thomas.sikora@stvincent.edu
+724-805-2292
+|
+Carey Center 3203
+📌
+School of Arts, Humanities, and Social Sciences | Student Affairs
+Catherine Petrany
+Boniface Wimmer Endowed Chair in Monastic Studies
+Theology
+catherine.petrany@stvincent.edu
+724-805-2346
+|
+Placid Hall 304
+📌
+School of Arts, Humanities, and Social Sciences
+Patricia Sharbaugh
+Associate Professor
+Theology
+patricia.sharbaugh@stvincent.edu
+724-805-2687
+|
+Placid Hall 303
+📌
+School of Arts, Humanities, and Social Sciences
+Mary Beth Yount
+Professor | Irene S. Taylor Endowed Chair for Catholic and Family Studies
+Theology
+marybeth.yount@stvincent.edu
+724-805-2791
+|
+Placid Hall 306
+📌
+School of Arts, Humanities, and Social Sciences
+<<
+<
+1
+2
+>
+>>
+Viewing: 1-6 of 8 results
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Facilities and Resources
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Saint Vincent Archabbey
+Established in 1846, the Archabbey of Saint Vincent is a community of monks living according to the Rule of Saint Benedict. At Saint Vincent College, they exemplify faith in everyday life. They teach in a variety of departments, including the theology department.
+Center for Catholic Thought and Culture
+The CCTC is an invaluable resource for theology majors at Saint Vincent College. Established in the spirit of Boniface Wimmer’s mission, the CCTC fosters interdisciplinary academic inquiry rooted in the Catholic Intellectual and Benedictine Wisdom Traditions. It offers lectures, faculty-student reading groups, and programming, all of which demonstrate the intellectual rigor of Catholicism in service to our community.
+Campus Ministry
+Campus Ministry at Saint Vincent College nurtures the spiritual, social, intellectual, and emotional lives of students. Guided by the monks of Saint Vincent Archabbey, Campus Ministry offers retreats, Bible studies, and service trips, welcoming all students—regardless of faith tradition—to grow in their relationship with Jesus and one another.
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission

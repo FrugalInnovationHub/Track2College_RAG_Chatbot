@@ -1,0 +1,71 @@
+With society’s ever increasing reliance on connected devices and information systems, the need to protect the confidentiality, integrity and availability of these technology systems has never been greater.
+What You'll Learn
+Oregon Tech’s Cybersecurity degree is designed to create business-savvy IT security professionals who not only protect organizations and their information systems but also serve as key business partners. Graduates will be ready to transition seamlessly from the classroom to the workforce.
+As “industry’s university,” and one of the top polytechnic universities in the Pacific Northwest, the standalone Cybersecurity degree aligns with Oregon Tech’s mission to provide applicable, hands-on experience for students in the changing workforce environment. Specifically, the degree was developed to meet industry needs.
+Cybersecurity has emerged as a unique profession specializing in the technologies, processes, and practices designed to protect networks, computers, programs, and data from attack, damage, or unauthorized access. Many careers in cybersecurity combine knowledge and skills from other disciplines such as computer science, information technology, and business, along with expertise in specialized topics that are unique to cybersecurity.
+The Cybersecurity degree program at Oregon Tech provides students with the fundamental understanding of how computer and information systems operate, and the methods and techniques used to protect them. This degree will prepare graduates to enter the Cybersecurity profession with the knowledge and skills necessary to obtain entry to mid-level positions in a variety of industries.
+Career Paths:
+Security Analyst
+Security Engineer
+Cryptographer
+Security Architect
+Security Consultant
+Cryptanalyst
+Security Software Developer
+Information Architect
+Computer Forensics Investigator
+Apply
+Request Info
+Cybersecurity
+# Program Widget AI Summary
+Program: Cybersecurity, Bachelor of Science
+Location: Oregon
+Featured career: Chief Information Officers
+Earnings Potential:
+- Median Hourly Wage: $83/hr
+- Median Hourly Wage Range: $52/hr to $127/hr
+Employment data:
+- Projected outlook: +13%
+- Job Openings: 651
+- Currently Employed: 7,651
+Top related careers: Chief Information Officers, Cyber / Information Security Engineers / Analysts, Data Warehousing Specialists
+Top skills:
+- Hard skills: Governance, Artificial Intelligence, Digital Transformation, Automation, Continuous Improvement Process
+- Soft skills: Leadership, Communication, Operations, Influencing Skills, Innovation
+Program Options
+Klamath Falls
+<i class="fas fa-graduation-cap" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;"></i>
+Bachelor of Science
+Portland-Metro
+<i class="fas fa-graduation-cap" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;"></i>
+Bachelor of Science
+Contact
+Gary Lomprey
+Associate Professor
+Applied Computing & Geomatics
+Portland Metro
+503-821-1307
+Send Email
+Additional Resources
+Program Student Learning Outcomes
+Oregon Institute of Technology has received specialized accreditation for its business programs from the International Accreditation Council for Business Education (IACBE), located at 11374 Strang Line Road, Lenexa, Kansas, USA.
+See additional information regarding the accreditation and public disclosures.
+Program Curriculum
+Featured Courses
+The curriculum for the B.S. in Cybersecurity focuses on the topics that have been identified by the National Security Agency and the Department of Homeland Security, as well as the National Institutes of Standards and Technology (NIST), as essential to developing a workforce with the necessary knowledge, skills and abilities to defend both public and private networks and systems. This is an “outside-in” approach to structuring a cybersecurity degree in which Oregon Tech looks to the current and future needs of industry and builds a program based on that, not a “inside-out” approach to curricular development.
+The cybersecurity degree curriculum is holistic in its approach, as students are taught how to think as an “ethical hacker,” learn to protect business information systems, and are introduced to cyber operations and analysis. This three-tiered approach integrates core business coursework, as well as generating skilled graduates ready to transition seamlessly from the classroom to the workforce
+Systems Administration
+Covers
+fundamental skills required to install and manage a Windows Server. Topics covered include installing and configuring Active Directory, domain controllers, DNS, users and group definition, print ques, network roles and services and application servers.
+Cybersecurity Fundamentals
+Covers fundamental cybersecurity concepts such as
+threats, attacks, and vulnerabilities; confidentiality, integrity, and availability; common cybersecurity technologies and tools; security architecture and design principles; identity and access management; risk management; and cryptography.
+Hacker Tools and Techniques
+Introduces how “hackers” operate and the techniques, tools and processes they use to gain unauthorized access to systems, and how to best protect and defend systems from these same types of attack. Students will learn how to conduct basic security testing or “ethical hacking” to identify potential weaknesses in an organization’s network and computer systems.
+Systems Analysis
+Planning and Analysis phases of Systems Development Life Cycle. Focuses on software development life cycles; entity relationships, data flow diagrams, prototyping, and more.
+Network Security
+Examines tools and techniques used for securing IP based networks, with a specific focus on Firewalls and VPNs. Topics include stateful inspection firewall basics, explicit proxy, deep-packet inspection, intrusion detection and prevention systems, network based anti-virus, email filtering, data loss prevention, and more.
+Cloud Computing
+Introduces the technologies and services that enable cloud computing, different types of cloud computing services (SaaS, PaaS, DaaS, and IaaS), deployment models (Public, Private, and Hybrid) and the security and legal issues associated with cloud computing.
+Apply & Request Info

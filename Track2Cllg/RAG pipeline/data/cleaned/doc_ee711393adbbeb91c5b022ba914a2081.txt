@@ -1,0 +1,104 @@
+.entry-header
+Computer Engineering
+[av_one_third first min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-dmrutki’]
+Classes and Labs Taught by Professors (Not by Teaching Assistants)
+[av_one_third min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-coqggaa’]
+Great Career Opportunities
+Multiple Job Offers
+[av_one_third min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-bwxii2a’]
+State-of-the-Art Industrial Robotics Laboratory
+[av_hr class=’invisible’ height=’50’ shadow=’no-shadow’ position=’center’ custom_border=’av-border-thin’ custom_width=’50px’ custom_border_color=” custom_margin_top=’30px’ custom_margin_bottom=’30px’ icon_select=’yes’ custom_icon_color=” icon=’ue808′ font=’entypo-fontello’ admin_preview_bg=” av_uid=’av-ampuydu’]
+[av_hr class=’invisible’ height=’50’ shadow=’no-shadow’ position=’center’ custom_border=’av-border-thin’ custom_width=’50px’ custom_border_color=” custom_margin_top=’30px’ custom_margin_bottom=’30px’ icon_select=’yes’ custom_icon_color=” icon=’ue808′ font=’entypo-fontello’ admin_preview_bg=” av_uid=’av-a8zp6aa’]
+[av_three_fifth first min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-9pvi84y’]
+The computer engineering program blends practical computer science courses in computer organization, databases, operating systems, and networks with traditionally hands on electrical engineering courses in digital circuits, digital system, embedded microprocessor systems, computer programming, and digital signal processing. This combination gives you a broad-based education that ties software to hardware and theory to application.
+Why Study Computer Engineering at LSSU?
+Challenging and rewarding program
+Small class size
+Hands-on learning
+Intensive senior projects
+Numerous career opportunities
+Accreditation
+The path to becoming a computer engineer is challenging but very rewarding.  It involves completing a four-year curriculum that is filled with challenging classes in mathematics, computer science, the physical sciences, and, of course, engineering. At LSSU we strive to equip our students and to provide a learning environment that maximizes success in both their studies and future careers.
+The Computer Engineering bachelor’s degree program is accredited by the Engineering Accreditation Commission of ABET,
+http://www.abet.org
+[av_two_fifth min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-8whxyaa’]
+Degree
+Bachelor of Science, Computer Engineering
+Computer Engineering Plan of Study (2021-2022)
+Computer Engineering Highlight Sheet
+[av_hr class=’default’ height=’50’ shadow=’no-shadow’ position=’center’ custom_border=’av-border-thin’ custom_width=’50px’ custom_border_color=” custom_margin_top=’30px’ custom_margin_bottom=’30px’ icon_select=’yes’ custom_icon_color=” icon=’ue808′ av_uid=’av-81gnwgi’]
+[av_video src=’https://youtu.be/oPAAzxAT5CI’ format=’16-9′ width=’16’ height=’9′ av_uid=’av-7im46b6′]
+[av_hr class=’invisible’ height=’50’ shadow=’no-shadow’ position=’center’ custom_border=’av-border-thin’ custom_width=’50px’ custom_border_color=” custom_margin_top=’30px’ custom_margin_bottom=’30px’ icon_select=’yes’ custom_icon_color=” icon=’ue808′ font=’entypo-fontello’ admin_preview_bg=” av_uid=’av-72xa8pe’]
+[av_three_fifth first min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-6knt9de’]
+Degree Details
+Some of the program highlights are:
+The program provides an
+excellent mix of theory and practical laboratory experiences
+, preparing you to solve real-world problems through the design and application of digital systems.
+For your senior year experience, choose from opportunities in
+cooperative education,industry-based projects or research projects
+.
+Engineering courses
+begin in your freshman year
+.
+Opportunities exist for you to work with faculty on current
+undergraduate research projects
+.
+You will study digital electronics, microprocessors, embedded microprocessor systems, assembly language programming, computer architecture, computer programming, operating systems, digital design tools, digital signal processing, and networking.
+Concentrations are available in the following areas:
+Robotics and Automation
+General
+[av_toggle_container initial=’0′ mode=’accordion’ sort=” styling=” colors=” font_color=” background_color=” border_color=” hover_colors=” hover_background_color=” hover_font_color=” colors_current=” font_color_current=” background_current=” background_color_current=” background_gradient_current_color1=” background_gradient_current_color2=” background_gradient_current_direction=’vertical’ av_uid=’av-5el2836′ custom_class=”]
+More Information
+Since a typical LSSU engineering class has about 15 students, you will have the chance to
+work closely with your instructors
+, not graduate students, all of whom are full-time teaching faculty members. The small class size also promotes interaction in the lecture and the laboratory with other students and with your instructor.
+Recognizing that learning comes through doing as well as listening, all LSSU engineering programs are designed to include a significant amount of
+engineering practice along the way
+. The core of computer engineering curriculum contains 12 engineering courses of which 9 contain a laboratory component. Additionally, most technical elective courses also contain laboratory components. Many of these laboratory activities include a capstone project.  This means that you will have ample opportunity to learn through experience.
+While the emphasis in the computer engineering curriculum is to provide a solid background in all related areas, it does contain significant
+computer programming, embedded systems, and digital electronics
+.   Additionally, the computer engineering curriculum enables students to specialize in the area of
+robotics and automation
+by pursuing that concentration built into the technical electives of the degree.
+All LSSU engineering students participate in a senior project. Our
+senior projects
+span two semesters during the senior year and are usually sponsored by an industrial customer. A typical senior project team is comprised of four or five students having various engineering and engineering technology majors. The team works directly with their customer to complete the project. Skills such as leadership, team work, financial budgeting, project management, technical writing, presentations, and design reviews are just among the many soft skills that are honed through this experience.  It truly
+prepares student for the future in both industry and academia
+.
+LSSU engineering alumni are successful and engaged in meaningful careers
+in both Michigan and internationally.  Recent graduates of the computer engineering programs have worked for Boeing, Tesla, Ford, Camsensor, Yazaki, Honeywell Aerospace, QComp, and Gentex. Others have gone on pursue graduate degrees at institutions such as Michigan Technological University and Michigan State University.
+[av_two_fifth min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-47s69ci’]
+Career Choices
+[av_toggle_container]
+Technical Areas
+Artificial Intelligence
+Computer Networking
+Computer Software/Programming
+Controls
+Cybersecurity
+Embedded Systems
+Healthcare/Medical Technology
+Image and Voice Processing and Recognition
+Internet of Things (IoT) / Industry 4.0
+Mobile and Service Robotics
+Industries
+Aerospace
+Automotive
+Chemical
+Computer Manufacturers
+Consulting
+Defense Contractors
+Industrial Robotics and Automation
+Manufacturing
+Nuclear Power
+Power Distribution
+Renewable Energy
+Research and Development
+Software
+Transportation
+[av_hr class=’invisible’ height=’50’ shadow=’no-shadow’ position=’center’ custom_border=’av-border-thin’ custom_width=’50px’ custom_border_color=” custom_margin_top=’30px’ custom_margin_bottom=’30px’ icon_select=’yes’ custom_icon_color=” icon=’ue808′ font=’entypo-fontello’ admin_preview_bg=” av_uid=’av-1wzdg2a’]
+[av_three_fifth first min_height=” vertical_alignment=” space=” custom_margin=” margin=’0px’ padding=’0px’ border=” border_color=” radius=’0px’ background_color=” src=” background_position=’top left’ background_repeat=’no-repeat’ animation=” mobile_display=” av_uid=’av-1jnssaa’]
+Looking for more information?
+Contact Us
+.entry-content

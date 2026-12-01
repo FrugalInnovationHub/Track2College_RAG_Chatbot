@@ -1,0 +1,133 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Computer Science
+The goal of the Computer Science Department is to prepare students to adapt and excel in an ever-changing field by combining a strong foundation in mathematics, logic, and language with exposure to the latest innovations in technology.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+The question at the root of computer science is: What can be automated? Hamilton students explore that question through hands-on courses and research. Focusing on both the experimental and theoretical sides of computer science, they also consider the growing place computing has in the modern world. What are the ethical and social risks and benefits of such technology, and how do we manage them?
+Students Will Learn To:
+Apply core principles of program execution by developing an assembler
+Demonstrate knowledge of programming language environments by implementing an interpreter
+Solve a given problem by writing an efficient algorithm that uses an appropriate data structure, analyzing its running time, and demonstrating that their algorithm works
+Demonstrate their mastery of appropriate programming constructs in written code
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Computer Science for All
+The first course in computer science is an introduction to algorithmic problem-solving using the Python programming language. Topics include primitive data types, mathematical operations, structured programming with conditional and iterative idioms, functional abstraction, and objects. Students apply these skills in writing programs to solve problems in domains across the liberal arts. No previous programming experience necessary.
+Explore these select courses:
+Principles of Programming Languages
+Investigation into the nature, features, design and implementation of programming languages. Students will gain experience with a wide variety of programming languages through programming exercises. Topics will include, among others, object-oriented programming, functional programming, higher-order functions, type systems and polymorphism.
+Algorithms and Data Structures
+A study of fundamental algorithms and data structures from the canon, emphasizing correctness, and trade-offs between techniques, alongside deliberate coverage of topics from discrete mathematics. Topics include running time and space analysis, invariants as a means of proving correctness, and the divide-and-conquer, greedy, and dynamic programming algorithm design paradigms. Specific problems include graph traversals, (optimal) sorting/searching, minimum spanning tree and shortest paths, longest common subsequences, balanced search trees, heaps, hashing, and union-find for disjoint sets.
+Computer Organization and Assembly Language
+A study of the connection between high-level programs and the machines on which they run by means of extensive programming experience using assembly language. Topics will include translation of high-level language idioms into assembly language, number systems and representation schemes, exceptions, interrupts, polling, and an introduction to the structure of the underlying hardware. In the final project, students develop an assembler.
+Developing Accessible User Interfaces
+Introduction to access technology and the development of accessible systems. In this course, students build and evaluate various access technologies. This course teaches students the deep inner workings of today’s user interface technology and serves as a guide for building the user interfaces of the future. Topics include: text-to-speech, speech recognition, screen readers, screen magnification, alternative input, tactile displays, and web transformation. Programming intensive.
+Computer Networks
+This course covers the fundamental concepts of data communication and computer networks. Topics include layered network architecture; reliable data transfer and transport protocols; routing and forwarding; data link layer communications and principles of shared media access. Advanced topics may include physical layer protocols, mobile networks, and software-defined radio networks. Students will apply their understanding of networking fundamentals while working on hands-on programming assignments.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Thomas Helmuth ’09
+﻿
+Sacerdote Family Distinguished Associate Professor and Chair of Computer Science
+thelmuth@hamilton.edu
+Areas of Expertise
+Genetic programming; evolutionary computation; program synthesis from examples; artificial intelligence; functional programming
+Shawn Chen
+﻿
+Assistant Professor of Computer Science
+schen3@hamilton.edu
+Areas of Expertise
+Deep learning, computational biology, bioinformatics
+Karyn Doke
+﻿
+Assistant Professor of Computer Science
+kdoke@hamilton.edu
+Areas of Expertise
+Wireless networks for rural areas; spectrum sensing and analytics; spectrum sharing and coexistence
+Han Dong
+﻿
+Assistant Professor of Computer Science
+hdong@hamilton.edu
+Christina Ji
+﻿
+Visiting Assistant Professor of Computer Science
+cji@hamilton.edu
+Areas of Expertise
+Machine learning, AI, statistics, data science, machine learning for healthcare and drug discovery, causal inference
+Sarah Morrison-Smith
+﻿
+Assistant Professor of Computer Science
+smorriso@hamilton.edu
+Areas of Expertise
+Computer science; human-computer interaction; accessibility; computer-supported cooperative work; gestural interactions; human subjects research
+Darren Strash
+﻿
+Associate Chair and Associate Professor of Computer Science
+dstrash@hamilton.edu
+Areas of Expertise
+Algorithms and data structures, computational geometry, graph theory, and discrete mathematics
+Wenbo Wang
+﻿
+Visiting Assistant Professor of Computer Science
+wwang@hamilton.edu
+Areas of Expertise
+Machine learning, deep learning, software security, natural language processing, knowledge graphs
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Taylor Science Center houses the offices for faculty members in computer science. The complex contains an atrium with a coffeehouse, an auditorium, and more than 100 teaching and student research laboratories.
+Virtual Tour
+﻿
+Assistant Professor of Computer Science Sarah Morrison-Smith works with small groups in Computer Science for All.
+Constructing FPGA emulators for the Game Boy for Computer Organization and Assembly Language class.
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in computer science are pursuing careers in a variety of fields, including:
+Emergency Preparedness Officer, International Atomic Energy Agency
+Senior Technical Program Manager, amazon.com
+Vice President, Goldman Sachs
+Engineering Project Manager, Apple Computer
+Director of Global Relationship Management, International Lawyers Network
+Aviator, U.S. Marine Corps
+Product Manager, YouTube, Google
+Elearning & Multimedia Developer, Coca-Cola
+Software Engineer, Monster.com
+END: WYSIWYG
+Explore Hamilton Stories
+Comp. Sci. Students, Helmuth Study Cutting Edge Large Language Models
+﻿
+Large language models (LLMs) have been at the forefront of the zeitgeist ever since publicly available AI programs like OpenAI’s ChatGPT burst onto the scene. Three Hamilton College computer science majors are spending their summer researching this cutting-edge technology alongside Professor Thomas Helmuth ’09.
+Transforming Through Tech: Aditya Bhasin ’94
+﻿
+Aditya Bhasin ’94 has spent his career transforming companies through technology. A chemistry and computer science major at Hamilton, he served on the College’s Board of Trustees and is now vice chair of Discovery Place, a children’s science and technology museum in Charlotte.
+2022 Contact Info
+Contact
+Department Name
+Computer Science Department
+Contact Name
+Tom Helmuth, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Email
+computerscience@hamilton.edu
+END: 2022 Contact Info

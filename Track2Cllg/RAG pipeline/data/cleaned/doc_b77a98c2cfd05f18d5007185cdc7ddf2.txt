@@ -1,0 +1,138 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Philosophy
+The goal of the Philosophy Department is to work with students to develop the skills of critical analysis, powerful speaking, and clear writing, skills alumni find of singular practical use in a wide variety of careers, and indispensable to their work as responsible citizens. We emphasize the value of philosophical examination for understanding broad issues that concern us all.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At Hamilton, philosophy professors encourage students to engage actively in classes. Our small introductory classes focus on primary sources rather than predigested material in textbooks. All courses invite students to participate in collaborative conversations, with emphases on developing clear writing and presentation skills. Philosophy majors apply their training beyond the classroom through experiential learning projects or by participating in our exciting summer program. Visiting speakers bring some of the most prominent names in philosophy to campus and into our classrooms.
+Students Will Learn To:
+Explain a range of philosophical views, historical and contemporary
+Identify philosophical problems in philosophy, other academic disciplines, or outside the academy
+Formulate their own views about philosophical problems in conversation with other philosophical works
+Defend those views cogently in writing and in speech
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Explore these select courses:
+Telling Right from Wrong
+How ought we to live our lives? How ought we to treat other people? What features of an action make it right or wrong? What are the character traits make a person good or bad? We will examine three major traditions in ethical theory: consequentialism, deontology, and virtue ethics. And we will discuss some applied questions concerning the morality of abortion, affluence and poverty, war, pornography, climate change, and the treatment of non-human animals. We will explore questions of moral motivation. We will read primary texts.
+Philosophical Perspectives on the Self
+What is a self? Does each person have one? Does each person have only one? How is the self related to the soul? Is it unchanging or in constant flux? What is the relationship between the self and the body? Examination of personal identity, the self and the soul as these topics are addressed in traditional philosophical texts, literature and the natural and behavioral sciences.
+Justice and the Good Life
+A study of justice within the history of ethical theory, including developments and debates among Humean, consequentialist, and deontological perspectives. We pay special attention to aid (when are we required to help others in need?) and distributive justice (what constitutes a fair distribution of goods and resources?), discussing theories from Dworkin, Rawls, Sen, and Nussbaum. The course concludes with a unit on the capabilities approach to distributive justice, which introduces basic questions about the requirements for living a good and happy human life.
+Evolution and Morality
+It makes sense to see morality as adaptive, yet from an evolutionary perspective it’s puzzling that we follow and enforce moral standards even when it is costly for us to do so. This course will critically examine different sorts of evolutionary accounts of morality (e.g. group selection, cultural evolution), with methodological issues in mind.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Russell Marcus
+﻿
+Christian A. Johnson Excellence in Teaching Professor and Acting Chair of Philosophy
+rmarcus1@hamilton.edu
+Areas of Expertise
+philosophy of mathematics, logic, modern philosophy, and pedagogy
+Alexandra Plakias
+﻿
+Chair, Associate Professor of Philosophy
+aaplakia@hamilton.edu
+Areas of Expertise
+moral psychology, metaethics, and social epistemology
+Dallas Amico-Korby
+﻿
+Truax Postdoctoral Fellow and Visiting Assistant Professor of Philosophy
+damicoko@hamilton.edu
+Areas of Expertise
+Social epistemology, philosophy of technology
+Justin Clark
+﻿
+Associate Professor of Philosophy
+jcclark@hamilton.edu
+Areas of Expertise
+Ethics, ancient philosophy, social and political philosophy
+Douglas Edwards
+﻿
+Visiting Assistant Professor of Philosophy
+doedward@hamilton.edu
+Areas of Expertise
+Truth, metaphysics, Eastern philosophy, philosophy of language, ethics, epistemology, philosophy of sport, history of philosophy
+A. Todd Franklin
+﻿
+Eugene M. Tobin Distinguished Professor of Philosophy and Africana Studies
+tfrankli@hamilton.edu
+Areas of Expertise
+existentialism, African-American philosophy, and Nietzsche
+Marianne Janack
+﻿
+John Stewart Kennedy Professor of Philosophy, Acting Program Director of Jurisprudence, Law and Justice Studies
+mjanack@hamilton.edu
+Areas of Expertise
+epistemology; philosophy of science; philosophy of mind; theories of identity; feminist theory; philosophy and literature; American pragmatism
+Phyllis Pearson
+﻿
+Assistant Professor of Philosophy
+ppearson@hamilton.edu
+Areas of Expertise
+Epistemology, ethics, aesthetics
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Virtual Tour
+﻿
+The annual two-week Hamilton College Summer Program in Philosophy (HCSPiP) is designed to explore new ways to teach and learn undergraduate philosophy. Students enrolled in the 2022 program took three classes including Philosophy and Comedy, which included an improv workshop with The Second City, the world’s premier comedy club.
+Hamilton College Summer Program in Philosophy
+﻿
+Riley Nichols ’21 developed a program titled “Philosophy with Children” with 12 other students under the direction of John Stewart Kennedy Chair of Philosophy Marianne Janack. The group developed and delivered virtual weekly lessons exploring age-appropriate topics in philosophy with groups of Clinton elementary and middle school students. Some of the lesson plans developed by the Hamilton students have been selected and published by PLATO (Philosophy Learning and Teaching Organization).
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in philosophy are pursuing careers in a variety of fields, including:
+Writer, Simon & Schuster
+Psychiatrist, SW Connecticut Mental Health
+Director & Counsel, Credit Suisse Securities
+U.S. Ambassador, Federal Republic of Germany
+Professor of Psychiatry, Case Western Reserve University
+Assistant Professor of Philosophy, Virginia Tech
+Senior Scientist, GE Global Research
+Director, U.S. Department of Transportation
+Vice President, Goldman Sachs
+Officer, U.S. Marine Corps
+Principal Law Clerk, New York State Supreme Court
+Lieutenant, U.S. Public Health Service, Centers for Disease Control and Prevention
+END: WYSIWYG
+Explore Hamilton Stories
+Three Class of ’25 Grads Receive Fulbright ETAs
+﻿
+Three jet-setting members of the class of ’25 are packing their bags and heading to new countries through the prestigious Fulbright English Teaching Assistantship (ETA) awards. They will return to study abroad favorites, embrace new cultures, and serve as bridges between the U.S. and the world. In addition, Jason Le ’23 is the recipient of an ETA Award to Vietnam.
+Franklin Publishes Book Review in
+Political Theory
+﻿
+A. Todd Franklin, the Eugene M. Tobin Distinguished Professor of Philosophy & Africana Studies, has published a review of Michael J. Illuzzi's Mending the Nation: Reclaiming "We the People" in a Populist Age (University Press of Kansas, 2025) in Political Theory, the leading forum for the development and exchange of political ideas. The review appeared online on October 9, 2026, ahead of its print publication.
+2022 Contact Info
+Contact
+Department Name
+Philosophy Department
+Contact Name
+Russell Marcus, Acting Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4056
+Email
+philosophy@hamilton.edu
+END: 2022 Contact Info

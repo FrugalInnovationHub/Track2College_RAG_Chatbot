@@ -1,0 +1,144 @@
+For screen-reader mode - click the first button of the website
+Accessibility Screen-Reader Guide, Feedback, and Issue Reporting | New window
+Loads brand fonts from adobe
+Cookie for Slate
+This site is optimized with the Yoast SEO plugin v25.8 - https://yoast.com/wordpress/plugins/seo/
+/ Yoast SEO plugin.
+n2css
+n2js
+Facebook Pixel Code
+End Facebook Pixel Code
+Facebook Pixel Code
+End Facebook Pixel Code
+Facebook Pixel Code
+End Facebook Pixel Code
+ShiftNav CSS
+ ================================================================
+end ShiftNav CSS
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+ALERT BAR
+PORTAL HEADERS FOR DASHBOARDS WITHOUT QUERY STRING
+PORTAL HEADERS DISPLAY WITH QUERY STRING
+DEFAULT SITE HEADER
+***************** SHIFT-NAV FOR MOBILE MENU *****************
+***************** DESKTOP NAV *****************
+Youth & Adult Classes
+Alumni
+Hire Our Students
+Visit Us
+<a href="/news-events/" alt="News and Events" title="News and Events">News &amp; Events</a>
+News & Events
+PCA&D News
+Welcome Week
+Event Calendar
+Exhibitions
+Life at PCA&D
+Living at PCA&D
+Meal Plan
+Our Creative City
+What Students Are Saying
+Student Safety
+Clubs & Organizations
+Art Garden
+Support & Counseling
+Faculty & Staff Mentors
+Disability Accommodations
+SpiritWear Stores
+More About PCA&D
+Mission Vision Values
+College Directory
+Admissions
+Visit & Connect
+How To Apply
+Tuition & Costs
+Financial Aid
+Technology Requirements
+Submitting Your Portfolio
+For Parents
+Admissions Counselors
+Founder’s Portfolio Scholarship Competition
+Transfer Students
+Accepted Students
+Dual Enrollment
+Viewbook
+Academics
+Undergraduate Programs
+Academic Catalog
+Fall Courses
+Academic Calendar
+Undergraduate Certificates
+Distance Education
+Adult Continuing Education
+Pre-College Programs
+The Learning Commons
+Career Services
+Internship Program
+The Agency
+Faculty
+<li class="dropdown">
+ <a class="" href="https://pcad.edu/discover/overview/" alt="About" title="About">About</a>
+ <ul class="dropdown-menu hidden-sm hidden-xs">
+ <div class="menu-about-container"><li id="menu-item-131" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-131"><a href="https://pcad.edu/who-we-are/">Who We Are</a></li>
+<li id="menu-item-127" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-127"><a href="https://pcad.edu/consumer-information/">Consumer Information</a></li>
+<li id="menu-item-16851" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-16851"><a href="https://pcad.edu/?page_id=16849">Diversity, Equity, and Inclusion</a></li>
+<li id="menu-item-18659" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-18659"><a href="https://pcad.edu/title-ix/">Title IX Policy</a></li>
+<li id="menu-item-128" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-128"><a href="https://pcad.edu/employment/">Job Opportunities</a></li>
+</div> </ul>
+ </li>
+/ HEADER
+Content
+Start your application, submit your portfolio, and jump-start your future with PCA&D.
+APPLY
+TODAY
+APPLY
+TODAY
+PCA&D offers rolling admissions, which means applications will be reviewed throughout the year on an individual basis.
+Applying is free, so there's no reason to wait
+fall semester
+Fall is the primary entry term for new PCA&D students. We encourage students to apply by
+April 1
+for priority financial aid consideration. Applications received after
+July 31
+will be reviewed on a space-available, case-by-case basis.
+spring semester
+Because of course sequencing,
+first-time college students are strongly encouraged to begin in the Fall semester
+. Transfer students interested in a Spring start are considered on a
+case-by-case basis
+based on their previous coursework, intended program, and course availability.
+Transfer students interested in beginning in Spring should contact Admissions to discuss their options before applying.
+What type of student are you?
+Dual Enrollment
+First-Year Student
+Transfer Student
+International Student
+Already started an application?
+Visit your applicant portal
+Pennsylvania College of Art & Design prohibits discrimination against and harassment on the basis of age, race, color, national or ethnic origin, sex, gender identity or expression, sexual orientation, family or marital status, pregnancy, genetic information, disability, religion, veteran status, or any other protected class in any aspects of its employment process, admissions process, and programs and activities. Pennsylvania College of Art & Design prohibits unlawful discrimination and harassment in accordance with Title VI and VII of the Civil Rights Act of 1964, Title IX of the Education Amendments of 1972, Section 504 of the Rehabilitation Act of 1973, Pennsylvania Human Relations Commission Policies & Nondiscrimination Guidelines, City of Lancaster General Legislation Chapter 125/Ord. No. 10-2001, and all other applicable federal, state, and local laws.
+LEAVE THESE IN PLACE
+DEFAULT SITE FOOTER
+/page content
+Controls Tabs on tution page
+Nav Bar Search
+Linkedin Tracking Code
+ShiftNav #shiftnav-main
+/.shiftnav #shiftnav-main
+ShiftNav #main-mobile-nav
+/.shiftnav #main-mobile-nav
+Cart
+Your cart is empty!
+Return to shop
+.xt_woofc-body
+Checkout
+-
+$0.00
+0
+.count
+.xt_woofc-wrapper
+.xt_woofc-inner
+AccessiBe ADA compliance script
+× Close Panel
+/.shiftnav-inner
+× Close Panel
+/.shiftnav-inner

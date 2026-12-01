@@ -1,0 +1,34 @@
+Learn more about Data Science at Franklin College
+The Data Science Program at Franklin College was created in close consultation with business and community leaders in the field. Our innovative program will help you develop the technical skills needed for data science, along with self-awareness and a professional disposition that will help you excel in your chosen career.
+Right from the outset you will start building your skills and completing a full data science project using a dataset of your choice. You will learn how to code in the popular programming languages of Python and R while being introduced to key data science concepts such as machine learning.
+As you progress through the program, y ou will complete larger projects designed to expand your capabilities. In the course Big Data and the Professional Workplace, you will partner with a team of students and a Franklin College alumnus who works with big data for a semester-long project. Through your participation in the project, you will gain valuable experience building predictive models from real-world data as well as a professional connection within the data science field.
+Finally, the data science capstone course will grant you the opportunity to bring together all the knowledge and skills learned throughout the program to complete a major project related to your chosen field of application. You will guide the process from start to finish: choosing a topic, defining the problem, collecting and exploring data, building a model, and analyzing and communicating results.
+Going beyond the technical to the professional.
+Download the Data Science Major Handout
+Course Catalog
+Data Science Course Catalog
+Internships and real-world application
+Every data science major will complete at least one internship. Often these internships lead to full-time jobs after graduation. Past data science students have interned at businesses such as:
+Beckman-Coulter Life Sciences
+B2S Life Sciences
+Cummins
+In addition, all data science majors will complete a statistical consulting project. Here, your team is paired with a non-profit organization from the greater Indianapolis area to assist them in answering a data-based question relevant to their mission. Past project partners have included:
+Junior Achievement of Central Indiana
+Johnson County Public Library
+Indiana Youth Institute
+Did You Know?
+Data scientists are in demand and well-compensated, with median salaries upwards of $100,000.
+Undecided on your data pathway? Explore our other data-related disciplines.
+Computing
+Mathematics
+Department of Mathematics and Computing
+Contact us
+Address
+101 Branigin Blvd.
+Franklin, IN 46131
+Old Main
+Contact
+317.738.8223
+Hours
+Monday - Thursday, 8 a.m. to 5 p.m.
+Friday, 8 a.m. to 4 p.m.

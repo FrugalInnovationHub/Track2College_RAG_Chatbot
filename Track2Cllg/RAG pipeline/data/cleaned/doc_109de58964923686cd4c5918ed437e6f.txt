@@ -1,0 +1,16 @@
+Take a look inside the
+human mind
+There are few subjects as fascinating and mysterious as the human brain. Its inner workings and the behavior it produces have led psychologists to ask questions like:
+What mental disorders or environmental factors lead to drug addiction?
+What causes one child to bully another child?
+What role does the media play in the development of eating disorders in young girls?
+To find the answers, the world needs caring and dedicated people like you who want to help others improve their mental and emotional health.
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ * links--node.html.twig
+ x links--inline.html.twig
+ * links--node.html.twig
+ * links.html.twig
+BEGIN OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'
+END OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'

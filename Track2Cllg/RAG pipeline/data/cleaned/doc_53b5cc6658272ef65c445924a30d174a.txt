@@ -1,0 +1,73 @@
+Applying to Seton Hill
+Rendering #renderRow_IntroductoryStatement($rowMap $renderRowsLocation)
+Apply Online For Free!
+The Seton Hill Admissions Portal allows you to create your own login and password, so you can save and return to your application as many times as you need before submitting. (No pressure to get everything perfect right away.)  If you need any help with your application just email us at
+admithelp@setonhill.edu
+.
+Let's Move Forward Together!
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Future Undergraduate Program Students
+Apply online.
+Complete an application you've already started.
+Complete a printed Seton Hill University application
+(available upon request, please email admit@setonhill.edu or call 724-838-4281)
+.
+Apply to Seton Hill through the Common Application.
+View Admission Requirements
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Future Online Bachelor's & Certificate Program Students
+Apply online.
+Complete an application you've already started.
+View Online Bachelor's & Certificates Program Admission Requirements
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Future Graduate & Doctoral Program Students
+Apply online.
+Complete an application you've already started.
+UNLESS you are interested in applying to the Physician Assistant, Orthodontics, Physical Therapy, Nutrition and Dietetics or Occupational Therapy Graduate Programs, in which case you should:
+Apply online to the
+Physician Assistant Program
+through the
+Centralized Application Service for Physician Assistants (CASPA)
+.
+Apply to the
+Orthodontics Program
+through the
+American Dental Education Association Postdoctoral Application Support Service (ADEA PASS)
+.
+Apply to the
+Physical Therapy Program
+through the
+Physical Therapy Centralized Application Service (PTCAS)
+.
+Follow the application guidelines
+here
+for the
+Occupational Therapy Program
+.
+Apply to the
+Nutrition and Dietetics Program
+through the
+Dietetics Inclusive Centralized Application Service (DICAS)
+View Graduate Program Admission Requirements
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Rendering news article hero from advanced-default
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+We're Here to Help!
+We will stay in touch throughout the application process to let you know if we need any additional information. We also love to hear from you, so please feel free to call or email at any time.
+Office of Admissions
+For future undergraduate students, including transfers.
+1 (800) 826-6234
+(724) 838-4281
+admit@setonhill.edu
+Office of Graduate and Online Studies
+For future graduate program and online bachelor's degree and certificates students.
+1 (800) 826-6234
+(724) 838-4208
+gadmit@setonhill.edu
+The values of quality of opportunity and human dignity are central to Seton Hill University's mission and identity. In accordance with Title IX and other civil rights laws, Seton Hill prohibits discrimination on the basis of sex and/or any protected category in regard to access and treatment in any education program or activity. For more information regarding prohibited conduct, resources, and grievance procedures, please refer to Seton Hill's
+Civil Rights Policy Prohibiting Discrimination, Harassment, Sexual Misconduct and Related Retaliation
+or contact the Title IX and Civil Rights Coordinator at
+titleixcoordinator@setonhill.edu
+.

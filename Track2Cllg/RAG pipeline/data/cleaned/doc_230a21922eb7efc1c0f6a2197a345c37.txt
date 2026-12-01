@@ -1,0 +1,29 @@
+Admission
+<div class="banner-img jarallax" data-jarallax data-speed=".7" style="background: url();" alt=""></div>
+img class="banner-img" data-bottom-top="background-position:0 90%;" data-top-bottom="background-position:0 0%;" src="" alt="" />
+<img class="jarallax-img" src="" alt="" role="presentation" />
+end .inner
+end .section
+You face a lot of decisions right now, but you don’t have to figure everything out today. We believe Johnson is a place where you can learn about yourself, learn about God, and take your next steps toward the life you’re longing for. Take a look around, and reach out if we can help!
+Share your info below and we’ll reach out.
+Talk with Us
+I am a…..
+First-year Student
+Transfer Student
+Dual Enrollment Student
+Graduate Student
+end .sidenav
+We offer some great programs.
+Programs
+Tennessee
+Online
+Graduate
+end .sidenav
+Johnson University offers men’s and women’s basketball, men’s and women’s tennis, men’s and women’s soccer, men’s baseball, women’s softball, men’s and women’s cross country, men’s golf, and women’s volleyball.
+Visit
+JohnsonRoyals.com
+to learn more!
+Click the video to learn about visits to Tennessee!
+Affordable Tuition
+Financial Aid
+Contact our Team

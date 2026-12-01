@@ -1,0 +1,44 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+School of Nursing
+In This Section
+Home
+School of Nursing
+Advancing Excellence. Improving Communities.
+Shepherd University’s School of Nursing offers programs designed with students in mind. Whether you are starting your career or looking to advance, we have opportunities for anyone interested in a fulfilling career focused on helping people and making a difference in their community.
+Our Programs
+Bachelor of Science in Nursing (BSN)
+Doctor of Nursing Practice (DNP)
+Post Graduate Certificate Program
+Our Facilities
+Erma Ora Byrd Hall, a 37,000-square-foot, two-story building with specialized nursing classrooms, five simulation labs, a 120-seat lecture hall, conference rooms, and a student study center.
+The Shepherd University School of Nursing gives students a state-of-the-art facility designed with the modern tools students need to succeed in nursing education today.
+CLICK HERE for Virtual Tour
+Simulation Labs
+acute care
+critical care
+mother-child
+pediatrics
+Bachelor of Science in Nursing (BSN)
+Our patient-centered BSN curriculum provides students with the knowledge, skill, and understanding necessary to practice in all areas of professional nursing. The versatility learned at Shepherd makes them an asset in any clinical setting. The BSN program is open to juniors and seniors. Freshmen and sophomores are designated as Pre-Nursing students. Students become candidates for admission into the nursing program in their sophomore year.
+BSN Curriculum
+Doctor of Nursing Practice (DNP)
+Whether you are planning to become a registered nurse or advance your career through our DNP, we will properly prepare you for the field through our rigorous curriculum, specialized nursing classrooms, and simulation labs.
+An alternative to research-focused doctoral programs, the DNP advances professional nursing roles in clinical practice as a Family Nurse Practitioner (FNP) -or a Psychiatric Mental Health Nurse Practitioner (PMHNP).
+DNP Curriculum
+Post Graduate Certificate Program
+The Post Graduate Certificate Programs provide advanced practice nurses with essential skills for the provision of healthcare in a variety of clinical settings. Our programs provide holistic, patient-centered care with a focus on the ideals of integrated systems and shared decision-making.
+Psychiatric Mental Health Nursing Practitioner Certificate Curriculum
+Family Nurse Practitioner Certificate Curriculum
+START Lightbox Javascript
+END Lightbox Javascript

@@ -1,0 +1,8 @@
+Welcome to your LPU Application!
+Click below to start a new application or update a pre-existing application.
+Returning users:
+Log in to continue an application.
+Log in
+First-time users:
+Create an account to start a new application.
+Create an account

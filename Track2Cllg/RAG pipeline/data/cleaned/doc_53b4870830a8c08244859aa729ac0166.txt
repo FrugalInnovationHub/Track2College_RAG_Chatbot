@@ -1,0 +1,44 @@
+Home
+|
+Contact Westcliff University
+949-825-5999
+Taken out by tim/ <span class="fas fa-fax font-secondary font-h3"></span>
+ &nbsp;
+Departments
+Admissions:
+Prospective International Students and Athletes
+admissions@westcliff.edu
+Prospective Domestic, Military and Veteran Students
+outreach@westcliff.edu
+Current Westcliff Students:
+To Reach Any University Department, Please Contact Us Through
+This Form
+For IT assistance, please visit:
+IT Ticket
+Phone and WhatsApp numbers
+Regular phone number
+Phone icon
+949-825-5999
+WhatsApp number
+WhatsApp icon
+949-543-0809
+Hours of Operation
+Monday thru Friday, from 7:00 a.m. to 7:00 p.m.
+Saturday from 8:00 a.m. to 4:30 p.m.
+Westcliff University - Main Campus
+17877 Von Karman Ave, 4th Floor
+Irvine, CA 92614
+Additional Westcliff Locations
+<div class="cell small-12 medium-6 large-6">To schedule a campus visit, please call <a class="font-secondary" href="tel:9498255999">949-825-5999</a> and ask for the Admissions Department.</div>
+<section>
+ <div class="contact-us-container">
+ <div class="grid-container">
+ <div class="grid-x">
+ <div class="large-10 large-offset-1 cell contact-us-form-container">
+ <script type="text/javascript" src="https://westcliff.jotform.com/jsform/230195757731057"></script>
+ <p>By submitting this form, you are giving your express written consent without obligation for WU to contact you regarding our educational programs and services using e-mail or phone including automated technology for calls to the mobile number(s) provided. Learn more about the Westcliff University <strong><a title="privacy statement" href="https://www.westcliff.edu/privacy-statement/">privacy statement</a></strong>.</p>
+ </div>
+ </div>
+ </div>
+ </div>
+</section>

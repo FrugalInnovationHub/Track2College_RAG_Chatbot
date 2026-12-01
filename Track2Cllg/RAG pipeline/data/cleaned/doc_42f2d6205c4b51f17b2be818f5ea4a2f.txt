@@ -1,0 +1,207 @@
+Psychology
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_8427730855b340c9ac804f (end)
+#section_15584372625b340c9ac804a (end)
+.widget-area (end)
+#element_11674201045b340c9ac8052 (end)
+Psychology at Adams State University
+<i class="fas fa-external-link-alt"></i>
+Find out more about Psychology at Adams State
+As a scientific discipline, psychology aims to describe, predict, and improve human behavior and mental life. While studying psychology at Adams State University you will learn the basis of psychological research, theory, and best practices relating to mental health settings as well as corporations, social work, public health, schools, sports, and the judicial system.
+One of the many benefits of studying psychology at Adams State is working closely with faculty as well as ample opportunities for you to conduct your own research. The psychology department includes a research laboratory and boasts an active psychology club and Psi Chi chapter, which is an International Honor Society in Psychology. Learning opportunities offered outside the classroom involve attending conferences and projects that require community engagement.
+#block_7266118395b340c9acc3eb (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_5695083015b340c9accf42 (end)
+Psychology Department
+Degree Maps
+Degree Requirements
+Learning Outcomes
+#block_12646085015b340c9accf46 (end)
+.col-sm-3 (end)
+.row (end)
+#element_8600868605b340c9ac8053 (end)
+#section_3724574015b340c9ac8051 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Psychology Program Highlights
+.tb-headline (end)
+#element_10116981175b340c9ac8055 (end)
+Psychology Lab
+The Department of Psychology houses a laboratory that was funded by a grant from the National Science Foundation. The lab is equipped with cognitive science software and instruments that measure human physiological processes such as heart rate, breathing, and electrical brain activity. Occasionally the lab is used for coursework or demonstrations. If you have a research idea and would like to discuss the use of the psychology lab, then please contact one of our Psychology faculty members.
+#block_1610347445b340c9ad0dd0 (end)
+.col-sm-9 (end)
+<i class="fas fa-trophy" style="width: 90px"></i>
+Outstanding Research
+In 2018 one of our students (Chelsea Walljasper) earned a Psi Chi regional research award.
+.content (end)
+.tb-icon-box (end)
+#block_18215115675b744b1eab033 (end)
+.col-sm-3 (end)
+.row (end)
+#element_20779601135b340c9ac8056 (end)
+#section_16719100435b340c9ac8054 (end)
+Psychology Program Outcomes
+.tb-headline (end)
+#element_20698457445b340c9ac8059 (end)
+.col-sm-1 (end)
+<i class="fas fa-couch" style="width: 100px"></i>
+Research
+Students have the opportunity to collaborate with faculty and conduct original research.
+.content (end)
+.tb-icon-box (end)
+#block_11859704625b9a900fabd6c (end)
+.col-sm-5 (end)
+<i class="fas fa-chart-line" style="width: 100px"></i>
+Experience
+Students are able to present research at regional and national conferences.
+.content (end)
+.tb-icon-box (end)
+#block_10765431105b9a90131e308 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_12086109665b340c9ac805a (end)
+Upon graduation, you will be prepared for graduate studies or careers in mental health, personnel work, education, human resources, counseling, social work, business, and other occupations requiring human interaction.
+#element_20950314115b340c9ac805b (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 110px"></i>
+Graduate Schools
+We can help you get into top graduate schools across the county. Below is a list of some of the graduate school our recent graduates have attended.
+Colorado State University
+Kansas State University
+Regis University
+Southern Illinois University
+University of Colorado
+University of Denver
+University of New Mexico
+University of Northern Colorado
+.content (end)
+.tb-icon-box (end)
+#block_17411716665b340c9adc127 (end)
+.col-sm-5 (end)
+<i class="fas fa-briefcase" style="width: 100px"></i>
+Careers
+Psychology
+Psychiatry
+Mental Health
+Research
+Social Work
+Education
+Counseling
+Human Resources
+Public Affairs
+Administration
+Data Analysis
+Career Counseling
+.content (end)
+.tb-icon-box (end)
+#block_7647741895b340c9add27f (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_9235730755b340c9ac805c (end)
+#section_12385756705b340c9ac8058 (end)
+Psi Chi and Psychology Club
+#block_4589868835b340c9ae05a7 (end)
+.col-sm-4 (end)
+Student Research
+#block_17795122175b340c9ae1281 (end)
+.col-sm-4 (end)
+Faculty Research
+#block_11506180285b340c9ae203f (end)
+.col-sm-4 (end)
+.row (end)
+#element_15613661735b340c9ac805e (end)
+#section_17951193975b340c9ac805d (end)
+.tb-loader (end)
+.parallax-figure (end)
+Psychology Program Faculty
+.tb-headline (end)
+#element_15839601485b340c9ac8060 (end)
+Colleen Schaffner, Ph.D
+Department Chair | Professor
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9449921535b340c9ae4bc7 (end)
+.col-md-4 (end)
+Jeffrey Elison, Ph.D
+Professor of Psychology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_10090903985b340c9ae5bae (end)
+.col-md-4 (end)
+Xiang Ao, Ph.D.
+Assistant Professor of Social Psychology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_6410628255b340c9ae6ce8 (end)
+.col-md-4 (end)
+.row (end)
+#element_19934068815b340c9ac8062 (end)
+Gina Mitchell, Ph.D
+Assistant Professor of Psychology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1354315824622b990258372 (end)
+.col-md-4 (end)
+Rena Kirkland, Ph.D
+Associate Professor of Psychology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1965279533622b9902590d6 (end)
+.col-md-4 (end)
+Chris Kam, Ph.D
+Assistant Professor of Psychology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1652343091622b990259f1e (end)
+.col-md-4 (end)
+.row (end)
+#element_969485523622b990257800 (end)
+#section_15647153425b340c9ac805f (end)
+#block_12472922335b9a964539536 (end)
+.col-sm-3 (end)
+Attending Adams State, as an undergraduate, was an invaluable and enriching experience. I was passionate about clinical psychology, and I greatly appreciated the advising and endless support by faculty and the administration
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Kellylynn Zuni
+Doctoral Student , Clinical Psychology Palo Alto University
+.author (end)
+.tb-testimonial (end)
+#block_2858369765b9a96453a32b (end)
+.col-sm-9 (end)
+.row (end)
+#element_18323122415b9a964532ed7 (end)
+I am thankful to have attended Adams State rather than some large university where I would have become lost in the crowd of students. Faculty took a true interest in me and provided personalized educational and research experiences. Because of this, I excelled in graduate school and became a psychology professor.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Douglas E. Colman, Ph.D., M.B.A.
+Assistant Professor, Department of Psychology, University of Wisconsin - La Crosse
+.author (end)
+.tb-testimonial (end)
+#block_9806772115b9a9842c151b (end)
+.col-md-9 (end)
+#block_20681273445b9a9841a18b6 (end)
+.col-md-3 (end)
+.row (end)
+#element_4712637735b9a982dbb9ba (end)
+#section_18015984475b9a964532ed2 (end)

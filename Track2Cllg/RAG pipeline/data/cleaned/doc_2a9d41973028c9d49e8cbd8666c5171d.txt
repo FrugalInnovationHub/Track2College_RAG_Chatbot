@@ -1,0 +1,65 @@
+The Office of Financial Aid
+Welcome to Financial Aid
+The mission of the Financial Aid Office is to provide financial resources to students who would otherwise be unable to pursue their educational and professional goals. Through institutional, federal, state and other organizations, the office coordinates the administration of all financial aid programs, ensuring equity and consistency in the awarding of funds, and timeliness in the delivery of funds while endeavoring to maintain the most efficient use of available funding.
+The Financial Aid Office is committed to helping students achieve their educational goals by providing personalized assistance with the following:
+Applying for Financial Aid
+Scholarships and Grants
+Federal Aid Programs
+State Aid Programs
+Additional Options for Funding Education
+To receive maximum consideration for the different types of financial aid, it is recommended that students file their applications for the next academic year as soon as possible.
+Students must re-apply for financial aid every academic year.
+Renewal of awards is not automatic. Students with discounted tuition may not be eligible for additional institutional aid.
+Apply for Financial Aid
+The Financial Aid Office is PAPERLESS as of June 12th, 2025.
+We will not be accepting any documents by email.*
+You will be able to upload documents via the Financial Aid Portal. If you have any questions, please contact our office.
+*Please note:
+Some documentation needs to be submitted in-person. For example: Statement of Educational Purpose, Professional Judgment, and Independent Override paperwork must be submitted in-person.
+macro: getLeftNavLinks
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFolderLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+macro: addFileLink
+macro: addLink
+Office of Financial Aid
+Wilbur Arts Center
+Room 236
+516.323.4200
+financialaid@molloy.edu

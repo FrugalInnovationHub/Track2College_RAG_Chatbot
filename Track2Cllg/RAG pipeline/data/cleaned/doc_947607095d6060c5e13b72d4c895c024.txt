@@ -1,0 +1,118 @@
+In This Section
+Apply Now
+Financial Aid and Tuition
+Undergraduate Students
+Graduate Students
+Transfer Students
+Bearcat Advantage Program
+Admission Team
+Admission & Aid
+Veterans and ROTC Students
+International Students
+Admitted Students
+Undergraduate Admission Requirements
+Transfer Credits
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+Join our Saint Vincent Community
+Rooted in our Catholic and Benedictine tradition, Saint Vincent College prepares students for more than just a career. We take students on a journey of discovery, where the path of higher learning leads to deeper meaning. Our welcoming community and rigorous academics prepare students to live out a greater purpose—professionally and personally—for a lifetime.
+Financial Aid and Tuition
+Apply Now
+Explore Our 90+ Degrees
+Virtual Tour
+Take a virtual tour and see our state-of-the-art facilities, inviting dorms, and picturesque views. Whether you’re exploring our classrooms, athletic fields, or beautiful Basilica, you’ll get a glimpse of what makes our campus truly special.
+Take the virtual tour
+Visit
+Nestled in the foothills of the Laurel Highlands, about an hour from Pittsburgh, Saint Vincent is a beautiful home away from home. Join us for an Open House, Saturday Information Session, or personal visit. We can't wait to see you on campus.
+Plan your visit
+Meet Saint Vincent
+Learn about our history, traditions, and what sets us apart. Then discover your next steps to becoming a Bearcat. We can’t wait to meet you.
+Get to know us
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Admission & Aid
+Rendering #renderRow_Block($rowMap $renderRowsLocation)
+callout_right_open_house
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Explore Saint Vincent
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Academics
+Research, internships, and study abroad opportunities allow you to expand your knowledge and contribute to your community in real-world experiences.
+Student Life
+Discover friends who share your interests and who inspire new ones with more than 50 clubs and organizations and 25 NCAA Division III athletic teams to choose from.
+Outcomes
+Gain the skills you need to advance in your field of study and determine a greater purpose—one you get to discover. Earning a degree from Saint Vincent will equip you to pursue diverse career paths or further your education in graduate or professional programs.
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Plan Out Your Path
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Cost
+Invest in a future filled with purpose. The cost of attending Saint Vincent will differ based on eligibility for financial aid and scholarships.
+Financial Aid
+Let us help remove financial barriers to help you succeed. We award merit-based scholarships and grants along with additional aid determined by your FAFSA application.
+Admission Counselors
+Get in touch with our admission counselors. Our team of knowledgeable experts are ready to guide you through the whole college admissions process and provide the support you need to make the right choice.
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Student Success Stories
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+Josie Rodell C’23
+“Saint Vincent taught me resilience. I came to school wanting to learn and teach others about history and I came out wanting to make an impact in my community. Guided by my professors and peers, I am now in graduate school pursuing my master’s in public health.”
+Maddy Montefour C’22
+“The programs at Saint Vincent College provided me with a strong foundation of knowledge and skills which have been instrumental in helping me succeed in my current role. The hands-on experience, technical training, and mentorship I received at Saint Vincent College have been invaluable in preparing me for the challenges I face in my career.”
+Johnny Crocetti C’22
+“The support and encouragement I received from the direct relationships and mentorship fostered with my professors empowered me to land top internships at Ford Motor Company and Warner Bros. Discovery. I’ve been able to combine my love for Finance and Music by serving clients in the Media, Entertainment and Telecommunications sector at Deloitte Consulting LLP. I can’t imagine another institution greater for prospective students than SVC!”
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Hear From Students
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Hear from our Students
+Who better to learn about Saint Vincent from than the students who have made it their home? Learn about social events, mission trips, professor relationships, and post-graduation success stories from our students on Amazon Prime’s College Tour.
+row
+contained
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Take the Next Steps
+Get the information you need to apply, including admission requirements, application procedures, and deadlines based on your student type.
+section-intro
+Rendering #renderRow_Router($rowMap $renderRowsLocation)
+$rowMap.router-base-page
+ $rowMap.router-base-page.path
+calling setup router nodes on currentPage.
+Undergraduate Students
+Transfer Students
+International Students
+Veterans and ROTC Students
+Graduate Students
+Admitted Students
+callout-large-container
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+FAQs about Admission to Saint Vincent College
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Frequently Asked Questions About Admission
+What are the admission requirements for Saint Vincent College?
+Saint Vincent College uses a holistic admissions process, considering academic performance along with extracurricular involvement and personal qualities. Key factors include GPA, course rigor, class rank (if available), test scores (optional), activities, and optional essays or recommendations. Applicants must complete 16 academic units in high school and may apply test-optional. The average admitted student has a 3.58 GPA, 1110 SAT, or 22 ACT, and 80% rank in the top half of their class. Students applying without test scores and with a GPA below 3.25 must submit a personal statement or interview.
+Do I need to submit SAT or ACT scores to apply?
+No, SAT or ACT scores are not required to apply to Saint Vincent College.
+SVC is test-optional. You may choose to submit SAT, ACT, or CLT scores, but if you apply without test scores and have a GPA below 3.25, you’ll need to submit a personal statement or complete an interview as part of the application review.
+What is the application deadline, and when will I hear back?
+Saint Vincent College has rolling admissions, so there’s no single firm deadline—applications are reviewed as they’re received. For best consideration, students typically apply by April 1–May 1 for fall enrollment. Admission decisions are usually sent within a few weeks after your application is complete.
+How competitive is admission to this program?
+Saint Vincent takes a holistic approach when considering applicants. Strong applicants typically have solid academic performance (average GPA 3.58) and rigorous coursework. Test scores are optional, and the college values engagement, motivation, and extracurricular involvement, not just grades or scores. Our undergraduate acceptance rate is approximately 62%.
+Can I apply if I’m transferring from another college or changing majors?
+Yes. Saint Vincent College accepts transfer students and previously earned college credits may be considered for transfer, as well as AP, dual enrollment, and CLEP credits. Students changing majors are reviewed holistically based on transcripts and academic preparation.
+What can I do to strengthen my application?
+You can strengthen your application by:
+Performing well academically and taking challenging courses
+Participating in extracurricular activities
+Submitting an optional essay or letters of recommendation
+Completing an interview or personal statement, especially if applying test optional with a GPA below 3.25
+panel-inner
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Admission & Aid
+Rendering #renderRow_Block($rowMap $renderRowsLocation)
+callout_right_open_house
+callout_right_admission

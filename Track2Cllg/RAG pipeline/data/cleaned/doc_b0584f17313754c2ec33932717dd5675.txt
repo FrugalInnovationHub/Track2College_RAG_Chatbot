@@ -1,0 +1,339 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Psychology, BA
+Have you ever wondered why people act and think the way they do? Do you want to go beyond wondering and find real answers? If these questions intrigue you, then the New England College Bachelor of Arts in Psychology program is for you.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Psychology and Community Mental Health Department
+End Title
+List
+Title
+Interim Dean of the Science, Health, and Exercise Division
+End Title
+Text
+Dr. James Newcomb
+jnewcomb@nec.edu
+603.428.2374
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Psychology BA?
+What Can You Do with a Psychology BA Degree?
+New England College Students and Faculty Present Research at the 2026 NH-INBRE Annual Meeting and NH-LIFT Annual Summit
+Hidden Gem: NEC's Summer Undergraduate Research Program
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Psychology BA Program Overview
+NEC’s Bachelor of Arts (BA) in Psychology faculty are passionate about issues like human development, motivation, relationships, and mental health. They’ll provide you with numerous opportunities for growth and a better understanding of yourself and others in our nurturing environment. Challenged, encouraged, and supported, you can become self-directed, and able to analyze and solve problems.
+The Psychology BA program is designed to help you go to graduate school; achieve your goals to work in the field of human services; or become a better salesperson, communicator, or employer. This program provides students with a strong foundational overview of the various disciplines within the practice of psychology and is the only undergraduate program in New Hampshire that fulfills the core competencies required to work in the field at the bachelor’s level.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Psychology BA
+Program Highlights
+Singular
+Interactive
+Exposure
+Only New Hampshire undergraduate program that fulfills the requirements to work in the field at a bachelor’s level.
+Work directly with psychology practitioners who are active in the field.
+Opportunities to present research at conferences and test their knowledge at the annual PsychCup conference.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Psychology BA?
+A Psychology BA degree is an interdisciplinary degree that allows students to develop a foundational knowledge of human behavior. This can prepare them to pursue a career in several fields, including criminal justice, education, business, and law.
+Psychology BA Learning Outcomes
+Students in NEC’s BA in Psychology program can do the following:
+Engage in genuine psychology applications via service projects, internships, and visits to local agencies and direct service providers
+Work directly with psychology practitioners in the field
+Learn how to conduct research and generate original findings
+Understand how to use science to explain human behavior and attitudes
+Develop observational and reasoning skills to provide sound answers to observed behaviors
+Help host campus-wide educational and community events
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Psychology BA Degree?
+Earning a Psychology degree can prepare individuals to pursue careers in various industries because human behavior informs all professional areas. Graduates can work in counseling, criminal justice, social work, law, education, business, medicine, and direct service of individuals.
+School Counselor
+$61,710*
+Market Research Analyst
+$74,680*
+Policy Analyst
+$65,150*
+*Salary data from the U.S. Bureau of Labor Statistics as of May 2023
+**Salary data from Payscale as of November 2024
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+New England College Students and Faculty Present Research at the 2026 NH-INBRE Annual Meeting and NH-LIFT Annual Summit
+Over the last 16 years, New England College has received about $4.2 million in NH-INBRE and NH-LIFT grants to support faculty and student research in the natural and social sciences.
+Five faculty and 15 students from New England College (NEC) presented research in August at the 2026 New Hampshire IDeA Network of Biomedical Research Excellence (NH-INBRE) Annual Meeting at the Omni Mount Washington Resort and the NH-LIFT Annual Summit at the DoubleTree by Hilton Manchester. NH-INBRE is a National Institutes of Health-funded grant, administered through Dartmouth College, that has supported biomedical research at NEC since 2010. NH-LIFT is a National Science Foundation-funded grant, administered through the University of New Hampshire, that has supported non-biomedical scientific research at NEC since 2024. Together, these research programs support NEC’s Summer Undergraduate Research Program (SURP).
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Hidden Gem: NEC’s Summer Undergraduate Research Program
+For more than a decade, NEC’s Summer Undergraduate Research Program (SURP) has been quietly helping students embark on their science and healthcare careers. Each summer, students do real research and present their work at the NH-INBRE Conference.
+Right: Professor James Newcomb and NEC students at the 2021 NH-INBRE Annual Meeting
+End Content
+Footer
+Read the Full Story
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Psychology, BA
+Location(s):
+Henniker Campus
+Major Requirements
+(50 credits)
+Students must complete the courses below. A C or higher is required in all 1000 and 2000 level courses.  A student may not earn more than two "C‐" grades in courses at the 3000 level or higher.
+PS 1110 - Introduction to Psychology
+Close
+PS 2050 - Social Psychology
+Close
+PS 2100 - Careers in Psychology and Community Mental Health
+Close
+PS 2110 - Writing and Research in Psychology
+Close
+PS 2160 - Life-Span Development
+Close
+PS 2310 - Statistics for the Social Sciences
+Close
+PS 3140 - Biological Bases of Behavior
+Close
+PS 3210 - Mental Illness Assessment and Diagnosis
+Close
+PS 4100 - Professional Preparation in Psychology
+Close
+PS 4220 - Research Methods
+Close
+Major Electives
+Select 16 credits from the following:
+PS 2230 (EX 2130) (SM 2130) - Sport and Performance Psychology
+Close
+PS 2250 - Positive Psychology
+Close
+PS 2350 - Industrial/Organizational Psychology
+Close
+PS 3170 (CJ 3170) - Forensic Psychology
+Close
+PS 3260 - Cognitive Psychology
+Close
+PS 3650 - Theories of Personality
+Close
+PS 4250 - Health Psychology
+Close
+PS 4260 - Neuropsychology
+Close
+PS 4310 - Psychology of Women
+Close
+PS 4320 - Fundamentals of Counseling and Therapy
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Dr. Alexander Walsh
+End Title
+Content
+Assistant Professor, Psychology
+Office: Science Building 116A, Henniker Campus
+Phone:
+603.428.2231
+Email:
+awalsh1@nec.edu
+Expertise
+Lead presenter on assessing student learning and sole presenter on resilience in the classroom for the 2021 NEC Assessment Conference.
+Educational Background
+EdD in Counseling Psychology with specialization In Sport Psychology, Boston University
+MA in Clinical Psychology, American International College
+BA in Elementary Education, American International College
+Research Interests
+Resilience In higher education
+Assessment of student learning
+Bio
+Alex Walsh came to NEC in 2018 after serving as an Assistant Professor of Psychology at Mount Ida College from 2014–2018. Alex teaches a range of classes, from lower-level classes such as Introduction to Psychology and Writing and Research in Psychology, to higher-level classes such as Cognitive Psychology and Neuropsychology.
+Alex focuses his work outside of teaching on the importance of assessment of student learning and resilience in higher education. Alex’s assessment work centers on the importance of clear course learning outcomes driving the process of assessment, which has implications at the course and program level. Alex has also begun to run intervention and non-intervention research on psychological factors that influence healthy academic and psychological functioning. Alex’s goal is to uncover trends across multiple years of research that can help Inform optimal practices that promote students’ healthy academic and psychological functioning. Alex has presented his work in both topic areas and looks forward to sharing more of his work in academic settings in the future.
+End Content
+Title
+Dr. Sarah Gunnery
+End Title
+Content
+Associate Professor, Psychology
+Office: Science Building 118A, Henniker Campus
+Phone:
+603.428.2270
+Email:
+sgunnery@nec.edu
+Expertise and Awards
+Principal investigator, The Effects of Facial Masking on Health-Related Quality of Life in Care Partners of People with Parkinson’s Disease
+NH-INBRE Seed Grant (P20GM103506): $20,000 (July 1, 2020–June 20, 2021); Facial Action Coding System Certified
+Educational Background
+PhD in Psychology, Northeastern University
+MA in Psychology, Northeastern University
+BA in Psychology, Stonehill College
+Research interests
+Nonverbal behavior
+Facial expression in people with chronic health conditions
+Smiling
+Expressive control
+Aging
+Gender
+Accuracy in person perception
+Bio
+Sarah Gunnery has been a member of the psychology department faculty since 2018. Before coming to NEC, she was a postdoctoral fellow in the department of Occupational Therapy at Tufts University, where she completed a federally funded project to map the social and emotional function of the Parkinsonian face. Her research focuses on stigma and quality life in people with chronic health conditions that affect nonverbal communication. She specifically studies facial masking in people with Parkinson’s disease and compensatory strategies to help people with Parkinson’s disease communicate emotion in their face more accurately. Dr. Gunnery serves on the editorial board of the Journal of Nonverbal Behavior and is a member of the American Psychological Association and the Society for Personality and Social Psychology.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the Psychology BA program?
+Full-time students typically complete NEC’s BA in Psychology program in four years.
+How is the Psychology BA program structured?
+NEC’s BA in Psychology program requires completion of 120 credits, as follows:
+Psychology Core (42 credits)
+Liberal Arts & Sciences Core Curriculum (42 credits)
+Electives (36 credits)
+What are the benefits of a Psychology BA degree?
+By earning a BA in Psychology degree, individuals cultivate a wide range of knowledge and skills that can help them understand the dynamics of human behavior. This can help them excel in many careers in business, education, law, and more.
+How do I enroll in the Psychology BA program?
+You can enroll in NEC’s BA in Psychology program by applying directly on the university’s website. NEC doesn’t charge an application fee, and it doesn’t require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Understanding human behavior can be an integral part of career development and growth. Learn how NEC can help you cultivate this key understanding.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

@@ -1,0 +1,118 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Religious Studies
+The goal of the Religious Studies Department is to nurture students' curiosity about societies around the globe from ancient to contemporary times and how they have made meaning, transcended boundaries, and found ways to live well; think critically about diversity within and among religious traditions; examine the intersections of religion and society, politics, and culture; and do all this while employing a range of approaches, methods, and theories.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+The Religious Studies Department offers students the opportunity to develop skills in critical and creative thinking, analysis, and research through the study of diverse religious traditions. Our courses explore the texts, objects, spaces, and lived experiences connected with religious traditions and cultures, as well as the art, films, and other forms of cultural expression that represent them.
+Students Will Learn To:
+Demonstrate understanding of multiple religious traditions
+Articulate a critical understanding of the category of religion and related terms
+Communicate clearly, coherently, and effectively about religion and religious traditions
+Analyze the intersections of religion with human cultures and the natural world
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Religion and Media
+Investigates the role of various media in shaping religious traditions especially Christianity, Judaism, Islam and Hinduism. Beginning with studies of orality and literacy, we move into the impact of the printing press, then electronic media including Internet and video games. (Application)
+Explore these select courses:
+Religious Diversity in the USA
+Religious diversity has been noted in big cities like New York and Los Angeles. But smaller cities like Utica have also diversified, seeing unprecedented population shifts in recent years. This course will take advantage of our proximity to Utica, and explore the mosques, temples, synagogues, and churches that exist there today, as well as explore the rich religious history of Central New York, including the Great Awakenings, Utopian communities, and recent immigration patterns.
+Americanism, Ballots, and Consumption: The ABCs of American Religion
+This course explores a variety of roles religion has played in American culture(s) and some of the ways that American culture has influenced Americans’ religious practices. We will focus on three areas: identity (Americanism), politics (Ballots), and economics (Consumption). In particular, we will consider how religion is involved in the construction of American identity and the exclusion of some people from American polity; how religion is (and is not) intertwined with our political system; and how religion affects – and is affected by – Americans’ economic practices
+Gurus, Godmen, Godwomen
+What leads people to place unwavering faith in others? What are the ramifications of relationships between everyday people and those they revere as semi-divine? This course explores issues of faith and charisma within weekly case studies of Indian gurus, popularly referred to as “godmen” or “godwomen.” We will investigate how such figures gain, use, and sometimes lose popularity and power. The primary context of this course is Hindu India, but we also attend to international gurus such as Swami Vivekananda, Osho, and Maharishi Mahesh Yogi (the Beatles’ guru). The final week explores the viability of the “guru” category to describe popular US influencers such as Oprah Winfrey and Kanye West.
+World Films, World Faiths
+Introduces the practices and beliefs of several major world religions (including Judaism, Christianity, Islam, Hinduism and Buddhism) through the medium of film. Exploring Japanese anime, Indonesia documentaries, video films from Ghana, Bollywood mythologicals, Jesus-films from Latin America, Korean-Buddhist films, contemporary fictional glimpses into Jewish life, and more, shows how religious people live and struggle and find joy, by using the audio-visual medium of film.
+Asian Temples in a Digital World
+Examination of three aspects of Asian religions: temple as built space, ritual object (e.g., image, talisman, offering, etc.), and ritual practice as intentional use of objects and space. Students work in groups to research an Asian temple of their choice and curate a web-based exhibition of the history of and ritual practices conducted in their temple. Instruction in digital tools of collecting, analyzing, and representing materials in a web-based exhibition. Writing assignments include short essays and a final research project of the student’s design to be presented with text and images in digital form.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Jaime Kucinskas
+﻿
+Associate Professor of Sociology, Chair of Religious Studies
+jkucinsk@hamilton.edu
+Areas of Expertise
+Spirituality, social movements, inequality, sociology of religion, and social change
+Shelby King
+﻿
+Visiting Assistant Professor of Religious Studies
+sking@hamilton.edu
+Areas of Expertise
+American religious history and cultural studies, theory and method in religious studies, new religious movements, religion and secrecy, religion and politics, Cold War American history, popular culture, conspiracy theories, and magic
+Nan Kathy Lin
+﻿
+Visiting Assistant Professor of Religious Studies
+nlin@hamilton.edu
+Areas of Expertise
+Buddhism, environmentalism, theories and methods in the study of religion, moral philosophy informed by ordinary language philosophy
+Sunil Persad
+﻿
+Visiting Assistant Professor of Religious Studies
+spersad@hamilton.edu
+Areas of Expertise
+Ancient Mediterranean religions, death and the dead, digital humanities, early Christianity, history of medicine, Late Antiquity, material culture, New Testament
+S. B. Rodriguez-Plate
+﻿
+Professor of Religious Studies, By Special Appointment
+splate@hamilton.edu
+Areas of Expertise
+Religion and media, religion and popular culture, comparative religions, blasphemy and controversial art, religious life in the U.S.
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Virtual Tour
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in religious studies are pursuing careers in a variety of fields, including:
+Financial Advisor, Morgan Stanley Wealth Management
+Brand Coordinator, Legendary Entertainment
+Upper School Dean of Students, American School of Madrid
+Rabbinical Student, Hebrew Union College
+Director of Development, The Chamber Orchestra of Philadelphia
+Gerontologist, Gateway Adult Center
+Director of Youth & Education Justice, Children’s Defense Fund-NY
+Clinical Social Worker, Morris Foundation
+END: WYSIWYG
+Explore Hamilton Stories
+Learning by Experiencing the Mormon Faith
+﻿
+This semester I’m taking “Mormonism in America and the World” taught by Professor of Religious Studies Quincy Newell. I chose this class because I am interested in learning about a religion that is highly stigmatized and controversial. I was also intrigued by how the course explores the public perceptions of Mormonism and how they shape the religion.
+Rodríguez-Plate Publishes Book Chapters
+﻿
+Professor of Religious Studies S. Brent Rodríguez-Plate recently published contributions to two edited volumes.
+Ravven on Voting as “Science and Ceremony”
+﻿
+Professor of Religious Studies Heidi Ravven recently discussed “Science and Ceremony” in an invited lecture at the European Society for Medicine Annual Congress in Vienna.
+2022 Contact Info
+Contact
+Department Name
+Religious Studies Department
+Contact Name
+Jaime Kucinskas, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4205
+Email
+religiousstudies@hamilton.edu
+END: 2022 Contact Info

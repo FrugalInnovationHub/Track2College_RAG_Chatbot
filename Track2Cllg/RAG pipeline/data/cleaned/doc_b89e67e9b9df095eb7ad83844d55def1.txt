@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/01/Sarah-Quick-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/01/Sarah-Quick-scaled.jpg", local=false
+Dr. Sarah Quick
+Professor of Anthropology

@@ -1,0 +1,302 @@
+module:find
+partial:search
+end partial:search
+end module:find
+module:header
+end module:header
+module:drawer
+module:desktopDrawer
+partial:drawerTabs
+partial:logo
+end partial:logo
+Academics
+partial:cta
+end partial:cta
+partial:logo
+end partial:logo
+Admissions
+partial:cta
+end partial:cta
+partial:logo
+end partial:logo
+Affordability
+partial:cta
+end partial:cta
+partial:logo
+end partial:logo
+Life at KU
+partial:cta
+end partial:cta
+partial:logo
+end partial:logo
+About KU
+partial:cta
+end partial:cta
+end partial:drawerTabs
+end module:desktopDrawer
+module:mobileDrawer
+end module:mobileDrawer
+end module:drawer
+module:breadcrumb
+end module:breadcrumb
+module:masthead
+partial:mastheadSlide
+end partial:mastheadSlide
+end module:masthead
+partial:cta
+end partial:cta
+partial:subhead
+Here, you roar
+This is the place where passion is ignited, skills are refined and the impossible is made possible. And it's all waiting for you.
+end partial:subhead
+output contents
+module:pathwayLinks
+partial:card
+export card
+Start Your Application Here
+Take the first step in joining the Golden Bear community by applying to KU today. Fill out our application or use the common app here.
+end partial:card
+partial:card
+export card
+Accepted Students
+Find information like paying the deposit, activating your account and all the next steps to become a Golden Bear.
+end partial:card
+partial:card
+export card
+Transfer Admissions
+Kutztown University welcomes students who want to transfer from another college, university or community college.
+end partial:card
+partial:card
+export card
+Graduate Admissions
+The Graduate Admissions Office offers a number of graduate programs and graduate admissions events. Apply to Kutztown graduate programs today.
+end partial:card
+partial:card
+export card
+International Admissions
+How to apply for international admissions at Kutztown University of Pennsylvania.
+end partial:card
+partial:card
+export card
+Veteran Admissions
+Kutztown University happily welcomes military members or veterans into our learning community and are committed to helping them make a smooth transition to KU.
+end partial:card
+partial:card
+export card
+Other Admissions Options
+Alternative enrollment options for re-admission, PASSHE visiting students, Berks County Consortium, non-degree, non-credit, High School enrollment.
+end partial:card
+partial:card
+export card
+Explore Our Program Finder
+At Kutztown, we offer more than 100 majors, minors, for those seeking bachelor's degrees, master's degrees, doctoral degrees, certificates and certifications.
+end partial:card
+partial:card
+export card
+Guide to Financial Aid
+Guide to financial aid, types of aid, qualifying for aid, transferring, when to apply for aid. Filling out your FAFSA.
+end partial:card
+partial:card
+export card
+KU en Español
+Bienvenidos! Esta página está enfocada en proveer la información necesaria a aquellos estudiantes interesados ​​en iniciar o continuar sus estudios en KU
+end partial:card
+end module:pathwayLinks
+module:_visitKU
+Visit Kutztown
+partial:card
+Schedule a Campus Tour
+Start at the Welcome Center, check out the campus store and meet members of the community on our student-led walking tours.
+Schedule a visit
+end partial:card
+partial:card
+Connect with a Counselor
+Have questions? We'd love to talk through academics, the admissions process or just about anything else.
+Connect Now
+end partial:card
+partial:card
+Virtual Tour
+Want to visit KU, but can't make it to campus? We've got you covered. Take our virtual tour to learn about Kutztown's campus and diverse facilities.
+Take Tour
+end partial:card
+end module:_visitKU
+module:planYourVisit
+Why Choose Kutztown
+partial:card
+Commitment to Diversity
+We value and appreciate the differences and unique aspects each individual brings to our campus community.
+The diverse perspectives, ideas, background and abilities of our faculty, staff and students, help to create an environment for which each member can grow and ultimately be more prepared to thrive in our ever-changing society. We strive tirelessly to be open to change, listen to those who find challenge in this space, and respond in a way that makes everyone feel valued.
+University Community Response Team
+end partial:card
+partial:card
+We call this place home
+We know bears do best when surrounded by nature.
+Our 289-acre campus is bursting with flowers, trees, fountains, and green spaces to study, socialize, or just kick back and relax.
+Our Campus
+end partial:card
+partial:card
+Student Involvement
+Discover unique opportunities.
+Join an academic club, get behind the camera with KUTV, or take the stage with the Jazz Ensemble. With more than 200 student clubs and organizations, you’ll find ways to connect, grow, and uncover new passions.
+Clubs and Organizations
+end partial:card
+end module:planYourVisit
+module:highLevelNumbers
+By the Numbers
+A closer look at Kutztown University.
+partial:numberStat
+84%
+of new students receive a merit scholarship at the time of acceptance
+end partial:numberStat
+partial:numberStat
+18:1
+student-faculty ratio
+end partial:numberStat
+partial:numberStat
+80%
+of students receive financial aid
+end partial:numberStat
+partial:numberStat
+7,367
+Golden Bears attend KU
+end partial:numberStat
+partial:numberStat
+38
+states from which our students come to KU
+end partial:numberStat
+partial:numberStat
+44
+countries represented among our many international students
+end partial:numberStat
+partial:numberStat
+25
+average class size
+end partial:numberStat
+partial:numberStat
+90%
+of tenure and tenure-track faculty have their doctorate or terminal degree
+end partial:numberStat
+as of August 2026
+module:columns
+output contents
+partial:contentColumns
+output contents
+partial:gallery
+Convenience and Value
+Kutztown's beautiful campus, conveniently located near the Lehigh Valley and Reading, Pennsylvania.
+Kutztown University Spirit
+Our award-winning Kutztown University Cheer Team leads our Golden Bear fans at home games throughout the year.
+A Welcome With a Smile
+Excitement fills the air as new students settle into their residence halls on their first day as Golden Bears.
+Real-World Experience From the Start
+At Kutztown, you'll gain hands-on, field-based learning that prepares you for your career.
+Create Bright Futures
+Kutztown University's education students gain hands-on experience creating inclusive learning environments that meet the needs of every learner.
+Kutztown Stands Out
+Kutztown University combines academic excellence and campus beauty, making it a top choice among colleges in Pennsylvania.
+Go Golden Bears!
+Cheer on our Golden Bears with Avalanche, Kutztown University's beloved mascot.
+Showcase Your Talent
+Your creativity comes to life in Kutztown University's visual and performing arts programs.
+Explore and Discover
+At Kutztown University, you'll turn curiosity into discovery through hands-on learning in our state-of-the-art labs and facilities.
+Career-Ready
+Kutztown students graduate career-ready, with real-world experience built into every academic program.
+Beautiful in Every Season
+Stroll through the beautiful Kutztown University campus, one of the leading public colleges in Pennsylvania.
+Unleash Your Creativity
+Kutztown University art and design students bring ideas to life through innovative projects and hands-on learning.
+Lasting Impact
+Kutztown University Special Education: Visual Impairment graduates make a difference in the lives of blind or visually impaired students.
+Peak Performance
+If you're passionate about leading teams, the Coaching and Fitness Administration minor will help you apply foundational knowledge of kinesiology and coaching methods to design effective fitness and coaching programs.
+Dining Options
+At Kutztown University, you'll find a variety of dining options across campus, with something for everyone.
+Make Connections
+Sharing a meal, catching up, and feeling at home at Kutztown University's dining hall.
+Graduate Career-Ready
+As a business major at Kutztown University, you'll gain professional experience through hands-on projects.
+Live and Learn
+At Kutztown University, you'll experience academic excellence and find your community.
+Life at Kutztown
+From hammock hangouts to lifelong friendships, Kutztown’s beautiful eastern Pennsylvania campus is a place where community thrives.
+Maroon and Gold
+Cheer for the Golden Bears alongside the Kutztown University Marching Unit.
+Unforgettable Memories
+When you cross the stage at graduation, you'll leave Kutztown with lifelong friendships and the skills you need for a successful future.
+end partial:gallery
+end output of contents
+end partial:contentColumns
+end output of contents
+end module:columns
+module:highLevelInfo
+Our Career Outcomes
+partial:careerOutcomes
+330+ student teachers were placed during the 2025-2026 academic year
+80+ career workshops, information sessions, internship/job fairs each semester
+end partial:careerOutcomes
+partial:careerInfo
+100+
+Employers visit campus each year
+Where are They Working?
+%
+Business/Financial/Communications
+26%
+Education
+30%
+Health/Medicine/Sports/Science/Tech
+21%
+Social Services/Government/Environment
+15%
+Arts/History/Museum/Library
+4%
+Other
+4%
+end partial:careerInfo
+partial:careerStats
+81%
+employed bachelor's degree graduates working in a position related to their career goals
+92%
+employed master's and doctoral graduates working in a position related to their career goals
+92%
+graduates felt degree was helpful in finding employment opportunities
+86%
+Knowledge/Response Rate of graduates surveyed..
+end partial:careerStats
+end module:highLevelInfo
+end output of contents
+module:highLevelContact
+module:contact
+Contact Us
+Office of Admissions
+P.O. Box 730
+Kutztown, PA 19530
+:
+610-683-4060
+:
+610-683-1375
+:
+admissions@kutztown.edu
+partial:logo
+end partial:logo
+partial:logo
+end partial:logo
+partial:logo
+end partial:logo
+end module:contact
+partial:largeCallout
+Ready to apply but need help?
+Video: How to Apply to Kutztown University
+end partial:largeCallout
+end module:highLevelContact
+module:footer
+end module:footer
+includes:bodyIncludes
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+end includes:bodyIncludes
+includes:svg
+end includes:svg
+includes:js-kutztowm
+×
+end includes:js-kutztowm

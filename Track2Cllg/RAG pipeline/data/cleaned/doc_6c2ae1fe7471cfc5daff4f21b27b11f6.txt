@@ -1,0 +1,12 @@
+≡
+Section Menu
+com.omniupdate.div label="mainContentFull" group="Everyone" button="788"
+ouc:editor csspath="/_resources/ou/editor/css/interior-template2-mainContentFull.css" width="1000"/
+Undergraduate Admissions
+Sherman Hall 115 / 1 University Circle
+Macomb, IL 61455 USA
+Phone: (309) 298-3157
+Email:
+admissions@wiu.edu
+In Spanish: 309-298-3129
+/com.omniupdate.div

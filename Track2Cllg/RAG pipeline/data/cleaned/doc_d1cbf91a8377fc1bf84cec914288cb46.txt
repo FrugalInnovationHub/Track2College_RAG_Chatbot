@@ -1,0 +1,84 @@
+Data Science (B.S.)
+Immerse yourself in all aspects of data and build the skills to thrive in a rapidly evolving field with our bachelor’s in data science.
+Home
+Academics
+Academic Programs
+Data Science (B.S.)
+Program Type
+Bachelor's
+School
+School of Computing
+Program
+Applied Mathematics
+Computing and Technology
+Science
+Program Location
+On Campus
+Contact Us
+ellisr@illinoistech.edu
+STEM Designated
+Yes
+Learn more about STEM designated programs and their advantage for international students.
+Meets F-1 Visa Requirements
+Yes
+Request Info
+Visit
+Apply
+Bridge the Technical and Human Sides of Data in Illinois Tech’s B.S. in Data Science
+Data drives businesses across industries. Developing the technical foundation to transform data is vital to becoming a leader in a rapidly evolving field. But understanding the ethics, privacy concerns, and bias inherent in working with data will make you stand out. Illinois Tech’s B.S. in Data Science ensures that will develop the technical know-how through rigorous coursework in math, statistics, and computer science, while also offering the hands-on opportunities to develop the critical-thinking skills to address the societal implications of data-driven decisions. Go beyond algorithms and gain a deep understanding of the ethical and societal impact of data science—all while aligning your experience to your interests through flexible program options that allow you to specialize in areas such as machine learning, AI, or data visualization.
+Program Overview
+Dive into data science beginning on your first day on campus in our B.S. in Data Science program. Project-based learning is integrated into your coursework, allowing you to take on challenging data science assignments as part of teams, developing both your portfolio and collaboration skills. You’ll explore data as part of topics including data analysis, machine learning, and artificial intelligence and be led by industry-experienced faculty who offer personalized guidance to help you in the classroom and to build the path toward the data science career you seek. Plus, you’ll immerse yourself in Chicago’s thriving tech ecosystem by attending workshops, hackathons, and conferences to expand your network and knowledge.
+Career Opportunities
+Graduates of the B.S. in Data Science pursue a multitude of careers, including:
+Data Analyst
+Data Scientist
+Data Engineer
+Data Science
+# Program Widget AI Summary
+Program: Data Science, B.S.
+Location: National
+Featured career: Database Architects
+Earnings Potential:
+- Median Hourly Wage: $68/hr
+- Median Hourly Wage Range: $44/hr to $95/hr
+Employment data:
+- Projected outlook: +11%
+- Job Openings: 4,861
+- Currently Employed: 68,156
+Top related careers: Database Architects, Data Warehousing Specialists, Information Security Analysts
+Top skills:
+- Hard skills: Governance, Scalability, Computer Science, Data Governance, SQL (Programming Language)
+- Soft skills: Communication, Leadership, Management, Operations, Problem Solving
+Disclaimer for prospective students, please read.
+The information provided is sourced from a third party, Lightcast, and is provided here for informational and educational purposes only. Please be advised that the inclusion of the Lightcast resource on this website does not imply endorsement by Illinois Institute of Technology (Illinois Tech), nor is it a guarantee of the accuracy of this information. Illinois Tech makes no representation, warranty or guarantee, express or implied, that the information presented herein is reflective of the outcomes you can expect if you enroll in or graduate from an Illinois Tech program. Illinois Tech expressly disclaims any liability regarding Lightcast, or in connection with any actual or potential employment opportunity stemming from information on this site and you hereby irrevocably waive any claim(s) against the Illinois Tech for the same. Your use of this web page is an acknowledgement of your understanding and acceptance of the terms and conditions set forth herein. You are encouraged to conduct your own thorough research into job opportunities and outcomes in your field of study.
+Click to Open
+Curriculum
+Some of our students’ favorite courses include:
+DS 151 Introduction to Data Science
+This course provides a foundational understanding of statistics and data visualization, with practical application using Python programming.
+DS 451 Data Science Life Cycle
+You’ll learn about the complete data science workflow, from problem identification and data exploration to ethical considerations and communication of solutions.
+DS 480 Data Science Projects
+A capstone course where you will collaborate on real-world projects, applying your knowledge to solve data-driven challenges in business, government, or industry.
+Learn more
+Click to Open
+Admission Requirements
+Admission to all undergraduate programs at Illinois Tech is evaluated via a holistic approach that takes various factors under consideration, including your high school performance and essays. Your choice of major will impact this process as well, because each major has its own criteria for admission.
+To learn more about our admission selection process, recommended high school coursework, and our admitted student profile,
+please visit our admission website
+.
+SPARC Scholarships are available for this program
+Learn more
+Tuition and Fees
+Learn more about the university’s general tuition and fees, visit the
+Student Accounting website
+.
+To get a more in-depth idea of the tuition and fees for the BS in Data Science, you can utilize the net price calculator tool.
+EXPLORE THE NET PRICE CALCULATOR
+Vinesh K. Says...
+“It was an opportunity to keep learning and growing with the company, and we were lucky to have that opportunity. It’s an amazing way to learn how technology is taken to the world and how businesses can be designed to better understand their customers’ actual needs.”
+Vinesh Kannan (CS ’19) on building and selling a start-up at Illinois Tech.
+Get In Touch
+To learn more about this program, reach out to Associate Professor of Applied Mathematics Robert Ellis, the program director for the B.S. in Data Science, at
+ellisr@illinoistech.edu
+.

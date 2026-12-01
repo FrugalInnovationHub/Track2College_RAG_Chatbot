@@ -1,0 +1,47 @@
+InstanceBeginEditable name="content_main"
+Requirements and Deadlines
+View FAQ
+<h3>Instructions</h3>
+ <p>Download and print the Stanford Transfer Application Instructions.</p>
+ <a href="../../pdf/AppGuideTransfer.pdf" class="btn btn-default btn-four btn-primary" role="button" target="_blank" style="margin: 0 0 20px 0;">Transfer Instructions PDF</a>
+Required Application Components
+Common Application
+$100 nonrefundable application fee or
+fee waiver request
+ACT or SAT test scores
+Official high school transcript
+including your graduation date or equivalent (such as GED)
+Official transcript(s)
+from every college/university attended
+College Report
+instructions and form
+Letters of recommendation
+from two academic instructors
+Application Deadlines
+Submit your Common Applicaiton by 11:59 p.m. (in your local timezone) on the listed date.
+Application with or without
+Optional Arts Portfolio
+March 15
+Notification of Missing Documents
+April
+Decision Released By
+Mid-May
+Student Reply Date
+June 1
+Stanford reserves the right to evaluate an application and render a final decision even if all pieces of the application have not been received.
+Students are limited to a total of three applications for undergraduate admission, whether for first-year admission, transfer admission or a combination of both. If you have submitted fewer than three applications to Stanford, you may reapply.
+Frequently Asked Questions
+Show All
+Hide All
+Can I start in the winter or spring quarters?
+All students will begin their time at Stanford in the fall quarter.
+Does it help my chances of admission to submit my application early?
+The transfer application deadline is March 15th. While you are welcome to submit before that deadline, please note that submitting your application early will not impact your application decision nor the timeline of when your decision will be released.
+end accordion
+InstanceEndEditable
+#BeginLibraryItem "/Library/last_update.lbi"
+Updated on
+#BeginDate format:Am1a
+September 11, 2026 11:41 AM
+#EndDate
+#EndLibraryItem

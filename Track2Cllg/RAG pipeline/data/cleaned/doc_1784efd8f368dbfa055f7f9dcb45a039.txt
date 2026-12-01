@@ -1,0 +1,100 @@
+This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your accessibility options".
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Skip to Admissions & Aid site navigation
+Skip to main content
+Ramapo College of New Jersey Home Page
+»
+Admissions & Aid
+Undergraduate
+Graduate
+Adult Degree Completion
+Veterans/Military Families
+Financial Aid & Tuition
+Tuition & Costs
+Financial Aid & Deadlines
+Educational Opportunity Fund
+Scholarships
+FAQs
+Affordability
+Request More Information
+end wrapper
+end scroll-nav
+Unlock Your Potential at RCNJ
+Ramapo College offers you personal attention in a hands on environment that prepares you for a career, graduate school or whatever the next phase in your life is…all for the value of a public college.
+Show me information for:
+Freshmen
+International
+Transfer
+EOF
+Re-Admit
+Non-Degree / Visiting Students
+Graduate
+Adult Degree Completion
+end trigger
+end callout
+end col-lg-12
+end row
+end wrapper
+end panel
+end col-lg-7
+end row
+end wrapper
+end panel
+Undergraduate
+Graduate
+Adult Degree Completion
+Veterans/Military Families
+Financial Aid & Tuition
+Tuition & Costs
+Financial Aid & Deadlines
+Educational Opportunity Fund
+Scholarships
+FAQs
+Affordability
+Request More Information
+end block
+Virtual Tour
+Start Virtual CampusTour
+Virtual Campus Tour
+end left nav
+Why Ramapo?
+At Ramapo College, you are a name and not a number. As the smallest public college in New Jersey, our size allows us to commit to developing each student on a personal level, pushing students outside of their comfort zone and engaging them on curricular and co-curricular levels. In such an intimate environment, our outstanding and devoted faculty not only teach, but mentor and prepare students to succeed personally and professionally through hands-on learning and interaction, all within our small, picturesque campus environment.
+As the region’s premier public liberal arts college, Ramapo prepares students to be successful leaders for a changing world.
+Apply Now
+Request More Information
+Interact with Us/Visit
+Ramapo College is Now on
+Amazon Prime’s
+The College Tour!
+The word is out! Ramapo College is now on
+The College Tour,
+a streaming series hosted by Emmy-nominated spokesperson Alex Boylan. Meet ten outstanding students and hear their personal stories about being a Roadrunner.
+WATCH OUR EPISODE HERE
+Ramapo College is Now on Amazon Prime’s The College Tour!
+end content-panel wrapper row
+end content-panel wrapper
+end content panel
+Financial Aid & Tuition
+Ramapo College is committed to providing students with financial assistance. In order to be eligible for Financial Aid you must complete all forms in a timely manner.
+Learn More >
+Majors & Minors A-Z
+Ramapo College offers bachelor’s degrees in the arts, business, humanities, social sciences and the sciences, as well as in professional studies, which include nursing and social work.
+Learn More >
+Scholarships
+Ramapo College automatically considers all freshmen applicants for a merit scholarship award.
+Learn More >
+end page-slideshow
+end sub_sections
+end row
+end wrapper
+end panel grey slideshow
+end page wrap
+204
+I'm here to help! Say "Hi" to start.
+Ramapo College of New Jersey
+Hi there! My name is Rocky the Roadrunner, your personal helper bot. What can I help with today?
+Prospective Student
+Applied/Admitted Student
+Current Student
+Faculty/Staff/Alum/Other

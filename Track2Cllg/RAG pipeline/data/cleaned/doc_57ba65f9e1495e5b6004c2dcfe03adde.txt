@@ -1,0 +1,91 @@
+Homepage Hero
+Your browser does not support the video tag.
+Experience College Differently at Elon University
+Discover what’s possible.
+Pause/play video
+END Homepage Hero
+Homepage Intro
+==================================================
+Intro Box
+ ==================================================
+Intro Text
+ ==================================================
+There are no limits to what you can accomplish. As the nation’s leader in experiential learning, designing the ideal college experience is easy at Elon. Collaborate with faculty. Study abroad. Delve into undergraduate research. Make lifelong connections.
+Surrounded by a supportive community that transforms and inspires students to be the big thinkers and leaders the world needs, Elon is the place where you’ll reach your goals.
+It All Begins Here
+/.home-intro--text
+Intro Stats
+ ==================================================
+80+
+majors
+Search Majors
+#1
+in the nation for study abroad
+Experience Global Study
+96%
+of the Class of 2025 was employed, in graduate school or doing volunteer service within 9 months of graduation
+See Our Outcomes
+/.home-intro--stats-container
+/.home-intro--stats
+/.home-intro--box-row
+/.home-intro--box
+/.row
+/.container
+/#homeIntro.home-intro
+Homepage Features
+Features Column
+Belong
+Build Your Community
+Relationships matter at Elon. You’ll develop bonds with faculty and staff mentors, connect with alumni and make friendships that will form the basis of a lifelong network you will tap into again and again.
+Find Your Place
+Features Column
+Meet Us
+Find Out For Yourself
+What’s the best way to find out if Elon is right for you? Come visit. Located in the heart of North Carolina, every detail of Elon’s 690-acre residential campus is designed to create the nation’s finest environment for learning.
+Experience Elon
+Features Column
+Financial Aid
+Financing Your Education
+Elon is committed to providing an exceptional education at a competitive cost, which is why Princeton Review ranks it among the nation’s “best value” private universities. Our goal is to work with you to arrange financial resources that will make an Elon education affordable.
+Learn More
+Features Column
+Homepage Features
+Homepage Primary CTA
+==================================================
+Getting to Know Elon is Easy
+Watch a video tour of campus. From academics to college life, experience all that Elon offers. And when you are ready, come visit in person.
+Video Tour
+Virtual Opportunities
+/.home-cta--primary.cta-module
+Homepage Events
+==================================================
+Events Intro
+ ==================================================
+Find an Event
+At any stage in the college search process, you can learn more about Elon at a program on campus or a location near you.
+/.home-events--intro
+Event Feed (calendar icon view)
+ ==================================================
+Odyssey Program Overview
+Dec
+2
+2026
+Join a Zoom session to learn about the leadership, mentorship and scholarship opportunities offered through the Odyssey Program.
+Dean and VP Zoom for Families of Prospective Students #8
+Dec
+14
+2026
+Join an open Zoom with our Dean of Undergraduate Admissions and Vice President for Enrollment. This session is for families of prospective students interested in attending Elon in fall 2027.
+View all events
+/.event-feed--inner-wrap
+/.event-feed--outer-wrap
+/.event-feed.event-feed--cal-icon-view
+/.container
+/.home-events
+Page Pre Footer
+Pursue Something Greater.
+Elon is the place where you’ll become the best version of yourself.
+Request Info
+Schedule a Visit
+Apply Now
+END Page Pre Footer

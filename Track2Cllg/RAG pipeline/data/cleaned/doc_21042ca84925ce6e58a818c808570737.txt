@@ -1,0 +1,73 @@
+BEGIN: LAYOUT/HEADERS/HEADER-1
+<div class="header-announcement"><span data-olk-copy-source="MessageBody">Students Canvas is down for maintenance. This is true across the country because Instructure, the parent company for Canvas, was hacked. According to the company, there is "no indication that passwords, dates of birth, government identities, or financial information were involved." We understand the timing of this is terrible, but it is out of our control. We do not have a timeline for when Canvas will be back up, but we hope it will be soon. You will need to work with&#160; faculty if you have an assignment due or a test that was scheduled. They are being informed of this issue as well. </span></div>
+END: LAYOUT/HEADERS/HEADER-1
+BEGIN: PAGE CONTAINER
+BEGIN: LAYOUT/BREADCRUMBS/BREADCRUMBS-4
+Office of Financial Aid
+END: LAYOUT/BREADCRUMBS/BREADCRUMBS-4
+BEGIN: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+Navigation
+Toggle Navigation
+His Part & Our Part
+Resources
+Financial Aid
+Tuition and Fees
+Financial Aid Team
+TOPS
+Consumer Information
+Georgia Baptist Foundation Scholarship
+FAFSA at NOBTS
+Proclaimer's Scholarship
+Mercy Missionary Scholarship
+BEGIN: CONTENT/BLOG/BLOG-SIDEBAR-1
+NOBTS students participate in Fall Break Mission trips
+Nov 25, 2026
+NOBTS faculty and students present research at Evangelical Theological Society
+Nov 19, 2026
+NOBTS hosts Alumni and Friends gatherings at Baptist State Conventions
+Nov 18, 2026
+Charlie Ray III releases new book 'A Biblical Theology of Church Discipline'
+Nov 12, 2026
+END: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+BEGIN: PAGE CONTENT
+Helping you fund your education
+NOBTS Scholarships
+NOBTS 2026-27 General Scholarship
+Application
+- For new and current students
+Auxiliary Scholarship Applications-
+Various scholarships offered through NOBTS
+Non-Institutional Scholarship Options
+- Various non-NOBTS scholarships that some students may be eligible for
+Federal Grants
+FAFSA at NOBTS- (undergraduate students only)
+Other Financial Aid Sources
+Government Aid
+Personal Resources
+Student Loans
+Additional Information
+Packaging Policy
+- If you are receiving financial aid from multiple sources, please consult the packaging policy to determine how they will interact with each other.
+Employment Opportunities
+Payment Options
+END: PAGE CONTENT
+END: PAGE CONTAINER
+BEGIN: LAYOUT/FOOTERS/GO2TOP
+Back to top
+END: LAYOUT/FOOTERS/GO2TOP
+BEGIN: LAYOUT/BASE/BOTTOM
+BEGIN: CORE PLUGINS
+[if lt IE 9]>
+ <script src="..//_skin/assets/global/plugins/excanvas.min.js"></script>
+ <![endif]
+END: CORE PLUGINS
+BEGIN: LAYOUT PLUGINS
+END: LAYOUT PLUGINS
+BEGIN: THEME SCRIPTS
+END: THEME SCRIPTS
+BEGIN: PAGE SCRIPTS
+END: PAGE SCRIPTS
+END: LAYOUT/BASE/BOTTOM
+Meta Pixel Code
+End Meta Pixel Code

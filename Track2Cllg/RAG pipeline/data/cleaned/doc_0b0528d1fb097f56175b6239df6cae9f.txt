@@ -1,0 +1,50 @@
+START THE_CONTENT
+Our art program offers two undergraduate degrees: a Bachelor of Arts and a Bachelor of Fine Arts.
+Students in the BA program will choose from three concentrations: Studio Art, Art Education, or Art History. Studio Art offers a general course of study in studio art and applied design. Art Education is designed to provide a strong studio and art history background, while fulfilling the requirements for Arkansas licensure for the Art K-8 and Art 7-12 teaching areas. The Art History track offers a comprehensive study of art history.
+The BFA is a professional degree in studio art for students who want to become working artists in their chosen fields. It provides a broad range of art making opportunities while focusing on a singular emphasis to build professional skills. BFA students will develop the skills, historical knowledge, conceptual understanding, and the sense of visual awareness needed to become a professional working artist.
+Apply
+Visit
+Scholarships
+Curriculum
+In-Person
+Online
+Degrees
+Art, Art Education Concentration, B.A.
+Art, Art History Concentration, B.A.
+Studio Art, B.F.A
+Art, Studio Art Concentration, B.A.
+Undergraduate Certificates
+Certificates
+Digital Arts Certificate of Proficiency
+Graphic Design Technical Certificate
+Minors
+Art History Major/Studio Art Minor
+Art History Minor
+Digital Arts Minor
+Studio Art Minor
+Graduate Degrees
+Graduate Certificates
+Request Information
+Request more information about the Art program at UA Little Rock.
+Career Opportunities for Art Students
+Career Opportunities
+Professional Artist
+Professional Photographer
+Graphic Designer
+Furniture Designer
+Art Historian
+Art Educator
+Potential Employers
+Heifer International
+University of Arkansas for Medical Sciences
+Virtual Arkansas
+<div class="module full-width fixed-width-padding academic-program-video-container bg-white">
+ <div class="fixed-width academic-program-video-intro">
+ <h2 class="text-center">Learn More About Art at UA Little Rock</h2>
+ </div>
+ <div class="fixed-width academic-program-video text-center">https://www.youtube.com/watch?v=6eMDK_Mococ</div>
+</div>
+Learn more about the Art program
+<div class="post-category">View more stories in </div>
+ <div class="fixed-width post-tags"><span class="tags-title"><strong>Tags:</strong></span></div>
+END THE_CONTENT

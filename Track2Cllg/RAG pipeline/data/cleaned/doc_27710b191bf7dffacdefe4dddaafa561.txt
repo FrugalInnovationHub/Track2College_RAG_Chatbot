@@ -1,0 +1,252 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BA
+Major • Minor
+Music
+Our liberal arts approach includes a general music program meant to be combined with another major or a minor and best suited for students interested in music and another discipline.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Music
+<div id="contentFullscreen">
+Intro Content
+People use music to express things they can’t always say. Gain an appreciation and understanding of the arts on theoretical and practical levels so you can foster the gifts God has given you. Geneva’s music degree prepares you for a lifetime of worshiping God and connecting with others through music.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Musical Fundamentals
+Courses include music theory, aural skills, music history, World and Popular music
+Applied Lessons
+Instrumental lessons available to match student interests
+Rich Ensemble Experiences
+Students in any major are welcome to join instrumental and vocal ensembles, The Genevans, Marching Band, New Song, Jazz Band, and more
+Combine with Other Degrees
+Encouragement to combine a music degree with other degree programs, majors, and minors
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Music Theory
+Learn the fundamentals of music as you study and practice scales, intervals, voice leading, and other essential skills
+Aural Skills
+With an emphasis on sight-singing, ear training, and the physical expression of music, this class will stretch your understanding of music to the next level
+Conducting
+Study the science behind conducting by looking at beat patterns, harmony, and musical scores
+Music History
+Get to know Bach, Beethoven, Chopin, Mozart, and more renowned musicians and their legacies in this survey course
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Kathryn Copeland Donaldson
+Lecturer of Voice, Director of Grace Notes
+Kathryn Blocki
+Instructor for Flute, Piccolo, Flute Pedagogy and Flute Choir
+Jonathan Hoyt
+Adjunct Instructor for Organ
+Kenneth Van Duzer
+Lecturer of Percussion
+Younga Reitz
+Lecturer of Strings
+Joseph Herndon
+Lecturer of Trumpet
+Benjamin H. Kennedy
+Director of Eight Bells
+Sha Wang Luangkesorn
+Professor of Music, Department Chair
+Matthew Kickasola
+Professor of Humanities and Music
+Cody Ortz
+Director of Bands
+David Kenneth Smith
+Professor of Music, Director of Genevans
+Lindsay Shaffer
+Lecturer of Voice, Director of New Song
+George Elliott
+Adjunct Instructor of Guitar
+Marie Libal-Smith
+Collaborative Pianist
+Kathryn Copeland Donaldson
+Lecturer of Voice, Director of Grace Notes
+Kathryn Blocki
+Instructor for Flute, Piccolo, Flute Pedagogy and Flute Choir
+Jonathan Hoyt
+Adjunct Instructor for Organ
+Kenneth Van Duzer
+Lecturer of Percussion
+Younga Reitz
+Lecturer of Strings
+Joseph Herndon
+Lecturer of Trumpet
+Benjamin H. Kennedy
+Director of Eight Bells
+Sha Wang Luangkesorn
+Professor of Music, Department Chair
+Matthew Kickasola
+Professor of Humanities and Music
+Cody Ortz
+Director of Bands
+David Kenneth Smith
+Professor of Music, Director of Genevans
+Lindsay Shaffer
+Lecturer of Voice, Director of New Song
+George Elliott
+Adjunct Instructor of Guitar
+Marie Libal-Smith
+Collaborative Pianist
+‹
+›
+end carousel
+Tabbed Region
+Learning Objectives
+Students who graduate from Geneva College with a degree in music will:
+Perform music with expressiveness, excellence, breadth, and stylistic integrity
+Perceive, understand, value, and critically respond to a variety of historical and current musical works in Western and other cultures
+Think critically and communicate clearly about theoretical, aesthetic, ethical, social, economic, and philosophical issues in music, relating these to a Christian worldview
+Lead others in the appropriate enjoyment and performance of music
+Perform in student recitals, performance boards, and ensemble concerts each semester
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+100%
+of music graduates from Geneva are accepted to graduate school programs
+$63,700
+is the average salary for a media manager (Indeed.com).
+“Geneva gave me a deeper appreciation for music and a practical foundation that was just what I needed. I was well prepared for my career.”
+- Stephen, music business graduate
+Be prepared for careers such as...
+Recording Artist
+Composer
+Music Journalist
+Church Worship Leader
+Teacher
+Further your impact...
+Join other Geneva graduates in attending music programs at California University of Pennsylvania, University of Cincinnati, Duquesne University, and Edinburgh College’s Reid School of Music
+Perform at the Metropolitan Opera in New York, or in Choral Societies across the country
+Use your skills and love of music to help people with disabilities through the field of music therapy
+Tell Me More
+Discover more about our
+Music
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Music Business
+BA
+Major
+Music Education (K-12)
+BS
+Major
+Communication Design
+BA
+Major • Minor
+end Related Programs
+Featured Stories
+Music
+Featured Stories
+Cat Qi: Crossing Oceans, Growing in Faith
+Cat Qi '28, an international student from east Asia, develops her faith as she pursues her passion for music at Geneva.
+The Copeland Family: Celebrating the Past, Strengthening Old Main’s Future
+Louise (Edgar) '66 and Bob Copeland '66 have seen Old Main through decades of campus life. Now, they anticipate the upcoming renovations through the current Advancing Faith and Life campaign with joy.
+Rick George Sheets: A Josie Music Award Nominee
+Rick George Sheets ‘12 celebrated a major milestone in his music career: two nominations at the Josie Music Awards, one of the largest platforms for independent musicians.
+Alexa Wilsey: Exploring Justice and Memory through Songwriting
+Alexa Wilsey ‘27, a junior majoring in history, English literature, and music, has looked to understand justice more clearly through the process of songwriting.
+New Song - Music Ministry
+The New Song group is a music and drama ministry sponsored by Geneva College.
+Geneva College Eight Bells Celebrates 55th Anniversary Concert
+The Eight Bells men’s acapella singing group announces the return of the annual Eight Bells Concert, celebrating the 55th anniversary of the ensemble’s founding at 6 p.m. on Tuesday, May 3, at the Bagpiper Theater.
+The Genevans Choir Sings Live for Homecoming
+The Genevans Choir performs in-person concerts for the Geneva College 2021 Homecoming and Family Weekend at the Alumni Awards Dinner on Friday, Oct. 1, at 8 p.m. and in John White Chapel in Old Main on Saturday, Oct. 2, at 1 p.m.
+Geneva College New Song Music Ministry Launching 2021 Summer Tour
+New Song, a music and drama ministry of Geneva College will launch their 22-performance concert tour on Thursday, June 24 at the Reformed Presbyterian Home, in Pittsburgh, PA. The tour will end Sunday, July 25.
+Geneva College, CUBM Host Virtual Music Conference
+Geneva College Pittsburgh Campus and the Center for Urban Biblical Ministry host the Virtual Spring Music Conference on February 13 and 20, and March 13 and 20, 2021. The conference features noted speakers addressing aspects of music and music ministry, the COVID-19 pandemic, virtual worship experiences and their personal testimonies in a series of video conference sessions.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

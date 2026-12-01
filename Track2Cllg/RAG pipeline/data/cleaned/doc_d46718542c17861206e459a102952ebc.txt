@@ -1,0 +1,295 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Header start
+Header Ends
+Main mega menu Start
+Popular
+IBEX
+Calendar
+TMU Online
+Chapel
+Apply to TMU
+Academics
+Life at TMU
+Athletics
+Links For
+TMU Central
+Current Students
+Parents
+Faculty & Staff
+Alumni
+Centers
+Student Career Center
+Study Abroad HQ
+Biblical Counseling Center
+The Math3ma Institute
+Center for Thinking Biblically
+More to Explore
+Canvas
+News
+Visit Our Campus
+About TMU
+TMU Calendar
+Arts and Events
+Give
+Book Store
+Total Cost Calculator
+Chapel Livestream
+2-12th Grade Tutoring
+Subscribe for Updates
+Read our Doctrinal Statement
+Main mega menu end
+Header end
+Header Banner Section Start
+cb14 Section Starts
+Financial Aid & Tuition
+You value a biblically rooted higher education and know that your return on investment is far greater than can be measured. That’s why we strive to keep costs as low as possible.
+Home
+Admissions & Aid
+Financial Aid and Tuition
+cb14 Section Ends
+Header Banner Section End
+Sidebar start
+<svg width="11" height="17" viewBox="0 0 11 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <path d="M9.5 16L2 8.5L9.5 0.999999" stroke="#4D7396" stroke-width="2.5"/>
+ </svg>
+Financial Aid and Tuition
+Academic Scholarships
+Contact Us
+Forms and Aid Renewal
+Graduate Biblical Counseling Financial Aid
+Grants and Loans
+K-12 Christian Education Supplement Grant
+Need Based
+Outside Scholarships
+Scholarships
+Teaching Credential Financial Aid
+TMU Community Scholarships
+Total Cost Calculator
+Undergraduate Financial Aid
+Verification
+Veterans Benefits
+in this section
+Financial Aid and Tuition
+Academic Scholarships
+Contact Us
+Forms and Aid Renewal
+Graduate Biblical Counseling Financial Aid
+Grants and Loans
+K-12 Christian Education Supplement Grant
+Need Based
+Outside Scholarships
+Scholarships
+Teaching Credential Financial Aid
+TMU Community Scholarships
+Total Cost Calculator
+Undergraduate Financial Aid
+Verification
+Veterans Benefits
+Sidebar end
+slider start desktop view
+Helping to Keep Your Education Affordable
+Teaching Credentials
+For the two-semester, on-campus residential credential program including clinical practice.
+Teaching Credential
+Seminary Students (TMS)
+Residential, online, Spanish, and doctoral programs at The Master’s Seminary
+Seminary Students
+Undergraduate
+Traditional on-campus programs with residential options, offering a full range of scholarships, grants, loans, work-study, and aid.
+Undergraduate
+Online & Graduate
+For both undergraduate and graduate online programs, including the MBA, MEd, and MABS.
+Online & Graduate
+Graduate Biblical Counseling
+Our Graduate Biblical Counseling currently consists of Master of Arts and Doctor of Ministry degrees.
+Graduate Biblical Counseling
+Teaching Credentials
+For the two-semester, on-campus residential credential program including clinical practice.
+Teaching Credential
+Seminary Students (TMS)
+Residential, online, Spanish, and doctoral programs at The Master’s Seminary
+Seminary Students
+Undergraduate
+Traditional on-campus programs with residential options, offering a full range of scholarships, grants, loans, work-study, and aid.
+Undergraduate
+Online & Graduate
+For both undergraduate and graduate online programs, including the MBA, MEd, and MABS.
+Online & Graduate
+Graduate Biblical Counseling
+Our Graduate Biblical Counseling currently consists of Master of Arts and Doctor of Ministry degrees.
+Graduate Biblical Counseling
+Teaching Credentials
+For the two-semester, on-campus residential credential program including clinical practice.
+Teaching Credential
+Seminary Students (TMS)
+Residential, online, Spanish, and doctoral programs at The Master’s Seminary
+Seminary Students
+slider start desktop view end
+tablet view start
+Helping to Keep Your Education Affordable
+Undergraduate
+<div class="yellow_line"></div>
+Traditional on-campus programs with residential options, offering a full range of scholarships, grants, loans, work-study, and aid.
+Undergraduate
+Online & Graduate
+<div class="yellow_line"></div>
+For both undergraduate and graduate online programs, including the MBA, MEd, and MABS.
+Online & Graduate
+Graduate Biblical Counseling
+<div class="yellow_line"></div>
+Our Graduate Biblical Counseling currently consists of Master of Arts and Doctor of Ministry degrees.
+Graduate Biblical Counseling
+Teaching Credentials
+<div class="yellow_line"></div>
+For the two-semester, on-campus residential credential program including clinical practice.
+Teaching Credential
+Seminary Students (TMS)
+<div class="yellow_line"></div>
+Residential, online, Spanish, and doctoral programs at The Master’s Seminary
+Seminary Students
+tablet view end
+Odd row
+Plan & Invest
+Total Cost Calculator
+We work hard to make your TMU education as affordable as possible. We offer academic scholarships, need-based aid, as well as scholarships for some musicians and athletes. Students may “stack,” or combine, various scholarships. Additionally, some students may be eligible for a combination of grants and loans from the federal government.
+Calculate Your Cost
+Even row
+Graduation debt surveys in 2019 and 2021
+A majority of traditional undergraduate students graduated with zero or minimal loan debt.
+67% of students completed their studies with less than $20,000 in debt, while 42% graduated debt-free.
+CB17 Repeater Section Ends
+Scholarships, Grants & Aid
+Scholarships
+Scholarships are like cash. These are provided through TMU or outside institutions and provide partial or full coverage of education costs on the basis of merit, need, or status.
+Scholarships
+Grants
+Grants are free money. These need-based government programs provide partial coverage of education costs that you never need to repay. To qualify, you generally need to complete the FAFSA, a helpful and free government form that asks questions pertaining to income, status, and family.
+Need-Based Grants
+Loans
+Students generally start repaying loans only after they graduate and are usually employed. Most loans are federal programs that allow students to borrow money at low interest rates, usually 3-4%. A wise option for a large portion of our students, typically graduating after 4 years with around only $20,000 in students loans.
+Grants and Loans
+Work-Study
+Work-Study jobs are part-time, on-campus jobs that pay cash, helping you cover your education expenses. A wide range of work-study options are included, some count towards class credit and units, others as internships. Typically, student jobs do not exceed 20 hours/week during academic periods.
+Military Benefits
+Special government aid is available to veterans and active-duty personnel.
+Law Fire and Military Scholarships
+K-12 Christian Education Supplement Grant
+This TMU grant is designed to help Christian families purchase Christian curriculum, Bible resources, worldview materials, camps, classes, and activities outside the public charter funding process.
+Learn More
+Count & Compare
+$30m
+Last year, students received over $30 million in financial aid, half of it institutional aid directly from TMU.
+No Debt
+2019 & 2021 survey data indicated that 42% of our students graduated debt free.
+99%
+Job Placement Rate. Within a year of graduating, students in select majors see a nearly guaranteed employment rate.
+Odd row
+READY TO LEARN MORE?
+Contact Us
+Contact the Office of Financial Aid. You’re also invited to tour the campus –  we’d love to meet you, discuss your unique financial needs, and spend some time in fellowship with you, too.
+Monday – Friday 8:30 – 5:00pm (Closed on
+School Holidays
+)
+(661) 362-2290
+Federal School Code:
+001220
+Contact Us
+CB17 Repeater Section Ends
+close #site
+Footer CTA Section Start
+We don't compromise. Neither should you.
+If you want to attend TMU, we want to help make that happen. You invest in TMU, and we likewise invest deeply in you.
+Visit
+See Life at TMU
+Explore Academic Offerings
+Footer CTA Section End
+Footer Section Starts
+Helpful Links
+Start Your Application
+Visit Our Campus
+Arts and Events
+Give & Donate
+Faculty & Staff Links
+Centers
+Student Career Center
+Study Abroad HQ
+Biblical Counseling Center
+The Math3ma Institute
+Center for Thinking Biblically
+Resources
+IT Services
+Employment
+Title IX
+Clery Act
+HEOA
+Quick Find
+Degree Finder
+Subscribe for Updates
+Athletics
+Livestream
+TMS & Affiliates
+The Master’s University and Seminary admit students of any race, color, national and ethnic origin to all the rights, privileges, programs, and activities generally accorded or made available to students at the school. It does not discriminate on the basis of race, color, national and ethnic origin in the administration of its educational policies, admissions policies, scholarship and loan programs, and athletic and other school-administered programs.
+CONTACT US
+21726 Placerita Canyon Road
+Santa Clarita, CA 91321
+1-800-568-6248
+© 2026 The Master’s University
+Privacy Policy
+Copyright Info
+The Instant AI Guru Widget Script
+Footer Section Ends
+googleoff: all
+We use cookies on our website to give you the most relevant experience by remembering your preferences and repeat visits. By clicking "Accept" you consent to the use of ALL the cookies.
+Read More >
+Cookie Settings
+Accept
+Manage consent
+Close
+Privacy Overview
+This website uses cookies to improve your experience while you navigate through the website. Out of these, the cookies that are categorized as necessary are stored on your browser as they are essential for the working of basic functionalities of the ...
+Necessary
+Always Enabled
+Necessary cookies are absolutely essential for the website to function properly. These cookies ensure basic functionalities and security features of the website, anonymously.
+Cookie
+Duration
+Description
+cookielawinfo-checkbox-analytics
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Analytics".
+cookielawinfo-checkbox-functional
+11 months
+The cookie is set by GDPR cookie consent to record the user consent for the cookies in the category "Functional".
+cookielawinfo-checkbox-necessary
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookies is used to store the user consent for the cookies in the category "Necessary".
+cookielawinfo-checkbox-others
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Other.
+cookielawinfo-checkbox-performance
+11 months
+This cookie is set by GDPR Cookie Consent plugin. The cookie is used to store the user consent for the cookies in the category "Performance".
+viewed_cookie_policy
+11 months
+The cookie is set by the GDPR Cookie Consent plugin and is used to store whether or not user has consented to the use of cookies. It does not store any personal data.
+Functional
+Functional cookies help to perform certain functionalities like sharing the content of the website on social media platforms, collect feedbacks, and other third-party features.
+Performance
+Performance cookies are used to understand and analyze the key performance indexes of the website which helps in delivering a better user experience for the visitors.
+Analytics
+Analytical cookies are used to understand how visitors interact with the website. These cookies help provide information on metrics the number of visitors, bounce rate, traffic source, etc.
+Advertisement
+Advertisement cookies are used to provide visitors with relevant ads and marketing campaigns. These cookies track visitors across websites and collect information to provide customized ads.
+Others
+Other uncategorized cookies are those that are being analyzed and have not been classified into a category as yet.
+SAVE & ACCEPT
+googleon: all
+Custom Feeds for Instagram JS
+Social Wall JS
+YouTube Feeds JS
+Ask Monty
+×
+Send
+Note: The Guru can make mistakes. Check important info.
+Powered by
+Instant AI Guru

@@ -1,0 +1,26 @@
+no top block1
+no top block
+START THE_CONTENT
+How to Apply to UA Little Rock
+no first block
+Ready to apply to UA Little Rock? Your first step is to create an account, so you can save and return to it later if you get interrupted.
+Next, complete the correct application for your student type.
+To fully submit your application, you will need to pay a
+$40 application fee
+at the end of the application.
+Application Fee Waivers
+Waiver for Veterans and Active Military/Reserves/National Guard
+Waiver based on financial need
+Start Your UA Little Rock Application Now
+Undergraduate and Graduate School Admissions Guides
+Undergraduate and graduate admissions have separate applications, deadlines, and processing teams. Select the appropriate guide below to get started.
+Undergraduate Admissions Application Guide
+Graduate Admissions Application Guide
+END THE_CONTENT
+end main-content
+edit fixed-width
+end main-content-container
+</div>
+end article
+<div class="entry-links"></div>
+ </div>

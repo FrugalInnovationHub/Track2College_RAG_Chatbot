@@ -1,0 +1,207 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major • Minor
+Computer Science
+Create software and systems solutions that serve the needs of society around you
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Computer Science
+<div id="contentFullscreen">
+Intro Content
+Computing impacts every area of life. We’ll teach you how to create solutions that include artificial intelligence, software development, networks and security to better serve society through the lens of a Biblical worldview.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Personalized Approach
+Focus on your interests with minors in artificial intelligence, software development, cybersecurity and data science
+Theory Into Practice
+Our project-based approach puts your learning into practice
+Internship Opportunities
+Gain valuable experience interning with local companies
+State-of-the-art Computer Labs
+Take advantage of Windows- and Linux-based microcomputers available for all computer science majors
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Artificial Intelligence
+Learn the fundamentals that drive computer games, autonomous vehicles and large language models
+Software Development
+Create server- and browser-based applications that utilize modern languages and frameworks
+GPU Programming
+Write high-performance programs that harness the parallel computing properties of your graphics card
+Ethics and Worldview
+Courses in cyberethics, cyberlaw, and AI from a Biblical perspective connect computing to our calling as Christians in the workplace
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Gordon Richards
+Professor of Computer Science and Director, Master in Cybersecurity Program
+Scott Madeira
+Associate Professor of Computer Science and Chair, Department of Computer Science and Cybersecurity
+Tom Sands
+Associate Professor of Computer Science
+‹
+›
+end carousel
+Tabbed Region
+Learning Objectives
+Computer Science majors will demonstrate knowledge in general domain, focused domain, domain application, and faith integration.
+Students will demonstrate knowledge of computer science fundamentals such as programming, software engineering, artificial intelligence, data management systems, and networks.
+Students will demonstrate focused knowledge by selecting an area of concentration. Options include:
+Artificial Intelligence
+Cybersecurity
+Data Science
+Embedded Systems
+Game Development
+Software Development
+Students will develop computer related systems that require problem analysis, solution design and implementation, and evaluation.
+Students will evaluate ethical issues in computer science and articulate a Christian response.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+34%
+AI and data science roles are projected to grow 34% by 2034, far outpacing the average occupation (U.S. Bureau of Labor Statistics)
+15%
+Demand for software developers is projected to grow 15% by 2034 (U.S. Bureau of Labor Statistics)
+“You’re taking the rules of logic, basically the operating system that God has coded for creation, and creating software that affects and improves the world.”
+Logan, computer science major
+Be prepared for careers such as...
+AI Engineer
+Database Administrator
+Data Scientist
+Software Engineer
+Systems Analyst
+Further your impact...
+Consult on manufacturing applications, engineering projects, or national security plans
+Earn your master’s from top-notch schools like Carnegie Mellon University and University of Pennsylvania
+Use your software engineering skills to help businesses grow their influence and brand
+Tell Me More
+Discover more about our
+Computer Science
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Computer Science / Cybersecurity 3+1
+BS
+Major
+Computer Information Systems
+BS
+Major
+Computer Engineering
+BSE
+Major
+end Related Programs
+Featured Stories
+Computer Science
+Featured Stories
+Geneva Students Bring Workforce Challenges to the Pennsylvania Capitol
+President Troup and five Geneva students met with state lawmakers in Harrisburg to discuss workforce challenges, computer science opportunities, and Pennsylvania’s technology and infrastructure needs.
+Jess and Josh Tygert: The Value of a Geneva Education
+For Jess (Wilson) ’20 and Josh Tygert ’20, Geneva created abundant opportunities for themselves and others who are seeking ways to serve the Lord through their vocational callings.
+The Value of Christian Principles in Cybersecurity Education
+Paul Poteete, PhD, professor at Geneva College and prominent scholar of Cybersecurity, writes on the value of Christian principles in cybersecurity education.
+Cyber-Stewardship
+Dr. Paul Poteete is putting a new spin on hacking. Read about Dr. Poteete's research and how he is bringing that into the Cybersecurity program at Geneva.
+Geneva College Hosts STEM Symposium for Undergraduate Research
+Geneva College hosts the STEM Symposium for Undergraduate Research from 6:30-8 p.m. on Wednesday, April 6, 2022, in Old Main. Chemistry Professor John Stahl, PhD, will speak on “Lessons Learned in Research: Observations from Conducting Chemistry Research for over 40 Years,” followed by a student poster session.
+5 Majors That Can Help Launch a Fun, High-Paying Career
+As you consider your future career, you may be thinking that you want to find an option that not only pays well but is also fun. What jobs pay well but are fun? The answer depends on your major, but these are some excellent choices.
+Majoring in Marketing? 6 Minors to Shape Your Career Path
+If you’ve chosen to major in marketing in college (or you’re considering doing so), you’ve already made a great choice. The marketing industry is growing rapidly, fueled by continued above-average growth in digital marketing careers.
+Colleges of Distinction Designations Granted to Geneva College
+Geneva College is recognized for its commitment to engaged, hands-on education as a one of the 2021-2022 Colleges of Distinction, and it is one of only four universities in Pennsylvania that are 2021-2022 Christian Colleges of Distinction.
+Geneva Mobile App Provides High-Impact Learning Experiences for Computer Science Students
+Geneva College announces a new mobile app, Geneva Mobile, which provides a development platform for students in its software engineering courses and enables easy access to campus information. The Geneva Mobile App is available for free download from the Apple iTunes App Store and the Google Play App Store.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

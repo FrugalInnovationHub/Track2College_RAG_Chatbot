@@ -1,0 +1,33 @@
+tuition.fsu.edu — "Planning Your Year at FSU" block (Option A)
+ Replaces the "Welcome to FSU!" block.
+
+ CSS: if your text format strips <style><p>, move the </p>
+<style> contents into the
+ theme / CSS injector and paste only the <section> into the body field.
+ All classes are prefixed "osf-plan" so nothing collides with Strata.
+ Fonts are inherited from the theme on purpose.
+Admitted & prospective students
+Planning Your Year at FSU
+Your actual cost depends on a few choices you make. Start with the estimate that fits your situation, then build a budget for the year.
+Factors that impact cost might include:
+credit hours
+,
+on- or off-campus housing
+, and
+dining plan
+.
+Download the video (MP4)
+Video: Planning Your Year at FSU (0:43, captioned)
+Read the transcript
+Wondering what a year at FSU will cost? Let’s make it simple. Our cost of attendance is an estimate of a typical year: tuition and fees, housing, food, books, transportation, and personal expenses. It’s a helpful place to start.
+What you’re actually charged depends on your choices: how many credit hours you take, whether you live on or off campus, how you plan to eat, and whether you need student health insurance.
+That’s where our budget worksheets come in. Enter your own costs, add your financial aid and scholarships, and get a realistic picture of your bottom line. Find the worksheets at tuition.fsu.edu. Plan with confidence. We’re here to help.
+Estimate Your Cost
+View cost of attendance estimates for Fall 2026 – Spring 2027.
+See estimates →
+Check Tuition & Fee Rates
+Check current per-credit-hour rates by residency and level.
+View rates →
+Build Your Budget
+A worksheet for housing, food, books, and the rest of the year.
+Open worksheet →

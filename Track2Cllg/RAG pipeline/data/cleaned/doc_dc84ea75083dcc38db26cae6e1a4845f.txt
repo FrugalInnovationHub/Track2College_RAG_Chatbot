@@ -1,0 +1,283 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Exercise Science, BA
+In NEC’s Exercise Science program, you’ll gain a scientific understanding of human movement, exercise, and physical activity.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Science, Health, and Exercise Division
+End Title
+List
+Title
+Interim Dean of the Science, Health, and Exercise Division
+End Title
+Text
+Dr. James Newcomb
+jnewcomb@nec.edu
+603.428.2374
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Why Earn Your Bachelor of Arts in Exercise Science?
+New England College Students and Faculty Present Research at the 2026 NH-INBRE Annual Meeting and NH-LIFT Annual Summit
+Hidden Gem: NEC’s Summer Undergraduate Research Program
+Why Choose NEC?
+Recognition and Rankings
+BA in Exercise Science to MS in Exercise Science
+Degree Requirements
+Faculty
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Exercise Science, BA Program Overview
+In NEC’s BA in Exercise Science program, you will develop the ability to analyze movement, design and implement exercise programs, and communicate effectively in professional settings. The program emphasizes hands-on learning, critical thinking, and ethical professional behavior, preparing graduates for careers in fitness and wellness or for advanced study in fields such as athletic training, rehabilitation, or strength and conditioning.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Bachelor of Arts in Exercise Science?
+When you enroll in NEC’s BA in Exercise Science program, you’ll learn from professionals in the field who instruct in the classroom and mentor in real-world work settings. You’ll analyze theory and apply your knowledge, with a focus on developing the skills to be an effective leader and facilitator in various human movement-related settings. Each student participates in a field experience, matching individual student career goals or broadening potential career interests with placements in professional settings on and off campus. Here are some recent examples:
+Teaching skiing at Pats Peak Ski Area
+Working with athletes and teams in the NEC Athletic Training Room while being mentored by our certified athletic trainers
+Assisting a certified personal trainer in a fitness facility
+Shadowing licensed physical therapists at a clinic to gain exposure to rehabilitation and treatment techniques
+BA in Exercise Science Learning Outcomes
+Students in NEC’s BA in Exercise Science program will learn to:
+Scientifically analyze exercise, performance, and physical activity
+Design and implement appropriate exercise programs
+Apply effective written and verbal communication skills appropriate for professional practice in exercise science
+Demonstrate professional and ethical behavior consistent with standards in the exercise science industry
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+New England College Students and Faculty Present Research at the 2026 NH-INBRE Annual Meeting and NH-LIFT Annual Summit
+Over the last 16 years, New England College has received about $4.2 million in NH-INBRE and NH-LIFT grants to support faculty and student research in the natural and social sciences.
+Five faculty and 15 students from New England College (NEC) presented research in August at the 2026 New Hampshire IDeA Network of Biomedical Research Excellence (NH-INBRE) Annual Meeting at the Omni Mount Washington Resort and the NH-LIFT Annual Summit at the DoubleTree by Hilton Manchester. NH-INBRE is a National Institutes of Health-funded grant, administered through Dartmouth College, that has supported biomedical research at NEC since 2010. NH-LIFT is a National Science Foundation-funded grant, administered through the University of New Hampshire, that has supported non-biomedical scientific research at NEC since 2024. Together, these research programs support NEC’s Summer Undergraduate Research Program (SURP).
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Hidden Gem: NEC’s Summer Undergraduate Research Program
+For more than a decade, NEC’s Summer Undergraduate Research Program (SURP) has been quietly helping students embark on their science and healthcare careers. Each summer, students do real research and present their work at the NH-INBRE Conference.
+Right: Professor James Newcomb and NEC students at the NH-INBRE Annual Meeting
+End Content
+Footer
+Read the Full Story
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+BA in Exercise Science to MS in Exercise Science
+Students interested in earning an MS in Exercise Science can take advantage of New England College’s admission agreement with Colby-Sawyer College.
+Graduates of NEC’s BA in Exercise Science who meet admissions criteria will be automatically accepted for admission into the Colby-Sawyer College MS in Exercise Science program. Graduates will receive discounted tuition and can choose from the following concentrations:
+Strength and Conditioning Track
+Applied Exercise Science Track
+Admission Guidelines
+Complete Colby-Sawyer College’s online application
+Provide all official college transcripts
+Submit current résumé or CV
+Have minimum GPA of 2.75 in undergraduate degree
+Completion of pre-requisites with a grade of C or higher
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Exercise Science, BA
+Location(s):
+Henniker Campus
+Program Description
+Students who complete this program will be able to demonstrate a scientific understanding of human movement, exercise, and physical activity. Students who complete this program will be able to demonstrate the ability to analyze movement, design and implement exercise programs, and communicate effectively in professional settings. The program emphasizes hands-on learning, critical thinking, and ethical professional behavior.  Students interested in fitness and coaching in athletic performance settings may elect the optional concentration in Strength and Conditioning, that includes additional coursework and field experience.
+Learning Outcomes
+Students completing the Exercise Science program should be able to:
+1. Scientifically analyze exercise, performance, and physical activity.
+​2. Design and implement appropriate exercise programs.
+3. Apply effective written and verbal communication skills appropriate for professional practice in exercise science.
+4. Demonstrate professional and ethical behavior consistent with standards in the exercise science industry.
+Course Map
+Please visit the course map by term for this program here:
+Exercise Science, BA Course Map
+.
+Major Requirements
+(40 credits)
+Students majoring in exercise science must earn a C‐ or better in all courses in the major.
+BI 1011 - Human Biology
+Close
+BI 2030 - Human Anatomy & Physiology I
+Close
+BI 2040 - Human Anatomy & Physiology II
+Close
+EX 1110 - Introduction to Exercise Science
+Close
+EX 2010 - First Aid/CPR/AED
+Close
+EX 2130 (PS 2230) (SM 2130) - Sport and Performance Psychology
+Close
+EX 2280 - Structural Kinesiology
+Close
+EX 3140 - Sports Nutrition
+Close
+EX 3180 - Biomechanics
+Close
+EX 3850 - Field Experience in Exercise Science
+Close
+EX 4320 - Exercise Testing and Prescription
+Close
+EX 4410 - Exercise Physiology
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Dr. Aaron Thompson
+End Title
+Content
+Visiting Assistant Professor of Exercise Science
+Email:
+athompson@nec.edu
+Professional Website:
+ResearchGate Profile
+Expertise, Achievements, and Recent Press
+Dr. Thompson’s areas of expertise include exercise physiology, human performance, strength and conditioning, sport and exercise science, adapted physical activity, ultramarathon and endurance performance, sport management, and experiential learning in exercise science.
+His scholarly work includes research examining the physiological demands of ultramarathon running, including sleep quality, neuromuscular function, perceived exertion, fatigue, and recovery during 100-mile ultramarathons. He coauthored the 2026 study “Completion of 100 Miles: Sleep Quality, Neuromuscular Function, and Perceived Exertion in Ultramarathon Runners,” published in the
+American Journal of Sports Science and Medicine
+. This research received support from New Hampshire-INBRE and a Keene State College Faculty Development Grant.
+Dr. Thompson is also actively engaged in research examining Name, Image, and Likeness (NIL) within intercollegiate athletics, with a particular focus on the experiences and perspectives of collegiate athletic directors throughout New England.
+In addition to his academic work, Thompson serves as Race Director of the Wildcat Ultra, an ultramarathon event in Pensacola, Florida, featuring distances from 15 miles to 100 miles. His experience as an endurance athlete and race director allows him to incorporate real-world applications of exercise physiology, event management, athlete preparation, and endurance performance into his teaching.
+Educational Background
+Doctor of Education: Educational Leadership, Southern New Hampshire University
+Master’s in Physical Education: Sports Administration, University of North Carolina at Pembroke
+Bachelor’s in Exercise Science: Recreation Management, University of North Carolina at Pembroke
+Research Interests
+Dr. Thompson’s research interests include exercise physiology and human performance, ultramarathon and endurance physiology, physiological responses to prolonged exercise, fatigue and recovery, sleep and endurance performance, neuromuscular function, athlete monitoring, and field-based exercise testing.
+His broader scholarly interests include adapted physical activity and inclusive sport, the experiences of individuals with disabilities in physical education and sport, peer mentoring and inclusion within physical education, and the impact of Name, Image, and Likeness policy on intercollegiate athletics.
+A central focus of his research and teaching is creating experiential learning opportunities in which undergraduate students participate directly in the research process, including study development, participant recruitment, data collection, analysis, and dissemination.
+Bio
+Aaron Thompson, EdD, is a Visiting Assistant Professor of Exercise Science at New England College whose teaching and research focus on exercise physiology, human performance, endurance sport, adapted physical activity, and the application of sport and exercise science in real-world settings.
+Prior to joining New England College, Thompson served on the faculty at Keene State College, where his academic work included teaching, research, and student mentorship within Human Performance and Movement Science. His approach to teaching emphasizes experiential learning and providing students with opportunities to connect concepts learned in the classroom with practical professional experiences.
+Thompson is particularly committed to mentoring undergraduate students and creating hands-on opportunities that prepare students for graduate education and careers in exercise science, physical therapy, strength and conditioning, sports medicine, coaching, and related health and human-performance professions.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Start Your Application
+The study of Exercise Science can lead to many exciting career options dedicated to improving physical health and performance. NEC’s Bachelor of Arts in Exercise Science program can help you discover your path in this wide-ranging field. Learn how we can help you begin your professional journey.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

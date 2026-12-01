@@ -1,0 +1,5 @@
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+See the current schedule of seminar reading assignments for each campus.
+Santa Fe Seminar Reading List
+Annapolis Seminar Reading List

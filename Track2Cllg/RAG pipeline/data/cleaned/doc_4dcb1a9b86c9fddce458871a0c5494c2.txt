@@ -1,0 +1,45 @@
+Admissions
+Application Information for:
+New Freshmen In-State
+New Freshmen Out-of-State
+International
+Transfer
+Online Nonresident
+Concurrent Enrollment
+Early College
+Graduate Students
+Returning Students
+Non-Degree Seeking
+Counselors
+Asylees, Refugees, and Immigrants
+Info
+?xml version="1.0" encoding="utf-8"?
+Visit
+Affordability
+Get help
+Admissions counselor
+Start sooner
+Summer semester
+I've applied
+What's Next?
+-------------------------------------------- social grid ------------
+
+<section class="padded-half">
+<div class="row">
+<div class="columns small-12">
+<h2 class="main-content__title main-content__home-title"><span class="to-uppercase">Get Social: #GetIntoWeber</span></h2>
+
+<div id="bragify-feed">&nbsp;</div>
+<script src="https://my.gigg.com/bragify.min.js"></script><script type="text/javascript">
+ bragify.fanBoard({ accountId: '5d641900745077dea6ddc6f2', folderId: 'ab475464-2e39-4eb8-a1f1-6bbe0d43a81a', domElementId: 'bragify-feed', displayType: 'boardOne' });
+ </script></div>
+</div>
+</section>
+-------------------------------------
+WSU Admissions Office
+3885 West Campus Dr., Dept 1137
+Ogden, UT, 84408-1137
+801-626-6050
+admissions@weber.edu
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)

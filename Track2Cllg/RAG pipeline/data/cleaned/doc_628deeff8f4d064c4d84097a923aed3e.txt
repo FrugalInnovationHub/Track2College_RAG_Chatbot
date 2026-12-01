@@ -1,0 +1,93 @@
+Share
+First-Time/First-Year Applicants
+wp:buttons {"layout":{"type":"flex","justifyContent":"right"}}
+wp:button
+Learn more
+Apply
+/wp:button
+wp:button
+/wp:button
+You are considered a First-Time/First-Year Applicant if you:
+are a junior (11th grade) or senior (12th grade) in high school
+have earned college credit while still enrolled in high school (summer school, pre-college programs, advanced placement, dual enrollment between your high school and a university or community college, etc.)
+completed high school but have not yet enrolled in a college or university
+Early Action Decision
+November 15
+Complete your application by submitting all required materials and receive a decision by mid-December.
+close accordion-content
+close accordion
+Priority Decision
+January 15
+Priority date to complete your application by submitting all required materials and receive a decision within 3 weeks.
+close accordion-content
+close accordion
+Regular Decision
+After January 15
+, applications
+continue
+to be reviewed on a rolling basis for admissions and scholarship decisions. Once all required materials are received, a decision will be issued within 3 weeks. Please note that spaces in programs may become limited in February and March.
+close accordion-content
+close accordion
+Transfer Applicants
+wp:buttons {"layout":{"type":"flex","justifyContent":"right"}}
+Learn more
+Apply
+You are considered a Transfer Applicant if you:
+attended a college or university after graduation of high school
+will attend a college or university prior to enrollment at Pratt
+Priority Decision
+February 15
+Priority date to complete your application by submitting all required materials and receive a decision within 3 weeks.
+close accordion-content
+close accordion
+Regular Decision
+After February 15
+, applications
+continue
+to be reviewed on a rolling basis for admissions and scholarship decisions and contingent on program availability. Once all required materials are received, a decision will be issued within 3 weeks.
+close accordion-content
+close accordion
+Spring Decision
+October 1
+Priority date to complete your application to start in the Spring semester. Submit all required materials and receive a decision within 3 weeks. (September 1 recommended for international students).
+The following programs accept applications to start in the Spring semester:
+AOS degree programs
+Construction Management
+Critical & Visual Studies
+History of Art and Design (BA not BFA)
+Writing
+close accordion-content
+close accordion
+Associate Degree Applicants
+wp:button
+Learn more
+Apply
+wp:button
+Priority Decision
+January 15
+Priority date to complete your application by submitting all required materials and receive a decision within 3 weeks.
+close accordion-content
+close accordion
+Regular Decision
+After January 15
+, applications
+continue
+to be reviewed on a rolling basis for admissions and scholarship decisions. Once all required materials are received, a decision will be issued within 3 weeks.
+close accordion-content
+close accordion
+Spring Decision
+October 1
+Priority date to complete your application to start in the Spring semester. Submit all required materials and receive a decision within 3 weeks. (September 1 recommended for international students).
+The following programs accept applications to start in the Spring semester:
+AOS degree programs
+Construction Management
+Critical & Visual Studies
+History of Art and Design (BA not BFA)
+Writing
+close accordion-content
+close accordion
+The Pratt community is made up of
+3,675
+undergrad students and
+1,462
+grad students.

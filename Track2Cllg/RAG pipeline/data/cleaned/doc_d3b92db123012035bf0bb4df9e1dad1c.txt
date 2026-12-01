@@ -1,0 +1,350 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Facebook Pixel Code
+End Facebook Pixel Code
+BRING IN TOP NAV
+Scripts for nav-schedule-form
+End // Scripts for nav-schedule-form
+TOP UTILITY NAV
+About HIU
+Directory
+News & Events
+MyHIU
+START - Search Field
+END // Search Field
+Contact Info
+|
+Make a Donation
+LOGO AND IDENTITY NAV
+TARGET AREA NAV DESKTOP
+FUTURE STUDENTS:
+(choose your area of interest)
+Undergraduate On Campus
+Undergraduate Online
+Graduate Programs
+International Students
+Academic Programs
+Current Students
+Athletics
+Alumni
+Donors
+Churches
+Special Programs
+Undergraduate On Campus
+X
+TARGET AREA NAV MOBILE
+Undergraduate On Campus
+Show More
+FUTURE STUDENTS:
+Academic Programs
+Undergraduate On Campus
+Undergraduate Online
+Graduate Programs
+International Students
+Current Students
+Athletics
+Alumni
+Donors
+Churches
+Special Programs
+Undergrad Online nav-schedule-form MOBILE VERSION
+End // Undergrad Online nav-schedule-form MOBILE VERSION
+MAIN NAV
+Menu
+DESKTOP
+Academics
+Colleges
+Academic Calendar
+Academic Catalog
+Course Schedule
+Faculty
+Academic Support Services
+Admissions
+Admissions Process
+Admissions Criteria
+Tuition and Costs
+Student Housing Information
+Campus Information
+Admissions Staff
+Financial Aid
+Tuition and Costs
+Calculators
+Types of Aid
+Loans
+Student Loan Exit Information
+Applying for Aid
+Veteran Benefits / Scholarships
+FAQ
+Glossary of Terms
+Counselors
+Contact a Counselor
+Downloadable Forms
+Student Life
+Student Government
+Spiritual Life
+Study Abroad
+New Student Orientation
+Housing
+Campus Food Service
+Career Development
+Commuter Resources
+Enjoying Southern California
+Safety and Security
+Health and Wellness
+Staff
+MOBILE
+Academics
+Overview
+Colleges
+Academic Calendar
+Academic Catalog
+Course Schedule
+Faculty
+Academic Support Services
+Admissions
+Overview
+Admissions Process
+Admissions Criteria
+Tuition and Costs
+Student Housing Information
+Campus Information
+Admissions Staff
+Financial Aid
+Overview
+Tuition and Costs
+Calculators
+Types of Aid
+Loans
+Student Loan Exit Information
+Applying for Aid
+Veteran Benefits / Scholarships
+FAQ
+Glossary of Terms
+Counselors
+Contact a Counselor
+Downloadable Forms
+Student Life
+Overview
+Student Government
+Spiritual Life
+Study Abroad
+New Student Orientation
+Housing
+Campus Food Service
+Career Development
+Commuter Resources
+Enjoying Southern California
+Safety and Security
+Health and Wellness
+Staff
+Schedule a Visit
+Request More Info
+Apply Now
+Home
+/
+Undergraduate On Campus
+/
+Academics
+/
+BEGIN CONTENT CONTAINER
+LEFT SIDEBAR DESKTOP VERSION
+sphider_noindex
+Back to previous page
+Academics
+Items in this Area
+Colleges
+Academic Calendar
+Academic Catalog
+Course Schedule
+Faculty
+Academic Support Services
+Take the Next Step
+Schedule a Visit
+Request More Info
+Apply Now
+Contact
+Admissions
+888.352.HOPE
+<li> <a href="JavaScript:newPopup500x500('https://www.hiu.edu/chat/client.php?locale=en&style=hiu&url=https://www.hiu.edu%2Fundergraduate-on-campus%2Facademics%2F&referrer=');">
+ <img class="chatemailnow" src="https://www.hiu.edu/chat/button.php?i=chatnow&lang=en" alt="Chat Now" border="0" />
+ </a>
+ </li>
+/sphider_noindex
+PAGE TITLE & BACK TO PREVIOUS PAGE LINK
+← Back to previous page
+Academics
+RIGHT COLUMN CONTENT
+ROTATING MEDIA AREA
+Carousel items
+SUB FEATURES AREA
+Academic Programs
+/span
+Meet the Faculty
+/span
+Study Abroad
+/span
+/row
+Academics at Hope International University are rooted in the Christian faith and aimed at developing spiritually mature leaders with the professional skills necessary to succeed in their chosen careers. A wide array of majors and academic programs are available for our students to achieve their specific goals. With an intentional focus on faith, service, and learning, HIU provides quality academic programs within a close-knit campus community.
+/span
+/row
+Academic Programs
+College of Arts & Sciences
+College of Business & Management
+College of Education
+College of Psychology & Counseling
+Pacific Christian College of Ministry & Biblical Studies
+Learn More
+Academic Support Services
+Bookstore
+Hope Counseling Center
+Library
+Registrar
+Faculty
+Get to know your educators experience, department, courses, and contact information.
+View All Faculty
+/row
+LEFT SIDEBAR PHONE VERSION
+Items in this Area
+Colleges
+Academic Calendar
+Academic Catalog
+Course Schedule
+Faculty
+Academic Support Services
+Take the Next Step
+Schedule a Visit
+Request More Info
+Apply Now
+Contact
+Admissions
+888.352.HOPE
+<li> <a href="JavaScript:newPopup500x500('https://www.hiu.edu/chat/client.php?locale=en&style=hiu&url=https://www.hiu.edu%2Fundergraduate-on-campus%2Facademics%2F&referrer=');">
+ <img class="chatemailnow" src="https://www.hiu.edu/chat/button.php?i=chatnow&lang=en" alt="Chat Now" border="0" />
+ </a>
+ </li>
+END CONTENT CONTAINER
+sphider_noindex
+START FOOTER
+Hope International University admits students of any race, color, national and ethnic origin to all the rights, privileges, programs, and activities generally accorded or made available to students at the school. It does not discriminate on the basis of race, color, national and ethnic origin in administration of its educational policies, admissions policies, scholarship and loan programs, and athletic and other school-administered programs.
+Undergraduate On Campus
+Academics
+Academic Programs
+Admissions
+Financial Aid
+Student Life
+Transfer Students
+International Students
+Military Students
+Map / Directions
+Downloadable Forms
+Events Calendar
+Academic Calendar
+Undergraduate Online
+Academics
+Academic Programs
+Admissions
+Financial Aid
+Webinar RSVP
+Distance Learning Students in the State of Washington
+Military Students
+Downloadable Forms
+Events Calendar
+Academic Calendar
+Graduate Students
+Academics
+Academic Programs
+Admissions
+Financial Aid
+Webinar RSVP
+International Students
+Distance Learning Students in the State of Washington
+Military Students
+Downloadable Forms
+Events Calendar
+Academic Calendar
+International Students
+Prospective ESL Students
+Prospective Undergraduate Students on Campus
+Prospective Graduate Students
+International Student Programs
+Study Abroad
+Academic Catalog
+Events Calendar
+Current Students
+MyHIU
+Athletics
+Student Life
+Career Development
+Academic Catalog
+Campus Resources
+Institutional Review Board
+Tech Support FAQs
+Directory
+News
+Events Calendar
+Downloadable Forms
+Alumni
+Class Notes
+I Am Hope
+Annual Awards
+Benefits & Services
+Giving to Hope
+Publications
+Giving Back to Hope
+Staff
+News
+Events Calendar
+Donors
+Ways to Give
+Your Gift in Action
+Staff
+Events Calendar
+Special Programs
+Certificate Programs
+Churches
+Ministry Jobs
+Staff
+Ministry Resources
+Certificate Programs
+Institutes and Partnerships
+Residency
+News
+Contact Us
+Other Links
+About HIU
+Academic Programs
+Athletics
+Bookstore
+Campus Safety & Security
+Consumer Information
+Human Resources
+Library
+MyHIU
+Title IX Information
+Hope International University
+|
+2500 E. Nutwood Avenue,
+Fullerton
+,
+CA
+92831
+|
+714.879.3901
+Policies
+|
+Site Map
+© 2026 All rights reserved. Site by
+Caliber Media Group
+END FOOTER
+/sphider_noindex
+Pardot
+Quantcast bof
+Quantcast eof
+Salem Retargeting Pixel
+End Salem Retargeting Pixel
+start number replacer
+end ad widget
+Start of Tawk.to Script
+End of Tawk.to Script
+Questions About HIU?
+Need Help Planning For School?

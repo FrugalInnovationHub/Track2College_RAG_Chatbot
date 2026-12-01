@@ -1,0 +1,78 @@
+MAIN CONTENT
+LEFT COLUMN OR FULL WIDTH CONTENT
+DEPARTMENTAL SLIDER
+INDIVIDUAL PAGE TITLE
+Financial Aid
+PAGE BLURB
+ABOVE DEFAULT SYSTEM REGIONS
+DEFAULT SYSTEM REGION
+getting started
+Financial Aid can help make your MGA education affordable and accessible. Follow the steps below to apply for aid and review your eligibility for grants, scholarships, loans, and work-study opportunities
+Apply for financial aid in 4 steps
+Step 1: Create Your FSA ID
+Your FSA ID serves as your account and electronic signature for Federal Student Aid
+*Students and parents of dependent students must each create their own FSA ID to access and sign the FAFSA
+Create an FSA ID
+Step 2: Complete the FAFSA
+The FAFSA (Free Application for Federal Student Aid) determines your eligibility for federal aid and can also be used to apply for state and institutional aid
+MGA School Code: 001581
+Complete the FAFSA
+Step 3: Apply for Georgia Scholarships
+Students that are residents of Georgia should complete the Georgia Student Finance Application (GSFAPP) to be considered for state aid including HOPE and Zell Miller Scholarships
+Complete the GSFAPP
+Step 4: Review Your Financial Aid Status
+After submitting your applications, check your
+SWORDS
+portal to:
+View any missing requirements
+Review your award package
+Accept or decline offered loans
+Review your student account status before classes begin
+BELOW DEFAULT SYSTEM REGIONS
+Version: 1.61.7663
+https://mga.studentadvisor.ai/virtualadvisor
+This file gets pushed up to blob storage. Making changes here will cause blob storage to be updated with the each deploy.
+RIGHT SIDE NAVIGATION AND DEPARTMENT CONTACT
+RIGHT SIDE NAVIGATION
+Financial Aid
+Announcements
+Dates and Deadlines
+Types of Aid Available
+HOPE
+Hope & Zell STEM FAQ
+TEACH Grant
+Federal and State Grants and Scholarships
+Scholarships
+Work Study
+Loans
+Direct Loan Instructions
+Direct Loan Limits and Interest Rate Information
+Other Financing Options
+Accepting Financial Aid
+Financial Aid Verification
+Finalize Your Financial Aid
+Financial Aid Appeals
+Satisfactory Academic Progress
+Special Circumstances EFC Appeal
+Unusual Circumstances Appeal
+Financial Aid Glossary
+Code of Conduct
+Cost of Attendance
+Student Budget Tool
+Transient Student Aid
+Frequently Asked Questions
+Contact the Office of Financial Aid
+Rate Your Experience
+DEPARTMENT CONTACT
+UNDER MENU REGIONS
+School Code: 001581
+Phone:
+478.471.2700
+Email:
+financialaid@mga.edu
+- for general questions. Please include your MGA Student ID number on all inquiries.
+Find Us On Any Campus!
+Appointments are not necessary.
+BOTTOM FULL WIDTH REGIONS
+END MAIN CONTENT
+FOOTER

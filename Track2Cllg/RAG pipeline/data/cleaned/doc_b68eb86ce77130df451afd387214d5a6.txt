@@ -1,0 +1,118 @@
+Come ask the questions you’ll answer for others.
+The School of Theology aims to develop future leaders equipped for a ministry of proclamation, worship, and nurturing within the Seventh-day Adventist Church. You will gain a thorough knowledge of biblical languages, Adventist heritage, and Christian faith and scripture, as well as the skills necessary to communicate your knowledge in order to foster others' faith. You will sharpen your skills through field experiences including working with the pastoral staff of local churches, hospital visitation, or being involved in regional evangelistic meetings.
+Discover our programs
+Meet our Faculty
+A Good Word Newsletter
+WALLA WALLA UNIVERSITY SCHOOL OF THEOLOGY
+MISSION & PHILOSOPHY
+Community
+Vibrant campus life
+Sense of belonging
+Faculty friendships
+Faith
+Biblically grounded
+Distinctly adventist
+Cultivating calling
+Discovery
+Academic exploration
+Leadership and spiritual gifts
+Adventures in the Northwest
+Philosophy
+:
+Walla Walla University is “founded on Christian teachings and values as understood and appreciated by the Seventh-day Adventist church.” (WWU mission) The School of Theology is deeply committed to reflecting these values. WWU has a remarkable sense of
+community
+—located in a small town in the beautiful Pacific Northwest where the campus gathers together every weekend. All university students engage in biblically-based, faith-building religion classes at WWU. In the School of Theology, students often meet at faculty homes and plan many activities as a group. Theology majors are mentored by female and male faculty members during their academic journey. Christ-centered
+Adventist
+faith
+is vital for all teaching and pastoral preparation in the School of Theology. Professors are both biblical scholars and followers of Jesus, encouraging students’ minds and hearts toward God. During their education at WWU, students refine their personal calling for ministry and practice those skills in paid internships. Students are also engaged in
+discovery
+through the depth and breadth of academic study and educational travel opportunities. Student leadership is also strongly supported and demonstrated on campus, and individual spiritual gifts are nurtured. In the beautiful Walla Walla valley and surrounding areas, students explore and revel in the glory of God’s creation.
+Community, Faith,
+and
+Discovery
+are at the heart of Walla Walla University School of Theology.
+College Experience
+What will your college experience look like as a theology major?
+Supportive community:
+As a student of our Adventist theology program, you will be part of a close-knit, vibrant department and will have the chance to engage in critical issues alongside faculty and fellow majors who take a genuine interest in you. Many theology students are involved in the theology club and the various student-led churches on campus.
+Practical experience:
+Students concentrating in pastoral or chaplaincy ministry will complete internships, with pastoral placements locally. Students also have the opportunity to participate in a Bible Lands tour, following in the footsteps of Jesus, Moses, and the Apostle Paul and bringing the biblical world to life.
+Broad preparation:
+Our professors will use a balanced, holistic approach. You will have the chance to take a wide variety of theology courses including biblical preaching, women in the Bible, New Testament letters, introduction to cross-cultural ministry, and public evangelism.
+Career Path
+What can your career path as a theology major look like?
+With a degree in theology and religious studies, you will be equipped to serve in a wide variety of professional careers. Theology students are in high demand for pastoring, chaplaincy, and teaching. Many choose to pursue seminary studies after graduating. Your degree will also provide a strong foundation and competitive advantage for further degrees in medicine, dentistry, or law. Many students also choose to pursue graduate studies to prepare for roles as professors or other roles in academia.
+News & Updates
+TYPO3SEARCH_end
+=====================
+ Partials/List/Feature.html
+November 05, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+All-day worship
+teaser
+Annual Fall Service Day; impacting those that serve as much as those served
+=====================
+ Partials/List/Feature.html
+August 19, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Exploring "Diverse Worship"
+teaser
+Pedrito Maynard-Reid travels through Asia to continue his theological research
+=====================
+ Partials/List/Feature.html
+May 06, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Closer to home, closer to purpose
+teaser
+Seattle Mission Trip changes everything for one student leader and 15 students
+=====================
+ Partials/List/Feature.html
+May 04, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Brewed for Belonging
+teaser
+Spring Wow tackles difficult questions about belonging
+=====================
+ Partials/List/Feature.html
+January 27, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Service with generosity
+teaser
+WWU bestows Pedrito Maynard-Reid with annual Community Service Award
+TYPO3SEARCH_begin
+Read past newsletters

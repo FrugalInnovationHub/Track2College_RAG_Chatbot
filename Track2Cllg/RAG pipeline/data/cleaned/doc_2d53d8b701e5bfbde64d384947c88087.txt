@@ -1,0 +1,41 @@
+.entry-header
+Meta
+/End Meta
+hAtom Checks
+hAtom Requirement - Author
+hAtom Requirement - Date
+/End hAtom Checks
+The Content
+For Traditional Students
+Free Application for Student Aid- FAFSA
+Financial Aid Supplement
+Residency Determination for NC Need Based Grant
+lnceptia Verification
+Scholarships
+View a complete list of
+Traditional Student scholarships and awards
+.
+To request applications for any scholarships and awards, email the Office of Financial Aid at
+financialaid@ncwu.edu
+.
+View Scholarships & Awards for Traditional Students
+For Adult & Professional Studies Students
+Free Application for Student Aid- FAFSA
+Student Guide: Financial Aid and Student Accounts
+Discounts and Internal Grants
+Residency Determination for NC Need Based Grant
+lnceptia Verification
+Scholarships
+View a complete list of
+Adult & Professional Studies scholarships and awards
+.
+To request applications for any scholarships and awards, email the Office of Financial Aid at
+financialaid@ncwu.edu
+.
+View Scholarships & Awards for Adult Students
+For Graduate Students
+Free Application for Student Aid- FAFSA
+Student Guide: Financial Aid and Student Accounts
+lnceptia Verification
+Financial Aid Resources
+.entry-content

@@ -1,0 +1,36 @@
+Output current section Name
+Health Studies Programs
+.main .section
+** End T4 Header **
+** Start T4 live content **
+navigation object : Campus notice getter
+Health Studies Degrees
+Bachelor's, master's, and doctoral degree programs in health studies prepare you to promote health and well-being across diverse populations.
+BEGIN content type ID#339 Accordion (General)
+Undergraduate degrees
+B.A.S. in Health Studies
+B.S. in Health Studies
+Bachelor of Science in Public Health (BSPH)
+END ID div
+END content type ID#339 Accordion (General)
+BEGIN content type ID#339 Accordion (General)
+Graduate degrees
+M.S. in Health Studies
+M.S. in Health Studies (Dental Hygiene)
+Dual Degree: M.S. in Health Studies/Master of Library Science
+Ph.D. in Health Studies
+Master of Public Health
+END ID div
+END content type ID#339 Accordion (General)
+Why Study Health Studies at TWU?
+Focus on Health Promotion and Disease Prevention to Improve Communities
+Health Studies and Public Health programs at TWU emphasize health promotion and disease prevention strategies to help people lead healthier lives. This focus equips students with the knowledge and skills to become certified health education specialists, address health disparities, and improve the well-being of diverse communities.
+Career Opportunities
+The demand for health educators and public health professionals continues to grow. Graduates from TWU's Health Studies Community Health and Public Health programs are prepared to pursue careers in various settings, including local health departments, government agencies, non-profit organizations, healthcare institutions, schools and community-based programs.
+Research Opportunities
+Students in Health Studies and Public Health programs have opportunities to engage in research projects that address real-world public health challenges. Involvement in research enhances critical thinking skills and opens doors to graduate school and various career paths within health education, health promotion and public health.
+navigation object : Date Modified
+Page last updated 10:10 AM, December 10, 2025
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

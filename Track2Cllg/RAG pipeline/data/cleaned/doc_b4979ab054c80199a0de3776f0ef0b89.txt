@@ -1,0 +1,52 @@
+cid:676514,sid:54271,ct:449,ly:text/html
+/cid:676514
+cid:630163,sid:54271,ct:223,ly:text/html
+SCU One Stop
+One Stop is here to assist you with your billing, financial aid and registration needs. We have eliminated the need for you to travel across campus or call multiple departments to obtain answers to your Bursar, Financial Aid and Registrar-related questions.
+Workday
+Current students will use the Workday student portal to view their financial aid, course registration, student records, and more.
+/cid:630163
+cid:630162,sid:54271,ct:304,ly:text/html
+/cid:630162
+cid:941730,sid:54271,ct:304,ly:text/html
+/cid:941730
+cid:604323,sid:54271,ct:223,ly:text/html
+First-Year & Transfer
+Continuing Students
+Study Abroad
+Undocumented Students
+Non-Degree Students
+Summer Students
+Scholarships
+Deadlines
+Veteran Benefits
+International
+Appeals & Special Circumstances
+/cid:604323
+cid:604408,sid:54271,ct:279,ly:text/html
+/cid:604408
+cid:604410,sid:54271,ct:279,ly:text/html
+/cid:604410
+cid:604324,sid:54271,ct:279,ly:text/html
+/cid:604324
+cid:604328,sid:54271,ct:279,ly:text/html
+/cid:604328
+cid:604326,sid:54271,ct:279,ly:text/html
+/cid:604326
+cid:604327,sid:54271,ct:279,ly:text/html
+/cid:604327
+cid:604322,sid:54271,ct:279,ly:text/html
+/cid:604322
+cid:604325,sid:54271,ct:279,ly:text/html
+/cid:604325
+cid:631774,sid:54271,ct:279,ly:text/html
+/cid:631774
+cid:631781,sid:54271,ct:279,ly:text/html
+/cid:631781
+cid:662190,sid:54271,ct:279,ly:text/html
+/cid:662190
+cid:604329,sid:54271,ct:449,ly:text/html
+/cid:604329
+cid:676300,sid:54271,ct:158,ly:text/html
+Embed code item
+/cid:676300

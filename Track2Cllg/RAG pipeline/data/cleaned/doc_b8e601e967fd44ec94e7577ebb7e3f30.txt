@@ -1,0 +1,90 @@
+A deep respect for the power and beauty of language lies at the heart of the Department of English and Modern Languages—as demonstrated through interpreting literature, crafting prose and poetry, or learning a new language.
+Our department offers a welcoming space for you to develop these skills. Small class sizes allow for highly engaged learning communities; the faculty are dedicated to individualized advising and mentoring. On any given day, the department is filled with the sounds of essay conferences, language tutoring, and students studying together over a cup of tea in the department den.
+Discover our programs
+Meet our Faculty
+Student Spotlight
+Did you know that you can spend a year studying in France, Italy, Spain, and other countries as a student at WWU? Check out all the unique experiences that some of our students had as they spent this past school year abroad!
+See what the study abroad program is like
+College Experience
+What will your college experience look like as an English major?
+In addition to taking literature and writing courses, you can gain valuable experience working as a peer tutor, reader for faculty members, or staff writer for University Relations or the student newspaper,
+The Collegian
+.
+Our department sponsors the Pegasus Club, which offers activities like film nights, trips to local bookstores and coffee shops, and departmental suppers. The department, along with the history department, co-sponsors a study tour to the U.K. every other summer. On the alternating summer, you can participate in a study tour to a regional Shakespeare festival.
+Through Adventist Colleges Abroad, our department also offers study abroad opportunities to countries like Argentina, Brazil, France, Italy, and Spain, where you can earn a language minor while immersed in the culture.
+Career Path
+What can your career path as an English major look like?
+An English major will prepare you for careers in areas as varied as teaching, non-profit and corporate communication, creative writing, grant writing, journalism, digital and print publishing, library science, fact checking, and public policy. The major will also give you a strong preparation for law, business, medicine, and the social and behavioral sciences. These and other professions place a high value on the ability to read critically, to write clearly, and to understand human experience. Our graduates have held positions as administrators, attorneys, editors, teachers, writers, and more.
+News & Updates
+TYPO3SEARCH_end
+=====================
+ Partials/List/Feature.html
+August 12, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Performing live in Texas
+teaser
+WWU student enters national singing competition and makes cut for live semifinals
+=====================
+ Partials/List/Feature.html
+July 29, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Art, literature, and the divine
+teaser
+Westerbeck shares thoughtful conversation and deeper understanding at Pacific Yew Scholars Speaker Series
+=====================
+ Partials/List/Feature.html
+February 25, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+From the bench to the classroom
+teaser
+Retired judge lectures at WWU
+=====================
+ Partials/List/Feature.html
+September 04, 2025
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Learning from the stage
+teaser
+Biennial Shakespeare Festival Study Tour returns, immersing students in live theater
+=====================
+ Partials/List/Feature.html
+April 10, 2025
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+WWU Italia
+teaser
+Q&A on two WWU students’ experiences studying abroad
+TYPO3SEARCH_begin

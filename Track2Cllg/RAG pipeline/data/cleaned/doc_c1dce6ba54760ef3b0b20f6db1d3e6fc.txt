@@ -1,0 +1,78 @@
+[
+Homepage
+/
+]
+[
+Financial Aid
+]
+Previous page
+/
+Financial Aid
+Navigation
+[
+]
+[
+]
+[
+Homepage
+/
+]
+[
+Financial Aid
+]
+Previous page
+/
+Financial Aid
+[
+An Affordable Christian Education Is Within Reach
+At Southwestern Adventist University, we are committed to making a quality, Christ-centered education accessible for all students. Our Financial Aid team is here to guide you whether you're just beginning the journey or finalizing your plan. From scholarships and grants to loans and student employment, we will help you explore every available resource to make your education possible.
+Information for...
+[
+Prospective Students
+Get a head start on financial planning. Learn how aid works, explore your eligibility, and estimate your costs with our tools and guides.
+]
+[
+Admitted Students
+Discover what your financial aid offer means, how to finalize it, and what to expect as you prepare to enroll.
+]
+[
+Current Students
+Find deadlines, reapply for aid, and manage work-study or changes in your situation all in one place.
+]
+Estimators & Calculators
+Net Price Calculator
+Get a personalized estimate of your actual costs at SWAU based on your financial situation.
+Start Estimating
+Tuition Cost Breakdown
+Review tuition and fees for both on-campus and online programs.
+View Tuition Costs
+Online Tuition Costs
+Study Abroad & Cost Planning
+Learn how financial aid applies when you study internationally and how to prepare.
+Study Abroad Financial Aid Info
+[
+Starting the Journey
+Financial aid may seem overwhelming, but you're not alone. We're here to guide you step by step and help you make college affordable."
+Duane Valencia
+Assistant Financial Vice President
+FAFSA First Steps
+Filing your FAFSA is the key that opens the door to aid. Start early, ask questions, and we’ll walk with you through every detail."
+Stephanie Campos
+Assistant Financial Aid Director
+Personalized Support
+Every student’s story is unique, and so is their aid. We’re here to answer your questions and make sure you never feel lost in the process."
+Dulce Alvarado
+Financial Aid Office Manager
+]
+Meet With a Financial Aid Counselor
+Have questions or need help completing your FAFSA? Our friendly team is ready to walk with you—step by step.
+Schedule an Appointment
+Additional Resources
+5 Steps to Fund Your Degree - Article
+How to Afford College - Article
+Student Self-Service
+Loan Repayment Calculator
+Student Employment
+Forms and Documents
+]
+astro:end

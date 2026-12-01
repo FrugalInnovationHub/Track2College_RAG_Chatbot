@@ -1,0 +1,24 @@
+<div class="flex-col-1">
+ 
+ </div>
+HIDES ACF FIELDS for use with WP password protect feature
+Visit Campus
+Explore Baruch College
+in person
+or via our
+virtual tour
+to envision your future! Discover excellence in the heart of NYC.
+Learn More
+Contact us
+Have questions? We’re here to help!
+Email us anytime at
+admissions@baruch.cuny.edu
+Or call us at
+646-312-2010
+Learn More
+Tuition & Fees
+Ranked among the nation’s top public universities, Baruch College offers an outstanding education at an affordable cost.
+Learn More
+Apply Now
+Ready to be UNSTOPPABLE at Baruch College?
+Apply

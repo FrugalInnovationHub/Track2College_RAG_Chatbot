@@ -1,0 +1,6 @@
+.entry-header
+A minor in computer science complements programs such as mathematics and biology, as computer analysis is a major part of other applied mathematics and scientific programs.
+Minor Requirements
+Current Computer Science Minor Requirements
+.entry-content
+.entry-footer

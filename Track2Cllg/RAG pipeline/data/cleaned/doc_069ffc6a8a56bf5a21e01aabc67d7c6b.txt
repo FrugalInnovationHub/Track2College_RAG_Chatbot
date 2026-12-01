@@ -1,0 +1,1095 @@
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-degree-type.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-degree-type--degree--default.html.twig
+ ▪️ field--node--field-degree-type--degree.html.twig
+ ▪️ field--node--field-degree-type.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-degree-type.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Degree Type
+Undergraduate Major
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--title.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--title--degree--default.html.twig
+ ▪️ field--node--title--degree.html.twig
+ ✅ field--node--title.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--title.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+Cybersecurity
+END OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--title.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--title--degree--default.html.twig
+ ▪️ field--node--title--degree.html.twig
+ ✅ field--node--title.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--title.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+Cybersecurity
+END OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--body.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--body--degree--default.html.twig
+ ▪️ field--node--body--degree.html.twig
+ ▪️ field--node--body.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Body
+Secure Your Future with Cybersecurity Expertise!
+Are you passionate about protecting digital assets and eager to lead in the field of cybersecurity? Purdue University's Cybersecurity major offers a dynamic and hands-on educational experience designed to prepare you for a successful career in the cybersecurity industry. Our program combines cutting-edge technology, practical skills, and industry insights to ensure you are ready to excel in your professional journey.
+In this major, students gain in-depth knowledge of cybersecurity principles, network defense, and digital forensics. They learn to assess risks, secure systems, and implement technical controls to protect data and infrastructure. Through hands-on experience, they respond to incidents, analyze vulnerabilities, and apply cryptographic techniques. Students also explore cybercrime, cyberlaw, and ethical practices, preparing to investigate digital threats and manage secure enterprise environments.
+Where Can I Study?
+West Lafayette
+Earn your Cybersecurity degree on Purdue’s West Lafayette campus, where you’ll engage with advanced labs, cutting-edge technology, and close academic collaboration in a traditional university environment.
+Indianapolis
+Pursue Cybersecurity in Indiana’s capital with the same rigorous curriculum in an urban, professionally connected setting that offers expanded internship, industry, and experiential learning opportunities.
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-29.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_unformatted'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_fields'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Request Information
+Apply Now
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-30.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_unformatted'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_fields'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Program Details
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Degree Type
+Undergraduate Major
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+School/Department Offering this degree
+School of Applied and Creative Computing
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Location of Degree
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Indianapolis
+West Lafayette
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-potential-employers.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Potential Employers
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-potential-employers--degree--default.html.twig
+ ▪️ field--node--field-potential-employers--degree.html.twig
+ ▪️ field--node--field-potential-employers.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-potential-employers.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+West Monroe
+Crowe LLP
+Deloittle
+Cisco
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-potential-job-titles.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Potential Job Titles
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-potential-job-titles--degree--default.html.twig
+ ▪️ field--node--field-potential-job-titles--degree.html.twig
+ ▪️ field--node--field-potential-job-titles.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-potential-job-titles.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Digital Security Consultant
+Systems Security Engineer
+IT Security Operator
+Security Consultant
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-3.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Where You'll Learn
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_bootstrap_carousel'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Cybersecurity & Forensics Lab
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Cyber Security and Networking Lab
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-accreditation.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-accreditation--degree--default.html.twig
+ ▪️ field--node--field-accreditation--degree.html.twig
+ ▪️ field--node--field-accreditation.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-accreditation.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Accreditation
+The
+computer and information technology program
+is accredited by the Computing Accreditation Commission of ABET,
+https://www.abet.org
+, under the commission’s general criteria and program criteria for Information Technology and similarly named computing programs.
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+EVERY GIANT LEAP STARTS WITH ONE SMALL STEP
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-active-plan-of-study-link.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-active-plan-of-study-link--degree--default.html.twig
+ ▪️ field--node--field-active-plan-of-study-link--degree.html.twig
+ ▪️ field--node--field-active-plan-of-study-link.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-active-plan-of-study-link.html.twig
+ ▪️ field--link.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+See the Plan of Study
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-request-information-link.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-request-information-link--degree--default.html.twig
+ ▪️ field--node--field-request-information-link--degree.html.twig
+ ▪️ field--node--field-request-information-link.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-request-information-link.html.twig
+ ▪️ field--link.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Request More Information
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Visit Campus
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-perks.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-perks--degree--default.html.twig
+ ▪️ field--node--field-perks--degree.html.twig
+ ▪️ field--node--field-perks.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-perks.html.twig
+ ✅ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--image-and-card-carousel--default.html.twig
+ ✅ paragraph--image-and-card-carousel.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--image-and-card-carousel.html.twig'
+Course Highlights
+Cybersecurity Fundamentals
+This course introduces cybersecurity fundamentals and concepts. Security models that provide a basis for overarching security solutions are introduced to provide a basis for discussion. Risks and vulnerabilities are examined along with technical controls that can be used to mitigate them. The role of security policy and the incident management framework are examined. Emphasis is placed on building a strong foundation for further study in the field.
+Introduction To Cryptography
+Cryptography is an essential component to protect information in cyber systems. This course introduces the inner workings of cryptographic primitives and how to correctly use them. Specifically, the course covers cryptographic algorithms, protocols and techniques. The algorithms illustrate the art of encryption and secure hashing. The cryptographic protocols will expose the students to the world of building trust in an untrusted environment.
+Cyber Criminology
+This course examines both the traditional and contemporary forms of cybercrime, including hacking, insider threat, Internet child pornography, cyberbullying, hacktivism, and cyberterrorism. Students will learn how computers can be either the target (e.g., hacking) or the tool (e.g., child pornography) for committing cybercrimes. In addition, this course will apply a variety of sociological, psychological, and criminological theories to help explain, “Why do some people engage in cybercrimes when others do not?”
+1
+2
+3
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--image-and-card-carousel.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Academic Opportunities
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Study Abroad
+All students in the Purdue Polytechnic can choose to gain an enriched perspective of the global marketplace through a multitude of global experiences that both interest and benefit the student.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Minors
+Purdue Polytechnic offers minors that provide unique opportunities to expand your knowledge, broaden your experience and prepare you for success after your time at Purdue.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Student Organizations
+Student activities and organizations are a great way to immerse yourself in your chosen path of study. Choose from a variety of interests within the college organizations or university-level programs.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-20.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_bootstrap_carousel'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+My favorite professor was Dawn Laux. As a young woman in a technology field, it felt amazing to have a female professor who helped me further understand the world of technology."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Amirah Gibbons
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue Polytechnic provided me with the determination and technical knowledge that helped me impress my employer. My professors believed in me, and I have been able to serve in groups such as the board of Women in Cybersecurity at Purdue in addition to becoming a published researcher."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Apoorva Shrivastava
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue Polytechnic has supported my goals by providing mentorship, hands-on learning opportunities, and leadership experiences that helped me grow both technically and professionally. Professors’ and mentors’ guidance and support helped me gain the experience and confidence needed to pursue a career in cybersecurity and ultimately secure my role with CrowdStrike."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Avery O'Neill
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+My favorite class was cyber criminology with Dr. Kate, because I found the material so interesting. I could see myself focusing more on that in the future."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Emily Hoy
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+The labs I participated in allowed me to apply what I learned in real time, which was an invaluable experience. Purdue also gave resources that have greatly expanded my professional network, and those relationships are something you can’t put a price tag on."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Faith Spencer
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue’s hands-on labs and structured courses helped me develop critical thinking and problem-solving skills specific to cybersecurity. Working with my lab partners pushed me to do my best, which gave me confidence when presenting myself to potential employers."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Grace Rode
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue showed me how to push past what I thought my limits were and to continue fighting for myself and my dreams. Even though I came into Purdue with no training in computers or cybersecurity, I had the ability to learn and become well versed in my major."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Kate Wierzbinski
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue Polytechnic’s hands-on learning and emphasis on collaboration helped me build the skills I need for consulting. The cybersecurity labs, combined with courses like Cyber Law and Ethics and Incident Response Management, have given me both the technical and communications skills to identify risks and help clients improve their security posture. My favorite experience was learning social engineering tactics in Professor Ringenberg’s class, which gave me a real-world perspective on cybersecurity."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Michelle Suen
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Purdue Polytechnic gave me hands-on labs, impactful courses, and mentors like Prof. Deadman who showed me how to think differently and truly prepare for the workforce. CNIT 34200 especially tied everything together and showed me how past and future knowledge connects in real-world ways."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Osighe Akpeokhai
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+By my sophomore year, I was completing labs with enterprise-grade networking equipment. The knowledge I gained in labs set me apart when applying for internships, which in turn helped me fill my resume with corporate experience before graduating from Purdue."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Payton Keithley
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--block-content--2808557a-8bfa-4e5f-821c-85898499f96c.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Take the Next Step. Apply Now!
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'

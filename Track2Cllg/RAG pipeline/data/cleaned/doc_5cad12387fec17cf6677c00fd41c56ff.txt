@@ -1,0 +1,470 @@
+Computer Science
+Overview
+Summary of Requirements
+First year
+Certificate
+Faculty
+Roadmap
+Courses
+Director of undergraduate studies:
+Theodore Kim
+;
+cpsc.yale.edu
+The Department of Computer Science offers both B.S. and B.A. degree programs and four combined major programs in cooperation with other departments:
+Electrical Engineering and Computer Science
+,
+Computer Science and Economics
+,
+Computer Science and Mathematics
+, and
+Computer Science and Psychology
+.
+Each program not only provides a solid technical education in the core of computer science but also
+allows students to take a broad range of courses in other disciplines that are an essential part of a liberal arts education.
+Specifically, the Computer Science and combined major programs share a common core of five to six computer science courses. The first is
+CPSC 2010
+, a survey that demonstrates the breadth and depth of the field to students who have taken the equivalent of an introductory programming course. The remaining core courses cover discrete mathematics (
+CPSC 2020
+or
+MATH 2440
+), data structures (
+CPSC 2230
+), systems programming and computer architecture (
+CPSC 3231
+and
+CPSC 3232
+or
+CPSC 3230
+), and algorithm analysis and design (
+CPSC 3650
+or
+3660
+). Only one of
+CPSC 3650
+or
+3660
+may be taken for major credit. Either the
+CPSC 3231
+,
+CPSC 3232
+pair can be taken for major credit, or the more intensive
+CPSC 3230
+. If
+CPSC 3230
+is taken, then neither
+CPSC 3231
+nor
+CPSC 3232
+can be counted towards major credit. Together, these courses include the material that every major should know.
+The core courses are supplemented by electives (and, for a combined major, core courses in the other discipline) that offer great flexibility in tailoring a program to each student's interests. The capstone is the senior project (
+CPSC 4900
+), through which students experience the challenges and rewards of original research under the guidance of a faculty adviser.
+Prospective majors are encouraged to discuss their programs with the director of undergraduate studies (DUS) as early as possible.
+Introductory Courses
+The department offers a broad range of introductory courses to meet the needs of students with varying backgrounds and interests. Except for
+CPSC 2000
+and
+CPSC 2010
+, none assumes previous knowledge of computers.
+CPSC 1001
+teaches students majoring in any subject area how to program a computer and solve problems. No prior programming experience is required. Students with previous programming experience should consider taking
+CPSC 2010
+instead. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 1100
+teaches programming for humanities and social sciences using the Python programming language. No prior programming experience is required. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 1340
+provides an introduction to computer music, including musical representations for computing, automated music analysis and composition, interactive systems, and virtual instrument design.
+CPSC 1500
+explores how some of the key ideas in computer science have affected philosophy of mind, cognitivism, connectionism, and related areas. This humanities-style course requires a significant amount of reading and writing a paper, and satisfies the Writing and the Humanities and Arts distributional requirements.
+CPSC 1510
+studies the history of the graphical user interface in an attempt to guess its future. This course satisfies the Writing distributional requirement.
+CPSC 1750
+studies the C programming language and the Linux operating system. This course satisfies the Quantitative Reasoning requirement.
+CPSC 1830
+explores the myriad ways that law and technology intersect, with a special focus on the role of cyberspace. This course satisfies the Social Sciences distributional requirement.
+CPSC 1840
+focuses on the evolving and oftentimes vexing intellectual property regime of the new digital age. This course satisfies the Social Sciences and the Humanities and Arts distributional requirements.
+CPSC 1850
+covers the evolution of various legal doctrines with and around technological development. This course satisfies the Social Sciences and the Writing distributional requirements.
+CPSC 2000
+, intended as a survey course for non-majors, focuses on practical applications of computing technology while examining topics including computer hardware, computer software, and related issues such as security and software engineering. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 2010
+teaches the basic concepts, techniques, and applications of computer science, including systems (computers and their languages) and theory (complexity and computability). Students with sufficient programming experience may elect
+CPSC 2010
+without taking
+CPSC 1001
+. (These courses meet at the same time so that students are easily able to change levels if necessary.) This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 2020
+presents the formal methods of reasoning and the concepts of discrete mathematics and linear algebra used in computer science and related disciplines. This course satisfies the Quantitative Reasoning distributional requirement.
+Requirements of the Major
+See Link
+to the
+YC CPSC Elective
+attribute indicating courses approved for major requirements.
+The B.S. and the B.A. degree programs have the same required five core courses:
+CPSC 2010
+;
+CPSC 2020
+or
+MATH 2440
+;
+CPSC 2230
+;
+CPSC 3231
+and
+CPSC 3232
+or
+CPSC 3230
+; and
+CPSC 3650
+or
+CPSC 3660
+.
+B.S. degree program
+The B.S. degree program requires a total of twelve term courses: six core courses (five if
+CPSC 3230
+is taken), five intermediate or advanced courses in Computer Science (six if
+CPSC 3230
+is taken), and the senior requirement.
+B.A. degree program
+The B.A. degree program requires a total of ten term courses: the six core courses (five if
+CPSC 3230
+is taken), three intermediate or advanced courses in Computer Science (four if
+CPSC 3230
+is taken), and the senior requirement.
+Credit/D/Fail
+No course taken Credit/D/Fail may be applied toward the requirements of the major. All courses in the major must be taken for a letter grade.
+Outside credit
+Courses taken at another institution or during an approved summer or term-time study abroad program may count toward the major requirements with DUS approval.
+Senior Requirement
+In the senior year, students must take
+CPSC 4900
+, an independent project course, in which a student selects an adviser to conduct original research with substantial work in a subfield of computer science. With permission of the DUS, students may enroll in
+4900
+more than once or before their senior year.
+Advising
+All Computer Science majors in the sophomore, junior, and senior years should review their programs with their class advisers and the DUS. Students majoring in Computer Science are advised to complete
+CPSC 2010
+and
+2230
+by the end of their sophomore year.
+Electives
+The field of computer science has broadened substantially in the last few decades and the Computer Science department advises its majors to choose intermediate and advanced electives covering the breadth of computer science, including theoretical computer science; computer systems and languages (e.g., database, networking, operating systems, programming languages, and systems security); and computer applications (e.g., artificial intelligence, computer graphics, computer vision, human-computer interactions, machine learning, natural language processing, and robotics).
+The Computer Science department encourages interdisciplinary study in which computer science plays a major role. Advanced courses in other departments that involve concepts from computer science and are relevant to an individual program may, with permission of the DUS, be counted toward the requirements, but no more than two such courses may be counted toward the B.S., and no more than one toward the B.A.
+Students interested in using computers to solve scientific and engineering problems are advised to take
+CPSC 4371
+as well as computational courses offered in
+Applied Mathematics
+and in
+Engineering and Applied Science
+.
+The core mathematical background necessary to complete the Computer Science major is provided in
+CPSC 2020
+. However, many advanced courses in graphics, computer vision, neural networks, and numerical analysis assume additional knowledge of linear algebra and calculus. Students who plan to take such courses as electives and who are unsure whether they have the appropriate mathematical background are encouraged to take
+MATH 2220
+or
+2250
+,
+MATH 2260
+, and
+MATH 1200
+.
+Typical programs
+For students who already know how to program, typical B.S. programs starting in the first and sophomore years are indicated below. For typical B.A. programs, two of the electives would be omitted.
+Typical Sequence of Courses
+First-Year
+Sophomore
+Junior
+Senior
+CPSC 2010
+CPSC 2020
+and
+CPSC 3231
+Two electives
+CPSC 4900
+CPSC 2230
+CPSC 3650
+or
+3660
+and CPSC 3232
+Two electives
+One elective
+Typical Sequence of Courses no First-Year
+Sophomore
+Junior
+Senior
+CPSC 2230
+CPSC 3650
+or
+3660
+Two electives
+CPSC 2010
+CPSC 3231
+CPSC 4900
+CPSC 2020
+CPSC 3232
+Two electives
+One elective
+Simultaneous B.S./M.S. degree program
+This degree will be available to students before and up to the Class of 2029. It will no longer be an option for students in the Class of 2030 and beyond.
+Exceptional students may be able to structure their undergraduate programs to become eligible for a simultaneous master’s degree in selected graduate programs. Students must successfully complete relevant graduate course requirements and earn qualitative grades of Honors, High Pass, or Pass. At least two grades of Honors are required, and all grades must average High Pass in order to fulfill requirements for the master’s degree.
+Interested students should consult with both the DUS and DGS prior to submitting the
+online application
+, which is due no later than the last day of classes in their fifth term of enrollment in Yale College. Students should also review the GSAS
+Degree-Granting Departments and Programs
+page and select the relevant program for specific requirements and application information.
+SUMMARY OF MAJOR REQUIREMENTS
+Prerequisites
+None
+Number of courses
+B.S.
+—12 term courses taken for letter grades (incl senior project);
+B.A.
+—10 term courses taken for letter grades (incl senior project)
+Specific courses required
+B.S. and B.A.
+—
+CPSC 2010
+;
+CPSC 2020
+or
+MATH 2440
+;
+CPSC 2230
+;
+CPSC 3231
+, and
+CPSC 3232
+or
+CPSC 3230
+; and
+CPSC 3650
+or
+3660
+.
+Distribution of courses
+B.S.
+—5 addtl intermediate or advanced Comp Sci courses (6 with
+CPSC 3230
+);
+B.A.
+—3 addtl intermediate or advanced Comp Sci courses (4 with
+CPSC 3230
+)
+Substitution permitted
+Advanced courses in other depts, with DUS permission
+Senior requirement
+Senior project (
+CPSC 4900
+)
+end #textcontainer
+Requirements for the B.S. Degree
+12 courses (for 12 credits) taken for letter grades, including the senior project
+CPSC 2010
+CPSC 2020
+or
+MATH 2440
+CPSC 2230
+CPSC 3230
+, or
+CPSC 3231
+with
+CPSC 3232
+CPSC 3650
+or
+CPSC 3660
+CPSC 4900
+5 additional intermediate or advanced courses in Computer Science (6 if
+CPSC 3230
+is taken)
+Requirements for the B.A. Degree
+10 courses (for 10 credits) taken for letter grades, including the senior project
+CPSC 2010
+CPSC 2020
+or
+MATH 2440
+CPSC 2230
+CPSC 3230
+, or
+CPSC 3231
+with
+CPSC 3232
+CPSC 3650
+or
+CPSC 3660
+CPSC 4900
+3 additional intermediate or advanced courses in Computer Science (4 if
+CPSC 3230
+is taken)
+The Computer Science department offers two degree programs, B.S. and B.A., and combined majors with Economics, Electrical Engineering, Mathematics, and Psychology. Each program provides a solid technical education yet allows students to take the broad range of courses in other disciplines that is an essential part of a liberal education.
+The programs share a common core of five computer science courses, including
+CPSC 2010
+and courses in discrete mathematics, data structures, systems programming and computer architecture, and algorithm analysis and design. This core is supplemented by electives and, for the combined majors, core courses in the other discipline. The capstone of the major is the senior project, in which students conduct original research under the guidance of a faculty mentor.
+Prospective majors are encouraged to discuss their program with the director of undergraduate studies (DUS) as early as possible.
+The department offers a broad range of introductory courses for first-year students with varying backgrounds and interests. Except for
+CPSC 2000
+and
+CPSC 2010
+, none assumes previous knowledge of computers.
+CPSC 1001
+teaches students majoring in any subject area to program a computer and solve problems. No prior programming experience is required. Students with previous programming experience should consider taking
+CPSC 2010
+instead. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 1100
+teaches programming for humanities and social sciences using the Python programming language.
+No prior programming experience is required. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 1340
+provides an introduction to computer music, including musical representations for computing, automated music analysis and composition, interactive systems, and virtual instrument design.
+CPSC 1500
+explores how some of the key ideas in computer science have affected philosophy of mind, cognitivism, connectionism, and related areas. This humanities-style course requires a significant amount of reading and writing a paper, and satisfies the Writing and the Humanities and Arts distributional requirements.
+CPSC 1510
+studies the history of the graphical user interface in an attempt to guess its future. This course satisfies the Writing distributional requirement.
+CPSC 1750
+studies the C programming language and the Linux operating system. This course satisfies the Quantitative Reasoning requirement.
+CPSC 1830
+explores the myriad ways that law and technology intersect, with a special focus on the role of cyberspace. This course satisfies the Social Sciences distributional requirement.
+CPSC 1840
+focuses on the evolving and oftentimes vexing intellectual property regime of the new digital age. This course satisfies the Social Sciences and the Humanities and Arts distributional requirements.
+CPSC 1850
+covers the evolution of various legal doctrines with and around technological development. This course satisfies the Social Sciences and the Writing distributional requirements.
+CPSC 2000
+, intended as a survey course for non-majors, focuses on practical applications of computing technology while examining topics including computer hardware, computer software, and related issues such as security and software engineering. This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 2010
+teaches the basic concepts, techniques, and applications of computer science, including systems (computers and their languages) and theory (complexity and computability). Students with sufficient programming experience may elect
+CPSC 2010
+without taking
+CPSC 1001
+. (These courses meet at the same time so that students are easily able to change levels if necessary.) This course satisfies the Quantitative Reasoning distributional requirement.
+CPSC 2020
+presents the formal methods of reasoning and the concepts of discrete mathematics and linear algebra used in computer science and related disciplines. This course satisfies the Quantitative Reasoning distributional requirement.
+Certificate in Programming
+Certificate director:
+Stephen Slade
+;
+cpsc.yale.edu
+The Certificate in Programming prepares students to program computers in support of work in any area of study. While the certificate does not provide the grounding in theory and systems that the computer science majors do, it does provide a short path to programming literacy that can be completed in a span of four terms. Majors in Computer Science, and in the joint programs with Economics, Electrical Engineering, Mathematics, and Psychology, or in Computing and the Arts may not pursue the Certificate.
+Refer to the
+Computer Science website
+for more information.
+Prerequisite
+The prerequisite for the Certificate is an introductory programming course,
+CPSC 1100
+,
+1001
+,
+S115
+or successful completion of an AP Computer Science course.
+Requirements of the Certificate
+Students may not use any of the five required courses, indicated below, to satisfy the requirements of any major or other certificate. If such a course is required for another program, the student must substitute another course from the same category or a more advanced one for the Programming Certificate. No course may be used to satisfy more than one of the five required courses.
+Programming
+One from
+CPSC 2010
+or
+CPSC 2000
+Data structures
+CPSC 2230
+Advanced programming
+One from
+CPSC 3270
+or
+CPSC 3230
+A programming elective
+A CPSC course with
+CPSC 2230
+as a listed or implied prerequisite and a primary focus on programming (such as
+CPSC 4180
+,
+4210
+,
+4230
+,
+4240
+,
+4330
+,
+4370
+,
+4390
+,
+4460
+, or
+4780
+) or a second course that satisfies the advanced programming requirement
+An applications or algorithms elective
+Either a programming in context course that requires significant programming (such as
+CPSC 3340
+,
+3760
+,
+4310
+,
+4320
+,
+4740
+,
+4770
+,
+4790
+, or
+LING 3800
+) or a course in algorithms (such as
+CPSC 3650
+or
+3660
+)
+Credit/D/Fail
+No course
+taken Credit/D/Fail may be
+applied
+toward the requirements of the certificate.
+Advising
+Ozan Erat from the Department of Computer Science advises students pursuing the Certificate. Exceptions to the requirements, other than the substitution of a more advanced course for a required one, are limited.
+Summary of Requirements
+Prerequisite
+CPSC 1100
+,
+1001
+,
+S115
+or AP Computer Science course
+Number of courses
+5 term courses
+Specific courses required
+CPSC 2010
+or
+2000
+;
+CPSC 2230
+;
+CPSC 3270
+or
+3230
+Distribution of courses
+2 electives, as specified
+FACULTY OF THE DEPARTMENT OF COMPUTER SCIENCE
+Professors
+Dana Angluin (
+Emeritus
+), James Aspnes, *Dirk Bergemann, Abhishek Bhattacharjee, Julie Dorsey, Joan Feigenbaum, Michael Fischer, David Gelernter, *Mark Gerstein, Theodore Kim, †Vladimir Rokhlin, Holly Rushmeier, Brian Scassellati, Martin Schultz
+(Emeritus),
+Zhong Shao, Avi Silberschatz, †Daniel Spielman, Nisheeth Vishnoi, Y. Richard Yang, Lin Zhong, †Steven Zucker
+Associate Professors
+Yang Cai, Smita Krishnaswamy, Charalampos Papamanthou, Ruzica Piskac, Robert Soulé
+Assistant Professors
+*Kim Blenman, Arman Cohan, Yongshan Ding, Benjamin Fisch, Tesca Fitzgerald, Anurag Khandelwal, Quanquan Liu, Daniel Rakita, Katerina Sotiraki, Marynel Vázquez, Andre Wibisono, Alex Wong, Rex Ying, Manolis Zampetakis, Fan Zhang
+Senior Research Scientists
+Robert Bjornson, Andrew Sherman
+Senior Lecturers
+James Glenn, Scott Petersen, Michael Shah, Stephen Slade
+Lecturers
+Timothy Barron, Andrew Bridy, Xiuye (Sue) Chen,
+Ozan Erat, Jay Lim, Dylan McKay, Cody Murphey, Sohee Park, Brad Rosen, Inyoung Shin, Alan Weide, Cecillia Xie
+*A secondary appointment with a primary affiliation in another department or school.
+†A joint appointment with primary affiliation in another department or school.
+For a complete list of Computer Science Department personnel, visit the
+department website
+.
+See the major roadmap for a visual representation of the
+Computer Science
+major.
+View Courses

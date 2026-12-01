@@ -1,0 +1,41 @@
+General Engineering
+cid:1443355,sid:11467,ct:160,ly:text/html
+Main
+General Content
+Designing Solutions for a Connected World.
+General Engineering at Santa Clara University prepares students to innovate responsibly, collaborate ethically, and lead with purpose.
+/cid:1443355
+cid:1443359,sid:11467,ct:223,ly:text/html
+BS in Engineering Major
+Engineering Minor
+Forming the Moral Engineer
+TIDTEM Minor
+/cid:1443359
+cid:1443362,sid:11467,ct:171,ly:text/html
+/cid:1443362
+-error: ReferenceError: "endingHTMLID" is not defined.-
+cid:1443360,sid:11467,ct:171,ly:text/html
+/cid:1443360
+cid:1443363,sid:11467,ct:171,ly:text/html
+/cid:1443363
+cid:1443365,sid:11467,ct:171,ly:text/html
+/cid:1443365
+-error: ReferenceError: "endingHTMLID" is not defined.-
+cid:1443356,sid:11467,ct:355,ly:text/html
+Interdisciplinary by Design
+General Engineering gives students the flexibility to integrate areas like mechanical, electrical, computer, and environmental engineering. This interdisciplinary approach prepares graduates to tackle complex problems that don’t fit neatly into a single field.
+/cid:1443356
+cid:1443357,sid:11467,ct:355,ly:text/html
+Hands-On, Real-World Engineering
+Students gain practical experience through design-focused coursework, team projects, and capstone experiences that mirror real engineering challenges. Emphasis on innovation, sustainability, and safety ensures graduates are ready for professional practice or advanced study.
+/cid:1443357
+cid:1443358,sid:11467,ct:355,ly:text/html
+Engineering for Social and Ethical Impact
+Students learn to understand the context in which engineering is done and the impacts of design choices on the world.
+Based on human-centered design, students focus on empathy, equity, and real community needs thorughout the engineering process. They integrate technical precision with ethical responsibility, effective communication, and global consciousness.
+/cid:1443358
+-error: ReferenceError: "endingHTMLID" is not defined.-
+cid:1443369,sid:11467,ct:158,ly:text/html
+Embed code item
+/cid:1443369
+-error: ReferenceError: "endingHTMLID" is not defined.-

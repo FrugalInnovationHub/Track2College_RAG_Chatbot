@@ -1,0 +1,174 @@
+Nursing
+BEGIN: PAGE CONTENT
+BEGIN: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+/
+Academics
+/
+School of Professional Studies
+/
+Departments
+/
+Nursing
+END: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+BEGIN: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+Nursing Department Menu
+Apply Now
+<p class="c-padding-b-10"><a href="https://welcome.citytech.cuny.edu/register/?id=fa44d793-f001-4265-bc2f-76d38569d961" >
+
+ <button type="button" class="btn btn-lg col-md-12 c-bg-yellow1 c-btn-uppercase c-margin-t-20">
+
+ <span class="c-font-dark c-font-12 c-font-bold">Request Info <i class="fa fa-chevron-right"></i></span>
+
+ </button></a>
+
+</p>
+Home
+<li><a href="entrance-exam.aspx">Nursing Entrance Exam </a></li>
+Admission & Application
+Advisement Information
+Student Resources
+Clinical Requirements
+Student Handbook
+Student Hub
+Nurse Achieve
+College
+
+ Catalog
+Academic Technologies and Online Learning
+
+ (AToL)
+FAQs
+Degrees Offered
+Course Listings
+Meet the Chair
+Department Directory
+CONTACT US
+285 Jay Street
+Academic Building 614 (A-614)
+Brooklyn, NY 11201
+Email:
+Nursing@citytech.cuny.edu
+Phone: 718-260-5660
+BEGIN: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+BEGIN: PAGE CONTENT
+Welcome to the Department of
+ Nursing
+Mission
+The Associate Degree Program
+in Nursing is designed to provide graduates with
+ the knowledge and
+ competencies necessary for safe, evidence-based collaborative nursing practice in today's
+ fast
+ paced health care system. This includes the ability to provide safe client-centered care to
+ culturally diverse clients in a variety of urban practice settings. The human caring process is
+ an essential component in meeting the needs of clients, families and communities and providing
+ them with a protective, corrective and/or supportive environment. Upon completion of the
+ Program, graduates will have the foundation to pursue a baccalaureate degree in nursing.
+The Baccalaureate Nursing Program
+at NYCCT aims to educate its diverse
+ population of students to
+ achieve basic competencies resulting in the provision of safe nursing care. These competencies
+ are informed by a wide array of knowledge, skills and attitudes which include critical thinking,
+ leadership, cultural awareness and communicative competence, an appreciation for evidence-based
+ practices, and utilization of emerging information technologies. In addition, students will
+ acquire the values for interdisciplinary team-work, professional accountability, advocacy for
+ change, an appreciation for the aesthetic dimension of life and work, and the desire for
+ life-long learning. The Program's commitment to continuous outcomes assessment assures high
+ quality education.
+<h2 class="c-padding-t-20">Nursing as a Career</h2>
+Career Paths in Nursing
+Ever wonder what a what a career in nursing can look like? We invite you to check out this
+link
+from the American Nurses Association.
+Accreditation
+Accreditation Commission for Education in Nursing (ACEN)
+3390
+ Peachtree Road
+ NE
+Suite 1400
+Atlanta, GA 30326
+Phone: 404.975.5000
+New York State Education Department
+Professional Education Program
+ Review
+89
+ Washington Avenue, 2nd Floor, West Wing
+Albany, NY 12234
+Phone:
+ 518.486.2967
+Fax: 518.473.8577
+<div class="panel-group" id="accordion" role="tablist">
+ <div class="panel">
+ <div role="tab">
+ <p class="c-font-24"><strong>
+ <a data-toggle="collapse" data-parent="#accordion" href="#collapse1" aria-expanded="true" aria-controls="collapse1" class=""> PUBLIC INPUT <i style="float: right" class="fa fa-plus-circle c-margin-t-10"></i></a>
+ </strong></p>
+ </div>
+ <div id="collapse1" class="panel-collapse collapse in" role="tabpanel" aria-expanded="true" style="">
+ <p class="c-font-bold">Accreditation Site Visit Announcement</p>
+ <p>The New York City College of Technology wishes to announce that it will host a site visit for continuing accreditation of its Associate in Applied Science Nursing Program by the Accreditation Commission for Education in Nursing (ACEN).</p>
+ 
+ <p>You are invited to meet with the site visit team and share your comments about the program in person at a meeting scheduled at <strong>4pm on March 26, 2025</strong>, in the 6th floor conference room of the Academic Building, located at <strong>285 Jay Street, Brooklyn, New York 11201</strong>.</p>
+
+ <p>Written comments are also welcome and should be submitted to the ACEN via email at <a href="mailto:public-comments@acenursing.org">public-comments@acenursing.org</a> or to the ACEN office at:</p>
+
+ <address>
+ Attn: Accreditation Services<br>
+ Accreditation Commission for Education in Nursing<br>
+ 3390 Peachtree Rd NE, Suite 1400<br>
+ Atlanta, GA 30326
+ </address>
+
+ <p>All written comments should be received by the ACEN by <strong>March 11, 2025</strong>.</p>
+
+ </div>
+ </div>
+ </div>
+NURSING PROGRAM
+AAS
+RN-BS
+Accredited by: Accreditation Commission for Education in
+ Nursing (ACEN)
+(ACEN)
+Expiration of Accreditation
+Next Visit:
+Spring 2033
+Date of Last
+ Visit:
+March 25-27, 2025
+Next Visit:
+Spring 2029
+Date of Last
+ Visit:
+February 1-4, 2021
+Graduation Rates
+52%
+41%
+First Time NCLEX-RN Pass Rates
+78% (2024)
+Not Applicable
+The associate and baccalaureate nursing programs at New York City College of Technology City University of New York located in 285 Jay Street Academic Building 6th Floor is accredited by the: Accreditation Commission for Education in Nursing (ACEN).
+3390 Peachtree Road NE, Suite 1400 Atlanta, GA 30326
+(404) 975-5000
+The most recent accreditation decision made by the ACEN Board of Commissioners for the associate and baccalaureate nursing programs is continuing accreditation. View the public information disclosed by the ACEN regarding this program on the ACEN website.
+END: PAGE CONTENT
+--
+ <div class="panel panel-primary c-margin-t-0 c-border-y" style="background-color:#f1f1f1;">
+ <div class="panel-body" style="padding-top:0; padding-bottom:0">
+
+ <div class="blurb-container">
+ <p class="c-margin-t-10">The New York City College of Technology wishes to announce that it will host a site visit for continuing accreditation of its [AAS] nursing program by the Accreditation Commission for Education in Nursing (ACEN).</p>
+ <p>You are invited to meet with the site visit team and share your comments about the program in person at a meeting scheduled at [time] on [day], [date], in [room location] of the [building] located at [street number, street, city, state]</strong>.</p>
+ <p>Written comments are also welcome and should be submitted to the ACEN via email at <a href="mailto:public-comments@acenursing.org">public-comments@acenursing.org</a> or to the ACEN office:</p>
+ <p>Attn: Accreditation Services<br>
+ Accreditation Commission for Education in Nursing<br>
+ 3390 Peachtree Rd NE, Suite 1400<br>
+ Atlanta GA, 30326</p>
+ <p>All written comments should be received by the ACEN by [month, day, year].</p>
+ </div>
+ 
+ </div>
+ </div>
+END: PAGE CONTENT

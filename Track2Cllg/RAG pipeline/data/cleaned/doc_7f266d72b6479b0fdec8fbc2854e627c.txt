@@ -1,0 +1,127 @@
+Output current section Name
+Biology
+.main .section
+** End T4 Header **
+** Start T4 live content **
+** Text Only content type 2016-text/html **
+At the Texas Woman’s University Division of Biology, our goal is to promote a thorough understanding of the processes of life, its evolution and its diversity. We prepare students for careers, advanced graduate studies or professional training in the biological sciences.
+** Text Only content type 2016-text/html **
+Feature CTA II (General) ID #512
+2026 award winners
+Congratulations to our Biology students, faculty, and staff who were honored with awards! We are so proud of your accomplishments.
+2026 Graduate Council Award for Excellent, Original Scholarship
+Winnie Mirembe
+2026 Chancellor’s Student Research Scholars
+Gage Connors
+Omma Honey
+Md Shabab Mehebub
+Winnie Mirembe
+Robin Crane
+Milena Hutton
+Abby Pellacani
+Xanthie Rodriguez
+2026 Faculty & Staff Awards
+Distinction in Service Award:
+Camelia Maier
+2026 Redbud Awards
+Faculty Campus Leader with a Heart:
+Karen Goodwin, Christy Hill
+Student Campus Leader with a Heart:
+Kanchan Budhathoki, Winnie Mirembe, Gabriela Escobar Verdezoto
+Horizon Award:
+Janjay Greene, Willow Skidmore
+Emerging Leader of the Year:
+Kalina Logan
+Pioneer Spirit:
+Kaelah Ngame
+end CTA links
+Feature CTA II (General) ID #512
+** Feature with dropdown 2-columns 2016-text/html **
+Degree programs
+Undergraduate
+Toggle
+BS in Biology
+BS in Biology for Pre-Health Professions
+BS in Biology with Teacher Certification
+BS in
+Medical Laboratory Sciences
+Minors in Neuroscience, Pre-Med, Biology and General Science
+Undergraduate Certificate in Biological Research
+Dual Degree in Sciences and Engineering
+Graduate
+Toggle
+MS in biology
+PSM in Biotechnology
+PhD in Molecular Biology
+end .row
+end .section
+** End Feature with dropdown 2-columns 2016-text/html **
+The Division of Biology is located on the 3rd floor of the Scientific Research Commons (SRC) building on the corner of Bell Ave. and Texas St. Photo by Nathaniel Mills.
+** Text Only content type 2016-text/html **
+Why study Biology at TWU?
+Labs and facilities that offer hands-on experience, including the
+TWU herbarium
+and
+butterfly garden
+.
+Dedicated support and mentorship from and for women in the biological sciences.
+A supportive, student-focused environment featuring
+social events
+, student organizations and honors programs.
+On-campus
+events and seminars
+that cover a broad range of research topics.
+Unlimited opportunities to participate in
+groundbreaking research
+under the guidance of
+experienced faculty
+with
+diverse interests and specialties
+.
+** Text Only content type 2016-text/html **
+See our current Seminar Schedule
+** Text Only content type 2016-text/html **
+Career outlook
+Our bachelor’s, master’s and doctoral degree programs provide a foundation for success in a number of professional fields. Whether your interests lie in research, education, forensic science, healthcare, biotechnology, zoology or environmental conservation, a biology degree from Texas Woman’s University will prepare you for the rewarding career of your choice.
+Occupation
+2023 median salary
+Entry-level education
+Agricultural and food scientists
+$76,400
+bachelor’s degree
+Biochemists and biophysicists
+$107,460
+doctoral or professional degree
+Biological technicians
+$51,430
+bachelor’s degree
+Conservation scientists and foresters
+$68,300
+bachelor’s degree
+Environmental scientists and specialists
+$78,980
+bachelor’s degree
+Forensic science technicians*
+$64,940
+bachelor’s degree
+Medical and clinical laboratory technologists and technicians*
+$60,780
+bachelor’s degree and a certification or license
+Medical scientists
+$100,890
+doctoral or professional degree
+Microbiologists
+$85,479
+bachelor’s degree
+Zoologists and wildlife biologists
+$70,600
+bachelor’s degree
+*Job outlook for 2014-24 rated as much faster than average.
+Source:
+U.S. Bureau of Labor Statistics
+** Text Only content type 2016-text/html **
+navigation object : Date Modified
+Page last updated 9:55 AM, October 1, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

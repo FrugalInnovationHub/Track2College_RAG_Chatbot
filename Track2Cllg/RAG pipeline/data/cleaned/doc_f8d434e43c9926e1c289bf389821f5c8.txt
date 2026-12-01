@@ -1,0 +1,91 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+Communication
+Drury University
+>
+Communication
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Why Study Communication?
+Communication is at the heart of every industry, from crafting compelling messages that captivate audiences to building relationships that drive change. In an increasingly connected world, the ability to convey ideas creatively and ethically has never been more critical. Studying communication at Drury University equips students with the skills to think critically, adapt to new technologies, and confidently lead. This versatile degree prepares students for a dynamic career in public relations, media, film, journalism, leadership, content creation, and beyond. Make your mark by mastering the art of communication and becoming a catalyst for progress in any field.
+Launch Your Career and Expand Your Knowledge with Drury University Communication Programs
+Drury University Shewmaker Communication Department is the launch pad for various careers and post-graduate opportunities. Drury’s program immerses students in creative experiences inside and outside the classroom through internships, student-run media, and study-abroad opportunities. Students gain a solid understanding of communication’s foundational theories and concepts and then apply those ideas in real-world contexts through hands-on projects and partnerships with local businesses and organizations. Many of our courses connect students directly with clients, creating impactful work that continues to thrive beyond the classroom.
+With this strong foundation, graduates excel at Fortune 500 companies, nonprofits, news organizations, and advertising and public relations agencies. Others pursue advanced studies in master’s programs and law schools around the globe. A degree from Drury’s Communication Department empowers students with the breadth of skills to chart their professional course, preparing them to adapt and thrive in any field they choose.
+Contact Us:
+Dr. Greg Booker
+Professor of Communication
+Shewmaker 213
+Office: (417) 873-7203
+gbooker@drury.edu
+Meet the Faculty
+Our Programs
+Majors
+DIGITAL MEDIA
+MULTIMEDIA PRODUCTION & JOURNALISM
+NONPROFIT LEADERSHIP
+ORGANIZATIONAL & LEADERSHIP COMMUNICATION
+STRATEGIC COMMUNICATION
+Minors
+COMMUNICATION
+WEB COMMUNICATION & DESIGN
+Graduate Programs
+COMMUNICATION
+NONPROFIT AND CIVIC LEADERSHIP
+“
+After bouncing around from major to major, I eventually found my home in the Communication Department. The professors I’ve had are interactive with their students and go above and beyond to make sure we excel in our courses. They also care about our futures enough to help us find beneficial yet fun internships that will help us secure a job after graduation. I admire their willingness to work with students to ensure they graduate on time! The opportunities I’ve been provided through the Comm family make me proud to be a student at Drury University.
+Drury University Communication Student
+Listen Live to KDRU
+The Voice of Springfield
+Watch an Episode of DUTV
+Learn More About DUTV
+Drury Lane Pictures
+Learn More About Drury Lane Pictures
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

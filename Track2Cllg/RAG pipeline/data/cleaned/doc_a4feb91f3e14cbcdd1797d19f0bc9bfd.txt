@@ -1,0 +1,61 @@
+.homepage-feature
+We're here to help you apply for financial aid.
+Apply for Financial Aid
+END .homepage-feature
+.banner-callout
+Whether you’re a first-time applicant or renewing your aid, submit your financial aid application by the
+January 15th deadline
+.
+Remember to reapply every academic year.
+Forms & Resources
+END .banner-callout
+.overlap-callout
+We're Here To Support You
+If it’s your first time applying for financial aid or your family’s circumstances have changed, we're here to support you every step of the way.
+Contact Your Adviser
+Important Codes
+Johns Hopkins FAFSA school code
+E00473
+CollegeBoard CSS Profile code
+5332
+END .overlap-callout
+.data-points
+52%
+Students Receive Need-Based Financial Aid
+$66K
+Average Need-Based Scholarship
+80%
+Students Graduate Debt-Free
+END .data-points
+.fifty-fifty
+Types of Financial Aid
+We cover your costs through need-based scholarships and work-study opportunities—
+money that doesn’t need to be paid back
+.
+Learn More About Types of Financial Aid
+Financial Aid for Study Abroad
+Explore your education beyond Homewood. Your financial aid offer can be used toward the cost of your study abroad program.
+Learn More About Financial Aid for Study Abroad
+END .fifty-fifty
+.helpful-resources
+Helpful Forms & Resources
+Things You Need To Know About Federal Work-study
+Private Scholarship Search
+I’m Moving Off Campus. What Should I Expect?
+I Want To Become an RA. How Will That Impact My Aid?
+View All Forms & Resources
+END .helpful-resources
+.financial-wellness
+Your Financial Wellbeing Is Important
+Understanding how everyday decisions impact your financial wellness is important during and after your time at Hopkins.
+Popular Topics
+Budgeting
+Credit Management
+Events
+Money Basics
+Protecting Your Identity
+Budgeting for Off-Campus Living
+Living off campus is exciting and suddenly you’re responsible for… everything. This is your guide to what it actually costs—and how to plan for it without being surprised every month.
+Budgeting for Off-Campus Living
+Read More
+END .financial-wellness

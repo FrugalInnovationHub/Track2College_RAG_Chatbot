@@ -1,0 +1,84 @@
+Hi, I'm Roscoe!
+Hi! I'm Roscoe! I'm a virtual assistant here to answer your common question about Financial Aid.
+How can I help you?
+Skip to main content
+Apply
+Visit
+Give
+|
+Alumni
+Parents
+Offices
+TCNJ Today
+Financial Aid
+UberMenu [Configuration:main] [Theme Loc:] [Integration:api]
+Menu
+End UberMenu
+Welcome
+We are here to serve and counsel you on various resources with which to fund
+ your college education. We endeavor to provide quality customer service as we
+ meet your individual needs in a timely and efficient manner. Our goal is
+ customer satisfaction.
+<p class="office-copy">Which institution is best for you in terms of exemplary education and best value? Think about this: Money’s “Best Colleges for Your Money” rankings consider quality, affordability, and outcomes. TCNJ ranks among the nation’s top 30 public colleges and is #3 among those of similar size. With TCNJ’s reputation as a best return-on-investment school, you can plan for your future success knowing you made a smart decision now. Comparing costs and aid packages among institutions can be difficult. Our office is here to help. Don’t hesitate to reach out with questions.</p>
+We are here to serve and counsel you on various resources with which to fund your college education. We endeavor to provide quality customer service as we meet your individual needs in a timely and efficient manner. Our goal is customer satisfaction.
+<p style="text-align:center"><a href="https://www.facebook.com/TCNJtitleix/"><span class="visually-hidden">Facebook</span><i class="ubermenu-icon2 fa fa-facebook"></i></a> <a href="https://twitter.com/tcnjtitleix?lang=en"><span class="visually-hidden">Twitter</span><i class="ubermenu-icon2 fa fa-twitter"></i></a> <a href="https://www.instagram.com/tcnj_titleix/"><span class="visually-hidden">Instagram</span><i class="ubermenu-icon2 fa fa-instagram"></i></a></p>
+Apply for Financial Aid
+Calendar
+Cost of Attendance
+Second Row
+Federal and State Aid
+Scholarships
+Video Tutorials
+Forms:
+FAFSA
+|
+Verification
+Tools:
+TCNJ Net Price Calculator
+|
+Tuition Aid Grant Award Estimator
+Announcements
+<p class="hi-brand-dek"></p>
+View All Announcements
+Resources
+Sources of Financial Aid
+Undergraduate
+Graduate
+Transfer
+International
+Federal and State Programs
+Garden State Guarantee
+TEACH Grant
+Federal Work-Study (FWS) Program
+TCNJ Policies and Prodecures
+Satisfactory Academic Progres
+Withdrawal Policy
+Special Circumstances
+Unusual Circumstances
+<li><a href="https://recreg.tcnj.edu/student-privacy-rights/">Student Privacy Rights</a></li>
+See also:
+Summer Financial Aid
+|
+Winter Financial Aid
+|
+Veterans
+|
+Study Abroad/Global
+Contact
+Office of Financial Aid
+Green Hall, Room 101
+The College of New Jersey
+P.O. Box 7718
+2000 Pennington Rd.
+Ewing, NJ 08628
+osfa@tcnj.edu
+Tel.
+609.771.2211
+Fax.
+609.637.5154
+Office Hours: 8:30 A.M. – 4:30 P.M.
+Monday through Friday
+Staff Directory
+|
+Online Support
+Top

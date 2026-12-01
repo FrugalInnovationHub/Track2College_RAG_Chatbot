@@ -1,0 +1,140 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Skip to Main Site Navigation
+Skip to Content
+Skip to Footer
+Computer Science Major
+<div class="wave">
+ <img src="/_files/images/impact.png" alt="decorative edge"/>
+ </div>
+Degree Plan
+Course Descriptions
+Course Sequence
+Learning Outcomes
+Louis Stokes Alliance For Minority Participation
+Computer Science Home
+Why Study Computer Science?
+Computer Science is an exciting and ever-changing field. Computer scientists solve complex, challenging, global, and impactful problems in areas such as business, entertainment, medicine, and climate change —through creativity, innovation, and problem-solving. Computer Science graduates are in high demand in a range of industrial and corporate settings and have excellent job prospects.
+<img src="/_files/images/study-top.png" alt="decorative edge"/>
+Why Study Computer Science at Eastern?
+Students in Eastern’s Computer Science major develop essential skills required for careers in computing and are ready to adapt to and succeed in a fast-changing global technology landscape. Graduates apply their acquired knowledge and computational skills to solve real-world problems in a variety of occupations. Critical thinking and adaptive learning are fostered inside and outside the classroom by faculty who are committed to high quality teaching and their own professional development. Faculty offer specialized courses in the areas of artificial intelligence, cybersecurity, data mining, and genomic data analysis. Two degree options are available. The B.S. degree is a traditional Computer Science degree that has a greater emphasis on mathematics and engineering, while the B.A. degree is designed for students who are interested in applied computing and the flexibility of a more interdisciplinary experience through elective courses in business, science, and the humanities.
+<img src="/_files/images/study-bottom.png" alt="decorative edge"/>
+Salary Potential
+$98.6K
+Median Salary, Computer Programmer
+$65K-90K
+Salary Range, Computer Programmer
+* U.S. Bureau of Labor Statistics
+Hands-on Learning
+Independent Study
+Through independent study, students work one-on-one with faculty members to apply their classroom skills to a range of research projects in areas such as bioinformatics, discrete event simulation, mobile apps, data mining and computer hardware.
+Clubs
+Outstanding Computer Science students are inducted into the Alpha chapter of Upsilon Pi Epsilon, the national honor society for computing and information systems.
+Internships
+Computer Science students intern in a variety of locations, including Cigna’s on-campus Technology Early Career Development program.
+Faculty Spotlight
+Garrett M. Dancik
+Professor and Department Chair
+Professor Dancik has dedicated much of his work to teaching and developing courses in computer science, data science and bioinformatics, an interdisciplinary field that uses computational and mathematical tools to organize and analyze biological data.
+Read More
+View All Faculty Spotlights
+Career Options
+Students who pursue undergraduate degrees in Computer Science can have rewarding and successful careers in a variety of professional fields, including:
+Computer, data and network security
+Programming
+Systems administration or analysis
+Data and information engineering
+Database design and administration
+Digital media production
+Network administration, systems, or data communications analysis
+Software engineering
+Web design and development
+Embedded and mobile apps
+Successful Alumni
+Recent Eastern students who earned a bachelor’s degree or a minor in Computer Science are at the following companies and graduate schools:
+Boston University
+Cigna
+Computer Sciences Corporation
+Electric Boat
+IBM
+Pfizer
+Pratt & Whitney
+RTX (formerly Raytheon Technologies)
+Rensselaer Polytechnic Institute
+Rochester Institute of Technology
+Sonalyst
+The Travelers
+United Technologies
+University of California Berkley
+University of Connecticut
+<div class="wave-top"><img src="/_files/images/study-top.png" alt="decorative edge"/></div>
+For more information contact
+Garrett M. Dancik
+Professor and Department Chair of Computer Science
+dancikg@easternct.edu
+(860) 465-4587
+<div class="wave"><img src="/_files/images/study-bottom.png" alt="decorative edge"/></div>
+In the News
+Lee and Dancik take on cyberbullying research
+September 16, 2026
+A pair of Eastern Connecticut State University professors have joined forces to research cyberbullying. Education Professor Kwangwon Lee and computer science Professor Garrett Dancik linked their disciplines in an article released earlier this year in the journal “Computers in Human Behavior Reports.”
+Computer science duo develops app to support local food pantry
+August 06, 2026
+A student-professor duo recently partnered with the Windham Community Food Network (WCFN) to develop a computer application that assists with food pantry deliveries in the local community. The app, called “Packing Sheet Generator,” was developed by recent computer science graduate Cameron Senna ’26 and Professor Garrett Dancik.
+Academic year closes with 7 faculty, staff awardees
+May 19, 2026
+Seven faculty and staff members received University and Board of Regents awards at the conclusion of the 2025-26 academic year, representing the best of excellence in teaching and service to the Eastern community.
+Read more articles
+Alumni Testimonials
+Computer Science
+Vanessa Zetino ’20
+Vanessa is a data engineer at Travelers, where she works with Python and AWS services. “I build architecture solutions to solve different issues that come up in the company. I’m truly grateful for that mentorship I received at Eastern. I believe having someone you can connect with and who was once in your shoes is truly important when trying to navigate through your journey.”
+Computer Science
+Courtney Combs ’17
+Courtney is a software engineer at Pratt & Whitney, as well as a company commander and pilot for the Army National Guard. “My Eastern education gave me the full picture of what a software engineer basically does. Both my careers engage me in problem solving, troubleshooting and working as a team. I perform coding, debugging, testing, trouble shooting for the software development side of the house.”
+Computer Science
+Josh Molyneaux ’17
+Josh is an associate software engineer at Travelers Insurance. “My Eastern education helped prepare for my career by providing me with a solid technical foundation, improved logical/critical thinking skills, and the ability to thrive in a team environment. I find myself being constantly challenged by new advancements in technology, as well as the varying issues that we are tasked with daily.”
+Computer Science
+Luis Vazquez ’26
+“The BIS club has added a lot of value to my major as the events they organize allow student to connect with employers in the area and work on their resumes and interview skills. Without these types of events, I would not have been as confident as I was during my interviews the past three years. ”
+Software Developer
+Kyle Weise ’16
+Kyle earned his M.S. in bioinformatics at Northeastern University and is a software developer/data manager at RCH Solutions. “The computer science program at Eastern definitely prepared me for graduate school. The selection of classes provides background from the operating system/assembly level all the way to the cloud/big data level. The professors are both accessible and thorough in their teaching.”
+Cigna
+David Ngibuini ’14
+Computer Science major David Ngibuini is a portfolio manager at Cigna, a global health services company. “All of life’s problems can’t be solved with a few lines of code. Having a liberal arts background helps me to draw from different branches of knowledge so that I can reach a creative solution, rather than facing the world purely as a computer scientist.”
+Jackson Laboratory
+Michael Gargano ’16
+Computer Science major Michael Gargano is a scientific software engineer at The Jackson Laboratory for Genomic Medicine. “Eastern cemented the foundation to my career. I owe my success to Professor Garret Dancik. Not many people get to say that their professor is also their mentor; he’s an expert in bioinformatics and truly a one-of-a-kind teacher.”
+Google Tech Program Manager
+Nate Belay ’20
+A native of Ethiopia, Nate was the only international student in Eastern’s Honors Program. He is now lead technical program manager of Google’s Android Jetpack program. “I am responsible for spearheading the critical end-to-end pipeline of more than 200 Android Jetpack libraries to internal teams (e.g. Google Search, YouTube), and millions of external developers (e.g. WhatsApp) to build mobile applications that reach billions of end users.”
+Data Engineer
+Jafet Aparicio Santos ’21
+Computer science and mathematics double-major Jafet Aparicio Santos ’21 is a data engineer at Travelers Insurance. “I knew that I wanted a career that dealt with technology and data. Eastern's math and computer science programs worked impeccably to prepare me for my current position. The rigorous courses and supportive professors allowed me to grow as a data and technology professional throughout my time at Eastern.”
+Cybersecurity Engineer
+Juan Matiz ’20
+Computer Science major Juan Matiz ’20 is an information protection advisor at Cigna. “My Eastern experience exceeded my expectations. Never would I have thought that I would have the opportunity to be president of a club (College Democrats), form another club (Freedom at Eastern) and eventually end up working for a Fortune 500 company.”
+Sema4
+Julia Medina ’20
+Computer Science major Julia Medina ’20 participated in the Connecticut Governor’s Innovation Fellowship, which landed her a job as a cloud engineer with Sema4, a predictive health company and leader in diagnostic testing.
+Related Programs
+Bioinformatics Minor
+Business Analytics Minor
+Business Information Systems Major
+Business Information Systems Minor
+Cybersecurity Minor
+Data and Information Engineering Minor
+Data Science Major
+Game Design Minor
+Geographic Information Systems Minor
+Healthcare Informatics Minor
+Mathematics Major
+Mathematics Minor
+Begin: Trade Desk pixel
+End: Trade Desk pixel
+Original text
+Rate this translation
+Your feedback will be used to help improve Google Translate
+What s

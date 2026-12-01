@@ -1,0 +1,118 @@
+Data Science Major
+About our program
+Dig deep into big data, mining insights that drive decisions in everything from health care to tech and mastering skills in data visualization and artificial intelligence. You’ll round out your learning with hands-on projects, where you apply what you learn to solve real-world problems.
+Marquette is part of the Northwestern Mutual Data Science Institute, a groundbreaking hub for technology, research, business and talent development, so you’ll have plenty of opportunities for networking, research and internships. Because Marquette has one of the few undergrad data science programs around, you'll graduate as a professional in high demand.
+And at Marquette, we look at everything through the lens of serving others, which means you’ll gain a deep understanding of how to use data in ethical ways to advance the greater good.
+Sensenbrenner Hall, College of Arts and Sciences
+You might like data science if you:
+Are strong in math
+Enjoy working with computers, software and programming
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Arts and Sciences
+The ability to make significant positive change in the world requires knowing more than one area well. And since our College of Arts and Sciences is the most academically diverse college on campus,
+we're
+the perfect place to prepare for your role as a changemaker.
+So
+broaden your
+expertise
+by adding at least one
+additional
+major or minor to your degree — 73% of our students do.
+Image on the right
+What can you do with a major in data science from Marquette?
+Most of our data science graduates go directly into the workforce after graduating, while a smaller percentage go on to graduate school. Here’s where some of our recent graduates landed.
+Daktronics
+Deloitte
+Core 4
+Wildeck
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Professional experience
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Professional experience
+The Northwestern Mutual Data Science Institute is a partnership between Marquette University, the University of Wisconsin–Milwaukee and Northwestern Mutual, and it's where you'll gain hands-on experience that will lead to excellent job opportunities. You’ll also be able to land internships in a variety of other professional settings where data is integral to gaining insights, like marketing, e-commerce, security, image processing and genetic testing. Our internship program is here to help you find the best option for you.
+Learn more about the Northwestern Mutual Data Science Institute.
+Undergraduate research
+Here, you'll have the opportunity to do data science research alongside our nationally recognized faculty. The department regularly partners with companies to conduct research in various industries, including:
+Uline
+Northwestern Mutual
+IBM Research
+Direct Supply
+Medical College of Wisconsin
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program sophomore year and you’ll complete a combination of leadership courses and experiences that prepare you to be the driver of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Expand your data science education with a semester abroad. Study program course work at prestigious universities around the world. Other international opportunities are available for data science students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

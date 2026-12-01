@@ -1,0 +1,7 @@
+/.article__media
+Robert Wyant
+Director of Undergraduate Admissions
+Rakov Center A110
+(585) 395-2751
+rwyant@brockport.edu
+/.article__content

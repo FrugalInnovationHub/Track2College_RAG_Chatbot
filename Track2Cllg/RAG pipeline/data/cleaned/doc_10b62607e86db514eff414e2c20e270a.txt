@@ -1,0 +1,18 @@
+#main_content
+Main Content will go here: regions[content]
+Template file: sites/all/themes/custom/uicrec/templates/region/region.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/block/block.tpl.php
+Template file: sites/all/themes/custom/uicrec/templates/node/landing_page_-_default/ds-reset- -node-landing-page-default-full.tpl.php
+Newly Admitted Students
+Get ready to be part of a diverse and academically talented community in one of the world's great cities. Review your next steps to enrollment.
+Visit the Admitted Student Pages
+Request Information
+Want to know more? Take a minute to complete the prospective student form. We'll keep in touch with important dates and programs that may interest you.
+Request Information Page
+Counselors
+Helping applicants navigate the admissions process? We have answers to the questions that stumped your student.
+Counselor Information
+/Template file: sites/all/themes/custom/uicrec/templates/node/landing_page_-_default/ds-reset- -node-landing-page-default-full.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/block/block.tpl.php
+/Template file: sites/all/themes/custom/uicrec/templates/region/region.tpl.php
+/#main_content

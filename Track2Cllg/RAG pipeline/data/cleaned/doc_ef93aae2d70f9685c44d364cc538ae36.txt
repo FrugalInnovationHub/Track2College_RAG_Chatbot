@@ -1,0 +1,41 @@
+Google Tag Manager (noscript) snippet added by Site Kit
+End Google Tag Manager (noscript) snippet added by Site Kit
+The Board of Directors of Compass College made the difficult decision to close at the end of the Summer 2023 semester. Below you will find information and resources for students, parents, and alumni.
+If you have additional questions, please email
+info@compass.edu
+.
+Transcripts and Degree Verification Information.
+All former student and alumni transcripts are maintained by DiplomaSender, a third-party vendor.
+Please visit
+DiplomaSender.com
+to submit your request.
+Student Loan Repayment, Forgiveness, or Balance Questions.
+A college closure does not mean that student debt or loans will be forgiven. Former Compass students with student loans must continue to make payment on their student loans. The criteria to qualify for federal student loan discharge is dependent on several factors. More information can be found at https://studentaid.gov/announcements-events/closed-school.
+If you are trying to find out who your federal loan servicer is, log in to your account at
+StudentAid.gov
+or call 1-800-4-FED-AID (1-800-433-3243)
+Student Loan Repayment Questions:
+https://studentaid.gov/h/manage-loans
+Federal Loan Forgiveness:
+https://studentaid.gov/manage-loans/forgiveness-cancellation
+Higher Education Emergency Relief Fund (HEERF) Reporting
+Compass College of Film and Media received emergency relief funding from the federal government through the Coronavirus Aid, Relief, and Economic Security Act (CARES Act), the Coronavirus Response and Relief Supplemental Appropriations Act (CRRSAA), and the American Rescue Plan (ARP) to address financial issues encountered by colleges and universities and students due to the COVID-19 pandemic. The Department of Education requires that institutions receiving these funds provide quarterly reports regarding the use of the Higher Education Emergency Relief Funds (HEERF) grants.
+These reports can be found below:
+CARES Act HEERF Grant Quarterly Budget and Expenditure Report – Student Portion. Final Report. September 30, 2020
+CARES Act HEERF Grant Quarterly Budget and Expenditure Report – Institutional Portion. September 30, 2020
+CARES Act HEERF Grant Quarterly Budget and Expenditure Report – Institutional Portion. December 31, 2020
+CARES Act HEERF Grant Quarterly Budget and Expenditure Report – Institutional Portion. March 31, 2021
+HEERF I, HEERF II, and HEERF III Grants Quarterly Budget and Expenditure Report – Institutional Portion. March 31, 2021
+CRSSAA HEERF II Grant Quarterly Budget and Expenditure Report – Student Portion. June 30, 2021 Final Report
+HEERF I, HEERF II, and HEERF III Grants Quarterly Budget and Expenditure Report – Institutional Portion. June 30, 2021
+04163300_HEERF_Q32021_101021
+American Rescue Plan HEERF Grant Quarterly Budget and Expenditure Report - Student Portion. September 30, 2021
+American Rescue Plan HEERF Grant Quarterly Budget and Expenditure Report - Student Portion. December 31, 2021
+04163300_HEERF_Q42021_011022
+American Rescue Plan HEERF III Grant Quarterly Budget and Expenditure Report – Student Portion. March 31, 2022
+04163300_HEERF_Q12022_041022
+04163300_HEERF_Q22022_071122
+WP_FOOTER
+start Simple Custom CSS and JS
+end Simple Custom CSS and JS
+/WP_FOOTER

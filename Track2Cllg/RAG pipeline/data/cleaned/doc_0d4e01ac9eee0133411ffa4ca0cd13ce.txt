@@ -1,0 +1,515 @@
+Mathematics
+Overview
+Summary of Requirements
+First year
+Faculty
+Roadmap
+Courses
+See also
+Applied Mathematics
+Directors of undergraduate studies:
+Sebastian Hurtado-Salazar
+,
+Miki Havlickova
+; contact email:
+math.dus@yale.edu
+;
+Math DUS website
+;
+Math department website
+;
+Math major website
+Mathematics has many aspects: it is the language and tool of the sciences, a cultural phenomenon with a rich historical tradition, and a model of abstract reasoning. The course offerings and the major in Mathematics reflect these multiple facets. The Mathematics major provides a broad education in various areas of mathematics in a program flexible enough to accommodate many ranges of interest. Incoming students are encouraged to visit the
+Math introductory courses guide
+for advice about choosing their mathematics courses.
+Prerequisite
+The prerequisite for both the B.A and B.S. degree programs is single variable calculus, through the level of
+MATH 1150
+or equivalent (such as a score of 4 or 5 on the AP Calculus BC exam).
+CALCULUS Placement Procedures
+The department offers a three-term sequence in calculus,
+MATH 1120
+,
+1150
+, and
+1200
+. Students who have not taken calculus at Yale and wish to enroll in calculus must take the mathematics online placement examination. Detailed information is available on the
+Math introductory courses guide.
+A calculus advising session will be held prior to registration to answer student questions about placement.
+MATH 1120
+covers differential calculus and assumes mastery of high school algebra, geometry, and trigonometry. Enrolling students are expected to know the basic definitions of trigonometric functions, inverse functions, factoring quadratic polynomials, and elementary area and volume formulas of plane and solid geometry. Students who could benefit from a review of precalculus are encouraged to consider
+MATH 1100
+and
+1110
+in place of
+MATH 1120
+.
+The next course in the calculus sequence is
+MATH 1150
+, which covers integral calculus, including sequences and series. It assumes mastery of the content of
+MATH 1120
+or equivalent (AP Calculus AB exam).
+MATH 1200
+covers multivariable calculus and assumes mastery of the material in
+MATH 1150
+or equivalent (AP Calculus BC exam).
+Requirements of the Major
+See
+Links
+to the attributes indicating courses approved for Math major requirements
+.
+Students are held to
+the requirements that were in place when they declared their major
+.
+However, with approval from the director
+of undergraduate studies (DUS), the following requirements, updated
+for
+the academic year 2024-2025,
+may be fulfilled by students who declared the
+major in a prior term.
+Introductory sequence requirement
+Each student is expected to complete Linear algebra with proofs (
+MATH 2250
+or
+2260
+), Real analysis (
+MATH 2550
+or
+2560
+), and Vector analysis or Multivariable calculus (
+MATH 3020
+or
+1200
+).
+B.A. degree program
+The B.A. degree program consists of ten term courses in Mathematics numbered 2250-5999, including the senior requirement, but excluding
+MATH 4700
+. Graduate courses level 6000 and above may not be counted.
+To acquire both depth and breadth in the field, students are required to take at least three courses that carry the "math distribution" attribute (
+YC MATH Distribution
+), searchable in Yale Course Search (YCS).
+Students are also required to complete
+MATH 3500
+(algebra), and at least one of
+MATH 3050
+(real analysis) or
+MATH 3100
+(complex analysis). It is recommended to complete these by the end of junior year. With prior written permission from the DUS, students who completed similar courses elsewhere may substitute a higher-level course in the same area (typically
+MATH 3700
+,
+3200
+,
+3150
+respectively.)
+B.S. degree program
+The B.S. degree program consists of twelve term courses and follows the same requirements as for the B.A. degree, with the addition of at least two advanced term courses in the physical sciences, such as
+ASTR 4180
+,
+ASTR 4300
+,
+CHEM 3330
+,
+4700
+,
+PHYS 4010
+or
+PHYS 4100
+,
+PHYS 4020
+or
+PHYS 4300
+,
+PHYS 4400
+,
+PHYS 4410
+,
+PHYS 4500
+. Other such courses require the approval of the director of undergraduate studies (DUS); written approval is advised.
+Distinction in the major
+To be eligible for Distinction in the Major, a student must have completed
+MATH 3050
+(real analysis),
+MATH 3100
+(complex analysis), and
+MATH 3500
+(algebra) for letter grades.
+The intensive major
+Candidates for a degree with an intensive major in Mathematics must take
+MATH 3050
+,
+3100
+, and
+3500
+. Intensive majors are also expected to include at least two graduate courses level 5000 or above in the Mathematics department, or equivalent independent study, among their required ten mathematics courses. The two graduate courses simultaneously count as electives toward the major, but cannot be counted toward any specific requirement (such as the distribution requirement). Familiarity with the material of the following courses is prerequisite to graduate courses in each category:
+algebra:
+MATH 3500
+and
+MATH 3700
+;
+analysis:
+MATH 3050
+,
+3100
+;
+algebraic topology:
+MATH 3500
+,
+4300
+.
+Credit/D/Fail
+No course taken Credit/D/Fail may be applied toward the requirements of the major.
+Outside credit
+Courses taken after matriculation at Yale at another institution or during an approved summer or term-time study abroad program may count toward the major requirements with DUS approval.
+Senior Requirement
+During the senior year, students majoring in Mathematics fulfill the senior requirement by taking any Math course numbered MATH 4800 through MATH 4890. Alternatively, with the consent of the DUS, students may write a senior essay in
+MATH 4750
+under the guidance of a faculty member, which includes both a written and an oral report. Students wishing to write a senior essay should consult the DUS during the previous semester, and are encouraged to pursue independent study opportunities prior to their senior year, for example through the Mathematics directed reading program or through summer research programs.
+Advising
+Students interested in pursuing further study in pure mathematics should include
+MATH 3020
+,
+3050
+,
+3100
+,
+3500
+,
+3700
+, and
+4300
+in their programs, and should consider taking one or more graduate-level courses. Students interested in applications of mathematics should include
+MATH 3020
+,
+3100
+,
+3500
+, and a selection of courses from
+MATH 2410
+,
+2420
+,
+2440
+,
+2460
+,
+2470
+,
+2510
+,
+2600
+.
+Courses related to mathematics
+Each Mathematics major is urged to acquire additional familiarity with the uses of mathematics by taking courses in
+Applied Mathematics
+,
+Computer Science
+,
+Engineering and Applied Science
+,
+Economics
+,
+Philosophy
+,
+Physics
+,
+Statistics and Data Science
+, or other departments. With approval from the DUS, up to two math-intensive courses from other departments may be counted among the ten courses required for the major in Mathematics.
+Simultaneous B.S./M.S. degree program
+Exceptional students may be able to structure their undergraduate programs to become eligible for a simultaneous master’s degree in selected graduate programs. Students must successfully complete relevant graduate course requirements and earn qualitative grades of Honors, High Pass, or Pass. At least two grades of Honors are required, and all grades must average High Pass in order to fulfill requirements for the master’s degree.
+Interested students should consult with both the DUS and DGS prior to submitting the
+online application
+, which is due no later than the last day of classes in their fifth term of enrollment in Yale College. Students should also review the GSAS
+Degree-Granting Departments and Programs
+page and select the relevant program for specific requirements and application information.
+Graduate work
+Undergraduate students are welcome to enroll in courses at level 5000 and above, after completing the relevant prerequisites. We recommend that students wishing to take graduate classes begin with courses at the level 5000-5999, which are accessible to advanced undergraduates, and can be counted toward undergraduate requirements of the major. Courses level 6000 and above cannot be counted toward undergraduate requirements of the major, but they can earn graduation credit, and be applied toward the graduate requirement of the combined B.S./M.S. degree.
+SUMMARY OF MAJOR REQUIREMENTS
+Prerequisite
+Single-variable calculus through
+MATH 1150
+or equivalent
+Introductory sequence
+Linear algebra with proofs (
+MATH 2250
+or
+MATH 2260
+), Real analysis (
+MATH 2550
+or
+MATH 2560
+), and Vector analysis or Multivariable calculus (
+MATH 3020
+or
+MATH 1200
+)
+Number of courses
+B.A.
+—10 term courses numbered 2250-5999 (incl senior req), excludes
+MATH 4700
+;
+B.S.
+—B.A. requirements with two additional physical science courses
+Specific courses required
+B.A. and B.S.
+—
+MATH 3500
+;
+MATH 3050
+or
+MATH 3100
+Distribution of courses
+B.A. and B.S.
+— 3 courses in the Math distribution category;
+B.S
+.—at least two adv term courses in the physical sciences as approved by DUS
+Substitution permitted
+With DUS permission, up to 2 math-intensive courses from other depts or programs
+Intensive major
+All three of
+MATH 3050
+,
+3100
+,
+3500
+; 2 math grad courses level 5000 through 5999 or equivalent independent study counted among the required courses
+Senior requirement
+Senior seminar numbered MATH 4800 through 4890, or
+MATH 4750
+with DUS permission
+end #textcontainer
+Prerequisite
+Single-variable calculus through
+MATH 1150
+or equivalent
+Requirements B.A. Degree
+10 courses (10 credits), numbered 2250-5999 including the introductory sequence courses and the senior requirement, but not the prerequisite or
+MATH 4700
+MATH 2250
+or
+MATH 2260
+MATH 2550
+or
+MATH 2560
+MATH 3020
+or
+MATH 1200
+MATH 3050
+or
+MATH 3100
+MATH 3500
+3
+courses in
+the Math distribution category
+Senior seminar in MATH 4800-
+4890
+or, with DUS permission,
+MATH 4750
+1 math elective 2250+ to equal 10 required Math courses
+Requirements B.S. Degree
+12 courses (12 credits), to include all ten B.A. requirements and two physical science courses/credits
+MATH 2250
+or
+MATH 2260
+MATH 2550
+or
+MATH 2560
+MATH 3020
+or
+MATH 1200
+MATH 3050
+or
+MATH 3100
+MATH 3500
+3
+courses in
+the Math distribution category
+2 advanced courses in the physical sciences
+Senior seminar in MATH 4800-
+4890
+or, with DUS permission,
+MATH 4750
+1 Math elective 2250+ to equal 12 required Math courses
+Intensive major
+all requirements of the B.A. degree or the B.S. degree
+MATH 3050
+MATH 3100
+MATH 3500
+2 graduate-level courses or equivalent independent study
+Mathematics has many aspects.
+It is the language and tool of the sciences, a key part of cultural development since ancient times, and a model of abstract reasoning.
+The course offerings and the major in Mathematics reflect these multiple facets.
+The Mathematics program provides a broad education in various areas of mathematics and is flexible enough to accommodate many interests.
+Mathematics majors have numerous options after graduation, including graduate study in mathematics or in various fields of application, government or corporate laboratory work, consulting, finance and banking, and teaching.
+Students considering a major in Mathematics are encouraged to consult with the director of undergraduate studies (DUS) during their first year.
+A variety of resources is available to students who want additional help in any mathematics course:
+Course instructors hold office hours for students multiple times a week.
+Undergraduate peer tutors and learning assistants associated with many of the courses provide help through regular office hours.
+The Mathematics department offers coaching sessions for students in calculus courses.
+Drop-in tutoring with
+Math & Science Tutors
+is available in most residential colleges and at the
+Poorvu Center for Teaching and Learning
+.
+For details, see the Poorvu Center
+STEM Tutoring & Programs webpage
+.
+Courses
+A full description of offered mathematics courses can be found in
+Yale Course Search.
+The department offers several courses that satisfy the QR distributional requirement and do not assume knowledge of mathematics beyond the basic high-school level.
+They include:
+MATH 1060
+, The Shape of Space
+MATH 1070
+, Mathematics in the Real World
+MATH 1080
+, Estimation and Error
+The courses below include the ones most frequently taken by first-year students.
+Enrollment requires appropriate placement based on the
+online placement exam
+.
+MATH 1100
+(fall) and
+MATH 1110
+(spring) form a two-term introduction to differentiation, in which precalculus and calculus topics are combined. Successful completion of
+MATH 1100
+and
+1110
+is equivalent to
+MATH 1120
+in that it satisfies the same major and professional-school (e.g. premed) requirements; however, a student completing
+MATH 1100
+and
+1110
+receives two course credits and two QR credits. Only students who complete
+MATH 1100
+will be allowed to enroll in
+MATH 1110
+. No prior exposure is assumed; some knowledge of algebra and precalculus mathematics is helpful.
+MATH 1120
+is the introductory course for students with a strong foundation in high school mathematics.
+It focuses primarily on differentiation and assumes no previous exposure to calculus.
+MATH 1150
+builds on
+MATH 1120
+and focuses primarily on integration and infinite series.
+Knowledge of topics covered in
+MATH 1120
+is assumed.
+MATH 1200
+combines the ideas and techniques of one-variable calculus with vector geometry and algebra to deal with geometrical situations in planes and in three-dimensional space.
+Knowledge of topics covered in
+MATH 1120
+and
+MATH 1150
+or
+MATH 1160
+is assumed.
+The courses below serve as options after
+MATH 1120
+for calculus students who have a specific focus. Students interested in the biological
+sciences should consider
+MATH 1160
+(fall) and/or
+MATH 1210
+(spring).
+MATH 1160
+is designed for bioscience and premedical students.
+It combines differential equations with modeling and applications in biology.
+Knowledge of topics covered in
+MATH 1120
+is assumed.
+MATH 1180
+is designed for students interested in economics and social sciences who do not intend to take additional mathematics courses.
+It covers basic ideas in linear algebra as well as differential calculus of several variables.
+Knowledge of topics covered in
+MATH 1120
+is assumed,
+MATH 1150
+is recommended.
+MATH 1210
+is
+designed for bioscience and premedical students. It combines multivariable calculus with applications in biology. Knowledge of topics covered in
+MATH 1150
+or
+MATH 1160
+is assumed.
+The higher-level courses below assume at least a year of calculus and are available to well prepared first-year students.
+MATH 2220
+,
+MATH 2250
+and
+MATH 2260
+deal with linear algebra, the common language for a wide variety of applications involving many variables.
+MATH 2220
+emphasizes computations and applications of linear algebra, and is especially useful for students who wish to major in engineering, social sciences, economics, and other fields. Students normally enroll in
+MATH 2220
+after completing
+MATH 1200
+, but well prepared students may consider taking
+MATH 2220
+after
+MATH 1150
+or equivalent.
+MATH 2250
+and
+MATH 2260
+are proof-based courses focusing on geometric and conceptual issues and the logical structure of the subject. These are recommended for students who wish to major in mathematics and for students who intend to take higher-level mathematics courses.
+MATH 2250
+is typically taken by students who have completed multivariable calculus, or students who have completed integral calculus and have strong interest in proof-based mathematics courses.
+MATH 2250
+assumes no prior exposure to writing mathematical proofs.
+MATH 2260
+is an intensive version of
+MATH 2250
+for students with strong mathematical background who have some familiarity with writing mathematical proofs.
+MATH 2550
+and
+MATH 2560
+are proof-based courses that serve as introduction to rigorous analysis on the line
+with some applications. It assembles the conceptual tools that underline the workings of calculus and prepares the student for further work in analysis. Emphasis is on reading, discovering, and writing clear proofs.
+MATH 2550
+and
+MATH 2560
+assume completion of
+MATH 2250
+or
+MATH 2260
+.
+MATH 2560
+is an intensive version of
+MATH 2550
+.
+Additional higher-level courses may be open to exceptionally well prepared first-year students. I
+nterested students should seek advice from the DUS.
+FACULTY OF THE DEPARTMENT OF MATHEMATICS
+Professors
+Richard Beals (
+Emeritus
+), Jeffrey Brock, Andrew Casson (
+Emeritus
+), Ronald Coifman, Igor Frenkel, Howard Garland (
+Emeritus
+), Anna Gilbert, Alexander Goncharov, Roger Howe (
+Emeritus
+), Peter Jones, Richard Kenyon, Ivan Losev, Gregory Margulis, Yair Minsky, Vincent Moncrief, Andrew Neitzke, Hee Oh, †Nicholas Read, Vladimir Rokhlin, Wilhelm Schlag, George Seligman (
+Emeritus
+), †Daniel Spielman, Van Vu, Lu Wang, †John S. Wettlaufer, Gregg Zuckerman (
+Emeritus
+)
+J. W. Gibbs Assistant Professors
+Yariv Aizenbud, Pablo Boixeda Alvarez, Subhadip Dey, Gurbir Dhillon, Daniel Douglas, James Farre, Abinand Gopal, Erik Orvehed Hiltunen, Yakov Kononov, Boris Landa, Or Landesberg, Kevin O'Neill, Cosmin Pohoata
+, Congling Qiu
+, Ebru Toprak
+, Franco Vargas Pallete
+Adjunct Professors
+Gil Kalai, Alex Lubotzky, Jacques Peyriere, Mathias Schacht
+Senior Lecturers
+John Hall, Miki Havlickova
+Lecturers
+Ian Adelstein, Mihai Alboiu, James Barnes, Rachel Diethorn, Eric Geiger, Su Ji Hong, Robert McDonald, Brett Smith
+†A joint appointment with primary affiliation in another department.
+See the major roadmap for a visual representation of the
+Mathematics
+major.
+View Courses

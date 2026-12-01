@@ -1,0 +1,201 @@
+menu pill original
+Apply Now
+Visit UT Martin
+Request Info
+News
+Events
+OneSpace
+<li class="fade-in"><a href="/campus-map" aria-label="link to a campus map" >Campus Map </a></li>
+
+ <li> <a href="/about-ut-martin">About UT Martin</a></li>
+<li> <a href="/about-utmartin/leadership">University Leadership </a></li>
+ 
+ 
+ <li> <a href="/about-utmartin/mission-values">Mission & Values </a></li>
+ 
+ 
+ <li> <a href="/strategicplan">Strategic Planning </a></li>
+Directory
+Offices & Services
+My UTMartin
+<input type="text" class="" id="search" name="search"
+ placeholder="Sqwuak at me bro...">
+Academics
+Majors And Programs
+Academic Support
+Global Learning
+Library
+Academic Calendar
+Academic Catalog
+Admissions & Aid
+Apply Now
+First-Year
+Transfer
+Graduate
+Returning Student
+International
+Meet Your Admissions Counselor
+Parent and Family
+Admissions Staff
+Financial Aid and Scholarships
+Campus Life
+Health & Safety
+Student Involvement
+Life in Martin
+Campus Recreation
+Residence Life and Housing
+About UT Martin
+At A Glance
+Office of the Chancellor
+University Leadership
+Strategic Plan
+Athletics
+Alumni
+ & Giving
+Finance
+Request Info
+Apply Now
+PROGRAM TYPE
+Undergraduate
+DEGREE
+BSBA
+SCHOOL
+School of Business
+COLLEGE
+Business
+Understand the resources of the world.
+A major in finance is designed to prepare you for a career in financial management, investments, banking and financial services. Hands-on, real-world experience is a focus in this program, and you will be encouraged to complete an internship, attend professional conferences, give presentations and manage an actual stock portfolio as part of your training.
+Program Highlights
+Career Opportunities
+Corporate Financial Manager
+Federal or State Regulator
+Personal Financial Manager
+Risk Manager
+Academic Program Requirements
+Required Courses
+Take the next step in your path to UT Martin.
+REQUEST INFO
+<section class="--call-to-action-bar ">
+
+ <div class="--container-normal --Accent-top-right">
+ <div class="bar">
+ <div class="change-indicator --left-horizontal"></div>
+ <div class="bar-title">
+ Take the next step in your path to nursing at UT Martin.
+ </div>
+ <div class="bar-buttons">
+ <a href="/request"><button class="clear">REQUEST INFO</button></a>
+ </div>
+ </div>
+ </div>
+ </section>
+<div class="blockquote--utm-intro">
+ Whether you arrive here with a clear goal in mind, or are undecided. One thing is certain: you'll
+ leave
+ here ready to conquer whatever comes next.
+ </div>
+"student_spotlight": {
+ "blurb": "UT Martin has provided me with so many opportunities to grow academically and as a person. Specifically, one of the opportunities I am most thankful for is to be able to represent the\nstudent body as a member of the Student Government Association. Through this organization, I have made lifelong friends and am able to be a voice for the students of UT Martin, who mean the world to me!",
+ "name": "Faith Pilkington",
+ "image": "11172021_FallMarketingShoot027.JPG",
+ "focus": "Political Science"
+ },
+“I chose UTM because of the people. When I first stepped on campus, I could instantly feel the genuineness of the faculty and staff. No matter what you do, the faculty and staff here at UTM want to see you succeed both inside and outside of the classroom. ”
+Alyssa Wade
+Accounting/Finance
+Explore Similar Programs
+Accounting
+Economics
+General Business
+International Business
+A SMALL-TOWN UNIVERSITY
+for
+PEOPLE
+with
+BIG
+ DREAMS.
+Because we’re part of the University of Tennessee System, UT Martin allows you to take advantage
+ of
+ one of the lowest costs of attendance in the state. And with small class sizes and low
+ student-to-teacher ratios, you won’t just be another face in the crowd—you’ll be a valued member
+ of
+ the Skyhawk community.
+0%
+of UT Martin graduates are employed or in graduate school within six months of graduation.
+0%
+Percentage of UT Martin alumni residing in Tennessee after graduating.
+123:1
+UT Martin offers an intimate learning environment with a low student/faculty ratio.
+<section class="--cta-fullscreen">
+
+ <div class="--overlay-fulldiv">
+ <div class="--cta-fullscreen-container">
+
+ <div class="--cta-fullscreen-callout">
+ <div class="--cta-fullscreen-callout-title">
+ From here, <span class="text-orange"><br> fly highest. </span>
+ </div>
+ <div class="--cta-fullscreen-callout-blurb">
+ &nbsp;
+ </div>
+ </div>
+ <div class="--cta-fullscreen-button">
+
+ <a class="--no-underline" href="/apply"><button class="clear-white">Apply Now</button></a>
+
+ </div>
+ </div>
+
+ </div>
+ </section>
+ <section class="program--cta">
+ <div class="program--cta-border">
+ <div class="program--cta-container">
+ <div class="--utm-icon">
+ <img src="/_imgs/_icons/UT Martin Stacked Shortcut-reversed.png" alt="">
+ </div>
+ <div class="program--cta-callout">
+ <div class="program--cta-callout-title">
+ From here, <span class="text-orange"><br> fly highest. </span>
+ </div>
+ </div>
+ <div class="program--cta-button">
+
+ <a href="/apply"><button class="clear-white">Apply Now</button></a>
+
+ </div>
+ </div>
+
+ </div>
+ </section>
+template-joinus
+<div class="--joinus-title">COME FLY WITH US</div>
+the
+PERFECT PLACE
+to
+SPREAD YOUR WINGS
+The University of Tennessee at Martin is a vibrant learning community
+ that combines big-school opportunities with a friendly, small-town feel.
+ Take advantage of top-quality academics that will give you the support you need to soar.
+Visit UT Martin
+Let us take you on your own personal guided tour of our beautiful campus.
+Schedule a Visit
+Apply Now
+You’ll look great in blue and orange! Start your application today.
+Apply Today
+Request Info
+We're here to help you every step of your college search. Connect with us.
+Learn More
+School of Business
+CONTACT:
+Mr. John Clark, Interim Associate Dean
+P:
+(731) 881-7324
+E:
+jclar138@utm.edu
+LOCATION:
+216B Business Administration
+The University of Tennessee at Martin
+Martin, TN 38238
+Swiper JS
+✎ Markup

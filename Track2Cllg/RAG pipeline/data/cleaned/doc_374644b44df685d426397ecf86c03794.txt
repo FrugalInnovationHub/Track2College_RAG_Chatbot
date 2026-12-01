@@ -1,0 +1,202 @@
+menu pill original
+Apply Now
+Visit UT Martin
+Request Info
+News
+Events
+OneSpace
+<li class="fade-in"><a href="/campus-map" aria-label="link to a campus map" >Campus Map </a></li>
+
+ <li> <a href="/about-ut-martin">About UT Martin</a></li>
+<li> <a href="/about-utmartin/leadership">University Leadership </a></li>
+ 
+ 
+ <li> <a href="/about-utmartin/mission-values">Mission & Values </a></li>
+ 
+ 
+ <li> <a href="/strategicplan">Strategic Planning </a></li>
+Directory
+Offices & Services
+My UTMartin
+<input type="text" class="" id="search" name="search"
+ placeholder="Sqwuak at me bro...">
+Academics
+Majors And Programs
+Academic Support
+Global Learning
+Library
+Academic Calendar
+Academic Catalog
+Admissions & Aid
+Apply Now
+First-Year
+Transfer
+Graduate
+Returning Student
+International
+Meet Your Admissions Counselor
+Parent and Family
+Admissions Staff
+Financial Aid and Scholarships
+Campus Life
+Health & Safety
+Student Involvement
+Life in Martin
+Campus Recreation
+Residence Life and Housing
+About UT Martin
+At A Glance
+Office of the Chancellor
+University Leadership
+Strategic Plan
+Athletics
+Alumni
+ & Giving
+ADMISSIONS & AID
+<source src="/_imgs/splash.homepage.webm" type="video/webm">
+EXPLORE THIS SECTION
+Apply Now
+First-Year
+Transfer
+Graduate
+Returning Student
+International
+Meet Your Admissions Counselor
+Parent and Family
+Admissions Staff
+Financial Aid and Scholarships
+Tennessee Direct Admissions
+Apply Now
+First-Year
+Transfer
+Graduate
+Returning Student
+International
+Meet Your Admissions Counselor
+Parent and Family
+Admissions Staff
+Financial Aid and Scholarships
+Tennessee Direct Admissions
+<div class="change-indicator --left --arrow"></div>
+<div class="--section-title --arrow">
+ <h2 class="text-orange">EXPLORE UT MARTIN</h2>
+ </div>
+<div class="explore--main-icon">
+ <img loading="lazy" src="/_imgs/_icons/UT Martin Stacked Shortcut-reversed.png" alt="">
+ </div>
+SKY'S
+the
+LIMIT.
+COME
+FLY WITH US.
+At UT Martin, you'll be part of a caring, close-knit family who will challenge you to do your best, encourage you to follow your dreams, and support you through every step of your academic journey. You'll look great in orange and blue. We're here to help, every step of the way.
+First-Year Admission
+If you are a first-year, undergraduate applicant who has never attended a college or university, learn more about our undergraduate admission requirements.
+First-Year Admission
+Transfer Admission
+If you have earned some college credits after graduating high school, learn more about our transfer admission process.
+Transfer Admission
+Graduate Admission
+UT Martin graduate students gain the knowledge and skills to advance their careers and meet lifelong educational goals.
+Graduate Admission
+Apply for Financial Aid
+Students must file a renewal Free Application for Federal Student Aid ("FAFSA") each year in order to continue receiving scholarships, grants, loans, and work study.
+Learn more about Financial Aid
+Cost of Attendance
+An estimated Cost of Attendance provides students and parents with projected educational costs associated with full-time attendance for a one-year period.
+Cost of Attendance
+Scholarships and Grants
+Scholarships and grants are financial aid awards that you don't have to pay back. Learn more about merit and needs based awards.
+Scholarships and Grants
+<section class="video--utm">
+ <div class="--container-normal">
+ <div class="video--utm-intro-container">
+ 
+ </div>
+ <div class="video--utm-container ">
+ <video id="exploreVideo" playsinline autoplay muted loop poster="/_imgs/_main/12202019_BestOf2019Edit129.JPG">
+ <source type="video/mp4" src="/campus-life/_media/CampusLife_2.mp4">
+ 
+ </video>
+ <div class="controls-container --Accent-bottom-left">
+ <div class="controls">
+ <div class="video-title">
+ Soar Like A Skyhawk.
+ </div>
+ <div class="video-seekbar-timer"></div>
+ <div class="video-length">
+ <div id="video-seekbar">
+ <span class="video-seekbar-span"></span>
+ </div>
+ </div>
+ 
+ </div>
+
+ </div>
+ </div>
+ </div>
+
+ </section>
+Returning Student
+If you have previously attended UTM and want to resume your studies, learn about our readmission process.
+Learn more about Returning to UT Martin
+International Admission
+International Applicants are student who are not citizens or permanent residents of the U.S. International students are those who would typically need an F-1 student visa to attend UT Martin.
+Learn more about International Admission
+Dual Enrollment
+Dual enrollment provides high school students the opportunity to earn college level coursework while simultaneously completing requirements for high school graduation.
+Learn more about Dual Enrollment
+Meet Your Admission Counselor
+UT Martin admission counselors are assigned to specific regions and states to work with all applicants from those locations. Find your admission counselor here by entering your zip code.
+Meet your Admission Counselor
+<div class="blockquote--utm-intro">
+ Whether you arrive here with a clear goal in mind, or are undecided. One thing is certain: you'll
+ leave
+ here ready to conquer whatever comes next.
+ </div>
+"student_spotlight": {
+ "blurb": "UT Martin has provided me with so many opportunities to grow academically and as a person. Specifically, one of the opportunities I am most thankful for is to be able to represent the\nstudent body as a member of the Student Government Association. Through this organization, I have made lifelong friends and am able to be a voice for the students of UT Martin, who mean the world to me!",
+ "name": "Faith Pilkington",
+ "image": "11172021_FallMarketingShoot027.JPG",
+ "focus": "Political Science"
+ },
+“The relationships you build at UT Martin with new people, professors, and even the staff is something truly special. ”
+Diamond Mitchell
+K-5 Elementary Education
+<h2 class="heading-text">TOUR <span>image gallery</span></h2>
+I ♥ UTM.
+Students outside talking and enjoying the quad.
+Students enjoying a local festival downtown Martin.
+Greeting students, parents and guests for Summer Orientation and Advising (SOAR).
+Graduates celebrating their journey together.
+It's a great day to be a Skyhawk!
+COME FLY WITH US
+the
+PERFECT PLACE
+to
+SPREAD YOUR WINGS
+The University of Tennessee at Martin is a vibrant learning community that combines big-school opportunities with a friendly, small-town feel. Take advantage of top-quality academics that will give you the support you need to soar.
+Visit UT Martin
+Let us take you on your own personal guided tour of our beautiful campus.
+Schedule a Visit
+Apply Now
+You’ll look great in blue and orange! Start your application today.
+Apply Today
+Request Info
+We're here to help you every step of your college search. Connect with us.
+Learn More
+Undergraduate Admissions
+CONTACT:
+Christy Norton, Director
+P:
+(731) 881-7020
+E:
+admissions@utm.edu
+LOCATION:
+325 Clement Hall
+The University of Tennessee at Martin
+Martin, TN 38238
+<script src="/_inc/js/countUp/dist/countUp.umd.js"></script>
+ <script src="/_inc/js/countUp/institution_showoff.js" type="module"></script>
+SECTION WEBCHAT
+✎ Markup

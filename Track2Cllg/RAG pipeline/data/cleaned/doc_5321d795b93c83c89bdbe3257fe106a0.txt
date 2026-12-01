@@ -1,0 +1,901 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-rutgers-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--135--full.html.twig
+ ▪️ node--135.html.twig
+ ✅ node--chaptered-page--full.html.twig
+ ▪️ node--chaptered-page.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--chaptered-page--full.html.twig'
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ ▪️ links--node.html.twig
+ ✅ links.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/navigation/links.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/navigation/links.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-singleton--chaptered-page.html.twig
+ ✅ field--node--field-singleton.html.twig
+ ▪️ field--node--chaptered-page.html.twig
+ ▪️ field--field-singleton.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-page--hero-basic--default.html.twig
+ ▪️ paragraph--chaptered-page--hero-basic.html.twig
+ ▪️ paragraph--hero-basic--default.html.twig
+ ✅ paragraph--hero-basic.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+Required Credentials for First-Year Applicants
+f--field f--page-title
+c--component c--hero-basic
+cc--component-container cc--hero-basic
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+Getting Started
+Required Credentials
+Self-reported Transcript and Academic Record System (STARS)
+Standardized Testing Requirement
+c--component c--tab-headings
+cc--component-container cc--tab-headings
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--chaptered-tab.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--chaptered-tab.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Who is a First-Year Applicant?
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+You are a first-year (or freshman) applicant if:
+You are currently enrolled in high school, even if you've completed college credits while in high school,
+or
+You've graduated from high school and have never attended college,
+or
+You've been enrolled in college but will have completed fewer than 12 academic post-high school graduation college credits by the time you enroll at Rutgers.
+Note:
+Current high school students taking college courses during high school should apply as first-year applicants, regardless of the number of college credits earned while in high school. If you are graduating from high school after three years, earning a high school equivalency diploma, or are home-schooled, please review the required credentials for
+non-traditional applicants.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Creating Your Rutgers CommunityID
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+If you are using the Rutgers Application, you will create your CommunityID upon beginning the application. If you are using the Common App, you will receive an email with instructions for creating your Rutgers CommunityID approximately 24-48 hours after submitting your application.
+Do not attempt to create your CommunityID until you receive this email.
+Your CommunityID will allow you to access your Rutgers Applicant Portal, where you can view your application status and track required credentials.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Using Your Rutgers Community ID
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Getting Started
+Complete and submit your undergraduate application
+Pay application and enrollment fees
+First-year Educational Opportunity Fund (EOF) candidates can access the EOF application
+Access the Self-reported Transcript and Academic Record System (STARS) - current high school seniors only
+View schools of application
+View a list of credentials that are still required
+View a list of received credentials
+View official admissions decisions
+Admitted students can accept their offer of admission and change their enrollment status
+Rutgers
+–New Brunswick Mason Gross School of the Arts candidates can access the Supplemental Application
+Self-Service
+Change your account email (note this does not change the email address used to log into your application portal)
+Change or reset your password
+Update your mailing address
+Update your phone number
+Add a school to your application
+Semester Change Form (request change from spring to fall)
+Changes in legal name, date of birth, as well as corrections to or the addition of a social security number, must be done with documentation (a government issued photo ID for name change or date of birth update and a signed copy of a social security card to update or change social security number). Send a request to make these types of changes to
+our admissions offices
+. The student's application portal can then be updated to request the needed documentation and such documentation can then be uploaded directly to the application portal.
+Always include your full name, RUID, and email address used on your Rutgers application, when sending communications about your application.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--chaptered-tab.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--chaptered-tab.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Online Application
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Complete the Rutgers Application or Common App carefully as it can’t be changed after it has been submitted.
+You should submit only one application.
+Please note, older versions of Internet Explorer are not supported. We recommend using the latest versions of EDGE, Google Chrome, or Firefox for your browser when accessing your applications.
+Extracurricular Activities
+Information about activities, employment, community service, and other personal experiences, though not required, can enhance your application.
+To be considered, information about extracurricular activities must be included in the space provided on the application.
+A list of extracurricular activities may not be submitted separately.
+Essay
+Whether applying with the Common App or Rutgers Application, Rutgers requires that first-year applicants provide a short, original essay. The essay must be included in the space provided on the application and submitted on the application form. The essay may not be submitted separately. Be sure to clear any formatting before pasting your essay into the online application. If you do not clear formatting, the punctuation in your essay may change.
+Please address one of the following topics or submit an essay on a topic of your choice.
+Some students have a background, identity, interest, or talent that is so meaningful they believe their application would be incomplete without it. If this sounds like you, then please share your story.
+The lessons we take from obstacles we encounter can be fundamental to later success. Recount a time when you faced a challenge, setback, or failure. How did it affect you, and what did you learn from the experience?
+Reflect on a time when you questioned or challenged a belief or idea. What prompted your thinking? What was the outcome?
+Reflect on something that someone has done for you that has made you happy or thankful in a surprising way. How has this gratitude affected or motivated you?
+Discuss an accomplishment, event, or realization that sparked a period of personal growth and a new understanding of yourself or others.
+Describe a topic, idea, or concept you find so engaging that it makes you lose all track of time. Why does it captivate you? What or who do you turn to when you want to learn more?
+Share an essay on any topic of your choice. It can be one you've already written, one that responds to a different prompt, or one of your own design.
+The Rutgers Application essay is limited to 3,800 characters, including spaces.
+The Common App essay is limited to no more than 650 words. The application will not accept a response with less than 250 words. Please note there are no supplemental essays required for the Common App. A short statement is required if you decide to be considered for honors.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Application Fee
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--accordion--default.html.twig
+ ▪️ paragraph--rich-text-chapter--accordion.html.twig
+ ▪️ paragraph--accordion--default.html.twig
+ ✅ paragraph--accordion.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+Online Payment
+When you submit the online application, you may use the secure payment gateway to pay the application fee with a valid credit card.
+You also may pay the fee online with a credit card via the link on your
+Rutgers CommunityID
+account, but only after 24-72 hours have passed since you submitted the application.
+Payment By Mail
+You can
+mail us
+a check made payable to "Rutgers University." Please include your full name and RUID.
+Official Fee Waivers
+Students who participate in the National School Lunch Program receive a waiver of the application fee.
+Applicants who are currently serving in the U.S. Military, are Military Veterans, or Military Dependents who plan to apply for educational benefits under the GI Bill receive a waiver of the application fee.
+We also accept official College Board, NACAC, ACT, and EOF fee waivers.
+If you are currently in high school and paying the application fee would pose a financial hardship, see your high school counselor for an official waiver.
+If you have already graduated from high school, please ask a social service agency or other third party familiar with your financial situation to provide you with a letter requesting a waiver based on your specific circumstances.
+Be certain your full name and RUID are clearly printed on the form or letter.
+If, after submitting your admissions application, you see the application fee is required, and you believe you are eligible for an official fee waiver due to financial hardship or military service, please
+contact us
+after submitting your admissions application. If you email our office, please attach your waiver form or letter to your email. You can also
+mail
+the waiver to any of the campuses you have applied to. Please include your RUID on your waiver form or letter. You only need to submit your waiver once.
+c--component c--accordion
+cc--component-container cc--accordion
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+GED Results
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Students with a GED diploma/certificate are required to submit their official results. A transcript of any and all high school work attempted is required in addition to the GED results.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+EOF Candidates
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+The Educational Opportunity Fund (EOF) program is open to eligible New Jersey residents. Interested students should
+review the eligibility requirements
+and select the EOF option on the Rutgers Application or Common App. Students selecting the EOF option and submitting an undergraduate admissions application will then continue to the EOF application.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+English Proficiency Examination Requirements
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+An
+English proficiency test score
+is required for applicants whose secondary schooling has been outside the U.S. in a country where English is not the principal language, regardless of U.S. residency or citizenship.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Talent Assessment for Mason Gross School of the Arts
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+A portfolio, audition, or interview demonstrating artistic talent is required of all
+Mason Gross School of the Arts
+applicants. Mason Gross applicants will be emailed a supplemental application five business days after submitting the application for admission. To learn more about the talent assessment requirements and deadlines, visit the
+school’s website for audition and portfolio information
+.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Letters of Recommendation
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Letters of recommendation are
+not used
+for admissions consideration. The Rutgers application provides multiple opportunities for applicants to describe their accomplishments, activities, community service, and personal experiences. Students should be certain to complete all sections of the Rutgers application to describe themselves.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+How to Apply
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Get more information on
+How to Apply
+, including application and decision dates, admissions profile, and how we make decisions.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--chaptered-tab.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--chaptered-tab.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Self-reported Transcript and Academic Record System (STARS)
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Part 2 of the application process for first-year students who are currently enrolled in high school requires submission of a STARS Record.
+STARS
+allows students to self-report their courses, grades, grade-point averages, and other academic information. When applicants submit a STARS Record, they do not need to provide interim transcripts prior to graduation.
+A STARS Record is required for all current high school seniors.
+High school graduates and transfer students do not complete a STARS Record
+.
+Students should obtain a copy of their high school transcript from their school counselor and use the transcript as a reference when completing their STARS Record.
+The STARS Record must include all courses and final grades earned from grades 9 through 11, as well as grade 12 courses in progress.
+Enter scheduled or in-process 12th grade courses as ‘In Progress.’
+If you have already completed a 12th grade course and received a final grade, please indicate the grade you received.
+Discrepancies between a student's STARS Record and official transcript can result in a student's admission to Rutgers being rescinded.
+International students may use STARS. Upon enrollment, please
+mail us official academic records
+directly from an educational authority such as the SSC, HSSC, WAEC, GSEC (Tawjihiyah), GXE, GCE, or Bagrut, in addition to other results and certificates.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+How to Submit Your STARS Record
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+After you submit your Rutgers Application or Common App, you’ll need to link your STARS Record to your application. To do this, log in to your Application Portal using your Community ID. If you applied using the Common App, you will receive an email approximately 24-48 hours after submitting your application, with instructions for creating your Rutgers CommunityID. Once logged in to the Application Portal, click on either of the STARS buttons located on the welcome page or your status screen under “Required for Application Review."
+If you already have a STARS account
+created for use with another participating college/university, log in with your STARS email address and password to complete the linking process for Rutgers.
+If you do not have a STARS account
+, select "Create STARS Account" and follow the on-screen instructions. We recommend you use the same email address you used to apply to Rutgers.
+Your Application Portal will reflect receipt of the STARS Record within 24-72 hours of linking and submitting it.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--chaptered-tab.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--chaptered-tab.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Standardized Testing Requirement
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Rutgers, The State University of New Jersey, maintains test-optional and test-blind policies through 2027. Students who are currently enrolled in high school or graduated from high school less than two years ago and do not have 12 or more subsequent college credits completed with grades by the application due date, and who wish to submit a standardized test score with their application, may still do so.
+Please visit the sections below for additional information on the submission of SAT and ACT standardized test scores for spring or fall admission to Rutgers
+–
+New Brunswick, Camden, or Newark.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--accordion--default.html.twig
+ ▪️ paragraph--rich-text-chapter--accordion.html.twig
+ ▪️ paragraph--accordion--default.html.twig
+ ✅ paragraph--accordion.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+Rutgers University–Camden is test optional.
+The SAT and ACT test score submissions are optional for undergraduate applicants.
+If you feel your standardized test scores will benefit you in the admissions process, we encourage you to submit them. If you are unable to submit a test score, or choose not to, you will still receive full admission consideration.
+Students applying to the
+Rutgers-Camden BS/DO program
+are
+required to submit at least one standardized test score
+(ACT or SAT) to complete their Rutgers–Camden application for admission. For students who choose to submit their ACT scores, the new composite score will now only include English, math, and reading. The science section is optional and not required.
+Rutgers University–Newark is test blind.
+The SAT and ACT test submissions are not required for most undergraduate applicants.
+The following applicants
+will be required
+to submit at least one standardized test score (ACT or SAT) to complete their Rutgers-Newark application for admission: Students applying to the
+Rutgers-Newark 7-year BA/MD joint-degree program
+.
+Rutgers University–New Brunswick is test optional.
+The SAT and ACT test submissions are optional for undergraduate applicants.
+If you feel your standardized test scores will benefit you in the admissions process, we encourage you to submit them. If you are unable to submit a test score or choose not to, you will still receive full admission consideration.
+If you send your test scores to Rutgers, they will be considered an additional credential in support of your admissions consideration by Rutgers University–New Brunswick. If enrolling at Rutgers, standardized test scores may be reviewed for placement test exemptions.
+Please note that enrolling students with an Evidence-based reading and writing (EBRW) SAT score of 650 or higher or an ACT reading score of 28 or higher will be exempt from taking the English placement exam. These exemptions are granted only if scores have been sent to Rutgers. For students who choose to submit their ACT scores, the new composite score will now only include English, math, and reading. The science section is optional.
+c--component c--accordion
+cc--component-container cc--accordion
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Submitting Test Scores
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--rich-text--default.html.twig
+ ▪️ paragraph--rich-text-chapter--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+All SAT and ACT scores must be sent directly from the testing agency to Rutgers. Unofficial test scores cannot be accepted. The SAT essay and ACT writing component are not required.
+When requesting scores, use our SAT code 2765 or our ACT code 2592. We recommend including Rutgers as a receiving institution when registering for the SAT and/or ACT.
+Request SAT scores
+Request ACT scores
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--chaptered-tab--rich-text-chapter--default.html.twig
+ ▪️ paragraph--chaptered-tab--rich-text-chapter.html.twig
+ ▪️ paragraph--rich-text-chapter--default.html.twig
+ ✅ paragraph--rich-text-chapter.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+Frequently Asked Questions
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-components--rich-text-chapter.html.twig
+ ▪️ field--paragraph--field-components.html.twig
+ ▪️ field--paragraph--rich-text-chapter.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text-chapter--accordion--default.html.twig
+ ▪️ paragraph--rich-text-chapter--accordion.html.twig
+ ▪️ paragraph--accordion--default.html.twig
+ ✅ paragraph--accordion.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+Am I disadvantaged in the admissions process by not submitting test scores?
+If you are not able to, or c­hoose not to submit SAT or ACT scores,
+you will not be disadvantaged in our
+application review process
+. Your application will be considered on the basis of the other important credentials you have presented that demonstrate to Rutgers your promise and potential.
+Am I disadvantaged in the admissions process by submitting test scores?
+Rutgers–New Brunswick and Rutgers–Camden will review all SAT or ACT scores submitted to Rutgers as part of the application review process. If you do not wish to have your SAT or ACT test scores considered, you should not have them sent to Rutgers from the testing agency.
+If I submit test scores after receiving an admissions decision, will those scores impact my decision?
+For students admitted to Rutgers, the submission of SAT or ACT scores after admission will not impact the decision. Scores submitted after admission may be considered in the honors or merit-based scholarship selection processes, but only if the scores serve to aid the student to earn an honors invitation or scholarship. A student’s admission, merit-based scholarship award, or honors invitation will never be impacted negatively by submitting SAT or ACT scores after offers have been issued.
+For students who received a decision that they were
+not admitted
+to Rutgers, and who then wish to submit SAT or ACT scores for reconsideration for admission, please
+contact us to request reconsideration
+. Be sure to include your name and RUID in the online form.
+If I received a good score, should I submit it?
+If your standardized test scores fall within or above the 50th percentile for your school(s) of interest, as found on our
+Rutgers-New Brunswick Admissions profile
+and
+Rutgers-Camden Admissions profile
+, we highly encourage students to submit them.
+If I indicate on my application that I won’t be submitting test scores but later change my mind and send them, how do I let you know?
+Please
+contact us
+within one week of submitting your application to let us know that you want to update your application to have your scores considered as part of your application review. Please include your name, RUID, and test date.
+Please note that you can change your decision only once during the application process.
+If I indicate on my application that I will be sending test scores, but decide after applying that I will not be sending my scores, how do I let you know?
+Please
+contact us
+within one week of submitting your application,
+stating that you will not send test scores as part of your application review. Be sure that you do not send your test scores to Rutgers from the testing agency, as any test scores received will be considered.
+Please include your name, RUID, and test date.
+Please note that you can change your decision only once during the application process.
+What if I send my score(s) before applying and I do not want the score(s) to be considered?
+Once test scores are shared with Rutgers, they become a permanent part of your application and are visible during the review process. Rutgers–New Brunswick and Rutgers–Camden consider all test scores affiliated with your application as part of a comprehensive review process to ensure academic preparedness upon transition to collegiate study.
+Does Rutgers University–Newark require standardized test scores as part of their application process?
+Rutgers-Newark does not require submission of SAT and ACT standardized test scores for most undergraduate student applicants. Please note that SAT/ACT scores ARE required for students applying to the
+Rutgers-Newark 7-year BA/MD joint-degree program
+.
+Are students applying to the Rutgers-Newark 7-year BA/MD program required to submit SAT or ACT standardized test scores?
+Yes, SAT/ACT scores are required for students applying to the Rutgers-Newark 7-year BA/MD program.
+Will you superscore my test results?
+Rutgers–Camden and Rutgers–New Brunswick:
+Yes. We superscore both the SAT and the ACT, using your highest score in each section or subject area across all test dates
+for that exam
+. We do not combine SAT and ACT scores for superscoring purposes. Our review process focuses on your strongest individual section scores.
+Rutgers–Newark:
+The only Rutgers–Newark program for which we require test scores is the 7-year BA/MD joint-degree program, and we do not superscore either the SAT or the ACT for that program. All other Rutgers–Newark undergraduate programs are test blind.
+c--component c--accordion
+cc--component-container cc--accordion
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--accordion.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text-chapter.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--chaptered-page--full.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'

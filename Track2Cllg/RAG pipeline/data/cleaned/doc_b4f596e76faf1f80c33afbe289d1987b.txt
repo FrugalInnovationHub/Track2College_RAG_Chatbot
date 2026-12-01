@@ -1,0 +1,321 @@
+Department Website
+Program Description
+The Department of Psychology at NYU approaches the study of mind and behavior from many perspectives. Cognitive psychologists focus on perception, memory, attention, language, and thinking. Social and personality psychologists determine how social beliefs, attitudes, and decisions are formed and maintained. Cognitive neuroscientists study features and functions in the brain as they relate to certain mental processes. Developmental psychologists seek to understand factors that affect and influence individuals across various ages. These many perspectives are reflected in undergraduate course offerings, all of which emphasize the scientific basis of psychology.
+In addition to its course offerings, the department encourages advanced undergraduates to become involved in faculty research through the Research Experiences and Methods course and the honors program. Highly qualified students are admitted to the honors program in their sophomore or junior year, take honors seminars, participate in primary research, and write an honors research thesis under close faculty supervision.
+NYU Psychology majors graduate with an excellent academic foundation in psychology and are well-prepared for graduate study in the field. Graduates are accepted by top programs throughout the country. Others go on to careers in law, business, medicine, and education.
+Honors Program
+The honors program provides students majoring in Psychology an opportunity to engage in closely supervised yet independent research and scholarship. Honors prepares students for graduate-level work in psychology or such related professional fields as business, law, or medicine. The year-long program provides students with experiences and skills that may help them attain their career objectives. Students apply for admission to the honors program in their sophomore or junior year, with occasional exceptions for late transfer students. Admission is based on a minimum overall and major GPA of 3.65 and the ability to benefit from a program that emphasizes independent research projects and research seminars. Details and application forms are available on the department's website.
+Honors students take the 8-credit Honors Seminar sequence in either their junior or senior year:
+PSYCH-UA 200
+Honors Seminar
+in the fall and
+PSYCH-UA 201
+Honors Seminar II
+in the spring. Both courses can be counted as advanced electives. An honors research thesis, usually an expansion of an ongoing research project in a faculty laboratory, is submitted for faculty approval near the end of the student's junior or senior year.
+Admissions
+New York University's Office of Undergraduate Admissions supports the application process for all undergraduate programs at NYU. For additional information about undergraduate admissions, including application requirements, see
+How to Apply
+.
+end #textcontainer
+Program Requirements
+The major in Psychology requires ten 4-credit courses (40 credits) as outlined below.
+Course List
+Course
+Title
+Credits
+General Education Requirements
+First-Year Seminar
+4
+EXPOS-UA 1
+Writing as Inquiry
+4
+Foreign Language
+16
+Physical Science
+4
+Life Science
+4
+Texts and Ideas
+4
+Cultures and Contexts
+4
+Expressive Culture
+4
+Major Requirements
+PSYCH-UA 1
+Intro to Psychology
+4
+Select one of the following statistics courses
+4
+PSYCH-UA 10
+Statistics for The Behavioral Sciences
+or
+PSYCH-UA 11
+Statistics and Data Analysis for Research in Psychology
+Select EITHER one of the following additional quantitative courses
+4
+PSYCH-UA 8
+Data Literacy for Psychology
+PSYCH-UA 10
+Statistics for The Behavioral Sciences
+PSYCH-UA 11
+Statistics and Data Analysis for Research in Psychology
+OR one quantitative advanced elective, chosen from:
+DS-UA 112
+Principles of Data Science II
+PSYCH-UA 60
+Illusions to Inference
+PSYCH-UA 300/NEURL-UA 302
+Spec Topics Psych: (Computational Neuroscience: From Channels to Networks)
+PSYCH-UA 300/NEURL-UA 302
+Spec Topics Psych: (Computational Neuroscience: From Populations to Behavior)
+PSYCH-UA 300
+Spec Topics Psych: (Computer Programming for the Psychological Sciences)
+PSYCH-UA 300
+Spec Topics Psych: (Decision Making)
+Select two courses from Core A (psychology as a natural science)
+8
+PSYCH-UA 22
+Perception
+PSYCH-UA 25
+Cognitive Neuroscience
+PSYCH-UA 29
+Cognition
+PSYCH-UA 34
+Developmental Psychology
+PSYCH-UA 35
+Social Neuroscience
+Select two courses from Core B (psychology as a social science)
+8
+PSYCH-UA 30
+Personality
+PSYCH-UA 32
+Social Psychology
+PSYCH-UA 34
+Developmental Psychology
+PSYCH-UA 35
+Social Neuroscience
+Select one laboratory course from Core C
+4
+PSYCH-UA 39
+Lab in Personality & Social Psychology
+PSYCH-UA 40
+Lab in Developmental Psychology
+PSYCH-UA 42
+Lab in Infancy Research
+PSYCH-UA 46
+Lab in Cognition and Perception
+PSYCH-UA 53
+Psychological Science and Society Lab
+Electives
+Select two advanced major electives
+8
+DS-UA 112
+Principles of Data Science II
+PSYCH-UA 2
+Teaching in Psychology
+PSYCH-UA 27
+&
+LING-UA 3
+Language and Mind
+and Language and Mind
+PSYCH-UA 48
+Linguistics as Cognitive Science
+PSYCH-UA 51
+Abnormal Psychology
+PSYCH-UA 56
+Psycholinguistics
+PSYCH-UA 59
+Child Language Acquisition
+PSYCH-UA 60
+Illusions to Inference
+PSYCH-UA 62
+Industrial Organizat'L Psychology
+PSYCH-UA 74
+Motivation and Volition
+PSYCH-UA 75
+Political Psychology
+PSYCH-UA 79
+Experiments in Beauty
+PSYCH-UA 81
+Clinical Psychology
+PSYCH-UA 300/NEURL-UA 302
+Spec Topics Psych: (Computational Neuroscience: From Channels to Networks)
+PSYCH-UA 300/NEURL-UA 302
+Spec Topics Psych: (Computational Neuroscience: From Populations to Behavior)
+PSYCH-UA 300
+Spec Topics Psych: (Computer Programming for the Psychological Sciences)
+PSYCH-UA 300
+Spec Topics Psych: (Decision Making)
+PSYCH-UA 300
+Spec Topics Psych: (Special Topics in Psychology - Topics Vary)
+Other Elective Credits
+44
+Total Credits
+128
+Sample Plan of Study
+Plan of Study Grid
+1st Semester/Term
+Credits
+PSYCH-UA 1
+Intro to Psychology
+4
+Foreign Language
+4
+First-Year Seminar
+4
+Texts and Ideas
+4
+Credits
+16
+2nd Semester/Term
+PSYCH-UA 10
+or
+PSYCH-UA 11
+Statistics for The Behavioral Sciences
+or Statistics and Data Analysis for Research in Psychology
+4
+EXPOS-UA 1
+Writing as Inquiry
+4
+Foreign Language
+4
+Cultures and Contexts
+4
+Credits
+16
+3rd Semester/Term
+One Additional Quantitative Course
+or
+One Quantitative Advanced Elective
+4
+Core A (Psychology as a Natural Science) Course 1 of 2
+4
+Foreign Language
+4
+Physical Science
+4
+Credits
+16
+4th Semester/Term
+Core A Course 2 of 2
+4
+Core B (Psychology as a Social Science) Course 1 of 2
+4
+Foreign Language
+4
+Life Science
+4
+Credits
+16
+5th Semester/Term
+Core B Course 2 of 2
+4
+Core C (Laboratory) Course
+4
+Degree Elective
+4
+Degree Elective
+4
+Credits
+16
+6th Semester/Term
+Advanced Elective 1 of 2
+4
+Expressive Culture
+4
+Degree Elective
+4
+Degree Elective
+4
+Credits
+16
+7th Semester/Term
+Advanced Elective 2 of 2
+4
+Degree Elective
+4
+Degree Elective
+4
+Degree Elective
+4
+Credits
+16
+8th Semester/Term
+Degree Elective
+4
+Degree Elective
+4
+Degree Elective
+4
+Degree Elective
+4
+Credits
+16
+Total Credits
+128
+Learning Outcomes
+Upon completion of program requirements, students are expected to have acquired:
+An overview of the field of psychology with detailed exposure to a selected and balanced representation of quantitative, theoretical, and factual topics.
+The academic foundations required for critical analysis and independent thinking.
+The ability to understand and communicate scientific and quantitative information.
+An understanding of and ability to apply the scientific method as related to psychological research, including quantitative tools, techniques and analyses, comprehending the content of primary journal articles, and research methodology.
+An understanding of psychology as both a theoretical and empirical science.
+Policies
+Program Policies
+Policies Applying to the Psychology Major and Minor
+In accordance with general College of Arts and Science policy, at least half of the Psychology major and minor must always be completed with PSYCH-UA coursework. Transfer students cannot use transfer courses to satisfy more than half of either program of study (their courses must be reviewed and approved by the Department of Psychology before they can be applied toward the major or minor; such approval is never guaranteed). They may count only five or fewer transfer courses toward the Psychology major, and only two or fewer transfer courses toward the Psychology minor. Students must petition the department for permission to count a course in another CAS program (-UA) toward the major or minor or to count NYU courses outside of CAS; permission is not routinely granted and requires an academic justification. Transfer students usually cannot make these requests, as at least half of their major or minor must be completed with PSYCH-UA courses taken in residence at NYU.
+General Policies Applying to the Major
+To declare a major in Psychology, students must first earn a grade of C or better in
+PSYCH-UA 1
+Intro to Psychology
+.
+PSYCH-UA 34
+Developmental Psychology
+and
+PSYCH-UA 35
+Social Neuroscience
+can be selected by a student to count as either a Core A or Core B requirement (but not both).
+One course can never be used to satisfy two major requirements (for example: both as a quantitative advanced elective and a regular advanced elective; neither
+PSYCH-UA 10
+Statistics for the Behavioral Sciences
+or
+PSYCH-UA 11
+Statistics and Data Analysis for Research in Psychology
+can count for more than one major requirement; etc.).
+Other quantitative advanced electives may be added to the list of acceptable options for the major; please regularly check this Bulletin section online, and/or the website of the Department of Psychology, for new options. Quantitative advanced electives, if taken, do not count toward the general advanced elective requirement.
+Credit toward the major is not granted for courses completed with a grade of less than C, or for courses taken on a Pass/Fail basis.
+Certain courses in the Graduate School of Arts and Science are open to junior or senior Psychology majors who have (1) permission of their undergraduate Psychology adviser, (2) permission of the Department of Psychology (graduate division), (3) the additional specific prerequisites listed for each course, and (4) permission of the instructor. For further information, please consult the department and the Graduate School of Arts and Science Bulletin.
+Students enrolled in a program offered by the Department of Teaching and Learning in the NYU Steinhardt School of Culture, Education, and Human Development may replace
+PSYCH-UA 34
+Developmental Psychology
+by taking
+APSY-UE 20
+Human Development I
+(or TCHL-UE 20) and
+APSY-UE 21
+Human Development II: Application for Early Childhood Educators
+(or TCHL-UE 21),
+APSY-UE 22
+Human Development II: Application for Childhood Educators
+(or TCHL-UE 22), or
+APSY-UE 23
+Human Development II: Early Adolescents and Adolescents
+(or TCHL-UE 23) for a total of 4 credits.
+Advanced Placement in Psychology and Statistics
+Entering students with a score of 4 or 5 on the AP exam in Psychology receive credit for
+PSYCH-UA 1
+Intro to Psychology
+and may count it as one of the ten courses required for the major. The same policy applies to students with International Baccalaureate credit (a score of 6 or 7, HL only) or A-Level credit (a grade of B or higher) in Psychology.
+Entering students with a score of 4 or 5 on the AP exam in Statistics receive credit for
+PSYCH-UA 10
+Statistics for The Behavioral Sciences
+and may count this toward the major's statistics requirement.
+NYU Policies
+University-wide policies can be found on the
+New York University Policy pages
+.
+College of Arts and Science Policies
+A full list of relevant academic policies can be found on the
+CAS Academic Policies page
+.

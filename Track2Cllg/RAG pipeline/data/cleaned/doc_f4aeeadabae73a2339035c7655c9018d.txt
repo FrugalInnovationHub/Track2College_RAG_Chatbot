@@ -1,0 +1,79 @@
+accessbility skip navigation target
+############ START CONTENT ############
+Wrapper for slides
+T4 rel content nav object #192 "Inner page slider slide getter"
+carousel-item
+Left and right controls
+Previous
+Next
+carousel
+col
+row
+t4 link to slider_controller.js currently that is implemented within the file. 
+ <script type="text/javascript" src="/media/top-level/scripts/libraries/slider_controls.js"></script>
+2027-2028
+FAFSA
+IS NOW AVAILABLE!
+SPECIAL NOTE
+Idaho State University
+has not yet begun importing
+2027–28 FAFSA
+applications. This process will start around the beginning of the new year. Please monitor your ISU email and
+MyISU
+for updates. You will be notified via ISU email when your FAFSA is processed and your aid offer is available.
+To
+check your status
+, log in to MyISU, open the
+“My Financial Aid”
+card, select the appropriate academic year (2026–2027)
+in the upper right-hand corner
+, and review the
+“Home”
+tab for any outstanding requirements. Documents are reviewed once all requested items are submitted.
+Financial Aid Processing Delays:
+Due to limited staffing and recent federal changes requiring significant updates to financial aid systems, processing times are longer than usual. We are working diligently to review and award financial aid as quickly as possible and are partnering with the Financial Services Office to help minimize the impact of these delays. Students may wish to consider enrolling in a payment plan while their aid is being processed.
+Thank you for your patience and understanding.
+/.column-content
+/.col
+/.column-content
+/.col
+/.row
+/.col-adjustable-2
+Applying for Financial Aid is Easy
+To apply
+for federal student aid, you need to complete the Free Application for Federal Student Aid (
+FAFSA
+)
+annually
+.
+When completing your FAFSA, you and all required contributors (spouse, parent, and/or parent spouse, as applicable) will provide consent for the import of federal tax information into your FAFSA.
+If you have questions or need help, please contact our office.
+LEARN MORE
+/.column-content
+/.col
+What types of aid can I get?
+There are a lot of options to pay for your education, and knowing what’s out there and what you qualify for can help you make the best financial decisions for your needs.
+LEARN MORE
+/.column-content
+/.col
+Satisfactory Academic Progress (SAP)
+In addition to meeting other
+eligibility factors
+, you must make Satisfactory Academic Progress (SAP) towards the completion of your degree each year to qualify for financial aid. SAP includes policies regarding your GPA, credit completion, term completion and maximum credit requirements.
+Learn more
+/.column-content
+/.col
+/.row
+/.three-column
+Military Education Benefits
+When looking to take advantage of
+military tuition assistance
+, the first step is to connect with your Education Service Officer (ESO) in your branch of service and obtain approval from your command. They will have updated information on the process for your specific branch of service.
+/.jumbotron
+############ END CONTENT ############
+/.col
+### SIDEBAR ###
+left-nav
+/.left-nav-wrapper
+/.row
+/.container

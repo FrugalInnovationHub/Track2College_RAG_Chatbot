@@ -1,0 +1,130 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+Admissions
+Undergraduate
+End Academics Hero
+<div class="leftMenuToggle"><em class="fa fa-bars"></em> Menu</div>
+Home
+Admissions
+Undergraduate Admissions
+Apply Now
+Majors & Programs
+Visit Geneva
+Deposit
+Meet Your Admissions Counselor
+Geneva College
+is a Christ-centered academic community that supports academic excellence and spiritual growth. Geneva provides a comprehensive education to equip students for faithful and fruitful service to God and neighbor, and offers more than 145
+undergraduate majors and programs
+in a private, residential atmosphere.
+For 170 years, Geneva has prepared students to serve wholeheartedly and faithfully in their life's work. Small classes, caring Christian professors, and integration of faith into all academics, athletics and activities encourage students to grow academically, socially and spiritually.
+<div class="box-text"><div class="row"><div class="twelve columns"><h3>What Will College Look Like in the Fall?</h3><p><strong>Youth Culture Matters</strong> / <strong>Episode 107</strong> / <strong>June 2, 2020</strong></p><figure class="u-pull-left img-inset-30"><img alt="Youth Culture Matters Podcast" class="u-full-width" src="/about-geneva/_assets/youth-culture-matters-podcast.png" /></figure><p>Walt Mueller of the Center for Parent/Youth Understanding (CPYU) recently turned to Geneva College leadership to find out what college will look like in the fall in his podcast, "Youth Culture Matters." Listen to comments by Calvin L. Troup, PhD, president; Melinda Stephens, PhD, provost; Anthony Turner, EdD, vice president of Enrollment and Marketing; and Jamie Swank, JD, deal of Student Development.</p><p align="center"><a class="button black large" href="/about-geneva/what-will-college-look-like-in-the-fall"><i class="fas fa-volume-up"></i> Listen Now</a></p></div></div></div><br />
+Our financial aid calculator is a tool to help families understand how affordable a Geneva education can be.
+Geneva College was founded in 1848 by the Reformed Presbyterian Church of North America, and our 55-acre campus is located 35 miles northwest of Pittsburgh, in Beaver Falls, Pennsylvania.
+To learn more about our undergraduate programs, click on the links to the left.
+Contact Geneva Admissions
+Email
+admissions@geneva.edu
+or call
+800-847-8255
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+Print
+end contentContainers
+end faux
+end FLex Template Content
+Admissions
+Apply (Undergraduate)
+Admission Requirements
+Financial Aid
+Enrollment Deposit
+Transfer Students
+Homeschooled Students
+International Students
+Pittsburgh Promise Partnership
+Admissions Events
+Enrollment Counselors
+Honors Program
+Parents
+Visit Geneva
+Undergraduate Admissions
+Military & Veterans
+Closing The Gap
+Early College
+end r-menu-wrap
+end flex-template-menu
+end flex-template-container
+end wide-container
+end div pageContent
+<br class="clearit" />
+End div contentContainer
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+end contentSpace div
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

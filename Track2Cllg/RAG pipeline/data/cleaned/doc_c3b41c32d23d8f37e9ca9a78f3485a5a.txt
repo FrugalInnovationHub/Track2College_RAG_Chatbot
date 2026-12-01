@@ -1,0 +1,449 @@
+Department Links
+Dean’s Scholars
+About Us
+Meet with an Academic Advisor
+Academic Tools & Resources
+Toggle menu
+Academic & Faculty Advising Directory
+Appeals & Dismissals
+DegreeWorks
+Degree Maps
+Faculty Advisors
+Forms
+Registration Resources
+Student Success Roadmap
+2+2 Transfer Degree Maps
+Transfer Student Success Roadmap
+Ready, Set, Register!
+New Student Advisement
+Toggle menu
+New Freshman Advising
+New Transfer Advising
+FYS 1000 Assignment
+Finance BBA Career Infused Degree Map
+Flexible Content Grid
+HIDES ACF FIELDS for use with WP password protect feature
+A major in Finance focuses on how money is managed through the study of investments, markets, banking, and financial planning, while developing analytical and quantitative skills to assess risk, make strategic decisions, and help businesses and individuals achieve financial success.
+3 Across Grid
+3 across with hover or vertical based on class
+<div class="three-across-wrapper">
+USED FOR IMAGE WITH TEXT GRID
+124 TOTAL CREDITS
+42
+Pathways Credits
+21
+Pre-Business Credits
+27
+Business Base Credits
+24
+Major Credits
+10
+Elective Credits
+NOT BEING CURRENTLY USED
+USED FOR IMAGE WITH TEXT GRID
+124 Credits
+minimum required for the Bachelor of Business Administration (BBA) degree
+57 Liberal Arts Credits
+minimum required for the BBA
+2.0 GPA
+required to remain in good academic standing and to graduate
+Liberal Arts Minor
+required to graduate (part of College Option)
+NOT BEING CURRENTLY USED
+Accordion
+The 3 Paths for Admission into the Zicklin School of Business
+Path 1 – Direct Admission
+Students who have been admitted to the following programs at Baruch and declared an intended BBA plan, are eligible to be admitted into the Zicklin BBA program.
+Macaulay honors
+Baruch scholars
+Provost scholars (transfer students and current Baruch students)
+Inquiry scholars
+Dean’s scholars
+Path 2 – Early Entry
+Students need to satisfy all of the following criteria:
+Completion of
+4
+pre-business courses with a minimum
+2.25
+average GPA
+ACC 2101
+Principles of Accounting
+ECO 1001
+Microeconomics
+ECO 1002
+Macroeconomics
+STA 2000
+Business Statistics I
+Completion of at least
+30
+credits with an overall Baruch GPA of
+2.25
+or higher
+Students who do not meet the GPA requirement in the early entry path have the option of choosing the regular entry path.
+Path 3 – Regular Entry
+Students need to satisfy all of the following criteria:
+Completion of
+COM 2020
+Introduction to Business Communication and
+ENG 2150
+Writing II
+Completion of
+7
+pre-business courses with a minimum
+2.25
+average
+GPA
+ACC 2101
+Principles of Accounting
+CIS 2200
+Introduction to Information Systems and Technologies
+ECO 1001
+Microeconomics
+ECO 1002
+Macroeconomics
+ENG 2100
+Writing I
+LAW 1101
+Fundamentals of Business Law
+STA 2000
+Business Statistics I
+Completion of at least
+45
+credits with an overall Baruch
+GPA
+of
+2.25
+or higher
+Be sure to review the Zicklin
+website
+for major requirements
+/Accordion
+Degree Map
+The degree map is a suggested term by term sample course schedule. Use the Degree Map along with DegreeWorks as tools to assist you in planning your academic path to graduation. You should customize your Degree Map to fit your individual needs.
+FIRST YEAR
+FALL
+15 Credits
+Career Readiness
+Recommended Tasks
+ENG 2100
+Writing I
+English Composition I
+3 CR
+Claim your Baruch
+Handshake
+account; create profile to include your major
+2000-Level Pre-Calculus (MTH) Course
+Pre-calculus
+Math & Quantitative Reasoning
+3 CR
+Create a resume using
+STARR’s Resume & Cover Letter Writing Guide
+FYS 1000*
+First Year Seminar
+Degree Requirement
+0 CR
+Join a
+student club
+Flexible Core Course
+Pathways Requirement
+3 CR
+Apply to CUNY Spring Forward (Fall) or CUNY Career Launch (Spring)
+Flexible Core Course
+Pathways Requirement
+3 CR
+Research explore and early ID employer programs for all majors
+Research internships using Handshake, LinkedIn, Indeed
+Flexible Core Course
+Pathways Requirement
+3 CR
+Utilize Vault to explore career opportunities in finance
+*FYS 1000 is required for the first term & MUST be completed to graduate.
+Optional (Career Readiness):
+Research and apply to
+student leadership opportunities
+SPRING
+15 Credits
+Career Readiness
+Recommended Tasks
+ENG 2150
+Writing II
+English Composition II
+3 CR
+Every semester attend STARR networking events, employer information sessions, and internship fairs posted on Handshake; attend career workshops (e.g.,
+interviewing skills
+)
+ECO 1001
+Microeconomics
+Pre-Business Requirement
+3 CR
+Create a
+LinkedIn
+account; add Baruch College and CUNY to education section
+ACC 2101
+Principles of Accounting
+Pre-Business Requirement
+3 CR
+Draft cover letter using
+STARR’s Resume & Cover Letter Writing Guide
+BUS 2000
+Business Fundamentals: The Contemporary Business Landscape
+Business Base Requirement
+3 CR
+Research finance internships, program deadlines and apply
+Flexible Core Course
+Pathways Requirement
+3 CR
+Optional:
+Engage in virtual finance job simulations on
+Forage
+Minimum
+2.25
+average
+GPA
+in
+PRE-BUSINESS
+courses required for official admission into the Zicklin School of Business
+Optional (Career Readiness):
+Research and apply to
+career-focused leadership programs
+SOPHOMORE YEAR
+FALL
+15 Credits
+SPRING
+15 Credits
+CIS 2200
+Intro to Information Systems & Tech
+Pre-Business Requirement
+3 CR
+LAW 1101
+Fundamentals of Business Law
+Pre-Business  Requirement
+3 CR
+COM 2020
+Introductions to Communication Studies
+Pre-Business Requirement
+3 CR
+QNT 2020
+Foundations of Predictive Analytics & Decision Modeling
+Base Requirement
+3 CR
+ECO 1002
+Macroeconomics
+Pre-Business Requirement
+3 CR
+Life and Physical Sciences
+Natural Sciences Lab Course
+Pathways Requirement
+3 CR
+STA 2000
+Business Statistics
+Pre-Business Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+ENG 2800
+,
+CMP 2800
+,
+ENG 2850
+, or
+CMP 2850
+Great Works of Literature I or II
+Pathways College Option Requirement
+3 CR
+Liberal Art Minor Course
+Pathways College Option Requirement
+3 CR
+Minimum
+2.25
+average GPA in
+PRE-BUSINESS
+courses required for official admission into the Zicklin School of Business
+JUNIOR YEAR
+FALL
+15 Credits
+SPRING
+15 Credits
+ACC 2203
+Managerial Accounting for Non-Accounting Majors
+Business Base Requirement
+3 CR
+FIN 3610
+Corporate Finance
+Major Requirement
+3 CR
+MGT 3120
+Fundamentals of Management
+Business Base Requirement
+3 CR
+FIN 3710
+Investment Analysis
+Major Requirement
+3 CR
+FIN 3000
+Principles of Finance
+Business Base Requirement
+3 CR
+MKT 3000
+Marketing Foundations
+Business Base Requirement
+3 CR
+ECO 4000
+or
+ECO 4001
+Statistical Analysis for Economics & Finance
+or Econometrics for Data Science
+Major Requirement
+3 CR
+3000-Level Major Elective
+Major Requirement
+3 CR
+COM 3021
+Professional Speech Communication
+Base Requirement
+1.5 CR
+Liberal Art Minor Course
+Pathways College Option Requirement
+3 CR
+FIN 2000
+Principles of Financial Planning & Individual Investing
+Base Requirement
+1.5 CR
+SENIOR YEAR
+FALL
+18 Credits
+SPRING
+16 Credits
+OPM 3000
+Service Operations Management
+Business Base Requirement
+3 CR
+MGT 4999
+Strategic Management
+Business Base Requirement
+3 CR
+FIN 4610
+or
+FIN 4710
+Advanced Corporate Finance or Advanced Investment Analysis
+Major Requirement
+3 CR
+4000-Level Finance Course
+Major Requirement
+3 CR
+3000-Level Major Elective
+Major Requirement
+3 CR
+4000-Level Finance Course
+Major Requirement
+3 CR
+Liberal Art Minor Capstone
+Pathways College Option Requirement
+3 CR
+Free Elective¹
+Elective Requirement
+3 CR
+Flexible Core Course
+Pathways Requirement
+3 CR
+Free Elective¹
+Elective Requirement
+4
+CR
+Liberal Arts Elective
+Elective Requirement
+3 CR
+¹Free electives can be any business, liberal arts, or public affairs course.
+Accordion
+Important Notes
+All finance courses have FIN 3000 (Principles of Finance) as a prerequisite.
+FIN 3000 is required of all BBA students.
+ECO courses being used in the Finance Major are counted as business credits.
+This includes ECO 4000.
+In addition to the three required courses, a student majoring in finance must take a meaningful combination of five elective finance, economics, or insurance courses at the 3000 level or 4000 level.
+Of these five courses, at least three of the five must be 4000 level finance courses, and at least one of the 4000 level finance courses must be FIN 4610 or FIN 4710.
+Liberal Arts Elective
+The following subjects are considered liberal arts and can be taken at any level to satisfy liberal arts electives:
+AAS
+ANT
+ART
+BIO
+BLS
+CHM
+COM
+CMP
+ECO
+ENG
+ENV
+FLM
+FPA
+GLS
+HED
+HIS
+HSP
+IDC
+JRN
+LACS
+LIB
+LTS
+MSC
+MTH
+NMA
+PHI
+PHY
+POL
+PSY
+REL
+SOC
+THE
+WSM
+ALL MODERN LANGUAGES
+Non-Liberal Arts
+The following courses are
+not
+considered liberal arts:
+ART 5010
+ART 5011
+COM 4059
+ECO 5010
+ECO 5011
+FPA 5070
+FPA 5071
+HED 1810
+HED 2920
+MSC 2061
+MSC 2062
+MSC 2063
+MSC 2064
+MSC 5050
+MSC 5051
+SOC 4085
+SOC 4086
+ART/MSC/THE Studio Elective Courses
+Career Exploration
+Finance is the art and science of managing money or the way people, institutions, markets, and countries generate and transfer wealth. Professionals focus on market analysis and financial decision-making.The field is dynamic due to the expansion of the global economy, shifting laws/regulations, and complex financial instruments.
+5 Career Options for Finance Majors
+5 Top Skills for Finance Majors
+Financial Analyst
+Analytical
+Investment Banker
+Communications
+Market Researcher
+Problem Solving
+Securities Broker
+High computer proficiency
+Systems Analyst
+Teamwork
+Major career guides
+Career Outcomes by Major
+/Accordion
+/Flexible Content Grid
+FINANCE CAREER GUIDE
+Career Outcomes by Major
+Review the Zicklin Website for Major Requirements
+Finance BBA
+Peer Advisors
+Meet with a
+Peer Advisor
+for help with creating your 2-semester plan &  much more!

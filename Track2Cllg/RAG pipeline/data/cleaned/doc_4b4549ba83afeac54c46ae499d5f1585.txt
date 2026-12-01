@@ -1,0 +1,56 @@
+Emporia State University Admissions + Costs
+Build your bright future
+<p>BLOCK TYPE: rich_text</p>
+Apply To Emporia State University
+We are so excited you're considering Emporia State University. We are here to help you every step of the way on your path to success. Our close community and smaller class sizes mean you have more personal attention and more opportunities to get the most from your degree. During your time here, you can expect valuable experiences that will connect you with your future career through course projects, internships and hands-on experiences.
+<p>BLOCK TYPE: callout_text</p>
+Undergraduate + Graduate Admissions
+Apply
+<p>BLOCK TYPE: horizontal_rule</p>
+<p>BLOCK TYPE: rich_text</p>
+Admissions Requirements
+<p>BLOCK TYPE: promo_block</p>
+First-Year Undergraduate Students
+Learn about the Admissions Requirements for First-Year Undergraduate Students
+Transfer Students
+Learn about the Admissions Requirements for Transfer Students
+Graduate Students
+Learn about the Admissions Requirements for Graduate Students
+International Students
+Learn about the Admissions Requirements for International Students
+<p>BLOCK TYPE: image_cta</p>
+<p>BLOCK TYPE: cta_link</p>
+View Other Requirements
+<p>BLOCK TYPE: horizontal_rule</p>
+<p>BLOCK TYPE: callout_text</p>
+Want to learn more about Emporia State University?
+Schedule a one-on-one meeting with an admissions counselor to ask questions and learn more.
+Find Your Counselor
+<p>BLOCK TYPE: horizontal_rule</p>
+<p>BLOCK TYPE: rich_text</p>
+Additional Resources
+<p>BLOCK TYPE: image_cta</p>
+UNDERGRADUATE TUITION + COSTS
+Understand the complete cost of attendance - tuition, fees and other expense information as an undergraduate student.
+Learn More
+EXPLORE SCHOLARSHIPS
+We offer academic, transfer, out-of-state, international and departmental scholarships to eligible students.
+Scholarship Library
+GRADUATE ADMISSIONS + COSTS
+Understand the complete cost of attendance - tuition, fees and other expense information as a graduate student.
+Learn More
+<p>BLOCK TYPE: horizontal_rule</p>
+<p>BLOCK TYPE: rich_text</p>
+Contact Information
+<p>BLOCK TYPE: double_columned_text</p>
+Undergraduate Admissions
+go2esu@emporia.edu
+620-341-5465
+Request more information
+/double-columned-text__col
+Graduate Admissions
+gradinfo@emporia.edu
+620-341-5403
+Request more information
+/double-columned-text__col
+/double-columned-text

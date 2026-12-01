@@ -1,0 +1,117 @@
+Welcome to OU!
+Hi, I'm SoonerBot. I'm a virtual assistant and can help with your most common questions.
+How can I help you?
+googleoff: all
+This website uses cookies, which are necessary to its functioning and required to achieve the purposes illustrated in the Privacy Policy. By using this website you agree to the use of the Privacy Policy, which includes the use of cookies.
+Learn more
+Close
+googleon: all
+OU Homepage
+Search OU
+The University of Oklahoma
+Skip Navigation
+Contact
+Code component. Use to include scripts, css, or html.
+Facebook Pixel Code
+End Facebook Pixel Code
+Code component. Use to include scripts, css, or html.
+target of accessibility skip nav
+Office of Admissions & Recruitment
+Office/Department
+Email
+Phone
+Address
+Admissions & Recruitment
+admissions@ou.edu
+(405) 325-2151
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+Transfer Admissions & Recruitment
+transfer@ou.edu
+(405) 325-2151
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+Graduate Admissions &
+Recruitment
+gradadm@ou.edu
+(405) 325-3811
+Robertson Hall
+731 Elm Avenue, Room 318
+International Admissions & Recruitment
+intladmissions@ou.edu
+(405) 325-2151
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+Connection and Student Engagement
+connection@ou.edu
+(405) 325-2151
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+Admissions Document Submission
+oardocuments@ou.edu
+(405) 325-2252
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+United World College Scholars Program
+uwcscholars@ou.edu
+(405) 325-3990
+Cate Center 4, Room 381
+Campus Experience
+tour@ou.edu
+(800) 234-6868
+(405) 325-2151
+Jones Family Welcome Center
+Jacobson Hall
+550 Parrington Oval
+Norman, Oklahoma 73019
+All addresses are Norman, Oklahoma 73019
+Division of Enrollment Management
+Office/Department
+Email
+Phone
+Address
+Student Financial Center
+sfc@ou.edu
+(405) 325-9000
+Buchanan Hall,
+1000 Asp Ave., Room 105
+Office of the Registrar
+enroll@ou.edu
+records@ou.edu
+(405) 325-4147
+Buchanan Hall,
+1000 Asp Ave., Room 230
+All addresses are Norman, Oklahoma 73019
+Search on the
+OU Campus Map (pdf)
+for
+building location and directions.
+Admissions & Recruitment
+550 Parrington Oval
+Norman, OK 73019
+(405) 325-2151
+Accessibility
+Sustainability
+HIPAA
+OU Job Search
+Policies
+Legal Notices
+Copyright
+Resources and Offices
+OU Report It!
+Updated 10/29/2025 by
+Admissions & Recruitment
+:
+admissions@ou.edu
+Code component. Use to include scripts, css, or html.
+<sly data-sly-call=""/>

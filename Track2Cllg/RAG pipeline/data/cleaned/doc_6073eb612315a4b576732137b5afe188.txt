@@ -1,0 +1,14 @@
+Be a rising
+Star
+Some people were born to shine under the spotlight. If you consider yourself to be a rising star, or if you want to help others tap into their talent through engineering, music production or teaching, our music program may be the right fit for you.
+As a music major at JCSU, you’ll have the opportunity to fine-tune your creativity and develop the skills to express yourself through sound.
+Request a music performance
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ * links--node.html.twig
+ x links--inline.html.twig
+ * links--node.html.twig
+ * links.html.twig
+BEGIN OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'
+END OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'

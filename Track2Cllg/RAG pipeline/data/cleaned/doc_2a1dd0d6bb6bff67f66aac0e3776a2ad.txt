@@ -1,0 +1,149 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+[if lte IE 9]>
+ <p class="browserupgrade">You are using an <strong>outdated</strong> browser.</p>
+ <![endif]
+Skip to Main Content
+Visit
+Apply
+Afford
+Pay Deposit
+Request Information
+About Wabash
+Majors & More
+Admissions & Aid
+Student Life
+Athletics
+Give to Wabash
+News
+Event Calendar
+Directories
+MyBash
+Wabash Employment
+Alumni & Friends
+Parents & Families
+sh
+checkpoint1
+Welcome to Wabash College
+This is your moment to become a Little Giant!
+Every year, students from around the world join our campus in Crawfordsville, Indiana, bringing diverse experiences and perspectives that make Wabash even stronger. In fact, our student body currently includes men from 29 different countries and
+alumni in 66 different countries
+— each contributing to the vibrant global community you’ll find here.
+Whether you’re taking your first steps toward a college degree or continuing a family tradition of higher education, we’re here to guide you every step of the way. When you come to Wabash, you’ll join a close-knit community where professors know you by name, classmates become lifelong friends, and you’ll be challenged to think critically, act responsibly, lead effectively, and live humanely.
+Who is an International Student?
+You are considered an international student if:
+You are not a U.S. citizen or permanent resident
+You will need an F-1 student visa to study in the United States
+How to Apply as an International Student
+Applying to a U.S. college can feel complicated, but we’ll walk you through it step-by-step.
+Choose Your Application Platform
+You can apply through Wabash’s own online application or the Common App
+—both are free.
+Wabash Application
+Common Application
+Submit Required Documents
+These are the additional items that you will need in order to complete your application, beyond what is required in the Wabash Application or the Common Application.
+School Transcript
+Your official school records (transcripts) must:
+Be in English or have a certified English translation.
+Be sent directly from your school to Wabash College (not from you).
+Your school should include:
+Grades from the last four years of school (or at least the last three years if you are still in school).
+If applicable: your school leaving certificate, certificate of secondary education, national exam results, or matriculation exam results.
+How your school can send them:
+By email: from an official school email address.
+By postal mail: directly from the school to Wabash College.
+If admitted and you choose to enroll, your school must also submit proof of graduation and a final, official transcript.
+We do not accept self-reported transcripts.
+International Secondary School Report
+This must be submitted by your school counselor and will be sent to them via email after you submit the initial application.
+Proof of English Proficiency
+We require all international applicants to submit official English proficiency test scores. These scores must be sent directly from the testing organization to Wabash College. Please note that self-reported scores or scores submitted by school counselors or teachers will not be accepted.
+We accept the following tests and recommend these minimum scores:
+TOEFL iBT:
+For exams taken before January 21, 2026: 85 or higher
+For exams taken on or after January 21, 2026: 4.5 or higher
+IELTS: 6.5 or higher
+PTE Academic: 57 or higher
+Duolingo English Test: 115 or higher
+SAT Evidence-Based Reading and Writing (EBRW): 550 or higher
+English Proficiency Score Waivers
+Waiver requests are reviewed on a case-by-case basis and will only be considered after we've received all other application materials. Even then, we reserve the right to request an English proficiency test score if any part of your application suggests there is a discrepancy in English proficiency.
+You may request a waiver if your background aligns with one of the following scenarios:
+International Baccalaureate (IB): Completion (or expected completion) of the full IB Diploma taught in English, with a score of 5-7 in HL English.
+Cambridge IGCSE/A-Level: Completion (or expected completion) of the Cambridge A-Level curriculum taught in English, with a grade of "A" in IGCSE English.
+U.S. High School Attendance: Attendance at a U.S. high school, taught entirely in English (except for language courses), for a minimum of two years and will graduate with a U.S. high school diploma.
+English-Medium Secondary Education: Completion of all secondary education in a school which is taught entirely in English (except for language courses).
+Passport Copy
+International applicants need to send a clear copy of the photo page of their passport. If you are admitted, we will use this copy to help with your visa and admission paperwork.
+Declaration of Finances
+To be considered for admission, applicants must demonstrate the ability to pay for expenses not covered by Wabash College’s most generous
+merit-based scholarships
+. This means the admissions committee will evaluate your ability to cover the full cost of attendance, including tuition, fees, on-campus housing and food, health insurance, books, supplies, and personal expenses when an application is being evaluated for admission into the college.
+Applicants must show a minimum of $24,990 USD in available funding on the
+Declaration of Finances form
+to be eligible for admission. This amount represents the estimated minimum cost for your first year of study and the form is required to review your application.
+While proof of funding for the first year is required upfront, please keep in mind that you will need significantly more funds to complete your entire degree program. Most international students take approximately four years to finish a bachelor’s degree.
+Written Statement (Optional)
+While the written statement is optional, we strongly encourage you to submit one. It’s a great way for Wabash College to learn more about you beyond your other application materials.
+SAT or ACT (Optional)
+Wabash College practices SAT/ACT test-optional admission. Applicants are not required to submit these standardized test scores as part of their application for admission. Students who choose not to submit these test scores will still be considered for merit-based scholarships. This review will place additional weight on the rigor of the applicant's secondary school curriculum, his performance in his college preparatory courses, as well as the other submitted application materials. If you choose to submit them, please either have the testing center send your scores directly to Wabash College or have your school send them to Wabash College using an official school email address.
+All standardized test score submissions will be super-scored.
+We do not accept self-report SAT or ACT test scores.
+Letter of Recommendation (Optional)
+Letters of recommendation are optional and not required for admission or scholarship consideration. However, we encourage you to submit them if possible, as they provide valuable insight into your strengths and character. If you choose to include letters, please have them written and sent directly to Wabash College by a teacher or school counselor.
+We do not accept self-reported letters of recommendation.
+Application Deadlines
+Application Type
+Application Deadline
+Decision Notification
+Deposit Deadline
+Early Decision
+November 15
+December 5
+January 15
+Early Action
+December 1
+December 31
+May 1
+Regular Admission
+January 15
+Rolling starting January 18
+May 1
+If you have any questions, contact Chris Dixon, your international admissions counselor.
+Chris is always happy to help!
+Chris Dixon
+Associate Director of International Admissions
+at
+Wabash College
+E:
+dixonc@wabash.edu
+P: 765-377-4968 (text only)
+Admissions & Financial Aid
+Admissions
+Visit Us
+Financial Aid
+International
+Apply
+Scholarship Opportunities
+Frequently Asked Questions
+./academic-list-items
+checkpoint2
+checkpoint2a
+checkpoint2c
+checkpoint3
+checkpoint4
+/.row
+sf
+Video Player
+×
+Back to Top
+Google tag (gtag.js)
+start custom footer code
+twoocean start
+twoocean end
+end custom footer code
+Hello! I'm Chris
+Program:
+Admissions
+Ask me a question

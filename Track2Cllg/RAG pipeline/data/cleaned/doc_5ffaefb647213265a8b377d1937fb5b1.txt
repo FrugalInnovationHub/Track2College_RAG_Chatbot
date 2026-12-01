@@ -1,0 +1,109 @@
+Computer Engineering (B.S.)
+Career gold! In our bachelor’s in computer engineering at Illinois Tech, you’ll develop advanced expertise in computer hardware and software that employers are seeking.
+Home
+Academics
+Academic Programs
+Computer Engineering (B.S.)
+Program Type
+Bachelor's
+School
+School of Engineering, Applied Science, and Health
+Program
+Electrical and Computer Engineering
+Engineering
+Program Location
+On Campus
+Contact Us
+ece@illinoistech.edu
+STEM Designated
+Yes
+Learn more about STEM designated programs and their advantage for international students.
+Meets F-1 Visa Requirements
+Yes
+Request Info
+Visit
+Apply
+Your Pathway to an Impactful Career in a Growing Field Begins with Illinois Tech’s B.S. in Computer Engineering
+Do you want a career at the cutting edge of computing technology? You can make that goal a reality with the B.S. in Computer Engineering at Illinois Tech, a dynamic degree program that emphasizes hands-on learning using the latest, industry-leading computing systems. A career in computer engineering can offer you both financial security and numerous job opportunities. Illinois Tech computer engineering faculty are leaders in their fields, bringing their innovative research and industry insights into the classroom. You’ll graduate ready to make an impact from day one, both in your career roles and as you become a leader in moving computing forward in the future.
+Program Overview
+Prepare for exciting technology-driven careers across industries with our B.S. in Computer Engineering. You’ll focus on project-based courses and get extensive lab experience so that you’ll develop a broad-based theoretical and practical understanding of the field. You’ll work with professional computer-aided design (CAD) tools and engage in real-world design projects to build critical practical expertise and skills, including training in algorithmic techniques, hardware and software integration, artificial intelligence infrastructure, cybersecurity, embedded systems, and the Internet of Things. And the program is continuously updated to include the latest technological advances to keep you at the forefront of industry trends.
+The B.S. in Computer Engineering program is
+accredited by the Engineering Accreditation Commission of ABET
+, www.abet.org, under the commission's General Criteria and Program Criteria for Electrical, Computer, Communications, Telecommunication(s) and Similarly Named Engineering Programs.
+Career Opportunities
+Graduates of the bachelor’s in computer engineering degree at Illinois Tech are prepared for well-paying, in-demand job roles such as:
+Computer hardware engineer
+Computer and information research scientist
+Computer and information systems manager
+Computer Engineering
+# Program Widget AI Summary
+Program: Computer Engineering, B.S.
+Location: National
+Featured career: Architectural and Engineering Managers
+Earnings Potential:
+- Median Hourly Wage: $84/hr
+- Median Hourly Wage Range: $58/hr to $120/hr
+Employment data:
+- Projected outlook: +5%
+- Job Openings: 17,705
+- Currently Employed: 222,804
+Top related careers: Architectural and Engineering Managers, Computer Hardware Engineers, Software Developers
+Top skills:
+- Hard skills: Project Management, Continuous Improvement Process, Automation, Construction, Scalability
+- Soft skills: Leadership, Communication, Operations, Management, Planning
+Disclaimer for prospective students, please read.
+The information provided is sourced from a third party, Lightcast, and is provided here for informational and educational purposes only. Please be advised that the inclusion of the Lightcast resource on this website does not imply endorsement by Illinois Institute of Technology (Illinois Tech), nor is it a guarantee of the accuracy of this information. Illinois Tech makes no representation, warranty or guarantee, express or implied, that the information presented herein is reflective of the outcomes you can expect if you enroll in or graduate from an Illinois Tech program. Illinois Tech expressly disclaims any liability regarding Lightcast, or in connection with any actual or potential employment opportunity stemming from information on this site and you hereby irrevocably waive any claim(s) against the Illinois Tech for the same. Your use of this web page is an acknowledgement of your understanding and acceptance of the terms and conditions set forth herein. You are encouraged to conduct your own thorough research into job opportunities and outcomes in your field of study.
+Click to Open
+Curriculum
+At Illinois Tech, you’ll dive into hands-on projects that develop your industry-focused knowledge and skills. Check out some of the engaging courses in our computer engineering bachelor’s degree program:
+ECE 429 Introduction to VLSI Design
+Learn the intricacies of very large-scale integration (VLSI) circuit design, fabrication, and CAD tool application. VLSI increases processing power, speed, and energy efficiency, which makes data processing faster and more efficient. Working in the laboratory, you will gain hands-on experience creating, analyzing, and simulating circuit layouts as design projects.
+ECE 441 Smart and Connected Embedded Systems
+Put your learning into practice by engaging in a major design project in which you apply knowledge from earlier coursework to create a smart, connected system under engineering standards and constraints. The system you build will bring together components such as Internet of Things, the health care system, artificial intelligence and machine vision, wireless sensor network, smart security system, smart city, smart power grid, smart power electronic devices, smart transportation, factory automation, agriculture automation, and home automation.
+ECE 443 Introduction to Computer Cybersecurity
+Gain foundational knowledge in cybersecurity threats and defenses, backed by algorithmic and mathematical principles. Course projects will provide valuable hand-on experience with languages, libraries, and tools supporting state-of-the-art cryptography applications.
+View Details
+Click to Open
+Admission Requirements
+Admission to all undergraduate programs at Illinois Tech is evaluated via a holistic approach that takes various factors under consideration, including your high school performance and essays. Your choice of major will impact this process as well, because each major has its own criteria for admission.
+To learn more about our admission selection process, recommended high school coursework, and our admitted student profile,
+please visit our admission website
+.
+Tuition and Fees
+Learn more about the university’s general tuition and fees, visit the
+Student Accounting website
+.
+To get a more in-depth idea of the tuition and fees for the B.S. in Computer Engineering, you can utilize the net price calculator tool.
+Explore the Net Price Calculator
+Featured Faculty
+See Previos Profile
+See Next Profile
+Yu Cheng
+Professor Emeritus of Electrical and Computer Engineering
+Ken Choi
+Professor of Electrical and Computer Engineering
+Jafar Saniie
+Professor Emeritus of Electrical and Computer Engineering
+Jia Wang
+Associate Professor of Electrical and Computer Engineering
+Won-Jae Yi
+Associate Teaching Professor of Electrical and Computer Engineering
+Saurabh S. Says...
+“Illinois Tech played a major role in shaping who I am today. Students are encouraged to explore new ideas and push their limits academically. The coursework closely aligns with my current career as I use much of those lessons in my everyday work.”
+—Saurabh Saluja (CPE, M.S. CPE ’23), Software Engineer, John Deere
+Frequently Asked Questions (FAQs)
+What is the difference between computer engineering and computer science?
+Computer engineers and computer scientists frequently collaborate to create and maintain computer systems and software, but their functions are different.
+Computer engineers
+design and build computer hardware systems, which includes everything that has computer components, such as cell phones, laptop and desktop computers, robotics, and other tech devices. They create new machines, work to improve the capabilities and efficiency of existing computer equipment, and ensure that computer hardware and software are properly integrated.
+Computer scientists
+are primarily focused on computer software systems, machine learning algorithms, and advanced programming skills.
+Because computer hardware and software are critically important for all types of businesses and organizations, both computer engineering degrees and computer science degrees are versatile and support a variety of career paths.
+Does Illinois Tech’s B.S. in Computer Engineering offer time in the lab?
+Yes, practical training is an important feature of this program. Many of the courses include extensive hands-on laboratory exercises and projects for students to put their classroom learning into real-world practice.
+What does the future of computer engineering look like with AI?
+Computer engineers are applying artificial intelligence to improve speed, efficiency, automation of routine functions, and performance in the systems that they build. They play a pivotal role in responsibly integrating AI tools into processes and systems, trouble shooting and debugging, and building reliable, innovative technologies.
+Get In Touch
+To learn more about the program, please reach out to
+ece@illinoistech.edu
+.

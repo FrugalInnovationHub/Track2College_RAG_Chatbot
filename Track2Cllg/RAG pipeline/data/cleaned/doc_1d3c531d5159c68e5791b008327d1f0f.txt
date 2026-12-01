@@ -1,0 +1,64 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Skip to site content
+Undergraduate Admissions
+Explore. Discover. Become.
+EXPLORE UNDERGRADUATE ADMISSIONS
+Undergraduate Admissions
+Apply to UD
+Freshmen Admissions
+Flex Pathway Admissions
+Self-Reported Transcript and Academic Record System
+Transfer Admissions
+International Admissions
+Accelerate-U Delaware
+Preparing to Apply
+Explore Majors and Enrichment
+Major Finder
+Honors College
+World Scholars
+World Scholars FAQ
+Scholars and Fellows
+Plan Your Visit
+Financing Your Degree
+In-State Freshmen
+Out-of-State Freshmen
+Flex Pathway Associate Degree Programs
+Transfer Students
+International Students
+Admitted Students
+Pre-College Programs
+Edge Summer College Program
+College Readiness Scholars Institute
+Meet Your Counselor
+School and Independent Counselors
+At the University of Delaware, you’ll join a thriving community of educators, artists, researchers and explorers whose talent, vision and commitment push new boundaries and shape the future.
+Here, you won’t just discover who you are—you’ll unlock who you can become.
+Hear from our students
+Students at UD have pride for not only their achievements in class, on the field and in the community, but also for the strength and support of the place that got them there. Hear what our current students and recent alums are saying about their experiences at the University of Delaware.
+Student stories
+One of AMERICA’S BEST COLLEGES
+- Money, 2024
+One of the Best Colleges for Future Leaders
+- TIME Magazine, 2025
+One of the World’s Top Universities
+- TIME Magazine, 2026
+Life at UD
+SnapWidget
+Undergraduate Admissions
+Apply to UD
+Explore Majors and Enrichment
+Plan Your Visit
+Financing Your Degree
+Admitted Students
+Pre-College Programs
+Meet Your Counselor
+Connect
+Instagram
+210 South College Avenue
+Newark, DE 19716
+admissions@udel.edu
+Phone 302-831-8123
+Fax 302-831-6905
+Global JS
+accordion specific JS. The plugin is so that on mobile we can change bootstrap tabs to accordions. uses the same bootstrap-tab-collapse.js plugin as is used on the Tabs Component.

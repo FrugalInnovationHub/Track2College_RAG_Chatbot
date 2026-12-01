@@ -1,0 +1,269 @@
+Online Bachelor’s Degree
+Computer Science
+Bachelor of Science
+DEGREE AT A GLANCE
+120 credits
+Transfer up to 90 credits
+All courses available online
+Select hybrid courses available
+TUITION RATES
+$337 per credit (in-state)
+$499 per credit (out-of-state)
+$250 per credit (military)
+Other fees
+may apply
+Apply Now
+Next Session Starts
+January 6
+Find success in a growing industry by earning an online bachelor's degree in computer science at University of Maryland Global Campus. Learn from experienced faculty members who are industry experts in the field. Build essential skills that can transfer over to a number of industries. And take charge of your learning experience by utilizing our
+convenient online courses
+and
+no-cost electronic resources.
+You can also save time and money with a variety of
+scholarship opportunities
+and our
+generous transfer credit policy
+. Get started today!
+Build Essential Skills with a Computer Science Degree
+Designed with input from leading industry experts, our bachelor’s degree in computer science may help prepare you for a rewarding and stable career in almost any modern organization. You’ll take introductory, intermediate, and advanced computer programming courses and familiarize yourself with computer systems and architecture, software engineering principles, mathematics, computer algorithms, data analysis, and database administration. This program may also help familiarize you with emerging developments in software and artificial intelligence. The skills you’ll learn in this program are universal and may help prepare you for success and longevity in your professional career.
+Here are a few of the benefits of our computer science program:
+Our courses are taught by experienced
+faculty members
+who are leaders in their fields.
+You can join one of our cyber- or IT-focused
+student organizations
+like the computing club or Upsilon Pi Epsilon (the international
+honor society
+for IT-related majors).
+See Courses & Program Info
+View a complete list of program courses, credit opportunities, and more.
+View Computer Science Program Courses
+This program requires a total of
+120 credits
+.
+42 Required Major Credits
+: Review the required major courses outlined below or
+view the recommended course sequence
+to progress through this program.
+41 General Education Credits
+: Review the options available to fulfill the 41 credits of
+general education coursework
+for bachelor's degrees.
+37 Elective Credits
+: Review the
+course catalog
+or
+Schedule of Classes
+to help you select elective courses.
+Required Major Courses
+Introduction to Discrete Structures
+(3 Credits, CMSC 150)
+Fundamentals of Programming and Software Development
+(3 Credits, CMSC 115)
+Object Oriented Programming
+(3 Credits, CMSC 215)
+Introduction to Database Systems
+(3 Credits, CMSC 220)
+Computer Systems and Architecture
+(3 Credits, CMSC 310)
+Data Structures and Analysis
+(3 Credits, CMSC 315)
+Software Engineering Principles and Techniques
+(3 Credits, CMSC 345)
+Operating Systems
+(3 Credits, CMSC 412)
+Artificial Intelligence Systems Development
+(3 Credits, CMSC 427)
+Design and Analysis of Computer Algorithms
+(3 Credits, CMSC 451)
+Major Specialization Courses
+Take three courses (9 credits) chosen from a specified group of courses. We have outlined a set of specialization course recommendations grouped by topic under
+Explore Specialization Recommendations
+.
+Capstone Course
+Computer Science Capstone
+(3 Credits, CMSC 495)
+Related Required Courses
+The following required courses (6 credits) may be applied to general education requirements:
+Introduction to Programming in Python
+(3 Credits, CMSC 105)
+Introduction to Statistics
+(3 Credits, STAT 200)
+The following required course (4 credits) may be applied to elective requirements:
+Calculus I
+(4 Credits, MATH 140)
+Explore Specialization Recommendations
+As part of the computer science major’s 9-credit specialization requirement, you will take a complete set of courses in one of the following specializations: artificial intelligence development, cloud engineering, network security, software development, or web and game development.
+Please pay close attention to course prerequisites.
+AI Developer
+Foundations of Data Science
+(3 Credits, DATA 300)
+Foundations of Machine Learning
+(3 Credits, DATA 430)
+Artificial Intelligence Solutions
+(3 Credits, ARIN 460)
+Cloud Engineering
+Cloud Technologies
+(3 Credits, CMIT 326)
+Fundamentals of Microsoft Azure
+(3 Credits, CMIT 336)
+Mastering the AWS Cloud
+(3 Credits, CMIT 426)
+Network Security
+Fundamentals of Networking
+(3 Credits, CMIT 265)
+Network Security
+(3 Credits, CMIT 320)
+Threat Management and Vulnerability Assessment
+(3 Credits, CMIT 421)
+Software Development
+Take any combination of three upper-level courses chosen from ARIN, CIFS, CMIT, CMSC, CYOP, DATA, or WDDE disciplines.
+Web & Game Development
+Game Design and Development
+(3 Credits, CMSC 325)
+Please note: This course may require
+graphics- and computing-intensive technology/equipment
+.
+Web Programming
+(3 Credits, CMSC 340)
+Full-Stack Web Development
+(3 Credits, CMSC 440)
+Review Technology Requirements
+For some of the upper-level cybersecurity and IT courses in this program, you will need equipment that meets the following specifications. Courses in
+graphics- or computing-intensive disciplines
+may require a higher processing speed, more RAM, and/or better screen resolution.
+Hardware Requirements
+CPU: Intel core i-5, AMD Ryzen 5, or Apple M1 or higher
+Cores: 4 cores or higher
+Storage: 512 GB or higher
+RAM: 16 GB or higher
+Display/monitor: 13" or higher
+Graphics: 1280×720 (HD) or higher
+Accessories: Keyboard, mouse/trackpad, camera, microphone and speakers
+Ports: USB-C, HDMI
+High-speed Internet connection: Ethernet or Wi-Fi
+Operating System
+Choose one of the following:
+Windows 11
+MacOS 15 or higher
+Software Requirements
+Microsoft 365 or equivalent
+Current web browser (Chrome, Firefox, Edge, Safari)
+Antivirus software
+Adobe Acrobat PDF Reader
+Search Course Catalog
+These requirements are for students who enroll in the
+2026–2027 academic year
+. For prior year requirements, visit our catalog archive.
+Read the Catalog
+Bachelor’s Degree Requirements
+In addition to the specific course requirements outlined on each bachelor’s degree webpage, UMGC maintains certain requirements for all bachelor’s degrees.
+See Degree Requirements
+Gain Relevant Experience for an In-Demand, High-Tech Career
+In the 21st century, most corporations and government organizations rely on computers to process their data, organize their workplaces, and conduct their business. An online degree in computer science will signal to employers that you have crucial skills in critical thinking, software engineering, structured programming, operating systems, and algorithmic analysis.
+Our program directors refresh and update the curriculum regularly, with a focus on helping students achieve the following:
+Analyze Problems
+Analyze a complex computing problem and apply principles of computing and other relevant disciplines to identify solutions.
+Identify Solutions
+Design, implement, and evaluate a computing-based solution to meet a given set of computing requirements in the context of the program’s discipline.
+Communicate Effectively
+Communicate effectively in a variety of professional contexts.
+Make Informed Judgments
+Recognize professional responsibilities and make informed judgements in computing practice based on legal and ethical principles.
+Engage as a Leader
+Function effectively as a member or leader of a team engaged in activities appropriate to the program’s discipline.
+Apply Theory
+Apply computer science theory and software development fundamentals to produce computing-based solutions.
+Advance Your Tech Career
+This degree program is designed to help you prepare for computer science careers in many industries, including data processing, healthcare, information security, finance, and more. Potential job titles include computer scientist, software engineer, database administrator, and computer systems architect.
+UMGC courses are taught by experienced faculty and address skills and competencies that are highly valued by today’s employers.
+Tyrone A., Martinsburg, WV
+15%
+Job Growth
+Job openings for software developers, quality assurance analysts, and testers are projected to grow 15 percent from 2024 to 2034, much faster than the average for all occupations.
+Source: U.S. Bureau of Labor Statistics | “Occupational Outlook Handbook” | Last Reviewed: April 1, 2026
+#1
+Best Tech Job
+IT manager is listed as the top technology job of 2026 by U.S. News & World Report.
+Source: U.S. News & World Report | "Best Technology Jobs" | Last Reviewed: April 1, 2026
+Practice Real-World Skills in Your Computer Science Courses
+Throughout the degree program, your instructors will assign hands-on coursework that will help you prioritize real-world skills and career-focused experience. In past courses, students have been able to complete the following projects:
+Write a short research paper describing how concepts such as RISC, pipelining, cache memory, and virtual memory have evolved over the past 25 years to improve system performance.
+Design a relational database to satisfy specific business rules and requirements. Submit an Entity Relationship Diagram (ERD) and the associated detailed documentation describing the database design and structure.
+Benchmark the behavior of the Java implementations of different sorting algorithms, e.g., Quick Sort, Bubble Sort, Insertion Sort, Heap Sort, Radix Sort, Bucket Sort, Selection Sort, Merge Sort, Shell Sort, Bucket Sort.
+Explore UMGC Computer Science Insights
+Gain insight from our faculty and delve deeper into a range of topics.
+Thinking Like a Hacker
+Explore how thinking like a hacker improves security.
+In the Media: Cyber Roundup
+UMGC presents a roundup of cyber-related articles.
+5 Ways to Stay Cyber Safe Online
+In recognition of Cybersecurity Awareness Month, learn about the steps to take to protect your digital security with experts from UMGC.
+Previous
+Next
+You might be interested in similar programs
+Compare All Programs
+Current Program
+Computer Science
+Bachelor of Science
+Computer Networking & Cybersecurity
+Undergraduate Certificate
+Computer Information Systems
+Bachelor of Science
+Compare All Programs
+FAQs
+Get answers to questions that current and prospective students are asking about program admission, credibility, student organizations, and more.
+What is an online bachelor’s degree in computer science?
+In the online computer science degree program, students can learn to plan, design, develop, and optimize computer software and systems for commercial and government environments. UMGC's online computer science degree is a 120-credit, state-of-the-art program designed with input from employers, industry experts, and scholars. The program provides students with opportunities for professional development and strong foundational skills in programming languages, software development, complex algorithms, database systems, data structures, and artificial intelligence.
+How long does it take to get an online bachelor's degree in computer science?
+In the 120-credit computer science program, courses are offered year-round. The
+time it will take you to complete your computer science degree
+will depend on several factors, including your goals, how many
+transfer credits
+you have, your course load each semester, and whether you are able to benefit from one or more of our
+fast paths to credit
+, including
+credit for prior learning
+and
+credit for military education and training
+.
+How much does an online bachelor's degree in computer science cost?
+Tuition rates for the computer science major are very competitive and appear at the top of this page. We offer a low in-state rate for Maryland residents and a reduced tuition rate for military service members and their spouses and dependent children. We also offer financial aid,
+scholarships for those who qualify
+, an
+interest-free monthly payment plan
+, and
+no-cost digital materials
+in place of most textbooks to help make your computer science degree even more affordable.
+What background do I need to get an online bachelor's degree in computer science?
+You do not need any background or experience in computer science to apply for and graduate with an online bachelor’s degree in computer science. As long as you meet our
+undergraduate admission requirements
+, you can enroll in this program.
+Are any certifications needed for the online bachelor's degree in computer science?
+You do not need any prior certifications to enroll in or complete this program.
+What UMGC student organizations are available to computer science students?
+IEEE Student Chapter at UMGC (Technology & Computing)
+The Institute of Electrical and Electronics Engineers (IEEE)-UMGC student chapter provides members with experience and growth opportunities in the field of technology and computer science through various events such as seminars and competitions. In addition, this chapter also provides networking assistance to students by connecting them with professionals in various fields.
+Current students can
+obtain an IEEE membership
+if they are enrolled at least half-time at UMGC in a program of study in an IEEE-designated field. The designated fields (as defined by IEEE) are engineering; computer sciences and information technology; physical sciences; biological and medical sciences; mathematics; technical communications; education; management; and law and policy.
+The group also has an
+IEEE Student Branch at UMGC CareerQuest group
+that is open to any student, alumnus, staff member, or faculty member who is interested in supporting the chapter or attending chapter events.
+Please email
+ieee@umgc.edu
+for more information.
+Upsilon Pi Epsilon (Computing & Technology Disciplines)
+Upsilon Pi Epsilon, the international honor society for the computing and IT disciplines, is designed to promote the computing and information sciences and to encourage the enhancement of knowledge in the field. Upsilon Pi Epsilon is open to both undergraduate and graduate students who are pursuing a degree in the computing and information science disciplines. Membership is by invitation only.
+Undergraduate membership is open to students majoring in one of the computing disciplines. Students must have completed at least 45 credit hours towards their degree, including 30 or more credits at UMGC in courses assessed using the standard letter grading system (A–F), and at least 15 credits from information technology and computer science courses. Students need to have a cumulative GPA of a 3.5 or higher and a GPA of 3.5 or higher in all coursework taken from the information technology and computer science courses.
+Graduate student membership is open to students pursuing one of the following degrees: MS in cloud computing systems, cyber operations, cybersecurity management & policy, cybersecurity technology, data analytics, digital forensics & cyber investigation, or information technology (with a concentration in software engineering or systems engineering). To qualify for graduate-level membership, you must have completed at least 50% of credits at UMGC toward your degree, with a cumulative GPA of 3.5 or higher.
+For more information, please email
+upe@umgc.edu
+.
+Women in Cybersecurity (WiCyS)
+The Women in Cybersecurity (WiCyS) Student Chapter at University of Maryland Global Campus aims to build a community within UMGC that promotes women’s education, participation, and leadership in the field of cybersecurity. It is available to graduate or undergraduate students, alumni, faculty, and staff members. Interested students and alumni are invited to join the
+Women in Cybersecurity (WiCyS) group on CareerQuest
+.
+I would say learning at UMGC is a partnership, but it goes beyond that. They understand what we have to do, and how we have to try to accommodate both being a lifelong learner and military student.
+Britney B., North Augusta, SC
+BS in Computer Science

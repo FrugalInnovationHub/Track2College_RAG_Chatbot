@@ -1,0 +1,75 @@
+OU Search Ignore Start Here
+OU Search Ignore End Here
+Admissions
+At York University, you'll have more opportunities to shine
+. W
+e are intentionally small to create an environment where every student can thrive.
+Follow your dreams, explore your passions, and be immersed in the transformative environment
+ of Christ-centered education.
+Apply Now
+Explore Programs
+Residential Students
+Life at YU is full of opportunities to shine as a student, an athlete, and a performer.
+You'll have more opportunities to make your mark on campus. More opportunities for
+ amazing academic experiences and extracurricular adventures all while pursuing your
+ passions and faith.
+Freshmen & First-Year Students
+We have a very simple application process that is free and doesn't require an essay.
+Explore Admissions Process
+Transfer Students
+The application is free and admission is available on a rolling basis for all semesters.
+Explore Transfer Admissions
+International Students
+Making the bold decision to study away from home can be life-changing. Apply to YU
+ and find a home away from home.
+Explore International Admissions
+Military & Veteran Students
+We are honored to provide opportunities for veterans and military-eligible students.
+ Submit an application for YU, for free, along with your GI Bill® benefits at www.va.gov.
+Explore Military and Veteran Admissions
+Admitted Students
+You've completed the admissions process, what's next? Find more resources and important
+ dates!
+Admitted Student Info
+Mission Statement
+The mission of York University is to transform lives through Christ-centered education
+ and to equip students for lifelong service to God, family and society.
+Online Students
+York University Online is a great choice for non-traditional students, working adults,
+ degree-finishers, and those looking to improve their knowledge base, enhance their
+ professional skills, or boost their careers.
+Graduate Students
+Reach the next level and expand your horizon with our master's programs designed for
+ adult learners. Advance your career and skill set while maintaining balance in other
+ areas of your life.
+Graduate Admissions
+Online Undergraduate Students
+YU's online bachelor degree programs are great for students who are transferring in
+ credits and/or are wanting to include credits from other college programs to engage
+ in degree completion.
+Online Undergrad Admissions
+Dual-Credit Students
+Students who take dual credit or early enrollment classes with York University while
+ in high school find it to be a cost-effective way to earn college credit.
+Explore Dual-Credit
+GI Bill® is a registered trademark of the U.S. Department of Veterans Affairs (VA)
+OU Search Ignore Start Here
+Back to Top
+OU Search Ignore End Here
+OU Search Ignore Start Here
+OU Search Ignore End Here
+OU Search Ignore Start Here
+Data Sort Tables JS
+<script>
+ $(document).ready(function() {
+ $('#directory-list').DataTable( {
+ "pageLength": 25,
+ "order": [[ 1, "asc" ]]
+ } );
+ } );
+</script>
+OU Search Ignore End Here
+OU Search Ignore Start Here
+Insert google analytics here
+Google tag (gtag.js)
+OU Search Ignore End Here

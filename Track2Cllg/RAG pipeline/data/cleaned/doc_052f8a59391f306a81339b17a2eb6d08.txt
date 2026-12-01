@@ -1,0 +1,201 @@
+menu pill original
+Apply Now
+Visit UT Martin
+Request Info
+News
+Events
+OneSpace
+<li class="fade-in"><a href="/campus-map" aria-label="link to a campus map" >Campus Map </a></li>
+
+ <li> <a href="/about-ut-martin">About UT Martin</a></li>
+<li> <a href="/about-utmartin/leadership">University Leadership </a></li>
+ 
+ 
+ <li> <a href="/about-utmartin/mission-values">Mission & Values </a></li>
+ 
+ 
+ <li> <a href="/strategicplan">Strategic Planning </a></li>
+Directory
+Offices & Services
+My UTMartin
+<input type="text" class="" id="search" name="search"
+ placeholder="Sqwuak at me bro...">
+Academics
+Majors And Programs
+Academic Support
+Global Learning
+Library
+Academic Calendar
+Academic Catalog
+Admissions & Aid
+Apply Now
+First-Year
+Transfer
+Graduate
+Returning Student
+International
+Meet Your Admissions Counselor
+Parent and Family
+Admissions Staff
+Financial Aid and Scholarships
+Campus Life
+Health & Safety
+Student Involvement
+Life in Martin
+Campus Recreation
+Residence Life and Housing
+About UT Martin
+At A Glance
+Office of the Chancellor
+University Leadership
+Strategic Plan
+Athletics
+Alumni
+ & Giving
+Interdisciplinary Studies
+Request Info
+Apply Now
+PROGRAM TYPE
+Undergraduate
+DEGREE
+BIS
+DEPARTMENT
+Interdisciplinary Studies
+COLLEGE
+Education, Health, and Behavioral Sciences
+Your Key to Completing Your Degree on Your Terms
+Thinking of going back to school to finish your degree? A Bachelor of Interdisciplinary Studies from UT Martin can give you the well-rounded foundation you need to elevate your future and bring your career goals to life. This program offers the freedom to explore a wide range of subjects and the opportunity to tailor your studies to your specific areas of interest.
+Program Highlights
+100% Online or On-Campus coursework is available
+Accept up to 60 hours of non-college credit including Military, Portfolio, DANTES, and CLEP
+Career Opportunities
+Banking
+Corporate Administration
+Military positions
+Public Safety
+Sales
+Program Recognition
+#2 BIS Online Program in the Nation from Bestcollegereviews.org
+#2 in the nation among interdisciplinary studies degree programs by BestValueSchools.org
+Why Finishing a Bachelor's Degree Matters
+Job hunting will take half as long
+You'll have more earning power
+You'll be less likely to be unemployed
+An increasing number of job openings require a four-year degree
+Source:Pew Research Center
+Academic Program Requirements
+Required Courses
+Take the next step in your path to UT Martin.
+REQUEST INFO
+<section class="--call-to-action-bar ">
+
+ <div class="--container-normal --Accent-top-right">
+ <div class="bar">
+ <div class="change-indicator --left-horizontal"></div>
+ <div class="bar-title">
+ Take the next step in your path to nursing at UT Martin.
+ </div>
+ <div class="bar-buttons">
+ <a href="/request"><button class="clear">REQUEST INFO</button></a>
+ </div>
+ </div>
+ </div>
+ </section>
+Work with an advisor to design a set of courses tailored to your career goals.
+Transfer up to 60 hours of non-college credit including military, DANTES, CLEP and Portfolio credit hours.
+Explore courses across all of our academic departments, including agriculture and applied sciences; business and global affairs; education, health and behavioral sciences; engineering and natural scie
+UT Martin combines an interdisciplinary environment with a hands-on approach to learning that will prepare you to hit the ground running after graduation.
+Explore Similar Programs
+A SMALL-TOWN UNIVERSITY
+for
+PEOPLE
+with
+BIG
+ DREAMS.
+Because we’re part of the University of Tennessee System, UT Martin allows you to take advantage
+ of
+ one of the lowest costs of attendance in the state. And with small class sizes and low
+ student-to-teacher ratios, you won’t just be another face in the crowd—you’ll be a valued member
+ of
+ the Skyhawk community.
+#20
+UT Martin students’ satisfaction with their entire educational experience ranked first in the latest survey among Tennessee public universities.
+0%
+Percentage of UT Martin alumni residing in Tennessee after graduating.
+123:1
+UT Martin offers an intimate learning environment with a low student/faculty ratio.
+<section class="--cta-fullscreen">
+
+ <div class="--overlay-fulldiv">
+ <div class="--cta-fullscreen-container">
+
+ <div class="--cta-fullscreen-callout">
+ <div class="--cta-fullscreen-callout-title">
+ From here, <span class="text-orange"><br> fly highest. </span>
+ </div>
+ <div class="--cta-fullscreen-callout-blurb">
+ &nbsp;
+ </div>
+ </div>
+ <div class="--cta-fullscreen-button">
+
+ <a class="--no-underline" href="/apply"><button class="clear-white">Apply Now</button></a>
+
+ </div>
+ </div>
+
+ </div>
+ </section>
+ <section class="program--cta">
+ <div class="program--cta-border">
+ <div class="program--cta-container">
+ <div class="--utm-icon">
+ <img src="/_imgs/_icons/UT Martin Stacked Shortcut-reversed.png" alt="">
+ </div>
+ <div class="program--cta-callout">
+ <div class="program--cta-callout-title">
+ From here, <span class="text-orange"><br> fly highest. </span>
+ </div>
+ </div>
+ <div class="program--cta-button">
+
+ <a href="/apply"><button class="clear-white">Apply Now</button></a>
+
+ </div>
+ </div>
+
+ </div>
+ </section>
+template-joinus
+<div class="--joinus-title">COME FLY WITH US</div>
+the
+PERFECT PLACE
+to
+SPREAD YOUR WINGS
+The University of Tennessee at Martin is a vibrant learning community
+ that combines big-school opportunities with a friendly, small-town feel.
+ Take advantage of top-quality academics that will give you the support you need to soar.
+Visit UT Martin
+Let us take you on your own personal guided tour of our beautiful campus.
+Schedule a Visit
+Apply Now
+You’ll look great in blue and orange! Start your application today.
+Apply Today
+Request Info
+We're here to help you every step of your college search. Connect with us.
+Learn More
+Interdisciplinary Studies
+CONTACT:
+Laurie Green
+P:
+(731) 881-7701
+E:
+lgreen14@utm.edu
+LOCATION:
+332A Gooch Hall
+The University of Tennessee at Martin
+Martin, TN 38238
+INTRANET:
+Onespace
+Swiper JS
+✎ Markup

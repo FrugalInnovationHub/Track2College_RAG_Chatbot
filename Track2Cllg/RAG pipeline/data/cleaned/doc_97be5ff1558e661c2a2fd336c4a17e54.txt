@@ -1,0 +1,334 @@
+Digital Forensics Degree
+Release your digital investigation skills. Adopt the investigator's mindset, solve mysteries, and master artifact discovery with Digital Forensics at Champlain College.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Nationally Recognized
+Champlain College is designated a National Center of Academic Excellence in Cyber Defense and Digital Forensics.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Division of Information Technology & Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Become the Digital Detective Companies Need Now
+Cybercrime costs businesses over $6 trillion annually—and
+they’re desperately seeking skilled professionals who can find and stop these threats.
+At Champlain, you’ll work on actual cases for government agencies and businesses from day one, using the same tools professionals use—graduating with the experience employers are willing to pay top dollar for.
+What is Digital Forensics?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Digital Forensics is like being a digital detective. You’ll learn to find hidden evidence on computers, phones, and networks that others can’t see. This fast-growing field has more jobs than qualified people to fill them, with positions in law enforcement, government agencies, corporations, and security firms. Our program gives you the exact skills these employers need, from collecting digital evidence to testifying in court cases.
+Why study Digital Forensics at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, you’ll start working with real digital forensics tools in your first semester—not just reading about them in textbooks. While students at other colleges wait years to touch actual forensic equipment, you’ll already be:
+Working on real cases for the Department of Justice, Department of Defense, and Secret Service
+Learning in a lab recognized by the U.S. Department of Defense
+Building a resume that makes employers take notice
+Connecting with government agencies that hire our students before they even graduate
+Our 100% job placement rate and $73,056 average starting salary for recent graduates prove our approach works.
+What will I learn while studying Digital Forensics?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will:
+Find hidden evidence
+– Recover deleted files, track digital footprints, and uncover the truth
+Conduct professional investigations
+– Follow proper procedures that ensure evidence holds up in court
+Secure digital systems
+– Identify security gaps before hackers can exploit them
+Analyze complex data
+– Turn technical findings into clear reports that non-experts can understand
+Use professional tools
+– Master the same software and equipment used by law enforcement and security firms
+Sign up for more information!
+"
+*
+" indicates required fields
+Different by Design
+01
+REAL CASES, REAL RESULTS
+Work on actual investigations in our state-of-the-art forensics lab with clients including the Department of Justice, Department of Defense, and Secret Service. Build your resume with experience that matters to employers.
+02
+NATIONALLY RECOGNIZED PROGRAM
+Our Digital Forensics program is officially designated as a Center of Digital Forensics Academic Excellence (CDFAE)  by the U.S. Department of Defense and a
+Center of Academic Excellence (CAE)
+in Cyber Defense Education by the National Security Agency—credentials that set our graduates apart.
+03
+90% EMPLOYMENT SUCCESS
+Our Digital Forensics graduates from our Class of 2023
+found career-relevant employment within six months of graduation
+, with an
+average starting salary of $73,056
+. That’s the Champlain difference.
+Facts & Stats
+80%
+of Digital Forensics majors in the Class of 2025 were either employed or continuing their education just six months after graduation.
+$72,500
+Median starting salary for Champlain College Digital Forensics graduates in the Class of 2025 within six months of graduation.
+29%
+Projected job growth for Information Security Analysts between 2024–2034, according to the
+U.S. Bureau of Labor Statistics
+.
+Sample Courses in the Digital Forensics Degree
+Check out some of the hands-on courses in the program. Our Different by Design curriculum means you’ll be in classes in your major right away.
+FOR 100
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Introduction to Cybercrime & Digital Forensics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 100
+Introduction to Cybercrime & Digital Forensics
+Students in this course will be presented concepts from white collar and cyber crime arena. The topics may include identify theft, fraud, cyber terrorism, hacking, cyber bullying, child pornography and sexual exploitation, testimony, civil and criminal litigation. Students will learn best practices with hands-on experience in identifying and preserving digital evidence.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 230
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Operating System Forensics I
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 230
+Operating System Forensics I
+This course explores more advanced topics and methodologies for examining digital evidence. Topics taught in this class include File System Forensics, Computer Operating System Forensics and Mobile Device Forensics. Students are challenged to work individually and in groups to examine and prepare detailed reports showing the relevance of digital evidence to mock cases. This course presents a higher level of technical detail and will balance theory and hands-on aspects for conducting digital forensic examinations.
+Prerequisites
+Complete FOR-120 with a grade of C or better
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 370
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+File System Forensics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 370
+File System Forensics
+File systems are the underlining structures of hardware systems and are used as a method of storing and organizing computer files and their data. Students will gain a practical knowledge of the elements of digital forensics as it relates to parsing and understanding file system structure and use.
+Prerequisites
+FOR 230 with C or better & any intro level programming class (CSI 1xx)
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+FOR 440
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Network Forensics and Threat Hunting
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+FOR 440
+Network Forensics and Threat Hunting
+An organization’s network is always at risk of being compromised. Students will learn how to find threats and eliminate them by mastering the practical and theoretical aspects of traffic analysis and network forensics as it applies to enterprise investigations. Students will collect and analyze of evidence from different network sources such as firewalls, routers, DNS & DHCP services, Host/Network IDS, and logs. Starting with basic network packet capture analysis, detection of abnormal activity, and covert communication channels to lateral movement, students will apply Threat Hunting to follow the footprints of a threat actor.
+Prerequisites
+Complete FOR-350 or SEC-350 with a C or better.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Digital Forensics major.
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with a Digital Forensics degree?
+Our program prepares you for high-demand, high-paying roles such as:
+Digital Forensics Investigator
+Incident Response Specialist
+E-Discovery Analyst
+Cybersecurity Consultant
+Law Enforcement Technical Specialist
+Corporate Security Analyst
+If you told me in high school that I would be accepted for a job with the federal government by my sophomore year [of college], I wouldn’t have believed you. But in 2020, I signed a two-year contract with the Department of Defense for doing cybersecurity.
+Nick Spanos ’22
+,
+Digital Forensics Major
+More About Me
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+Nick Spanos
+Class of 2022
+School/Division
+Division of Information Technology & Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Class
+2022
+Pronouns
+He/Him/His
+Home State
+Florida
+Internships
+Leahy Center, Technical Intern of Online Safety & Cybersecurity
+Favorite Class
+Operating System Forensics
+Why Champlain for studying Digital Forensics?
+With the Leahy Center and Champlain being federally recognized for their excellence in digital forensics, it became very clear that Champlain was the school for me. Other colleges don’t boast the same hire rate straight out of college. If you told me in high school that I would be accepted for a job with the federal government by my sophomore year, I wouldn’t have believed you. But in 2020, I signed a two-year contract with the Department of Defense for doing cybersecurity.
+What projects have you worked on in classes that you’ve found particularly rewarding or useful?
+My public speaking class helped me not only become a better speaker, but also a better presenter. I never knew how to properly end a presentation besides with “So yeah, thank you.” I didn’t have good openings either. The class has helped strengthen my stage presence and my writing ability, which has carried over into my presentations for other classes.
+Describe your internship experience.
+I was a Technical Intern of Online Safety & Cybersecurity at the Leahy Center. This involved researching cyber threats targeting local businesses around Vermont, and creating materials for these businesses with information about different attacks and how to defend against them. I landed this internship my first semester of my first year, so I was building skills in the classroom as I went through the internship. The classes helped with the internship and vice-versa, as my internship introduced me to new concepts that we covered deeper in class.
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Person’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+National Recognition
+DC3 Designation
+Recognized as a National Center of Digital Forensics Academic Excellence (CDFAE) by the U.S. Department of Defense Cyber Crime Center (DC3), Champlain College meets or exceeds the standards set by the DC3 and produces highly sought-after graduates in digital forensics and cybersecurity.
+NSA Designation
+A National Center of Academic Excellence (CAE) in Cyber Defense Education as designated by the National Security Agency (NSA), Champlain College’s cybersecurity courses, curriculum, and practices meet the criteria established by the NSA and federal partners such as the FBI and the Department of Defense.
+TODO: ONLY display if there is a callout cta
+<div class="row callouts-cta">
+ <div class="col-12 text-center">
+ <a href="#" class="btn btn-tertiary"><span class="btn-tertiary--arrow"><i class="fa-sharp fa-solid fa-arrow-right"></i> </span>Optional Callout Button</a>
+ </div>
+ </div>
+Digital Forensics
+Latest News from The View
+Ideas
+Is Computer Forensics the Same as Digital Forensics?
+Ideas
+What Does a Digital Forensic Investigator Do?
+Ideas
+What Is Digital Forensics? Definition and Applications
+Ideas
+How to Get Into Digital Forensics: Education, Skills, and Career Paths
+Ideas
+What Can You Do With a Degree in Digital Forensics? Career Paths to Explore
+Ideas
+Is Computer Forensics the Same as Digital Forensics?
+Ideas
+What Does a Digital Forensic Investigator Do?
+Ideas
+What Is Digital Forensics? Definition and Applications
+Ideas
+How to Get Into Digital Forensics: Education, Skills, and Career Paths
+Ideas
+What Can You Do With a Degree in Digital Forensics? Career Paths to Explore
+If we need pagination
+If we need navigation buttons
+<i class="icon fa-sharp fa-regular fa-angle-left" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-angle-right" aria-hidden="true"></i>
+You might also be interested in these…
+Based on your interest in the Digital Forensics degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Computer Networking & Cybersecurity Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Earn real-world experience with real clients in computer networking and cybersecurity at Champlain College, and prepare yourself for a vital role protecting society from cyber threats.
+Computer Science & Innovation Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Help create the digital future. Free your creativity, do real work right away, and fuel your passion for technology and innovation.
+Applied Mathematics Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Use math to tell stories, crack real-world issues, explore diverse applications, and gain problem-solving skills for future success in many industries.
+Criminology & Criminal Justice Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Don’t just study criminal justice — get experience in the field. Start your career journey at Champlain today, making communities safer and building a more just system.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Computer Science Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Analyze problems, develop software systems, and use a variety of tools to evaluate computer programs and bring your innovations to realization in the Computer Science minor.
+Criminal Justice Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Justice at all levels is a keystone of a functional society. Learn the criminal justice process at multiple levels and how your knowledge of this system can benefit your career.
+Cybersecurity Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn to develop and understand the security components of technology environments. Find solutions for networking and security problems while balancing business concerns and technical issues.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Cybersecurity, Computer Science & Technology
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Solve everyday problems to build a better future with one of these tech-centered majors.
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Law & Society
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Want to uphold a system of justice through meaningful public service? Check out these majors that revolve around “doing good.”
+Humanities & the Sciences
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+The born educator, the team player, the change maker, the advocate. Which of these human-centered majors fits you career goals?
+Business & Analytics
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Drive change at the intersection of information and impact with one of these majors.
+Pre-College Summer Program: Cybersecurity & Digital Forensics Academy
+The Cybersecurity & Digital Forensics Academy offers students an in-depth learning experience in the field of cybersecurity and digital forensics. Students work together to solve real digital forensics problems faced by law enforcement agencies all over America and gain hands-on learning experience from veterans of the cybersecurity industry in this pre-college summer program.
+This program is designed for students entering grades 10–12 and recent high school graduates.
+Learn More on the Pre-College Summer Program Website
+TODO: ONLY display if there is a callout cta
+<div class="row callouts-cta">
+ <div class="col-12 text-center">
+ <a href="#" class="btn btn-tertiary"><span class="btn-tertiary--arrow"><i class="fa-sharp fa-solid fa-arrow-right"></i> </span>Optional Callout Button</a>
+ </div>
+ </div>
+More Inside
+Digital Forensics Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Release your digital investigation skills. Adopt the investigator's mindset, solve mysteries, and master artifact discovery with Digital Forensics at Champlain College.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Get hands-on learning from the first semester, covering digital forensics, cybersecurity, and mobile device analysis. Study abroad options available.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn from expert digital forensics instructors who have real-world experience as authors of books, software, and national and international best practices.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+A degree in Computer & Digital Forensics provides valuable learning outcomes for aspiring professionals.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

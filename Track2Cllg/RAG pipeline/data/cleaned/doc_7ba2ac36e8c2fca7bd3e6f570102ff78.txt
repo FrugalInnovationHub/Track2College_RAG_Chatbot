@@ -1,0 +1,12 @@
+<div aria-live="polite" class="fall-application-banner" role="status">
+ Undergraduate and Graduate programs are still accepting applications for Fall 2026. <strong>Apply now to reserve your spot.</strong>
+ </div>
+Select Your Program:
+Undergraduate
+Graduate/Doctoral
+Partnership/Dual Enrollment
+Other/Non-Degree
+Questions?
+Show Application Descriptions
+Contact Us:
+admissions@franciscan.edu

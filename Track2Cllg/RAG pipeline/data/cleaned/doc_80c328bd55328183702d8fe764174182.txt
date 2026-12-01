@@ -1,0 +1,152 @@
+Human Resources Major
+About our program
+Get directly admitted to our College of Business Administration and start your business classes on day one. As a human resources major, you’ll learn to become a vital part of shaping an organization’s culture and enhancing employee satisfaction.
+Here, you’ll study employee relations, compensation, benefits and workplace law from experienced professionals who are committed to your growth. And, we’ll challenge you to think broadly and lead confidently. Our
+Business Leadership
+concentration within this major equips students with the strategic, interpersonal and analytical skills essential for leadership roles across industries.
+Now, more than ever, the world demands business professionals who are not only good at what they do but who are honest, transparent and ethical. At Marquette, ethics and social responsibility will permeate everything you learn and do — we’ve been offering a values-based business education since 1910.
+Dr. E. J. and Margaret O’Brien Hall, College of Business Administration
+You might like human resources if you:
+Have strong organizational communication skills
+Are adept at ethical decision making
+Enjoy working with and motivating others
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Business Administration
+At our College of Business Administration,
+you'll
+help shape an ethical future for business while you focus on career skills, applied learning,
+collaboration
+and leadership development. Your career preparation is bolstered by our strong internship program
+,
+and 82% of our students
+participate
+in it.
+Image on the right
+What can you do with a major in human resources from Marquette?
+Most of our human resources graduates go directly into the workforce. Here’s where some of our recent graduates landed.
+Amazon
+Baird
+Boeing
+Epic
+Fromm Family Foods
+Kohl’s
+Navistar
+Notre Dame School of Milwaukee
+Tribus
+Wintrust
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Spaces to learn
+Internships and experience
+Competitions
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Opened in 2023, O'Brien Hall is our
+state-of-the-art
+, community-building space. Designed to foster collaboration between Marquette Business students and industry, our building emphasizes innovative spaces where
+you're
+immersed in experiential learning and creative solutions. Here, future
+accountants
+team with aspiring marketers, and next-generation bankers map balance sheets with up-and-coming developers.
+Internships and experience
+Our location in Milwaukee provides you with instant access to guest speakers, corporate visits and internships. In fact, during your junior year,
+​
+y
+​
+ou’ll participate in our one-on-one mentoring program and be paired with an executive from a Milwaukee-area firm who’ll help you start your career network.
+Our students have recently completed internship experiences at:
+Uline
+Direct Supply
+Clarios
+Baird
+Aldi
+GE Healthcare
+Jewelers Mutual Group
+Johnson Controls
+EY
+(Ernst & Young)
+PwC (PricewaterhouseCoopers)
+Explore our internship experiences.
+Competitions
+Enter a business competition and apply your knowledge and conceptual understanding to real-world problems. From financial analysis to supply chain to real estate and more, competitions put you head-to-head with teams from other universities and let you practice skills that translate directly to your career.
+Plus, when you're on the Marquette team, you'll end up winning
+more often than not
+.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program sophomore year and you’ll complete a combination of leadership courses and experiences that prepare you to be the driver of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Our full-time international business director and advisers make an international experience simple for human resources majors. You'll be able to choose from more than 50 programs in close to 30 countries, with
+credit-earning opportunities
+ranging from weeklong to semester-long experiences and business course work.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

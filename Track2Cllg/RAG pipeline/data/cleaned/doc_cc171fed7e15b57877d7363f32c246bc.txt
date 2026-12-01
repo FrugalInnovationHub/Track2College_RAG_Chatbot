@@ -1,0 +1,136 @@
+Civil Engineering Major
+About our program
+Get directly admitted to our College of Engineering and start engineering from your first day of classes. You’ll get lots of hands-on experience here — in class, state-of-the-art labs, internships and co-ops, research, design competitions, club activities and more.
+As a civil engineering major, you’ll learn to create environments that combine innovation with utility. You’ll dive into areas like infrastructure design, environmental sustainability and urban planning. Here, you get to learn from experts who are not only academics but also seasoned professionals dedicated to mentoring the next generation of engineers. The College of Engineering also offers two concentrations to
+all engineering majors
+: aerospace engineering and, in collaboration with the College of Business Administration, applied supply chain, engineering and technology (ASCEnT), if you want to expand your skill set in either of those areas.
+And because everything we do is grounded in ethics and values, you’ll be equipped not just with technical knowledge, but with a forward-thinking approach that will help you improve communities.
+Engineering Hall, College of Engineering
+You might like civil engineering if you:
+A
+re strong in math and science
+A
+re interested in problem-solving
+H
+ave a creative, imaginative mind
+L
+ike to build things
+See what classes you'll take here
+Benefits you’ll find at Marquette's College of Engineering
+In the College of Engineering, you’ll feel connected — to your classmates, your accessible professors, our alumni mentors and 500+ companies across 30+ states that engage with our college, many of which are involved with our century-old co-op program that provides you opportunities to engineer before you graduate.
+Image on the right
+What can you do with a major in civil engineering from Marquette?
+Though some of our graduates go directly to graduate school or law school, most typically work as structural, environmental, construction, geotechnical, transportation and hydraulic engineers. Here’s where some of our recent graduates landed.
+ABB
+Baxter & Woodman Consulting Engineers
+Black & Veatch
+Collins Engineers
+Graef
+Hunzinger Construction Co.
+J.H. Findorff & Son
+Kapur
+Kimley-Horn and Associates
+Mortenson Construction
+Opus Group
+R.A. Smith
+Hands-on learning for career success
+While you’re here at Marquette, preparing you for what’s next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be The Difference.
+Nav tabs
+Spaces to learn
+Co-ops and internships
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Where
+better
+to learn engineering than a masterpiece of engineering?
+Designed entirely around the needs of the student, Engineering Hall is designated as one of the most innovative places on campus.
+Its five floors are each dedicated to solving complex problems and answering questions that we are faced with today and tomorrow. And with over 30 labs,
+you’ll
+have plenty of inviting spaces waiting for your exploration,
+creativity
+and innovation.
+Co-ops and internships
+For more than 100 years, the College of Engineering has been offering co-ops and internships to offer you employment experience while you are still in school. We work with over 500 leading industry partners to provide you with a head start on your career though real-world work. Here are just a few of our partners:
+Arco
+Findorff
+Jacobs
+McShane Construction
+Opus Group
+Explore our co-op and internship experiences.
+Undergraduate research
+As an undergrad, you can team up with a faculty member or research group to discover new information in areas of engineering that really fascinate you. Here are the areas our faculty and students are researching now:
+Construction engineering
+Environmental and water resources engineering
+Structural engineering and structural mechanics
+Transportation engineering and materials
+Read about some of our summer researchers
+.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program as early as your freshman year and you’ll complete a combination of leadership courses and experiences that prepare you to be the drivers of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Expand your engineering education with a semester abroad. Study program course work at prestigious universities from around the world. Other international opportunities are available for engineering students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

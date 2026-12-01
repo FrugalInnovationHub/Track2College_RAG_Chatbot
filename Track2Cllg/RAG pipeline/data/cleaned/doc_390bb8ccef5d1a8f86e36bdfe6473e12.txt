@@ -1,0 +1,21 @@
+.entry-header
+Meta
+/End Meta
+hAtom Checks
+hAtom Requirement - Author
+hAtom Requirement - Date
+/End hAtom Checks
+The Content
+Career Services
+For Students & Faculty
+For Community Partners & Employers
+For Alumni
+Career & Job Search Resources
+Internship Opportunities
+Campus Office Location
+Hardee’s Student Union
+Room 110
+#13 on the campus map
+Email the Office of Career Development & Leadership at:
+career@ncwu.edu
+.entry-content

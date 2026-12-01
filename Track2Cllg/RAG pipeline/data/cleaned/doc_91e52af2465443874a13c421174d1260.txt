@@ -1,0 +1,156 @@
+Bachelor of Science in Business Administration in Information Systems & Technology
+Business Analytics (Information Systems & Technology, B.S.B.A.)
+Strome College of Business
+Department of Information Technology & Decision Sciences
+Request Info
+Apply
+Degree Level
+Undergraduate
+Degree Type
+Bachelor's
+Delivery Modes
+Online
+On-Campus
+About this Program
+Old Dominion University offers a Bachelor of Science in Business Administration degree in Information Systems and Technology with a major in business analytics. The Business Analytics major is a unique major that integrates a functional area of business with computer expertise. It is a major that develops skills in the use of the computer as a decision-making tool and provides expertise in a business field in which these skills can be applied. The modern business employer is looking for graduates who have more than just a degree in a particular functional area. They are looking for students who have multiple skills which allow them to serve their company in many ways. Business Analytics provides the training needed to develop those skills.
+FORM: HEAD SECTION
+THIS SCRIPT NEEDS TO BE LOADED FIRST BEFORE wforms.js
+FORM: BODY SECTION
+Request for Information
+Earn your degree online with ODUGlobal
+Program Highlights
+You will receive a fully integrated business degree combined with advanced data and quantitative analysis
+Courses use multiple data platforms such as Excel, Arena, SAS and SPSS, Tableau, and R programming
+Double majors are accommodated with other business disciplines that allow students to complete program with minimal additional coursework
+Major areas of statistics and management science techniques, such as simulation, optimization, forecasting, and visualization individually explored in senior level coursework
+Featured Courses
+Full Course Catalog
+BNAL 406
+View full course description for
+Advanced Spreadsheet-Based Data Analytics
+This course introduces students to the use of advanced data modeling in spreadsheets and self-service business…
+BNAL 406
+Advanced Spreadsheet-Based Data Analytics
+This course introduces students to the use of advanced data modeling in spreadsheets and self-service business intelligence tools to analyze data and make business decisions in Excel. Power Pivot and the DAX language are used to extract meaningful information from large data sets. Power Query is introduced as an ETL tool, and the Power BI Desktop is used for visualization purposes. These topics are then applied to analyze problems in predictive analytics. Examples include advanced multiple regression and classification techniques in data mining. Prerequisites: A grade of C or better in BNAL 301, BNAL 306, and a declared major in the University or permission of the Dean's Office.
+BNAL 415
+View full course description for
+Advanced Business Analytics/Big Data Applications
+This course addresses advanced business analytics techniques and the application of such techniques to large data sets.…
+BNAL 415
+Advanced Business Analytics/Big Data Applications
+This course addresses advanced business analytics techniques and the application of such techniques to large data sets. Some alternative business analytics strategies are introduced. Descriptive, predictive, and prescriptive models are included. Topics covered in this course include data visualization and exploration, cluster analysis, and developing and calibrating predictive models for big data. Applications of multivariate, logistic, and probit regression to business analytics are discussed. Software packages such as SAS/JMP/SPSS may be used. Prerequisites: A grade of C or better in BNAL 306 and a declared major in the University or permission from the Dean's Office.
+BNAL 476
+View full course description for
+Simulation Modeling and Analysis for Business Systems
+Simulation modeling is an integral part of the analytics revolution, enabling the creation of models that can represent…
+BNAL 476
+Simulation Modeling and Analysis for Business Systems
+Simulation modeling is an integral part of the analytics revolution, enabling the creation of models that can represent the variability that exists in many real business systems. This course covers the theory and application of simulation modeling, with an emphasis on how simulation provides predictive and prescriptive analytics to support business decision-making. Topics include simulation fundamentals, the project life-cycle, model development, input and output analysis, verification and validation, and the presentation of a simulation study. We utilize a major commercial simulation software package for assignments and class projects. Prerequisites: OPMT 303 with a grade of C or better and BNAL 306 with a grade of C or better, senior standing and a declared major in the University or permission of the Dean's Office.
+Full Course Catalog
+Requirements
+What are the requirements to apply for Bachelor of Science in Business Administration in Information Systems & Technology at ODU?
+Students entering the Bachelor of Science in Business Administration program in Bachelor of Science in Business Administration in Information Systems & Technology should meet the minimum university requirements for
+Undergraduate Admission
+.
+More Program and Degree Requirements
+Transfer
+At ODU, we understand that as a transfer student you have unique needs that require a wide array of campus resources. The Center for Advising Administration and Academic Partnerships aims to create a transfer inclusive culture that supports the successful...
+Transfer Info
+Careers
+Check out these ideas from
+ODU's Center for Career & Leadership Development
+and the
+Occupational Information Network (O*NET)
+. A median salary is a midpoint of what people typically earn—half of those surveyed earned above the median salary, and half earned below.
+Budget Analysts
+Examine budget estimates for completeness, accuracy, and conformance with procedures and regulations. Analyze budgeting and accounting reports.
+$78,680
+Median Salary
+Logistics Analysts
+Analyze product delivery or supply chain processes to identify or recommend changes. May manage route activity including invoicing, electronic bills, and shipment tracing.
+$78,740
+Median Salary
+Market Research Analysts and Marketing Specialists
+Research market conditions in local, regional, or national areas, or gather information to determine potential sales of a product or service, or create a marketing campaign. May gather information on competitors, prices, sales, and methods of marketing and distribution.
+$76,950
+Median Salary
+Financial Analysts
+Conduct quantitative analyses of information affecting investment programs of public or private institutions.
+$99,430
+Median Salary
+Alumni Careers
+Dollar Tree HQ
+Norfolk-Souther HQ
+Newport News Shipbuiding
+US Navy
+KPMG
+Cost
+Cost Estimator
+Tuition is charged per credit hour. Amounts shown are tuition only and do not include mandatory fees, technology-delivered course fees, course-specific fees, books, housing, meal plans, or other costs. Campus-based students may take technology-delivered or online courses. Tuition is based on student classification. Fees for technology-delivered courses and other costs are listed on the
+ODU tuition and fees page
+.
+Active Duty Military Rate
+$250
+/ Cost Per-Credit
+Virginia Resident
+$281
+/ Cost Per-Credit
+Technology Delivered Courses Outside Virginia and/or the United States
+$453
+/ Cost Per-Credit
+Non-Resident
+$972
+/ Cost Per-Credit
+Ways to Save
+Here are a few ways for you to save on the cost of attending ODU.
+For more information visit University Student Financial Aid
+.
+Scholars
+Tanner Scholars and others available through Strome and the University
+Internships
+Internships with major employers in region are abundant
+Take the
+Next Step
+Start Application
+Request Info
+Visit Campus
+Life at ODU
+Contact
+Weiyong Zhang
+Professor & Chair
+757-683-3571
+wyzhang@odu.edu
+2072 CONSTANT HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Ali Ardalan
+Professor
+757-683-6789
+aardalan@odu.edu
+2056 CONSTANT HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Contact
+Undergraduate Admissions
+757-683-3685
+office
+757-683-3255
+fax
+admissions@odu.edu
+1004 Rollins Hall
+Norfolk, VA
+23529
+Contact
+International Admissions
+757-683-3701
+office
+757-683-3651
+fax
+intladm@odu.edu
+2006 Dragas Hall
+Norfolk, VA
+23529
+Related Programs
+Information Systems & Technology (B.S.B.A.)
+Database Administration (Information Systems & Technology, B.S.B.A.)
+Network Engineering (Information Systems & Technology, B.S.B.A.)

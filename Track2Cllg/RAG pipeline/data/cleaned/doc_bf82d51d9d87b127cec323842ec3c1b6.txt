@@ -1,0 +1,398 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+History, BA
+History is the exploration of the thoughts, aspirations, and achievements of every human life. As historians, our role is to sift the accumulated records of history through research. As the record of the past grows, we each make sense of it in our own way.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the History Department
+End Title
+List
+Title
+Interim Dean of Humanities and Education; Professor, Creative Writing
+End Title
+Text
+Maura MacNeil
+mmacneil@nec.edu
+603.428.2304
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Bachelor of Arts in History?
+What Can You Do with a Bachelor of Arts in History?
+Study Away Trip 2024
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Bachelor of Arts in History Program Overview
+At New England College, history students apprentice as researchers, analysts, and communicators. They also have the opportunity to witness history in the making: Every four years, the presidential campaign season begins in New Hampshire and reminds us that America was born in the towns and woods of New England.
+Young historians have numerous opportunities to study abroad as part of the Bachelor of Arts (BA) in History program at NEC. As they grow in the profession, our journeyman students often choose to apply their skills in the area of public history. Internships in historical societies, living history sites, and political campaigns are just a few of the ways young historians can gain experience and confidence.
+Studying history can help build the tangible skills required for successful citizens of the world. The ability to find and retrieve information is only the beginning. History students can also develop their language skills and improve their ability to analyze, synthesize, and convey information effectively. They also have the added joy of exploring the cumulative thoughts and actions of millions of people of all races, creeds, and nationalities that, taken together, constitute the story of humankind. A major in history connects today’s students with those who’ve lived before.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+BA in History
+Program Highlights
+Encompassing
+Research-Based
+Holistic
+Explore ancient and modern history and examine U.S. history pre- and post-1877.
+Develop the research skills necessary to construct context around key historical events.
+Our liberal arts curriculum approaches history from a cultural perspective.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Bachelor of Arts in History?
+A Bachelor of Arts in History degree can help individuals gain a more thorough understanding of modern society by studying key historical events. It can also allow people to develop vital skills, such as critical thinking, that can be applied in many different professional situations.
+BA in History Learning Outcomes
+Individuals studying for a Bachelor of Arts in History will typically build competencies in:
+Exploring key ancient civilizations, such as China, Greece, Egypt, and Italy
+Examining globalization through key modern eras and movements
+Understanding American history’s roots and growing pains
+Exploring the U.S. ascent into a post-Civil War global superpower
+Developing key research methodologies
+Cultivating skills associated with thorough essay writing and literature reviews
+Forging connections between history and an individual’s own journey
+Exploring the theories and controversies surrounding the interpretation of key historical events
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor of Arts in History?
+Earning a history degree can help students develop a skill set that applies to a wide swath of career paths. Understanding history can help students apply important context to many different fields and positions.
+Historian
+$72,890*
+Writer
+$73,690*
+Archivist
+$57,120*
+*Salary data from the U.S. Bureau of Labor Statistics as of May 2023
+End Content
+End Dynamic Text
+Dynamic Slider
+Title
+Study Away Trip 2024—Scotland
+End Title
+Swiper
+wrapper
+Slide > Figure
+End Slide > Figure
+Slide
+Slide > Figure
+Education and History students travel to Scotland for a Study Away trip.
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+Dr. Jessica Morris, Associate Professor of Education at NEC
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+End Slide > Figure
+End Slide
+Slide > Figure
+Education and History students travel to Scotland for a Study Away trip.
+End Slide > Figure
+end wrapper
+End Swiper
+pagination
+end pagination
+nav button
+end nav button
+End Dynamic Slider
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+History, BA
+Location(s):
+Henniker Campus
+Major Requirements
+(50 credits)
+Survey Sequence
+Select one History Survey Sequence:
+HS 1110 - The Ancient World
+Close
+HS 1120 - The Modern World
+Close
+Or
+HS 1160 - U.S. History to 1877
+Close
+HS 1170 - U.S. History since 1877
+Close
+Research Seminar
+Choose one course from the following:
+HS 3390 - Seminar in American History
+Close
+HS 3490 - Seminar in European History
+Close
+HS 3590 - Seminar in Global History
+Close
+Core Courses
+HS 1950 - From Acorn to Oak
+Close
+HS 2980 - Historical Methods
+Close
+HS 4910 - Internship in History
+Close
+HS 4930 - Senior Thesis I
+Close
+HS 4940 - Senior Thesis II
+Close
+HS 4950 - Senior Thesis III
+Close
+Elective Requirements
+Choose any history electives (2000+ level) for a total of 20 credits.
+HS 2010 - Colonial America
+Close
+HS 2030 - Revolutionary America
+Close
+HS 2210 - America at War
+Close
+HS 2250 - Slavery in New England
+Close
+HS 2270 - Golden Age of Piracy
+Close
+HS 2410 - The Middle Ages
+Close
+HS 2450 - The Age of Absolutism
+Close
+HS 2490 - Europe Since World War I
+Close
+HS 2510 - The Atlantic World
+Close
+HS 2550 - The Global Reformation
+Close
+HS 3990 - Topics in History
+Close
+HS 4810 - Directed Study in History
+Close
+HS 4830 - Independent Study in History
+Close
+Note:
+* An internship of four to twelve credits is required for the History major. All of those credits will count toward the 120 required for the BA, however only 4 credits will apply toward the major.
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Dr. Craig Gallagher
+End Title
+Content
+Assistant Professor, History
+Office: Spaulding 109
+Email:
+cgallagher1@nec.edu
+Professional Website:
+craig-gallagher.com
+Recent Awards and Press
+Recent Press
+“‘Them that are Dispersed Abroad’: the Covenanters and their Legacy in North America, 1650–1776” in
+The Scottish Historical Review
+, December 2020
+“Country, Crown and Kirk: Scottish Anti-popery in the British Atlantic World, 1550–1715” in
+Against Popery: Britain, Empire, and Anti-Catholicism
+, University of Virginia Press, 2020
+Recent Awards
+W. M. Keck Foundation Research Fellowship, Huntington Library, San Marino, CA
+New England Regional Fellowship, Massachusetts Historical Society, Boston, MA
+John D. Rockefeller Library Research Grant, Colonial Williamsburg Foundation, Williamsburg, VA
+Educational Background
+PhD in History, Boston College
+MA in Transnational History, Central Michigan University
+BA (Hons) in History, University of Strathclyde
+Research Interests
+American history
+British history
+Native American history
+History of capitalism
+History of religion
+Academic labor Issues
+Bio
+Craig Gallagher came to NEC after teaching in the Global History program at Boston College (BC). Having earned an honors distinction as an undergraduate in his native Scotland, Craig first moved to the United States in 2009, where he discovered his love for the history of Early America, including the colonial, revolutionary, and early Republic eras. As a PhD student at BC, he further developed his research interests in the histories of capitalism and religion, and combined them in his dissertation (and now book-in-progress) on the role that Scottish religious refugees in the late 1600s played in reforming the imperial institutions of the British Empire in the decades prior to the American Revolution. Craig has developed this project thanks to research fellowships from some of the most prestigious archives in the world, and recently published a cutting-edge article, drawn from his book manuscript, in The Scottish Historical Review, the leading journal in the field of Scottish history.
+Craig’s wide-ranging research interests allow him to offer classes to NEC students on a multitude of topics, including early and modern American history; British history; Native American and African American history; and the histories of capitalism, religion, and slavery.
+In addition to his research and teaching background, Craig was also previously a content editor for Adam Matthew Digital as part of their project to digitize primary sources related to the American colonial era to make them available online to students and faculty alike. He is also currently an examiner for the AP US History exam, a member of the board of incorporators for the Canterbury Shaker Village in Canterbury, NH, and with his wife, a long-term volunteer puppy raiser for Guiding Eyes for the Blind. If you see a man working with a trainee guide dog on campus, that is probably Craig.
+End Content
+Title
+Dr. Kyrie Kowalik
+End Title
+Content
+Lecturer, Political Science
+Office: Spaulding House
+Phone:
+603.428.2591
+Email:
+kkowalik@nec.edu
+Recent Press
+Co-author of “Receptive or Restrictive: A Comparative Analysis of Local Refugee News Coverage in the United States” in the
+Journal of Immigrant & Refugee Studies
+, 2021
+Co-author of “The Global Refugee Crisis” in
+Peace Review
+, 2017
+Author of “Defining Refugees in Terms of Justice” in
+Peace Review
+, 2017
+Educational Background
+PhD in Global Studies; University of Massachusetts, Lowell
+MA in Political Science, University of New Hampshire
+BA in International Studies and Spanish, Allegheny College
+Research Interests
+My research analyzes immigration trends, crime rates, media coverage of immigrant groups, and immigration policy.
+Bio
+Kyrie Kowalik came to NEC in the fall of 2019. She began as an adjunct professor and has transitioned into a full-time role teaching Political Science. Before coming to NEC, Kyrie acted as an adjunct professor for the University of Massachusetts, Lowell, where she also acted as the Emerging Scholars Program Coordinator. In this role, she worked to guide students through year-long research projects with faculty mentors. She also had the opportunity to act as the International Studies Association program chair assistant for the 2019 annual conference, where she assisted in organizing a conference program of over 3,000 attendees. Her research has been published in Peace Review and the Journal of Immigrant and Refugee Studies. She has also presented her research at numerous conferences, including the annual conferences for the International Studies Association, the American Political Science Association, and the New England Political Science Association. Before beginning her career in academia, Kyrie acted as the Grants Analyst for FIRST, a K–12 STEM nonprofit in Manchester, New Hampshire, where she distributed grants to participating teams. She also spent some time working for Habitat for Humanity, Nonprofit Vote, and the International OCD Foundation. On occasion, she also acted as a ballot inspector for the City of Manchester. When she is not teaching at NEC, Kyrie spends her time teaching dance at Miss Kelsey’s Dance Studio, where she has taught since 2014. She also enjoys spending time with her family and beloved chocolate lab, Brady, or taking virtual dance classes through Broadway Dance Center.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the BA in History program?
+Full-time students typically complete NEC’s Bachelor of Arts in History program in four years.
+How is the Bachelor of Arts in History program structured?
+NEC’s Bachelor of Arts in History program requires completion of 120 credits, as follows:
+Survey Sequence Courses (8 credits)
+Research Seminar Course (4 credits)
+Core Courses (18 credits)
+Degree-Related Elective Courses (20 credits)
+Liberal Arts & Science Core Curriculum Courses (42 credits)
+General Electives (28 credits)
+What are the benefits of a Bachelor of Arts in History degree?
+Earning a History degree can help students develop a flexible skill set that they can apply to a wide range of educational, creative, and research-driven professions. The degree can also equip them with a better understanding of modern global society through the study of past events.
+How do I enroll in the BA in History program?
+You can enroll in NEC’s Bachelor of Arts in History program by applying directly on the university website. NEC doesn’t charge an application fee, and it doesn’t require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Understanding the past can lead to a brighter future. Learn how NEC’s BA in History program can help you lay the foundation for your professional journey.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

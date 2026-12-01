@@ -1,0 +1,25 @@
+Admissions
+Home
+Admissions
+Admissions Quick Links
+University of Providence Admissions
+The University of Providence Board of Trustees voted on October 27, 2026, to conclude the University’s educational operations at the end of the 2026–2027 academic year. The University’s final day of instruction will be August 20, 2027, at the conclusion of the summer term.
+Until then, we remain committed to serving our community and supporting our students. If you are interested in applying for the final academic terms,
+please contact our Admissions team for an application and additional information.
+Have questions? Contact us!
+<div class="modal-only up__modal-close" tabindex="0"><span class="x-close">✕</span> <span class="close">close</span></div>
+<img class="modal-only bios__block-image" src="" alt="" />
+<div class="modal-only bios__block-departments">
+</div>
+Admissions Office
+Email
+<span class="modal-only"></span>
+406-791-5202
+<div class="bios__block-more open-modal col-sm-1-1 modal-hide">
+ Read More
+ </div>
+<div class="bios__territories modal-only">
+
+ <span>Territories: </span>
+ </div>
+<div class="modal-only bios__block-bio wysiwyg"></div>

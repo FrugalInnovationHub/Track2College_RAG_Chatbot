@@ -1,0 +1,40 @@
+Home of the
+Utah State Aggies
+<p class="text-white xl h3 text-uppercase">Utah State University</p>
+<i class="fa-solid fa-circle-play fa-2x text-white" aria-label="Play/Pause Background Video" tabindex="0">&nbsp;</i>
+Utah State University has three residential campuses, 30 locations across the state, and nationally ranked online degree programs. USU is affordable, accessible and waiting for your application.
+<div class="row flex-container mb-5">
+ <div class="p-1 col-12">
+ <div class="bg-warning p-3 text-center offset-lg-column">
+ <ouc:div label="topOrange" group="everyone" button="787" break="break"><ouc:editor wysiwyg="yes" csspath="/z-omniupdate/css/edit-main.css" parag="no"/><h2 class="h1 text-white">$1,000 to Qualifying New Students</h2>
+ <p class="lead text-white">$1,000 Aggie Advantage Grant to new students who submit the 2025-26 FAFSA. <a href="/admissions/scholarships/aggie-advantage.php">Learn more</a>.&nbsp;</p></ouc:div>
+ </div>
+ </div>
+ </div>
+<div class="row">
+Apply
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-check fa-stack-1x text-primary">&nbsp;</i>
+The first step to life as an Aggie is only a few clicks away.
+Apply to USU
+Degrees
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-graduation-cap fa-stack-1x text-primary">&nbsp;</i>
+Explore 300+ undergraduate degree and certificate options.
+Find a Degree
+Cost & Aid
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-money-bill-wave fa-stack-1x text-primary">&nbsp;</i>
+You can afford college. Learn about tuition, scholarships and aid.
+Calculate Cost
+Events
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-calendar-alt fa-stack-1x text-primary">&nbsp;</i>
+Join other prospective students at a Utah State event.
+Attend an Event
+Utah State University has 30 campus locations across the state and nationally ranked online degree programs. USU is affordable, accessible and waiting for your application.
+Learn what it means to be an Aggie by
+speaking with a current student
+or by
+watching them share their USU experiences
+at events, classes, and more.

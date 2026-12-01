@@ -1,0 +1,13 @@
+.entry-header
+Application Requirements
+Before you apply, check what’s required and review our admissions policies.
+First-Year Requirements
+Learn what’s needed if you’re applying as a first-time college student.
+Transfer Requirements
+See the academic and application expectations for students transferring from another institution.
+International Requirements
+Review additional steps and documentation for international applicants.
+Admission Policies
+Get an in-depth look at our requirements, review process, and commitment to integrity.
+View Our Policies
+.entry-content

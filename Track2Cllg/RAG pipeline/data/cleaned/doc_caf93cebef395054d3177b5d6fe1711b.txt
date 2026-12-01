@@ -1,0 +1,37 @@
+Breadcrumb Section
+Breadcrumb
+End Row
+End Container
+End Breadcrumb Section
+Apply to NMSU Today
+2027 Undergraduate Application
+We are currently accepting applications for the Spring, Summer, and Fall 2027 semesters
+.
+Use this application to apply to any campus in the NMSU system - Doña Ana Community College, NMSU Alamogordo, NMSU Grants, NMSU Las Cruces (Main Campus) and NMSU Global Campus.
+First-year (Freshmen) Students, Undergraduate Transfers, and undergraduates seeking readmission apply here.
+Apply for 2027
+<div class="col-lg-4">
+ <h2 class="h3">2026 Undergraduate Application</h2>
+ <p>
+ <strong>We are still accepting applications for the Fall 2026 semester</strong>.
+ </p>
+ <p>Use this application to apply to any campus in the NMSU system - Do&#241;a Ana Community College, NMSU Alamogordo, NMSU Grants, NMSU Las Cruces (Main Campus) and NMSU Global Campus.</p>
+ <p>First-year (Freshmen) Students, Undergraduate Transfers, and undergraduates seeking readmission apply here.</p>
+ <a class="btn btn-primary btn-wide transition-3d-hover" href="https://apply.nmsu.edu/apply/?sr=2aac9be0-0a39-4653-a691-ebbfe6b2b3b9">Apply for 2026</a>
+ </div>
+Common App
+Undergraduate applicants to NMSU's main campus can apply using Common App.
+Common App is a non-profit membership organization that supports all students, and those who support them, through the college admission process.
+NMSU on Common App
+FAQ Section
+Icon Block
+Dual Credit Application
+If you are a New Mexico high school student applying to the NMSU Dual Credit Program, please apply through the NMSU campus where you plan to take classes.
+Doña Ana Community College
+NMSU Alamogordo
+NMSU Grants
+NMSU Las Cruces (Main Campus)
+Icon Block
+Graduate Programs
+Looking to apply to a graduate program? Visit the Graduate School for more information.
+Explore the Graduate School

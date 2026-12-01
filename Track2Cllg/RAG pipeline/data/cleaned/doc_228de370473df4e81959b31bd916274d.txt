@@ -1,0 +1,230 @@
+Breadcrumbs
+Home
+Academics
+Computer Science
+Hero
+Computer Science
+Undergraduate
+Body Content
+Build technology that changes lives
+As a
+Computer Science major
+at Simmons University, you’ll learn to think critically, logically, and abstractly. You’ll gain a deep understanding of computing theory and concepts, as well as an ability to integrate theory with practice.
+In Simmons' Computer Science program, you'll write software that improves quality of life, create dynamic and powerful websites, design and implement systems, and develop new technologies. Through both foundational and advanced courses focused on operating systems and technology development, you’ll learn to solve highly technical problems at the forefront of innovation.
+Some topics you'll study include:
+Computer systems
+Cybersecurity
+Data science
+Information security
+Structure and organization of computer programming languages
+Software engineering
+Simmons also offers an accelerated
+Computer Science + Library and Information Science (3+1)
+degree program. We also have an
+online Bachelor’s degree in Computer Science
+for adult learners.
+Internships and research opportunities in Boston
+Hands-on research experience is a key part of your science education at Simmons. As a major in Computer Science, you'll have the opportunity to engage in research as early as your first year. Many students also complete internships. You can gain experience in industry, government, nonprofit, or academic settings. Often, an internship can lead directly to a job after graduation.
+You’ll also benefit from networking opportunities that connect you with professionals and organizations in your chosen field. As a Simmons student, you’re part of the National Center for Women & Information Technology Academic Alliance.
+If you’re academically outstanding and highly motivated, you’ll also have the opportunity to produce a rigorous thesis as the culmination of a two-semester project, beginning with a preparatory semester of independent research.
+What can you do with a bachelor’s degree in Computer Science?
+With a Computer Science degree, you can pursue many rewarding career paths. You will make a difference by helping to solve real-world, complex problems in areas including global communications, healthcare, public policy, scientific discovery and exploration, and climate change.
+You can work in programming, web development, software development, and system support. Other options include network administration, database design, and computer security. You can also focus on application development and software engineering.
+Expandable Section
+Program Requirements
+Required Core Courses (36 credits)
+Computer Science majors complete all of the following:
+CS110
+Foundations of Information Technology
+4
+CS112
+Introduction to Computer Science
+4
+CS221
+Database Management Systems
+4
+CS232
+Data Structures
+4
+CS245
+Computing Systems
+4
+CS330
+Structure and Organization of Programming Languages
+4
+CS332
+Algorithms
+4
+CS335
+Software Engineering
+4
+MATH210
+Discrete Mathematics
+4
+MATH or STATS Course Requirement (4 credits)
+Majors will complete ONE Mathematics or Statistics course numbered 118 or above.
+Electives (8 credits)
+Majors will complete TWO courses chosen from the following:
+CS214
+Data Interoperability
+4
+CS227
+Computer Networks
+4
+CS321
+Web-Centric Programming
+4
+CS327
+Cybersecurity
+4
+CS334
+Special Topics in Computer Science
+4
+CS350
+Independent Study
+4
+CS370
+Internship
+1
+Minor Requirements
+Web Development
+This option provides a strong technical background for anyone wishing to develop web-based applications.
+Students will learn HTML, JavaScript/ES6+, Node.js, and database design and implementation, as well as the network infrastructure upon which web applications are built, including security considerations.
+CS110
+Foundations of Information Technology
+4
+CS112
+Introduction to Computer Science
+4
+CS221
+Database Management Systems
+4
+CS227
+Computer Networks
+4
+CS321
+Web-Centric Programming
+4
+Software Development
+This option provides an introduction to software development and programming. It is appropriate for anyone who is considering a major in Computer Science or who is interested in application programming.
+The curriculum includes:
+CS112
+Introduction to Computer Science
+4
+CS221
+Database Management Systems
+4
+CS232
+Data Structures
+4
+CS330
+Structure and Organization of Programming Languages
+4
+CS335
+Software Engineering
+4
+Open
+A custom-designed minor consisting of five courses may be proposed by students to achieve their specific goals. Faculty members are available to help students design this minor. The Computer Science and Information Technology faculty must approve the final proposal.
+Learning Objectives
+Learning Objectives — Computer Science
+Understand the fundamental concepts and theory of computing and their application to solving real world problems.
+Express ideas orally, in writing, and the “languages” of the discipline.
+Master current and cutting edge technologies including programming languages, algorithms, databases, systems analysis, web based technologies, networks, security and hardware.
+Think abstractly, logically, clearly, and critically.
+Work in groups both as a participant and as a leader.
+Relate theory to practice.
+Be lifelong learners and able to teach yourself.
+Understand the ethical, legal, and social implications of technology.
+Become gainfully employed in technology related jobs and/or prepared for graduate study.
+Flexible Components
+Spotlight on Computer Science Students and Alums
+View All News
+Simmons Students Honored at Bell Ringer Awards
+Two Merit Awards were presented to Simmons University students at the PR Club of New England’s 58th Annual Bell Ringer Awards. Communications student Nevaeh Berenato ’26 was recognized for the article, “Concert Review: Maruja Protests with Punk at the Sinclair,” (The Simmons Voice, September 2025). The students of Studio 5 were recognized for “Elevating Pediatric Airway Health Awareness & Expertise.”
+Awards and Honors
+Students Bring Machine Learning to STEM Research
+This summer, the STARS (Summer Training in Academic Research at Simmons) 2026 Scholars program paired students and faculty across STEM (science, technology, engineering, and math) disciplines to collaborate on research projects. The projects lasted six weeks, culminating in student poster presentations at the end of June. This year, the students were challenged to investigate ways that machine learning could be applied to faculty research.
+Research
+Congratulations to the 2026 SURPASs Scholars
+Nine undergraduate scholars from disciplines across Simmons have been selected to join the Summer Undergraduate Research Program at Simmons (SURPASs). From May to June, students will receive funding and mentorship to support their independent research. The six-week program includes workshops and research presentations, culminating in a student showcase in June.
+Awards and Honors
+Mentorship
+Research
+Six Students Selected for the 2026 Senior Scholar Award
+Six graduating seniors have been selected for the prestigious Senior Scholar Award at Simmons University. Sponsored by the Provost’s Office and the Office of Research and Fellowships, the Senior Scholar Award recognizes outstanding scholarly research and creative works across a variety of disciplinary fields.
+Awards and Honors
+Commencement
+Mentorship
+Research
+Senior Profile
+50 Years of Computer Science at Simmons: Breaking Glass Ceilings
+This year, Simmons celebrates 50 years since the establishment of the Bachelor’s in Computer Science (BS). We spoke to faculty about how computer scientists shaped the computer science program at Simmons, and how a women-centered university can uniquely prepare students to enter a male-dominated field.
+Simmons History
+50 Years of Computer Science at Simmons: An Origin Story
+This year, Simmons celebrates 50 years since the establishment of the Bachelor’s in Computer Science (BS). We spoke with faculty about the grassroots effort to create the program, and how Simmons was ahead of its time by offering computer science education.
+Science and Technology
+Simmons History
+Congratulations to the 2025 SURPASs Scholars
+Eight undergraduate scholars from disciplines across Simmons have been selected to join the Summer Undergraduate Research Program at Simmons (SURPASs). SURPASs students receive the necessary funding and mentorship to execute an independent research project of their own design.
+Awards and Honors
+Mentorship
+Research
+Computer Science Researchers Develop Humanitarian Software
+As part of Simmons’ Faculty-Student Collaborative Fellowship program, computer science majors Maleehah Africawala ’25, Fayza Beshir ’25, Emily Douglas ’25, and Megan McNamara ’25 worked under the supervision of Professor Nanette Veilleux to develop humanitarian software for Simmons’ REEF Support Center.
+Mentorship
+Research
+Science and Technology
+Senior Profile
+Go to the previous slide.
+Go to the next slide.
+Profiles Section
+Section Heading
+Our Faculty
+Computer Science degree faculty
+Nanette Veilleux
+Professor
+Margaret Menzin
+Professor of Computer Science and Mathematics and Program Director of Mathematical Sciences
+Amber Stubbs
+Associate Professor and Chair of Computer, Data & Mathematical Sciences, and Undergraduate Computer Science & Informatics Program Director
+Denise Carroll
+Assistant Professor of Practice and Director of the Computer Science Online Degree Completion Program
+Go to the previous slide.
+Go to the next slide.
+Related Programs
+Section Heading
+Related Programs
+Undergraduate
+Biochemistry
+BS
+Biostatistics
+Minor
+Communications
+BA
+Computer Science + Library and Information Science (3+1)
+BS, MS
+BS
+MS
+Computer Science: Online
+BS
+Data Science and AI
+BS, Minor
+BS
+Minor
+Information Technology and Cybersecurity
+BS, Minor
+BS
+Minor
+Interaction Design and Web Development
+BA, BS, Minor
+BA
+BS
+Minor
+Mathematical Sciences
+BS, Minor
+BS
+Minor
+Physics
+BS, Minor
+BS
+Minor

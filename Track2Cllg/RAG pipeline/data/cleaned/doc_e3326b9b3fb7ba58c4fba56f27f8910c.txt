@@ -1,0 +1,102 @@
+Apply Now
+Give Now
+Visit Campus
+Apply Now
+Elfsight Popup | Graduate Admissions Virtual Open House
+///// If background field value is set to dark /////
+Undergraduate On-Campus Applications
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+Start the On-Campus Undergraduate Application Process Now
+Start the Undergraduate Readmission Application Process Now
+c--component c--links-columns
+cc--component-container cc--links-columns
+Back to Top
+///// If background field value is set to dark /////
+///// If variation is set to a value /////
+///// Section Title /////
+///// If image orientation field has a value /////
+Undergraduate Admission: Any student enrolled in NCCU seeking to earn a bachelor of arts degree, a bachelor of science degree, or a combination degree offered to undergraduates.
+Readmission: Any student who was previously enrolled at North Carolina Central University but has not been enrolled for a semester or more.
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+///// If background field value is set to dark /////
+NCCU Online/Visiting Student Application (Undergraduate Only)
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+Start the NCCU Online/Distance Education Program Application Process Now
+Start the Visiting Student Application Process Now
+c--component c--links-columns
+cc--component-container cc--links-columns
+Back to Top
+///// If background field value is set to dark /////
+///// If variation is set to a value /////
+///// Section Title /////
+///// If image orientation field has a value /////
+NCCU Online: Through flexible online academic programs, life-changing service-learning opportunities, and influential employer connections, our online students become successful leaders deeply engaged in the world around them.
+Distance Education: Distance education and e-learning instruction use a variety of pedagogical strategies to meet the educational needs of students separated from faculty or resources by time, place, or other circumstances.
+Visiting Student: Visiting undergraduate students may take no more than 12 semester hours of coursework.
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+///// If background field value is set to dark /////
+Graduate Application-NCCU Undergraduate & Alumni Students
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+Start the Graduate Application Process Now
+c--component c--links-columns
+cc--component-container cc--links-columns
+Back to Top
+///// If background field value is set to dark /////
+///// If variation is set to a value /////
+///// Section Title /////
+///// If image orientation field has a value /////
+Graduate Studies: The School of Graduate Studies prepares professionals to advance in their careers while working alongside faculty and professionals to develop strategic critical-thinking skills.
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+///// If background field value is set to dark /////
+M.B.A. Applicants
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+Start the M.B.A. Graduate Application Process Now
+c--component c--links-columns
+cc--component-container cc--links-columns
+Back to Top
+///// If background field value is set to dark /////
+All Other Graduate Applicants
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+Start the Graduate Application Process Now
+c--component c--links-columns
+cc--component-container cc--links-columns
+Back to Top
+How to Apply to NCCU
+If you're ready to apply to NCCU but not sure how to start, check out this instructional video to learn more about the process!
+c--component c--title-and-body-text
+cc--component-container cc--title-and-body-text
+Back to Top
+c--component c--video
+cc--component-container cc--video
+Back to Top
+///// If background field value is set to dark /////
+///// If variation is set to a value /////
+///// Section Title /////
+SACSCOC Statement
+///// If image orientation field has a value /////
+North Carolina Central University is accredited by the Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) to award baccalaureate, masters, educational specialist, and doctoral degrees. North Carolina Central University also may offer credentials such as certificates and diplomas at approved degree levels. Questions about the accreditation of North Carolina Central University may be directed in writing to the Southern Association of Colleges and Schools Commission on Colleges at 1866 Southern Lane, Decatur, GA 30033-4097, by calling
+404-679-4500
+, or by using information available on SACSCOC’s website (
+www.sacscoc.org
+).
+c--component c--banner-callout
+cc--component-container cc--banner-callout
+Back to Top
+t--template t--chaptered-page
+tc--template-container tc--chaptered-page

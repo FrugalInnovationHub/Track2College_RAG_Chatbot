@@ -1,0 +1,181 @@
+Schools & Colleges
+Bulletin
+Degree Programs
+Policies
+Search Academics
+/#pnb
+Home
+CAS
+Programs
+Neuroscience
+/.breadcrumbs-wrapper
+BA in Neuroscience
+Contact
+For contact information, please visit the Undergraduate Program in Neuroscience
+website
+.
+Nervous systems are responsible for our motivations, sensations, memories, and actions, generating the breathtaking variety of behaviors we observe across human and nonhuman animals. But how does a network of interconnected nerve cells—from perhaps a few hundred in small invertebrates to roughly 100 billion in humans—perform this remarkable function? How do healthy human brains generate our conscious experiences, our emotions, our unmatched behavioral complexity, and our near-limitless capacity for forming new memories? How do disorders of and injuries to our nervous systems generate the debilitating symptoms—such as memory loss and paralysis—that affect people with conditions like Alzheimer’s disease or spinal cord damage? And what opportunities—such as novel drug treatments or brain-controlled prosthetics—might we someday use to treat these pathologies?
+The undergraduate major in Neuroscience is motivated by an enthusiasm for exploring these and other questions in the field, alongside an urgency to foster general scientific literacy amidst a constant stream of news stories heralding “life-changing” discoveries. Growing academic interest and popular fascination with the brain signal a dynamic time for the field of neuroscience and inform our two broad goals: to prepare students for careers in neuroscience or other natural sciences in both academia and private industry, and to nurture skills and competencies that apply to these and other postgraduate trajectories, including education, law, public policy, communication, sales and marketing, engineering, public health, and clinical and behavioral therapy.
+Learning Outcomes
+Students who complete the Major in Neuroscience will:
+Master the fundamentals of neuroscience spanning the breadth of the field, from the theoretical to the experimental, and across multiple levels of analysis. For example, how does the functional neuroanatomy of sensory processing support language ability, and/or what cellular features and molecular mechanisms lead to neurodegenerative disorders?
+Write effectively for a scientific audience, which entails synthesizing and citing the scientific literature, writing clearly, concisely, logically, and objectively, and adhering to the conventions of the most common formats in the field (such as grant proposals and research articles).
+Demonstrate competency in the scientific method, evidence-based reasoning, and experimental design, for example, by crafting testable hypotheses, identifying manipulated and measured variables, understanding experimental controls, and differentiating correlational from experimental research.
+Requirements
+All BU undergraduate students, including both entering first-year and transfer students, will pursue coursework in the BU Hub, the University’s general education program that is integrated into the entire undergraduate experience.
+BU Hub requirements
+can be satisfied in a number of ways, including coursework in and beyond the major as well as through cocurricular activities. Students majoring in Neuroscience will ordinarily, through coursework in the major, satisfy BU Hub requirements in Scientific Inquiry I and II, Quantitative Reasoning I and II, Ethical Reasoning, Writing-Intensive, Critical Thinking, Research & Information Literacy, and Teamwork/Collaboration, with opportunities to satisfy several other requirements through electives or research-for-units classes. Neuroscience majors who are on the prehealth track will generally satisfy additional BU Hub requirements in Social Inquiry and The Individual in Community as well. Students can satisfy their remaining BU Hub requirements by selecting from a wide range of available courses outside the major or by completing cocurricular experiences.
+Seventeen 4-unit courses are required for the Neuroscience major. These include seven basic natural science courses that provide an appropriate background for neuroscience, five core neuroscience courses, and five electives. Elective courses are grouped based on whether they fall into one of the three principal domains of neuroscience (Group 1: Neurobiology; Group 2: Cognitive; or Group 3: Computational) or concern non-neuroscience topics but provide useful knowledge or skills for students working toward specific postgraduate paths (Restricted List electives).
+The major carries a Breadth Requirement. Students must complete electives in at least two of the three groups (Groups 1, 2, and 3).
+The major also carries a Research Requirement. Students may complete the Research Requirement in one of three ways:
+Successful completion of CAS NE 102/116 and NE 203/218;
+Successful completion of a 4-unit faculty-mentored independent research course as a junior or senior:
+a. Research in Neuroscience (CAS NE 391, 392, 393, 491, 492, or 493)
+b. Honors Research in Neuroscience (CAS NE 401);
+Successful completion of an upper-level lab elective course from Group 1, 2, or 3.
+A grade of C or higher is required for major units in all courses except for the two Required Basic Science chemistry courses, where a grade of C– or higher is required for major units.
+Required Basic Science Courses (7 total)
+Two courses in chemistry: CAS CH 101 and 102 (or CH 101 and 116; or CH 109 and 110).
+Two courses in physics: CAS PY 105 and 106 (or PY 211 and 212; or PY 241 and 242; or PY 251 and 252).
+Two courses in calculus, computer science, and/or data science, selected from the following options:
+Two calculus courses: CAS MA 123 (or MA 121) and CAS MA 124 (or MA 122).
+One calculus course and one computer science course: CAS MA 121/122/123/124 and CAS CS 111.
+One calculus course and one data science course: CAS MA 121/122/123/124 and CDS DS 110 (or DS 100).
+One course in statistics: CAS NE 212; can alternatively be satisfied with a two-course sequence of CAS MA 115 and 116 (or MA 213 and 214).
+Required Core Courses (5 total)
+Courses marked with an asterisk (*) contain a lab component.
+CAS NE 101, NE 102* (or NE 116*), NE 202, NE 203* (or NE 218*), and NE 204. (Note: NE 102*/116* is a prerequisite for NE 203*/218*.) Students who took CAS PS 231 prior to declaring a major in neuroscience may use that course in place of NE 101. Students who took CAS BI 108 and/or BI 325 prior to declaring a major in neuroscience, or who transferred into BU having taken a BI 108 and/or BI 325 transfer equivalent at their prior university, may use those courses in place of NE 102*/116* and NE 203*/218*, respectively. AP/IB credit for BI 108 cannot be used in place of NE 102. Successful completion of both NE 102*/116* and NE 203*/218* satisfies the Research Requirement. Students who are using previously earned units for BI 108 or BI 325 in place of NE 102*/116* or NE 203*/218* will be required to either conduct research-for-units with a faculty member, or take an upper-level elective with a lab component to satisfy the Research Requirement. Students may not receive units for (1) both CAS NE 101 and PS 231, or (2) both CAS NE 212 and PS 211.
+Upper-Level Electives (5 total)
+Courses marked with an asterisk (*) contain a lab component.
+Choose five courses from the following list. Students must take courses in at least two of the three groups (Groups 1, 2, and 3) to satisfy the Breadth Requirement. Up to two courses may come from the Restricted List (these courses will not satisfy the Breadth Requirement or the Research Requirement). One 4-unit faculty-mentored independent research course completed as a junior or senior can be used as one elective (and will satisfy the Research Requirement).
+Group 1: Neurobiology
+CAS BI 599, NE 230, NE 322*, NE 445*, NE 447, NE 455, NE 481, NE 503, NE 520, NE 525, NE 535, NE 542, NE 556, NE 561*, NE 575, NE 589, NE 594, NE 598, SAR HS 549.
+Group 2: Cognitive
+CAS NE 234, NE 323*, NE 327*, NE 328*, NE 329*, NE 333, NE 337, NE 338, NE 456, NE 490, NE 521, NE 528, NE 529, NE 531, NE 532, NE 544, NE 592.
+Group 3: Computational
+CAS CN 510*, CN 530*, CS 542 (
+or
+CDS DS 340), CS 565*, MA 242, MA 565, MA 573, MA 578, NE 449*, NE 530, NE 593.
+Restricted List Electives (maximum of 2 toward the major)
+CAS BI 203 (
+or
+BI 213
+or
+BI 218), BI 315, CH 203 (
+or
+CH 211
+or
+CH 218), CS 111
+†
+(
+or
+CDS DS 110
+†
+), CS 112, MA 226, MA 416; CDS DS 210; ENG EK 125.
+†
+CS 111 or DS 110 can only be taken as a Restricted List elective if neither was used to satisfy the Required Basic Science calculus/computer science/data science requirement.
+Research-for-unit Electives (maximum of 1 toward the major)
+CAS NE 391, 392, 393, 491, 492, 493, or 401
+Prehealth Students
+Prehealth students majoring in neuroscience should visit the
+Pre-Professional Advising office
+, 100 Bay State Road, 4th floor, as early as possible to discuss prehealth requirements.
+Transfer Courses
+Petitions for approval of transfer courses must be submitted via email to the Undergraduate Program in Neuroscience’s Program Administrator and will be evaluated by the Director. A copy of the original course syllabus must be included with the petition.
+Honors in the Major
+Neuroscience students may pursue honors in the major by completing the year-long Honors Research in Neuroscience sequence of CAS NE 401 and 402, during which they engage in independent neuroscience research in the lab of a faculty member at BU or an approved outside institution. Students may apply in the summer prior to their senior year as long as they meet the GPA requirement (3.4 or higher) and have at least one term or summer of prior research experience in the lab in which they propose to complete their Honors Research. The application consists of a concise research proposal outlining the project to be completed along with consent of the proposed faculty mentor. If approved, students will graduate with Honors in Neuroscience if they successfully complete their year-long research project with grades of B+ or higher in both NE 401 and NE 402, which requires:
+Dedicating 12–16 hours per week to their research project;
+Preparation and submission of a 35-to-50-page honors thesis presenting the research project in the style of a scientific manuscript; and
+Successful defense of the thesis in front of a committee of three faculty members.
+Qualified students who are interested in pursuing Honors Research should visit the Program’s
+undergraduate research page
+prior to their senior year for more information, deadlines, and a link to the application form.
+/.container
+Related Bulletin Pages
+College of Arts & Sciences Departments
+College of Arts & Sciences Courses
+Abbreviations and Symbols
+Beyond the Bulletin
+BU Admissions
+BU Financial Assistance
+College of Arts & Sciences
+/.content-links-container
+/.main
+Programs
+Bachelor of Arts Degree Overview
+Natural Sciences Laboratory Requirement
+Second Language Requirement
+Core Curriculum
+Majors and Minors
+African American & Black Diaspora Studies
+African Studies
+American Studies
+Anthropology
+Archaeology
+Asian Studies
+Astronomy
+Biology
+Biochemistry & Molecular Biology; Biotechnology
+Chemistry
+Cinema & Media Studies
+Classical Studies
+Computer Science
+Minor in the Core Curriculum
+Creative Writing
+Earth & Environment
+Economics
+Editorial Studies
+Education Minors
+English
+European Studies
+Global Medieval Studies
+History
+History of Art & Architecture
+Holocaust, Genocide & Human Rights Studies
+International Relations
+Israel Studies
+Jewish Studies
+Latin American Studies
+Linguistics
+Literary Translation
+Marine Science
+Mathematics & Statistics
+Middle East & North Africa Studies
+Muslim Studies
+Neuroscience
+Philosophy
+Physics
+Political Science
+Psychological & Brain Sciences
+Religion
+Romance Studies
+Science Education
+Sociology
+Urban Studies Minor
+Women’s, Gender & Sexuality Studies
+World Languages & Literatures
+Writing
+Honors in the Major
+Bachelor’s-to-Master’s Programs
+BA-to-MPH
+Educator Licensure
+Sea Education Association
+The Frederick S. Pardee School of Global Studies
+Departments
+Pardee School of Global Studies
+Courses
+Policies
+Academic and Student Resources
+Student Activities
+Terms of Use
+Note that this information may change at any time.
+Read the full terms of use
+.
+related websites
+College of Arts & Sciences
+Accreditation
+Boston University is accredited by the
+New England Commission of Higher Education
+(NECHE).
+/.sub
+/.container

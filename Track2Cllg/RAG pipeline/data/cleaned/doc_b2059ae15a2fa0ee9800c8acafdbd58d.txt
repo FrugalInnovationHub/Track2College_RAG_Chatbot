@@ -1,0 +1,299 @@
+Biomedical Engineering
+Biomedical engineers apply engineering principles to healthcare. Researchers specialize
+ in biomechanics, biomaterials, biomedical optics, tissue engineering, and molecular
+ engineering, advancing therapeutics and diagnostics in cancer, neuroengineering, cardiovascular
+ engineering, regenerative medicine, and orthopedics.
+Apply
+Request Info
+Visit
+Give
+Degrees Offered
+Bachelor of Science in Biomedical Engineering, B.S.B.M.E.
+Master of Science in Biomedical Engineering, M.S.B.M.E.
+Doctor of Philosophy, Ph.D.
+20/1
+Student to Faculty Ratio
+298
+Students Enrolled (2024)
+56
+Degrees Awarded (2023)
+93%
+Graduate Employment Placement Rate
+$92,023
+Average Salary
+$7.4M
+Research Awards (2023)
+Career Outlook
+Our personalized approach not only enhances your skills and knowledge but also ensures
+ that your education is relevant and fulfilling, positioning you for success in your
+ engineering career.
+What You Can Do
+Design equipment and machines for diagnosing medical problems
+Collaborate with manufacturers on safe and effective biomedical equipment use
+Train clinicians on proper biomedical equipment use
+Research how engineering principles apply to biological systems
+Develop statistical models and simulations
+Present research finding to scientists, clinicians, engineers, and the public
+Learn More
+Industries You Can Work In
+Medical Equipment Manufacturing
+Pharmaceuticals
+Medical Research and Development
+Colleges and Universities
+Learn More
+Research Areas
+Biomechanics and Mechanobiology
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Biomechanics is the study of the mechanical principles that govern living organisms,
+ focusing on how forces interact with biological systems, such as muscles, bones, and
+ tissues. It explores how these systems support movement, bear loads, and maintain
+ structural integrity. Mechanobiology, a related field, investigates how mechanical
+ forces and physical stimuli influence biological processes at the cellular and molecular
+ levels. This includes how cells sense and respond to mechanical cues, which play a
+ critical role in development, disease, and tissue regeneration. Both fields are integral
+ to advancing medical technologies, prosthetics, and tissue engineering.
+Our faculty involved in this research:
+Kartik Balachandran, Ph.D.
+Morten Jensen, Ph.D., Dr.Med.
+Kyle P. Quinn, Ph.D.
+Jeff Wolchok, Ph.D.
+Jian Zhang, Ph.D.
+Biomaterials
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Biomaterials research focuses on developing and improving materials that interact
+ with biological systems for medical and therapeutic applications. Researchers explore
+ natural and synthetic materials, aiming to enhance the performance of implants, prosthetics,
+ drug delivery systems, and tissue scaffolds. Recent advances in biomaterials research
+ include the development of smart materials that can respond to environmental stimuli,
+ nanomaterials for targeted therapies, and bioactive materials that promote tissue
+ regeneration, driving innovation in fields like regenerative medicine and medical
+ device design.
+Our faculty involved in this research:
+Kartik Balachandran, Ph.D.
+Morten Jensen, Ph.D., Dr.Med.
+Christopher Nelson, Ph.D.
+Raj Rao, Ph.D.
+Younghye Song, Ph.D
+.
+Jeff Wolchok, Ph.D.
+Biomedical Optics and Imaging
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Biomedical optics and imaging involve the use of light and optical technologies to
+ study biological tissues and structures for medical diagnostics and research. This
+ field leverages principles of light-tissue interaction to develop non-invasive imaging
+ techniques, such as optical coherence tomography (OCT), fluorescence imaging, and
+ laser microscopy. These methods provide high-resolution images of tissues, cells,
+ and even molecular processes, aiding in early disease detection, surgical guidance,
+ and monitoring of treatment efficacy. Biomedical optics and imaging have revolutionized
+ areas like ophthalmology, cancer detection, and neuroscience by enabling detailed
+ visualization of biological systems without the need for invasive procedures.
+Our faculty involved in this research:
+Morten Jensen, Ph.D., Dr.Med.
+Tim Muldoon, M.D., Ph.D.
+Kyle P. Quinn, Ph.D.
+Narasimhan Rajaram, Ph.D.
+Gene, Cell, and Tissue Engineering
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Gene, cell, and tissue engineering are interconnected fields that focus on manipulating
+ biological systems to repair, replace, or enhance the function of tissues and organs.
+ Gene engineering involves modifying genetic material to correct mutations or introduce
+ new functions, often used in gene therapy. Cell engineering manipulates cells to improve
+ their behavior or properties, such as enhancing immune cells for cancer therapies.
+ Tissue engineering combines cells, biomaterials, and bioactive molecules to create
+ functional tissues that can replace damaged or diseased tissue. These fields are at
+ the forefront of regenerative medicine, offering potential cures for genetic disorders,
+ tissue damage, and chronic diseases.
+Our faculty involved in this research:
+Kartik Balachandran, Ph.D.
+Morten Jensen, Ph.D., Dr.Med.
+Christopher Nelson, Ph.D.
+Raj Rao, Ph.D.
+Rebekah Samsonraj, Ph.D.
+Younghye Song, Ph.D
+.
+Jeff Wolchok, Ph.D.
+Jian Zhang, Ph.D.
+Neural Engineering
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Neural engineering is a multidisciplinary field that applies engineering principles
+ to understand, repair, enhance, or interface with the nervous system. It involves
+ developing technologies such as brain-computer interfaces, neural prosthetics, and
+ stimulation devices to treat neurological disorders, restore lost functions, or improve
+ cognitive and motor performance. By combining neuroscience, bioengineering, and computer
+ science, neural engineering aims to translate insights into practical applications,
+ such as restoring mobility in paralysis, treating epilepsy, or enhancing sensory functions.
+ This field holds great promise for advancing treatments for conditions like stroke,
+ spinal cord injuries, and neurodegenerative diseases.
+Our faculty involved in this research:
+Kartik Balachandran, Ph.D.
+Raj Rao, Ph.D.
+Jeff Wolchok, Ph.D.
+Systems Biology and Molecular Engineering
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Systems biology and molecular engineering are interdisciplinary fields that explore
+ the complex interactions within biological systems and design molecules with specific
+ functions. Systems biology focuses on understanding how genes, proteins, and metabolic
+ pathways interact to form networks that drive biological processes, using computational
+ models and experimental data. Molecular engineering, on the other hand, involves designing
+ and manipulating molecules at the atomic level to achieve desired biological or chemical
+ outcomes, such as creating targeted therapies or novel biomaterials. Together, these
+ fields enable a deeper understanding of life’s complexity and drive innovations in
+ medicine, biotechnology, and synthetic biology.
+Our faculty involved in this research:
+Leonard A. Harris, Ph.D
+Christopher Nelson, Ph.D.
+Xianghong Qian, Ph.D.
+Younghye Song, Ph.D
+.
+Research Centers & Labs
+View All College Research Centers & Labs
+Arkansas Integrative Metabolic Research Center
+Institute for Integrative and Innovative Research (I3R)
+Membrane Applications Science and Technology Center
+Our Faculty
+View Our Staff
+View All College Faculty
+View Our Faculty
+Show
+10
+25
+50
+100
+entries
+Search:
+Photo
+Name
+Title
+Department
+Phone
+Email
+Leonard Harris
+Assistant Professor - Engineering
+(BMEG)-Biomedical Engineering
+(607) 351-0686
+harrisl@uark.edu
+James Abbas
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-2849
+jabbas@uark.edu
+Jeongmin Hwang
+Assistant Professor of Biomedical Engineering - 9 Month
+(BMEG)-Biomedical Engineering
+jehwang@uark.edu
+Jian Zhang
+Assistant Professor
+(BMEG)-Biomedical Engineering
+(479) 575-2093
+jianz@uark.edu
+Jeffrey Wolchok
+Department Head - Biomedical Engineering
+(ENGR)-Engineering
+(479) 575-2850
+jwolchok@uark.edu
+Kartik Balachandran
+Associate Dean for Research
+(ENGR)-Engineering
+(479) 575-3376
+kbalacha@uark.edu
+Morten Jensen
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-4216
+mojensen@uark.edu
+Mostafa Elsaadany
+Teaching Associate Professor
+(BMEG)-Biomedical Engineering
+(479) 718-1153
+mselsaad@uark.edu
+Christopher Nelson
+Associate Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-2615
+nelsonc@uark.edu
+Narasimhan Rajaram
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-7282
+nrajaram@uark.edu
+Raj Rao
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-8610
+rajrao@uark.edu
+Ranu Jung
+Distinguished Professor - Engineering
+(BMEG)-Biomedical Engineering
+rjung@uark.edu
+Rebekah Samsonraj
+Assistant Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-8640
+rmsamson@uark.edu
+Sam Stephens
+Sr. Project/Program Director (Non-Exempt)
+(BMEG)-Biomedical Engineering
+(479) 721-8683
+sxs094@uark.edu
+Timothy Muldoon
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-5324
+tmuldoon@uark.edu
+Xianghong Qian
+Professor - Engineering
+(BMEG)-Biomedical Engineering
+xqian@uark.edu
+Younghye Song
+Associate Professor - Engineering
+(BMEG)-Biomedical Engineering
+(479) 575-5008
+yhsong@uark.edu
+Showing 1 to 17 of 17 entries
+Previous
+1
+Next
+Department News
+Department Newsletter
+Mon Nov 23 2026
+Engineering Staff Put AI to Work on Everyday Tasks
+Mon Nov 16 2026
+AIMRC Seminar: A Novel Framework for the Role of Dopamine in Learning and Memory
+Mon Nov 02 2026
+AIMRC Seminar: Novel Mechanisms Promoting Energy Intake Compensation in Response to Aerobic and Resistance Exercise
+Wed Oct 28 2026
+NIH Awards $8 Million for Metabolic Research Space in I³R;
+U of A
+Adds $7.5 Million
+Mon Oct 26 2026
+AIMRC Seminar: From Metabolic Sensing to Predictive Modeling in Stem Cell Manufacturing
+Wed Oct 21 2026
+43 Faculty at
+U of A
+Rank Among World's Most-Cited Researchers
+Mon Oct 12 2026
+AIMRC Seminar: Explore the AIMRC Research Cores
+Mon Oct 12 2026
+International Student Builds Future in Biomedical Engineering
+<i class="fa-solid fa-user"></i>
+Contact Us
+Alex Wayne
+Operations Manager
+alwayne@uark.edu
+479-718-3374
+John A. White, Jr. Engineering Hall
+790 W. Dickson St. Suite 120
+<i class="fa-solid fa-hashtag"></i>
+Follow Us
+UARK BME Instagram
+RSO Instagram
+Engineering World Health Instagram
+Explore More
+Contact Us
+About Us

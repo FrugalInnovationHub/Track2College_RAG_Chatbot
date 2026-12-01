@@ -1,0 +1,112 @@
+.tb-loader (end)
+.parallax-figure (end)
+Admissions at Adams
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Begin your Adams Experience
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_159189929659af2e02bf39d (end)
+#section_169963523059af2848a1c29 (end)
+.widget-area (end)
+#block_137026468059b2d42b07bc9 (end)
+.col-md-9 (end)
+.col-md-3 (end)
+.row (end)
+#element_75917978459b2d3e728999 (end)
+Great Stories Begin Here
+Discover what you’ll become among a caring community
+<i class="fas fa-film"></i>
+Find Out More
+The beginning of your great life-story begins at Adams State University, and you won’t have to discover it alone. As a student, you’ll become part of an intimate community that welcomes everyone as they are and helps each other get ahead – academically, socially and professionally.
+<i class="fas fa-film"></i>
+Great Day on Campus Video
+In fact, you’ll be encouraged to aim higher than you ever thought possible by a passionate faculty, staff and alumni network. With one of the most diverse student populations in Colorado, you’ll be exposed to new ideas and different perspectives by your fellow grizzlies.
+#block_185700559659af317b3b321 (end)
+.col-sm-9 (end)
+Apply
+Contact Us
+Request Info
+Visit
+Video Visit
+#block_13399746045fd78f58c99c7 (end)
+.col-sm-3 (end)
+.row (end)
+#element_45633232859af31388fb80 (end)
+#section_168974987459b978b87bedf (end)
+Undergraduate Admissions
+#block_212249614459af322236ab1 (end)
+Apply Now
+CAMP @ Adams State
+Contact Admissions
+Find a Counselor
+First-time Students
+High School Students
+International Students
+Interstate Passport
+Prior Learning Assessment
+Undergraduate Request Information
+Transfer Students
+Veterans
+Visit Campus
+Value and Affordability
+#block_196682463359af329600102 (end)
+.col-sm-6 (end)
+Graduate Admissions
+#block_80532515859af4f036d63e (end)
+Apply Now
+Admission Requirements
+Classification / Non-degree Seeking
+Office of Graduate Studies
+Graduate Request Information
+Contact Graduate Admissions
+#block_1380732859af4f08312e1 (end)
+.col-sm-6 (end)
+.row (end)
+#element_439658559af321190cf9 (end)
+Professional and Continuing Ed
+#block_46542119859af4f60a8167 (end)
+Educational Partners
+Online Individual Courses
+Personal Enrichment Classes
+Professional Development for Educators
+#block_111890465859af4f60a8423 (end)
+.col-sm-6 (end)
+Financial Aid and Costs
+#block_67154955259af4f60a888b (end)
+FAFSA
+Cost of Attendance
+Scholarships
+Value and Affordability
+#block_62360816059af4f60a8b3a (end)
+.col-sm-6 (end)
+.row (end)
+#element_87574648159af4f60a79ed (end)
+#section_64831167859af31beb755d (end)
+#block_112210032959af5d0753532 (end)
+.col-sm-4 (end)
+My professors ask about my future goals and help as much as possible. All my professors are great mentors who continue to lead me in the right direction.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Samuel Reid
+.author (end)
+.tb-testimonial (end)
+#block_120402632559af526be6cba (end)
+.col-sm-8 (end)
+.row (end)
+#element_175060871759af52001cf94 (end)
+#section_19842092659af51f0e257c (end)
+Visit Campus
+Experience Adams and the San Luis Valley. Register to visit campus and learn why Adams’ welcoming community is right for you.
+Schedule Campus Visit
+Video Tour
+#block_212584854459b084d2efde1 (end)
+.col-sm-6 col-sm-height col-middle (end)
+#block_3360222416530621cbe738 (end)
+.col-sm-6 col-sm-height col-middle (end)
+.row (end)
+.1 (end)
+#element_126207099759b083902cad1 (end)
+#section_70970795659af54e8bb277 (end)

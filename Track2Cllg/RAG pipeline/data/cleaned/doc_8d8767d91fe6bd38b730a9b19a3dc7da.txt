@@ -1,0 +1,49 @@
+Breadcrumbs = = = = = = = = = = = = = = = = = = = = = = =
+Texas Tech
+Department of Chemistry and Biochemistry
+End Breadcrumbs = = = = = = = = = = = = = = = = = = = = = = =
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+The Department of Chemistry and Biochemistry is committed to providing high quality
+ education in the chemical and biochemical sciences for undergraduate and graduate
+ students, producing research contributions that are recognized nationally and internationally
+ to benefit society.
+start of jQuery-UI Accordion
+Analytical
+Enabling cutting edge chemical analysis via development of instrumentation and methods,
+ and furthering their fundamental understanding.
+Explore Division
+Biochemistry
+Employing a variety of research tools to study biolgical molecules including genes
+ proteins enzymes, lipids, and metabolites.
+Explore Division
+Inorganic
+Using the broad ranging properties of the inorganic elements to tailor the properties
+ of new molecules and materials.
+Explore Division
+Organic
+Using organic compounds as a scaffold for conducting novel reactions, catalysis,
+ investigating chirality, and achieving new properties in molecules and materials.
+Explore Division
+Physical and Theoretical
+Looking "under the hood" at the fundamental physical processes that give rise to
+ the properties and reactivities of matter.
+Explore Division
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+CTA Buttons = = = = = = = = = = = = = = = = = = = = = = = = =
+Contact TTU
+News
+Events
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/chemistry/includes/contacts.php
+Department of Chemistry & Biochemistry
+Address
+1204 Boston Avenue, Lubbock, TX 79409-1061
+Phone
+806.742.3067
+REMOVED PER REQUEST OF YEHIA MECHREF
+ <email>
+ <ouc:div label="email" group="Everyone" button="hide"><ouc:multiedit type="text" prompt="Email Address" alt="webmaster@ttu.edu"/>webmaster.chem@ttu.edu</ouc:div> 
+ </email>
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+May 14, 2026
+11:52 AM

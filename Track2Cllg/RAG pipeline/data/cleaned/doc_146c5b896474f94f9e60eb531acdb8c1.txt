@@ -1,0 +1,132 @@
+We use cookies to improve your experience.
+Please read our
+Privacy Policy
+or click
+Accept
+.
+Google Tag Manager (noscript): Additionally, paste this code immediately after the opening <body> tag:
+End Google Tag Manager (noscript)
+Open Search Menu
+Open Menu
+Visit
+Apply
+Give
+<script>
+ var imgAltTagsFix = function() {
+ $('img.gsc-branding-img').attr("alt", "Google Custom Search Branding");
+ $('input.gsc-search-button').attr('alt', "Google Custom Search Button");
+ };
+ window.__gcse = {
+ callback: imgAltTagsFix
+ };
+ (function() {
+ var cx = '012129940173634055446:rwdip4jr7fg';
+ var gcse = document.createElement('script');
+ gcse.type = 'text/javascript';
+ gcse.async = true;
+ gcse.src = (document.location.protocol == 'https:' ? 'https:' : 'http:') +
+ '//www.google.com/cse/cse.js?cx=' + cx;
+ var s = document.getElementsByTagName('script')[0];
+ s.parentNode.insertBefore(gcse, s);
+ })();
+</script>
+Quick Links
+Athletics
+Visit
+Housing
+Title IX
+Academic Calendar
+Alumni
+Development
+Event Calendar
+Directory
+Human Resources
+Campus Map
+Service Catalog
+myGate Login
+Canvas Login
+RacerMail
+RacerNet
+Office of Admissions
+The Office of Admissions welcomes you to Murray State and we look forward to guiding
+ you through the process of becoming a Racer. We are here to help future Racers of
+ all levels with any application questions and ensure that you have the resources you
+ need to start your academic journey with us.
+Check out the specific next steps, requirements and admissions checklists below to
+ get started.
+Steps to take and requirements
+I am a...
+First-Time Freshman
+Transfer Student
+Graduate Student
+International Student
+Racer Academy/Dual Credit
+Information and admission resources
+Scholarships
+Explore the many opportunities for scholarships and grants for students of all levels
+ at Murray State. Automatic academic achievement scholarships are awarded to first-time
+ students each term.
+Learn about scholarships
+Financial Aid
+We know applying for financial aid and completing the FAFSA can raise many questions,
+ but our Financial Aid Office is here to help guide you through the process.
+Get help with financial aid
+Find your major
+From nursing to music and business administration to education, Murray State offers
+ 148 academic programs to help you become what - and who - you want to be.
+Explore academic programs
+Other options for a Murray State education
+Online programs
+Many of our academic departments offer online-specific degree programs. Commuters
+ and distance learners can be a part of the Murray State community and receive a quality
+ education from the comfort of home. Online program degrees at Murray State include
+ associate, bachelor's, master's and doctorate levels.
+Learn more about online programs
+Murray State regional campuses
+Murray State University's home is in Murray, Kentucky, but our community extends to
+ five other regional campuses within the state. Our locations at Paducah, Henderson,
+ Hopkinsville, Madisonville and Ft. Campbell are full-service and offer students a
+ wide variety of academic programs.
+Learn more about regional campuses
+Contact Murray State Admissions
+First-Time Freshmen
+270.809.3741
+800.272.4678
+, ext. 2
+msu.admissions@murraystate.edu
+Transfer Students
+270.809.3350
+855.668.8886
+msu.transfercenter@murraystate.edu
+Graduate Students
+270.809.3779
+msu.graduateadmissions@murraystate.edu
+International Students
+270.809.3350
+270.809.4223
+msu.intl@murraystate.edu
+Murray State University is accredited by the Southern Association of Colleges and
+ Schools Commission on Colleges (SACSCOC) to award associate, baccalaureate, masters,
+ educational specialist and doctorate degrees. Murray State University also may offer
+ credentials such as certificates and diplomas at approved degree levels. Questions
+ about the accreditation of Murray State University may be directed in writing to the
+ Southern Association of Colleges and Schools Commission on Colleges at 1866 Southern
+ Lane, Decatur, GA 30033-4097, by calling
+404.679.4500
+, or by using information available on
+SACSCOC's website
+. Normal inquiries such as admission requirements, financial aid, educational programs,
+ etc., should be addressed directly to Murray State University.
+Take the next step
+Request Info
+Visit Campus
+Apply Today
+Also of Interest
+Hutson College of Agriculture
+7 Departments and 145 Academic Programs
+Earn Your Graduate Degree
+©
+Murray State University Department of Web Management
+We are Racers.
+Facebook Pixel Code
+End Facebook Pixel Code

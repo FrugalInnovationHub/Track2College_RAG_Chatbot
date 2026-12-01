@@ -1,0 +1,5 @@
+f--field f--image
+Eric Chang
+f--field f--cta-title
+Professor Chang’s research interests include enzymology, drug discovery, allosteric regulation, thermal adaptation, and biomineralization.
+f--field f--description

@@ -1,0 +1,205 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BA
+Major • Minor
+Political Science
+Discern how to do the difficult work of making long-lasting and positive change
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Political Science
+<div id="contentFullscreen">
+Intro Content
+Politics can completely overwhelm us. The work of faithful political action is often incremental, persistent, and remarkably difficult. Geneva's political science program provides you the foundation you need to understand how Christians can faithfully engage in politics and public justice.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Practical Experience
+Engage in hands-on internships with state offices, law firms, political campaigns, and more
+Off-Campus Study Options
+Spend a semester studying off-campus through one of Geneva’s many programs
+Study in Washington, D.C.
+Spend a summer at the Institute of Comparative Economic and Political Systems in D.C.
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Liberalism
+Politics of Global Economics
+Introduction to key concepts and basic theories about how institutions affect global economics, particularly in trade, finance and investment, debt and development.
+Parties, Elections, and Interest Groups
+Take a look at the structures behind American politics, and learn where they came from and what they do
+Foreign & National Security Policy
+Focus in on foreign policy and national and homeland security, both in the U.S. as well as other countries, with current topics like just war, privacy, security, and more
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+John J. Fry
+Professor of History & Humanities and Chair of the Department
+Jay Cost
+Assistant Professor of Political Science
+Frederick Neikirk
+Professor Emeritus of History, Political Science, and Sociology
+Brandon Zaffini
+Associate Professor of Political Science
+Robert M. Frazier
+Professor of Philosophy
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The political science major seeks to help students understand and assess:
+the discipline of political science
+theories of politics
+political systems and governmental structures
+the tools used in social science research
+In addition, the political science major encourages students to:
+develop their reasoning, analytic, and communication skills
+apply what they are learning to contemporary political issues
+apply biblical perspectives to the study, practice, and transformation of politics
+Working alongside the core curriculum, it provides students with:
+a broad liberal arts background while training them in the discipline
+knowledge they need for service in government, law, politics, teaching, policy analysis, private sector management, and more
+Students within the political science major will gain knowledge of their discipline, reasoning, analytic, and communication skills, and biblical perspectives and faith integration.
+Students will demonstrate knowledge of the various aspects included in the discipline of political science. These include the history and major approaches of the discipline, major normative theories of politics, the major empirical findings in various subfields, and relevant current events.
+Students will demonstrate an ability to gather and analyze quantitative and qualitative data relating to political questions. They will also communicate clearly and effectively in written and oral form, with particular attention to the development and defense of arguments regarding political matters.
+Students will demonstrate an understanding of and ability to apply biblical principles as they relate to the study of politics and government. Particularly, students will demonstrate their ability to apply their own "world and life view" to the study and practice of politics.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+100%
+of graduates in the past five years found jobs either directly in the field or in related areas
+6%
+The U.S. Bureau of Labor Statistics predicts a 6% growth rate for political scientists from 2021-2031.
+"My professors are passionate about what they teach, and how they teach instills that passion even more in me.”
+- Kylie, political science graduate
+Be prepared for careers such as...
+Lawyer
+City Manager
+Intelligence analyst
+Law Enforcement
+Further your impact...
+Go on to law school and become a lawyer or paralegal
+Work on with a political campaign or enter the public sphere yourself
+Research and analyze behavior patterns as a consultant to media outlets and marketing companies
+Tell Me More
+Discover more about our
+Political Science
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+History
+BA
+Major • Minor
+Community Development
+BA
+Major
+Philosophy
+BA
+Major • Minor
+end Related Programs
+Featured Stories
+Political Science
+Featured Stories
+Geneva Students Bring Workforce Challenges to the Pennsylvania Capitol
+President Troup and five Geneva students met with state lawmakers in Harrisburg to discuss workforce challenges, computer science opportunities, and Pennsylvania’s technology and infrastructure needs.
+Jay Neikirk: Challenging Students Toward Political Thought Under Scripture
+Jay Neikirk, PhD, professor of political science and department chair, has earned emeritus status after retiring from his 34 years of dedicated service at Geneva College.
+Reagan Shields: Equipped for Law School and a Lifetime of Learning
+Reagan Shields ’26 leaves Geneva College prepared for law school, carrying with her a love of learning, a heart for justice, and the character formed through faithful mentorship.
+Angela Lin: Discovering Friendship & Calling at Geneva
+Angela Lin '21 graduated with a double major in political science and history after coming to Geneva from China. It was through the support of staff and faculty that she found a home in the U.S. and discovered her passion for political philosophy.
+Allison Perry: Hospitality at Home and Abroad
+From Beaver Falls to the Middle East, Rwanda, Ethiopia, and Washington D.C., Allison Perry ’08 has used her passion and education to serve globally.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

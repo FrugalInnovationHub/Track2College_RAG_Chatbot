@@ -1,0 +1,93 @@
+START | CT:57 | text/header
+Financial Aid
+Skip Sub Navigation
+Explore This Section
+Close
+END | CT:57 | text/header
+Investing in your education
+At the Mount, we believe that your best investment is an education, and its pursuit should not be limited by financial concerns. For that reason, we are committed to helping you afford your college education by offering both merit and need-based financial aid.
+Traditional undergraduate students
+﻿
+For first-year students, traditional transfer students and students interested in our BSN program (excluding ABSN and RN to BSN).
+Post-traditional undergraduate students
+﻿
+For students interested in our Weekend/Evening & Online College, professional certificate programs and our adult nursing programs (Accelerated BSN and RN to BSN).
+Graduate students
+﻿
+For students interested in our graduate programs.
+Financial Aid at the Mount
+We understand that managing the rising cost of education, particularly at a private college, can be challenging. Our Office of Financial Aid is dedicated to educating students and their families about the financial aid process while providing the financial resources and support that will enable our students to invest in their future.
+Apply for financial aid for the 2027–2028 academic year
+Apply for FAFSA
+Apply for CADAA
+<picture>
+ <source
+ type="image/webp"
+ srcset="https://pxl-msmuedu.terminalfour.net/fit-in/322x215/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 322w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/414x276/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 414w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/489x326/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 489w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/658x439/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 658w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/690x461/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 690w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/828x553/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 828w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/978x653/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 978w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/1380x921/filters:no_upscale()/filters:format(webp)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 1380w"
+ sizes="(min-width: 1394px) 828px,
+ (min-width: 1220px) 690px,
+ (min-width: 740px) 828px,
+ (min-width: 550px) 690px,
+ (min-width: 400px) 658px,
+ 414px" />
+ <source
+ type="image/jpeg"
+ srcset="https://pxl-msmuedu.terminalfour.net/fit-in/322x215/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 322w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/414x276/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 414w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/489x326/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 489w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/658x439/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 658w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/690x461/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 690w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/828x553/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 828w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/978x653/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 978w,
+ https://pxl-msmuedu.terminalfour.net/fit-in/1380x921/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg 1380w"
+ sizes="(min-width: 1394px) 828px,
+ (min-width: 1220px) 690px,
+ (min-width: 740px) 828px,
+ (min-width: 550px) 690px,
+ (min-width: 400px) 658px,
+ 414px" />
+ <img class="card_group_item_image"
+ src="https://pxl-msmuedu.terminalfour.net/fit-in/690x461/filters:no_upscale()/filters:format(jpg)/filters:quality(80)/prod01/channel_18/media/website/admissions-amp-aid/undergraduate-admission/WEOC-Students-Portrait_555X740px.jpg"
+ alt="student and adult smiling together"
+ loading="lazy" width="740" height="494">
+</picture>
+The Value of a Mount Education
+Why The Mount?
+Earn more.
+Our grads exceed their parents' earning potential.
+Learn more.
+Women’s college grads are twice as likely to earn a graduate degree compared to co-ed grads.
+Break barriers.
+The average Mount student receives $30,000 in financial aid, and every traditional undergraduate student is automatically considered for merit-based scholarships.
+Be more.
+We’ve been ranked as one of the most transformative colleges in the nation for changing the course of our students’ lives for the better.
+Go further.
+Graduates of women’s colleges statistically attain higher positions in their field.
+Graduates from the Mount, in a word, are
+Unstoppable
+.
+Explore student outcomes
+Link Group
+Financial aid for all
+Students should be able to graduate with as little debt as possible. That’s why 100% of our students receive financial support to help make a Mount education more affordable.
+Net Price Calculator
+<use href=&quot;#&quot; />
+First-Year Scholarships
+Transfer Scholarships
+Graduate Merit Scholarships
+END: Link Group
+Financial Aid for YOU
+Last year, we awarded over $78 million in financial aid to students. Explore these pages to connect with the Financial Aid team or view resources for current students.
+Contact Financial Aid
+﻿
+You've got questions, we've got answers. Our team is here to help you navigate the financial aid process.
+Current students
+﻿
+Check here for important resources, including information on maintaining your financial aid eligibility.

@@ -1,0 +1,236 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BA
+Major • Minor
+Communication Media & Rhetoric
+Move and delight audiences in speech, writing, and recording with a well-rounded communications degree.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Communication Media & Rhetoric
+<div id="contentFullscreen">
+Intro Content
+Our coursework responds to a desperately needed topic of study in our modern age. Many communication programs focus primarily on political and commercial strategy, abandoning the gospel imperative to create works resonating with, and responding to, the human condition. Geneva's Communication Department has adopted a confessional aesthetic encouraging personal discipline, high competency in practice, and artistic sensitivity aiming to cultivate students’ capacity for work that is true, good, and beautiful.
+Geneva's Communication curriculum equips you to thoughtfully and meaningfully engage your closest companions, your community and your professional calling.
+Program Facts
+Biblical Basis
+Rhetorical and phenomenological inquiry grounded on a serious study of the Holy Bible
+Writing Excellence
+Student papers regularly accepted for presentation or awarded by professional communication organizations
+Digital Media Studios
+GEV Studios features audio and video production labs for assignments and independent projects
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Communication Theory & Modern Rhetoric
+Explore communication theories to understand society and contemporary issues.
+Public Rhetoric & Deliberation
+Study common public arguments through analysis, organization, and evidence.
+Public Relations Strategy & Delivery
+Explore PR tools & tactics for mutually beneficial relationships between organizations and their publics.
+Culture & Communication
+Understand the human values of various cultures through communication.
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Jeffrey Schindel
+Assistant Professor of Communication
+William Kofmehl
+Adjunct Associate Professor of Visual Arts
+Richard Noble
+Adjunct Associate Professor of Communication
+Ron Zorn
+Lecturer
+Ryan Milford
+Lecturer
+Susan Layton
+Associate Professor of Communication Disorders and Chair, Department of Communication
+Kim Arata
+Assistant Professor of Communication Disorders
+Joel Ward
+Associate Professor of Communication
+Mindy Williams
+Director of Theater
+Jeffrey Schindel
+Assistant Professor of Communication
+William Kofmehl
+Adjunct Associate Professor of Visual Arts
+Richard Noble
+Adjunct Associate Professor of Communication
+Ron Zorn
+Lecturer
+Ryan Milford
+Lecturer
+Susan Layton
+Associate Professor of Communication Disorders and Chair, Department of Communication
+Kim Arata
+Assistant Professor of Communication Disorders
+Joel Ward
+Associate Professor of Communication
+Mindy Williams
+Director of Theater
+Jeffrey Schindel
+Assistant Professor of Communication
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The mission of the communication department is to enable students to gain the skills, insights, perspectives, and knowledge to become effective, competent, wise communicators as they represent Christ in their professions, communities, and families.
+This mission rests on three premises:
+Communication is a gift from God.
+We are to be stewards and servants of these gifts.
+We are called to use communication creatively and compassionately to bridge differences of culture, embody servant leadership, and transform society for the kingdom of Christ.
+Students majoring in communication will develop relational skills, transactional skills, critical thinking, and professional identity.
+Students will be able to develop an understanding of self and others to effectively communicate in a variety of relationships, settings, and situations.
+Students will be able to convey messages (written, oral, visual) clearly, concisely, and correctly. They will also be able to critically analyze the messages of others.
+Students will be able to develop critical thinking skills which will aid them in making rational choices in a variety of personal and professional circumstances.
+Students will be equipped with the knowledge and values of their chosen vocation through a Christian perspective.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+93%
+of Geneva graduates are working or in graduate school within 6 months of graduation.
+100%
+of communication major graduates are involved in volunteering, work, or internships in communication related areas (2023).
+"The communication discipline at Geneva helped me grow as a person and taught me to interact well with individuals from diverse backgrounds. Classes such as Interpersonal Communication, Communication Theory and Public Relations set the foundation for my success in securing an internship with the Department of State working with both US and Mexican diplomats to further the US foreign policy. Powerful communication concepts taught from a biblical perspective provided me with an understanding of how these important skills can shape society and further God's kingdom."
+- Manny Bravo ‘23, Communication
+Be prepared for careers such as...
+Social Media Coordinator
+Marketing Manager
+Public Relations Manager
+Group Communications Coordinator
+Digital Advertising Manager
+Further your impact...
+Master's Programs
+Sports Communication
+Ministry/Non-profits
+Fellows program
+Tell Me More
+Discover more about our
+Communication Media & Rhetoric
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Communication Design
+BA
+Major • Minor
+Marketing
+BS
+Major • Minor
+Communication Disorders
+BA
+Major • Minor
+end Related Programs
+Featured Stories
+Communication
+Featured Stories
+Josh Ng: The Fruit of a Geneva Education
+In his pastoral ministry in Malaysia, Josh Ng carries the enduring impact of Geneva with him.
+Reagan Shields: Equipped for Law School and a Lifetime of Learning
+Reagan Shields ’26 leaves Geneva College prepared for law school, carrying with her a love of learning, a heart for justice, and the character formed through faithful mentorship.
+Kaye Weaver: The Joy of Voice Acting
+After stepping away from the workforce to raise her family, Kaye Weaver ’04 launched a home-based voice acting career, using her lifelong creative skills and faith to guide her path.
+Jess and Josh Tygert: The Value of a Geneva Education
+For Jess (Wilson) ’20 and Josh Tygert ’20, Geneva created abundant opportunities for themselves and others who are seeking ways to serve the Lord through their vocational callings.
+Audrey Husted: Art and Ethics
+Audrey Husted '26 was recently awarded the top prize for an undergraduate writing competition by the Pennsylvania Communication Association for her work, “Bakhtin Walks into a Bar: The Author and Hero Relationship of Billy Joel’s ‘Piano Man.'”
+Logan Konarska: Service and Hospitality in Geneva’s Communication Disorders Program
+Through intentional relationships and program design, Logan Konarska ’27 is uncovering his callings through his communication disorders studies.
+Six Ideal Minors to Complement a Major in Communication
+Are you interested in a major that would enable you to pursue a degree in any one of a number of industries? Are you looking for a major that is in-demand and well worth the investment of your time and money? If so, a communications major could be just right for you. The ability to communicate well with others is an invaluable one, and communications majors are in high demand as companies put a premium on hiring people who can work well with superiors, colleagues, subordinates, partners, existing clients, and potential clients.
+Geneva College Approves New Communication Design Major
+The Geneva College Board of Trustees approved a new major of study called Communication Design that is accepting students for the fall 2019 semester. Communication Design students will study communication theory alongside courses in art practices supported by apprenticeship and internship opportunities.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

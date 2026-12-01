@@ -1,0 +1,197 @@
+Bachelor of Science in Computer Engineering
+Computer Engineering (B.S.COM.E.)
+Batten College of Engineering & Technology
+Department of Electrical & Computer Engineering
+Request Info
+Apply
+Degree Level
+Undergraduate
+Degree Type
+Bachelor's
+Delivery Modes
+Online
+On-Campus
+About this Program
+Hands-On Learning. High-Earning Careers.
+Old Dominion University offers a Bachelor of Science degree in
+Computer Engineering
+.
+With a bachelor’s degree in Computer Engineering from ODU, you can prepare for high-paying careers in AI and Machine Learning, Modeling & Simulation, Hardware & Software Development and more. Our immersive, hands-on program blends a strong foundation in computer science and electrical engineering with real-world experience to give you an edge in the job market when you graduate … and lead the way forward in our tech-driven world.
+Artificial Intelligence & Machine Learning
+Computer Networking & Cybersecurity
+Hardware & Software Development
+Modeling & Simulation
+Electrical Engineering
+FORM: HEAD SECTION
+THIS SCRIPT NEEDS TO BE LOADED FIRST BEFORE wforms.js
+FORM: BODY SECTION
+Request for Information
+Earn your degree online with ODUGlobal
+Program Highlights
+Hands-On Learning:
+Build, test and design while you learn, and gain practical skills through internships and research.
+Supportive & Affordable:
+Small classes, faculty mentorship and endless academic support offer the feel of a private university at a public university price.
+High Earning Potential
+: ODU Computer Engineering graduates rank among the University’s highest-paid graduates.
+Featured Courses
+Full Course Catalog
+ECE 419
+View full course description for
+Cyber Physical System Security
+Cyber Physical Systems (CPS) integrate computing, networking, and physical processes. The objectives of this course are…
+ECE 419
+Cyber Physical System Security
+Cyber Physical Systems (CPS) integrate computing, networking, and physical processes. The objectives of this course are to learn the basic concepts, technologies and applications of CPS, understand the fundamental CPS security challenges and national security impact, and gain hands-on experience in CPS infrastructures, critical vulnerabilities, and practical countermeasures. (Offered spring) Prerequisites: ECE 355 or permission of the instructor.
+ECE 443
+View full course description for
+Computer Architecture
+An introduction to computer architectures. Analysis and design of computer subsystems including central processing…
+ECE 443
+Computer Architecture
+An introduction to computer architectures. Analysis and design of computer subsystems including central processing units, memories and input/output subsystems. With features based on the ARM architecture, students will learn important concepts, including data paths, computer arithmetic, instruction cycles, pipelining, virtual and cache memories, direct memory access and controller design. (Offered fall). Prerequisites: ECE 346. Pre- or corequisite: ECE 342.
+ECE 455
+View full course description for
+Network Engineering and Design
+This course is an extension of ECE 355 into a semester long project. Emphasis is on gaining an understanding of…
+ECE 455
+Network Engineering and Design
+This course is an extension of ECE 355 into a semester long project. Emphasis is on gaining an understanding of networking design principles that entails all aspects of the network development life cycle. Topics include campus LAN models and design, VLANs, internetworking principles and design, WAN design, design of hybrid IP networks, differentiated vs. integrated services, traffic flow measurement and management. (offered spring) Prerequisites: ECE 355 or permission of the instructor.
+Full Course Catalog
+Requirements
+What are the requirements to apply for Bachelor of Science in Computer Engineering at ODU?
+Students entering the Bachelor of Science in Computer Engineering program in Bachelor of Science in Computer Engineering should meet the minimum university requirements for
+Undergraduate Admission
+.
+The Office of Admissions evaluates and admits freshmen based on high school performance, references and SAT scores.
+The ECE Department will officially declare a student as a computer engineering student once the following requirements are met:
+Completion of 30 credit hours applicable to your major
+Grade of "C" or above in MATH 211 & 212
+Completion of Engineering Fundamental courses (Calculus I & II, Calculus-based Physics, Chemistry, and introductory engineering courses)
+The ECE department works closely with local community colleges to develop transfer articulation agreements so that students who complete pre-engineering associate of science degrees can transfer seamlessly.
+More Program and Degree Requirements
+Transfer
+At ODU, we understand that as a transfer student you have unique needs that require a wide array of campus resources. The Center for Advising Administration and Academic Partnerships aims to create a transfer inclusive culture that supports the successful...
+Transfer Info
+Careers
+Check out these ideas from
+ODU's Center for Career & Leadership Development
+and the
+Occupational Information Network (O*NET)
+. A median salary is a midpoint of what people typically earn—half of those surveyed earned above the median salary, and half earned below.
+Computer Network Architects
+Design and implement computer and information networks, such as local area networks (LAN), wide area networks (WAN), intranets, extranets, and other data communications networks. Perform network modeling, analysis, and planning. May also design network and computer security measures. May research and recommend network and data communications hardware and software.
+$107,870
+Median Salary
+Software Developers, Systems Software
+Research, design, develop, and test operating systems-level software, compilers, and network distribution software for medical, industrial, military, communications, aerospace, business, scientific, and general computing applications. Set operational specifications and formulate and analyze software requirements. May design embedded systems software. Apply principles and techniques of computer science, engineering, and mathematical analysis.
+$111,780
+Median Salary
+Computer Hardware Engineers
+Research, design, develop, or test computer or computer-related equipment for commercial, industrial, military, or scientific use. May supervise the manufacturing and installation of computer or computer-related equipment and components.
+$119,650
+Median Salary
+Computer and Information Research Scientists
+Conduct research into fundamental computer and information science as theorists, designers, or inventors. Develop solutions to problems in the field of computer hardware and software.
+$140,300
+Median Salary
+Alumni Careers
+BAE Systems
+Booz Allen Hamilton
+General Electric
+Huntington Ingalls
+Lockheed Martin
+Norfolk Naval Shipyard
+Research & Innovation
+ODU’s expert faculty collaborates with prestigious institutions like NASA Langley Research Center and Jefferson Lab to offer students unparalleled learning and research opportunities.
+State-Of-The-Art Research Labs
+Applied Modeling & Simulation Research
+Cybersecurity, Communications & Networking Innovation
+Collaborative Autonomous Systems
+High Performance Computing
+Machine Intelligence and HF Communications
+Microelectronics & Thin Film Devices
+Virginia Institute for Photovoltaics
+Cutting-Edge Faculty Research & Collaboration
+Applied Research Center
+Frank Reidy Research Center of Bioelectrics
+Virginia Modeling, Analysis & Simulation Center
+NASA Langley Research Center
+Jefferson Lab
+Cost
+Cost Estimator
+Tuition is charged per credit hour. Amounts shown are tuition only and do not include mandatory fees, technology-delivered course fees, course-specific fees, books, housing, meal plans, or other costs. Campus-based students may take technology-delivered or online courses. Tuition is based on student classification. Fees for technology-delivered courses and other costs are listed on the
+ODU tuition and fees page
+.
+Active Duty Military Rate
+$250
+/ Cost Per-Credit
+Virginia Resident
+$281
+/ Cost Per-Credit
+Technology Delivered Courses Outside Virginia and/or the United States
+$453
+/ Cost Per-Credit
+Non-Resident
+$972
+/ Cost Per-Credit
+Ways to Save
+Here are a few ways for you to save on the cost of attending ODU.
+For more information visit University Student Financial Aid
+.
+Scholarships
+The Department of Electrical and Computer Engineering maintains updated scholarship information on the Undergraduate Resources
+webpage
+.
+Take the
+Next Step
+Start Application
+Request Info
+Visit Campus
+Life at ODU
+Contact
+Gretchen Gregor
+Academic Coord & Prog Mgr
+757-683-4379
+ggregor@odu.edu
+KAUFMAN HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Lee Belfore
+Associate Professor
+757-683-3746
+lbelfore@odu.edu
+231-D KAUFMAN HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Contact
+Undergraduate Admissions
+757-683-3685
+office
+757-683-3255
+fax
+admissions@odu.edu
+1004 Rollins Hall
+Norfolk, VA
+23529
+Contact
+International Admissions
+757-683-3701
+office
+757-683-3651
+fax
+intladm@odu.edu
+2006 Dragas Hall
+Norfolk, VA
+23529
+Related Programs
+Electrical Engineering (B.S.E.E.)
+Electrical & Computer Engineering (Engineering & M.S.)
+Electrical & Computer Engineering (Engineering, B.S. & Ph.D.)
+Computer Science (B.S.C.S.)
+Cybersecurity (B.S.)
+Modeling & Simulation Engineering (Computer Engineering, B.S.COM.E.)
+Cyber Operations (Cybersecurity, B.S.)
+Electrical Engineering (Minor)
+Computer Engineering (Minor)
+Biomedical Engineering (Minor)

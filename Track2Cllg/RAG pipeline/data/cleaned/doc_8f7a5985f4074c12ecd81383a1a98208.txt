@@ -1,0 +1,65 @@
+Financial Aid
+Welcome to Fairmont State University Financial Aid Services!
+Fairmont State University is committed to making a difference in the lives of all
+ of our students. Though we strive to offer a transformative, quality education at
+ a reasonable price, we know the cost of attending a university can present a challenge.
+Financial Aid Services is dedicated to helping you overcome that challenge and pay
+ for school. We offer several types of aid, including:
+BEGIN: EXPLORE CONTENT
+NOTE: Section Title is dynamic.
+Getting Started
+NOTE: Repeating Column, Tab Index 0 needed to focus on Hover Box.
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Applying for Financial Aid
+NOTE: Title is dynamic.
+Applying for Financial Aid
+NOTE: Subtext is dynamic.
+Creating an FSA ID and filling out a FAFSA
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Types of Financial Aid
+NOTE: Title is dynamic.
+Types of Financial Aid
+NOTE: Subtext is dynamic.
+Grants, Scholarships, and Loans
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Accepting your financial aid award offer
+NOTE: Title is dynamic.
+Accepting your Award Offer
+NOTE: Subtext is dynamic.
+How to accept your financial aid award offer
+END: EXPLORE CONTENT
+BEGIN: EXPLORE CONTENT
+NOTE: Section Title is dynamic.
+Maintain Your Financial Aid
+NOTE: Repeating Column, Tab Index 0 needed to focus on Hover Box.
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Maintaining Aid
+NOTE: Title is dynamic.
+Maintaining your Financial Aid
+NOTE: Subtext is dynamic.
+Maintaining your aid and what to do when you have trouble
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Student Employment
+NOTE: Title is dynamic.
+Student Employment
+NOTE: Subtext is dynamic.
+Federal Work Study and Student Employment
+Image and Alt Text are dynamic.
+NOTE: Link, and Link Text are dynamic.
+Financial Literacy
+NOTE: Title is dynamic.
+Financial Literacy
+NOTE: Subtext is dynamic.
+Manage Your Personal Finances.
+END: EXPLORE CONTENT
+Fairmont State is pleased to provide the
+student aid calculator
+to assist you in estimating your costs to attend. Results are based on 2026-2027
+ Estimated Cost of Attendance figures and student aid eligibility requirements which
+ are subject to change.  These results should assist you in determining an estimate
+ of your out-of-pocket expense to attend Fairmont State.

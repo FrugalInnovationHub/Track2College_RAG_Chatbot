@@ -1,0 +1,276 @@
+first slide
+<div class="ekr-banner-links banner_slider_card">
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/apply/"
+ class="ekr-banner-link ekr-skew"
+ target="_blank" rel="noopener noreferrer" >
+ <span class="ekr-skew-inner">
+ Apply </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/campus-tours/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Visit </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://info.utahtech.edu/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Request Info </span>
+ </a>
+ </div>
+ </div>
+Become a
+Trailblazer Today!
+Apply Here
+<div class="ekr-banner-links banner_slider_card">
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/apply/"
+ class="ekr-banner-link ekr-skew"
+ target="_blank" rel="noopener noreferrer" >
+ <span class="ekr-skew-inner">
+ Apply </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/campus-tours/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Visit </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://info.utahtech.edu/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Request Info </span>
+ </a>
+ </div>
+ </div>
+Drone Tour
+Experience Campus In 3 Minutes
+Watch Now
+<div class="ekr-banner-links banner_slider_card">
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/apply/"
+ class="ekr-banner-link ekr-skew"
+ target="_blank" rel="noopener noreferrer" >
+ <span class="ekr-skew-inner">
+ Apply </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/campus-tours/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Visit </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://info.utahtech.edu/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Request Info </span>
+ </a>
+ </div>
+ </div>
+Tour Utah Tech University
+Your Future Starts Here
+Book your campus tour
+<div class="ekr-banner-links banner_slider_card">
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/apply/"
+ class="ekr-banner-link ekr-skew"
+ target="_blank" rel="noopener noreferrer" >
+ <span class="ekr-skew-inner">
+ Apply </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://utahtech.edu/campus-tours/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Visit </span>
+ </a>
+ </div>
+ <div class="ekr-banner-link-container ekr-sticky">
+ <a
+ href="https://info.utahtech.edu/"
+ class="ekr-banner-link ekr-skew"
+ >
+ <span class="ekr-skew-inner">
+ Request Info </span>
+ </a>
+ </div>
+ </div>
+Live on campus
+Housing applications
+Learn more or apply
+Apply
+Visit
+Request Info
+❮
+❯
+<div style="
+ max-width: 1200px;
+ margin: 40px auto;
+ padding: 24px 32px;
+ text-align: center;
+ border-top: 1px solid #ba1c21;
+ border-bottom: 1px solid #ba1c21;
+">
+ <h2 style="
+ margin-top: 0;
+ margin-bottom: 12px;
+ font-family: var(--heading-font);
+ font-size: 40px;
+ font-weight: 400;
+ letter-spacing: 1px;
+ text-transform: uppercase;
+ color: #ba1c21;
+ ">
+ Good Luck With Your Finals!
+ </h2>
+ <p style="
+ margin: 0 0 16px;
+ font-size: 18px;
+ ">
+Review your final exam schedule for the week. You got this!
+ </p>
+<a href="https://academics.utahtech.edu/final-exam-schedule/">
+ <div class="ekr-banner-link ekr-skew">
+ <span class="ekr-skew-inner">Final Exam Schedule</span>
+ </div>
+ </a>
+ 
+</div>
+Blaze your Trail
+Future Students
+Explore Programs
+Join Us!
+Current Students
+Find Resources
+Get Involved
+Visitors/Community
+Come Visit!
+Make a Difference
+Utah Tech
+at a Glance
+Need Financial Aid?
+#
+0
+Most Affordable University in Utah
+0
+Average Class Size
+0
+%
+Of Students Offered Scholarships, Grants, or other Financial Aid
+0
+%
+Acceptance Rate to Medical School
+0
++
+Academic Programs
+0
++
+Days of Sunshine
+Find my Program
+Plot your Course
+UT Online
+Join Utah's most affordable online university classes from anywhere
+See What's Online
+=========== Video ===========
+=========== Text ===========
+Follow us on social media
+Stay updated on university news, events, and campus life
+In the News
+View All
+newest article
+Nov 16, 2026
+Experience holiday magic at UT’s annual Tree Lighting Celebration
+Homecoming 2026 Update: Parade canceled, game time changed
+Nov 13, 2026
+Sears Art Museum at UT’s new exhibit challenges traditional approaches to landscapes
+Nov 05, 2026
+Learn from the Masters: UT grad students offer art workshops for beginners
+Nov 03, 2026
+View All
+<div class="ekr-heading-inner">
+ <h2 class="ekr-heading-title"></h2>
+ <a class="slashcta" href="https://news.utahtech.edu/">View All</a>
+ </div>
+ <div>
+ 
+ <ul>
+ 
+ 
+ 
+ </ul>
+ 
+ </div>
+</div>
+Upcoming Events
+View All Events
+Nov 28, 2026
+Joy to the World! A Sacred Celebration
+7:00 PM – 8:30 PM
+AFPAC #107
+Learn More
+Nov 30, 2026
+Fractured Lands, Fractured Narratives
+9:00 AM – 5:00 PM
+Sears Art Museum
+Learn More
+Nov 30, 2026
+UTSA Service Team meeting
+12:00 PM – 1:00 PM
+GARDNR #Iver
+Learn More
+Nov 30, 2026
+Pre-Dental Club Meeting
+6:00 PM – 7:30 PM
+SET #301
+Learn More
+Nov 30, 2026
+TCG Night - TableTop Club
+6:00 PM – 9:00 PM
+SNOW #149
+Learn More
+Nov 30, 2026
+UTWSAC Info Meeting - Utah Tech Women Sports Appreciation Club
+6:00 PM – 7:30 PM
+GCB #309
+Learn More
+Nov 30, 2026
+Alternative Break Info. Meeting
+7:00 PM – 8:00 PM
+GCB #115
+Learn More
+Nov 30, 2026
+UT Women's Basketball vs. Park University
+7:00 PM – 9:30 PM
+Learn More
+close edit page wrapper
+close angular wrapper
+close dsu-post

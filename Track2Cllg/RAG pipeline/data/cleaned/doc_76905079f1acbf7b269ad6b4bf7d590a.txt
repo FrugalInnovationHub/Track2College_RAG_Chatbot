@@ -1,0 +1,41 @@
+Mobile Image Visible On Mobile Here
+Mobile Image Visible On Mobile Ends Here
+START INTRO ROW
+START LEFT COLUMN (INTRO, BUTTONS)
+Welcome
+to Hillsdale
+Hillsdale College was founded in 1844 by men and women, “grateful to God for the inestimable blessings resulting from the prevalence of civil and religious liberty and intelligent piety in the land, and believing that the diffusion of sound learning is essential to the perpetuity of these blessings.” The College considers itself a trustee of our Western philosophical and theological inheritance tracing to Athens and Jerusalem, a heritage finding its clearest expression in the American experiment of self-government under law. Its aims include freedom, faith, learning, and character. It operates free of any government funding.
+END LEFT COLUMN
+START RIGHT COLUMN (IMAGE, BIG BUTTONS)
+END RIGHT COLUMN
+END INTRO ROW
+START ADMISSION PROCESS ROW
+START LEFT COLUMN
+END LEFT COLUMN
+START RIGHT COLUMN
+START LEFT BLOCK BUTTON
+Undergraduate
+Admissions
+Get Started
+END LEFT BLOCK BUTTON
+START RIGHT BLOCK BUTTON
+Graduate
+Admissions
+Van Andel Graduate School of Statesmanship
+Hillsdale Campus
+Van Andel Graduate School of Government
+Washington, D.C. Campus
+Graduate School of Classical Education
+Hillsdale Campus
+END RIGHT BLOCK BUTTON
+END ADMISSION PROCESS ROW
+START ADMISSION BUTTON MENU ROW
+END ADMISSION BUTTON MENU ROW
+START FBS ROW
+END FBS ROW
+START PLAN YOUR VISIT
+END PLAN YOUR VISIT
+START AFFORDABILITY SECTION
+END AFFORDABILITY SECTION
+END CONTAINER
+Upcoming Events

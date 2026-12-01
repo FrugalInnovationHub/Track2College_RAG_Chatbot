@@ -1,0 +1,5 @@
+.entry-header
+Dr. Deana Jaber’s
+research group conducts research in the field of chemical education. We are particularly interested in developing pedagogical tools that have been shown to enhance the student’s learning experience. Examples of these tools are but are not limited to, card games in three formats (physical, virtual, and smart applications) and case studies. Pedagogical games have been used for teaching purposes and have yielded successful results. Gamification has also emerged as an excellent tool for improving educational outcomes. Case studies are stories that offer real-world narratives with a pedagogical message and guided inquiry. The purpose of the narrative is to help students practically apply theoretical information to solve real-world problems.
+.entry-content
+.entry-footer

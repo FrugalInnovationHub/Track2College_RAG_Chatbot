@@ -1,0 +1,135 @@
+Be the solution.
+The Bachelor of Science in Engineering Program is accredited by the Engineering Accreditation Commission of
+ABET
+, under the commission's General Criteria with no applicable program criteria. Engineers are at the forefront of innovation and solve the world’s most pressing challenges, from advancing communication and transportation to designing sustainable energy systems. At Walla Walla University’s Edward F. Cross School of Engineering, you’ll find one of the nation’s leading Adventist engineering programs built on nearly 80 years of alumni success and experience. This program provides you with the skills and knowledge needed to develop innovative solutions that make a global impact and a rewarding career.
+As a top engineering program, we focus on hands-on experience, critical problem-solving, and a solid foundation in core engineering principles. Explore our diverse concentrations—ranging from mechanical and electrical to civil and computer engineering—to discover your area of interest. Our commitment to personalized education means expert faculty will help you build connections and guide you through every step of your educational journey. As the only Adventist university offering a graduate engineering program, Walla Walla University provides unique opportunities for advanced study and professional growth. Choose Walla Walla University, where faith, innovation, and engineering excellence intersect to shape the future.
+Discover our programs
+Meet our Faculty
+College Experience
+What will your college experience look like as an engineering major?
+Clubs:
+You will be encouraged to join one of our five clubs:
+Engineers Without Borders (EWB)
+,
+Society for Biological Engineering Club (SBE)
+, American Society of Civil Engineers, American Society of Mechanical Engineers, and Institute of Electrical and Electronics Engineers. These clubs are affiliated with national organizations and allow students opportunities to interface with practitioners within their discipline.
+Internships:
+You will gain the necessary real-world application of skills through internships with local companies like: Key Technologies, a manufacturer of food sorting equipment; Nelson Irrigation, who design sprinkler equipment for farmers; or the local branch of the U.S. Army Corps of Engineers, maintaining dam infrastructure in the Pacific Northwest. Students have recently interned at the Puget Sound Naval Shipyard, the City of Wichita Kansas, and Sandia National Lab.
+Real preparation
+: Small class sizes and 18 different lab spaces create the perfect grounds for an excellent education. You’ll be challenged and mentored by professors who care about your success. Engineers are often known for their desire to experiment and tinker, and your curiosity will have space to develop in our first-rate laboratories.
+Career Path
+What can your career path as an engineering major look like?
+The engineering field is very broad, but most engineering roles in any field require a bachelor’s degree. Some research, teaching, or highly specialized roles require a master’s degree, and post-graduate degrees may also open the doors to higher pay or leadership roles.
+WWU engineering alumni have found work at a variety of impressive companies such as Amazon, BioLab Sciences, Boeing, Google, Hyper Sciences, Langan Engineering, Lockheed Martin Skunk Works, Microsoft, NASA, Puget Sound Naval Shipyard, Scientific Bioprocessing, Inc., Wood Rogers, and others. Some of their achievements include recognition for significant contributions to the Space Needle and receiving the NASA Early Career Achievement Medal.
+Learn more about our distinguished alumni.
+Student Spotlights
+Follow along to discover what it's like to be an engineering student at Walla Walla University and learn a little more about what each different discipline offers.
+Bioengineering
+Tawni Lloyd works in our bioengineering labs that allow students to actively engage in sophisticated design and research initiatives in biomaterials, bioprocessing, and tissue engineering.
+Civil Engineering
+Engineering students like Natalie Hunter, concentrating on civil engineering, are busy assisting students learn computer drawing, and drafting in the summertime. She notes that knitting during class keeps her mind focused on the lecture and increases her comprehension of the material.
+Computer Engineering
+Meet Mikhail, a senior engineering student concentrating on computer engineering who serves as the president of the computer science club.
+Electrical Engineering
+Meet Christian, a senior concentrating on electrical engineering! Electrical engineers design, develop, and test electrical and electronic equipment ranging from giant power generators to hand-held global positioning system receivers.
+Mechanical Engineering
+Engineering students with a mechanical concentration like Donniel Delim or electrical concentration like Kolby Kriegelstein  both need courses in electricity, thermodynamics, and mechanics  to design safe systems like cars and generators.
+News & Updates
+TYPO3SEARCH_end
+=====================
+ Partials/List/Feature.html
+August 26, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Elected as a Fellow
+teaser
+Engineering professor recently elected as a Fellow of the ASME, a title held by less that 3% of the society’s members
+=====================
+ Partials/List/Feature.html
+July 22, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Engineering paw safety
+teaser
+Engineering students complete pavement temperature sensor for local humane society to protect pets and educate owners
+=====================
+ Partials/List/Feature.html
+April 09, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Festivities and unexpected guests
+teaser
+Engineers Without Borders hosts their annual gala
+=====================
+ Partials/List/Feature.html
+April 08, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Will it float?
+teaser
+Engineering clubs collaborate on annual competition to test creative thinking and build community
+=====================
+ Partials/List/Feature.html
+December 16, 2025
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Inside the internship
+teaser
+Engineering interns share professional lessons
+TYPO3SEARCH_begin
+Jobs and Internships
+Fusion Reactors and Research Hours
+Miles Kim is a senior engineering student (mechanical concentration) who spent last summer interning remotely at Princeton Plasma Physics Laboratory. Because of the internship, he has decided that he wants to work with plasma physics, specifically nuclear fusion.
+Learn more about Miles' intership experience.
+Service
+A Life of Service
+In recognition of his commitment to service, Darius Felder, senior electrical engineering student, was awarded both the President’s Student Civic Leadership Award and the Governor’s Student Civic Leadership Award through Campus Compact, an organization that focuses on supporting and recognizing students who exemplify civic leadership. This is the first year that Walla Walla University participated in Campus Compact.
+Learn more about Darius and Campus Compact.
+Labs and Projects
+Vial Robots
+At the end of fall quarter, sixteen students presented final projects for their Manufacturing Systems Engineering class which marked the end of a quarter-long, hands-on learning project.
+Learn more about student's experience working on their Manufacturing Systems projects.
+Quick Facts
+98%
+2020 WWU Engineering Graduates placed in graduate schools or engineering careers within 12 months of graduation.
+>90%
+WWU engineering applicants are accepted into medical school.
+>$100k
+Engineering scholarships awarded to students, in addition to WWU scholarships.
+#1
+The most diverse in the northwest, WWU has twice the national average of engineering students that come from under-represented minority groups
+60%
+WWU engineering students whose hometown is outside the Pacific Northwest.
+37%
+Engineering alumni complete a graduate degree within 10 years of graduation (twice the national average)
+Check us out on Instagram

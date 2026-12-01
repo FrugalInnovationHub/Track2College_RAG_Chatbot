@@ -1,0 +1,302 @@
+Site container
+Computer Science, B.S.
+School of Natural and Behavioral Sciences
+Program Overview
+As a computer science student, you will learn the foundations of computer programming and develop a deep understanding of the design of computer systems and their processes and applications. Through a balanced program of commercial, scientific, and theoretical courses, you will become a competent programmer and analyst who can keep pace with rapid changes in the field.
+Where You'll Go
+With a background and training in computer science, you could go on to become a software applications developer, computer systems analyst, robotics engineer, network systems administrator, database manager, or web developer, or you could continue on to higher degrees in computer science or computer engineering.
+Major Details
+The program information listed here reflects the approved curriculum for the 2026–27 academic year per the Brooklyn College Bulletin. Bulletins from past academic years can be found
+here
+.
+Major Requirements (55–67.5 Credits)
+NYSED Program Code: 01991
+A student excused, without credit, from a course may not take the course for credit later, except with permission of the chair.
+The department chair, with the approval of the chair of the department’s undergraduate curriculum committee, may allow substitutions for one or more of these requirements consistent with the educational goals of the program.
+Computer and Information Science
+1115
+or
+1170
+.
+All of the following: Computer and Information Science
+2210
+,
+3115
+,
+3130
+,
+3140
+,
+3320
+,
+3305
+or
+3310
+,
+3142
+,
+3220
+or
+3230
+,
+4900
+or
+5001
+. Students with GPA above 3.0 may choose CISC
+7300X
+or
+7302X
+in lieu of CISC 3310; CISC
+7312X
+in lieu of CISC 3320; CISC
+7200X
+in lieu of CISC 3220; CISC
+7220X
+,
+7221X
+,
+7224X
+in lieu of CISC 3230.
+Computer and Information Science
+2820W
+or
+Philosophy
+3318W
+.
+Three additional courses in Computer and Information Science chosen from courses numbered between 3000 and 4899. Students with GPA above 3.0 may choose courses in Computer and Information Science numbered 7000 and above.
+All of the following: Mathematics
+1006
+and either Mathematics
+1011
+or
+1012
+. Completion of some or all of these courses may be waived, conditional on the outcome of appropriate placement exams.
+Mathematics
+1201
+and
+1206
+, or [3.20 and 4.20] and
+1211
+.
+Mathematics
+2501
+or
+3501
+.
+Transfer students who receive credit for Mathematics 3.20 and 4.20 are required to take Mathematics
+1211
+and either
+2501
+or
+3501
+to satisfy the mathematics requirement for the B.S. degree in computer science.
+Additional Requirements
+Candidates for a B.S. degree with a major in computer science (including computational mathematics and multimedia computing) must complete at least 60 credits in science and mathematics, 24 of which must be completed in advanced courses numbered 2000 and above in the Department of Computer and Information Science. For the B.S. degree in computational mathematics, these 24 credits must be in the Department of Computer and Information Science and/or the Department of Mathematics. These 24 credits must be completed at Brooklyn College with a grade of C or higher in each course. Specific course requirements for B.S. degrees in the department are described above. The following courses may be applied toward the 60 credits in science and mathematics:
+All courses in the departments of Biology, Chemistry, Computer and Information Science, Earth and Environmental Sciences, Mathematics, Physics, and Psychology.
+Courses marked with a number sign (#) in the Department of Health and Nutrition Sciences.
+Anthropology
+2200
+,
+3199
+,
+3230
+,
+3240
+,
+3250
+,
+3260
+,
+3265
+,
+3266
+,
+3425
+,
+3440
+,
+3470
+, and
+4665
+.
+Core Studies [5, 5.1, 5.2, 7.1, 7.2, 8.1, and 8.2].
+Core Curriculum [1300 through 1399, 3301 through 3399]
+Economics
+3400
+,
+3410
+,
+4410
+,
+4422
+.
+Philosophy
+3203
+,
+3204
+,
+3231
+,
+3232
+,
+3422
+,
+3423
+,
+3601
+,
+3605
+,
+3610
+.
+Kinesiology
+3271
+,
+3275
+,
+3281
+,
+3285
+,
+4229
+,
+4251
+.
+Sociology
+2701
+.
+Accelerated Master’s
+Four courses (12 credits) of CISC
+7120X
+,
+7200X
+,
+7220X
+,
+7221X
+,
+7224X
+,
+7228X
+,
+7230X,
+7300X
+,
+7302X
+,
+7310X
+,
+7312X
+,
+7332X
+,
+7334X
+,
+7350X
+,
+7352X
+,
+7410X
+,
+7412X
+,
+7414X
+,
+7422X
+,
+7430X
+,
+7440X
+,
+7442X
+,
+7510X
+,
+7522X
+,
+7540X
+,
+7620X
+,
+7700X
+,
+7702X
+,
+7704X
+taken as part of the B.S. in Computer Science degree, can count for both the student’s undergraduate degree and the subsequent
+M.S. in Computer Science
+degree at Brooklyn College.
+To qualify for the accelerated masters track, students with a GPA of 3.0 or higher based on a minimum of 60 credits in computer and information science courses may apply for consideration.
+Students must maintain a GPA of 3.0 to remain eligible for continued registration of graduate courses. Students must maintain a GPA of 3.0 or above at the time of graduation for transfer credit of graduate courses to their graduate program.
+Student Learning Outcomes
+Students will outline and describe the parts of a computer and the Hardware – Software Interface.
+Students will demonstrate computer programming skills.
+Students will proficiently articulate an understanding of algorithm efficiency by developing, analyzing and/or applying algorithms.
+Students will effectively demonstrate recognition and integration of key concepts from several areas of Computer Science.
+Students will effectively utilize appropriate professional skills and practices.
+Degree Maps
+To help you pursue your studies in the most efficient manner, and to maximize your efforts to graduate in four years, Brooklyn College has created four-year degree maps for all its majors.
+View
+degree maps
+for this major and others.
+Contact
+Joseph Thurm
+2109 Ingersoll Hall
+E:
+thurm@sci.brooklyn.cuny.edu
+P: 718.951.5657
+Or contact:
+Office of Undergraduate Admissions
+222 West Quad Center
+2900 Bedford Avenue
+Brooklyn, NY 11210
+E:
+adminqry@brooklyn.cuny.edu
+To make an appointment with an undergraduate admissions counselor, visit:
+Virtual Admissions Counselor Appointments
+The Support You’ll Find
+Brooklyn College is an integral part of the cultural and artistic energy of New York City. Our faculty members in the Department of Computer and Information Science offer incomparable expertise and tremendous talent, and each brings a unique perspective to their teaching and mentoring in and out of the classroom.
+Theodore Raphan
+Ira Rudowsky
+Priyanka Samanta
+Hui Chen
+Katherine Chuang
+James L. Cox
+Theodore Raphan
+Ira Rudowsky
+Priyanka Samanta
+Hui Chen
+Katherine Chuang
+James L. Cox
+Internships and Employers
+Through job fairs, networking events, and more, the Magner Career Center gives students access to paid internships and employment opportunities. In addition, the Computer and Information Science Department advises students on how to take advantage of paid internship initiatives, such as
+CUNY Career Launch
+and the Civil Service Pathways Fellowship. Our alumni have gone on to secure jobs and internships with a range of employers, including:
+Amazon
+American Express
+Bloomberg
+Capital One
+Citigroup
+ConEdison
+Google
+IBM
+Infosys
+JP Morgan Chase & Co.
+Morgan Stanley
+Microsoft
+New York City Department of Education
+Learn More
+Student Resources
+Academic calendar
+Advising
+Magner Career Center
+Take the Next Step
+Request Info
+Visit Our Campus
+Apply Now
+Brooklyn. All in.
+Apply Now
+Contact Us
+Brooklyn. All in.
+Apply Now
+Contact Us

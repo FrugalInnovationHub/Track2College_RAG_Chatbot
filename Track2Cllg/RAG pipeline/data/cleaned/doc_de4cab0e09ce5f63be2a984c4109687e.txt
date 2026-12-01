@@ -1,0 +1,346 @@
+Industrial Engineering
+Industrial engineers design, analyze and operate systems across a variety of industries.
+ They possess skills in computing, statistics, economics and project management that
+ are often applied within interdisciplinary engineering teams. An industrial engineer
+ has the technical expertise to solve problems and the communication training to use
+ these solutions to impact business decisions. As an industrial engineer, you could
+ design warehouses that store goods more efficiently, oversee operations in the aerospace
+ industry, create system improvements in amusement parks, or lead new product development
+ at an emerging technology.
+The opportunities for an industrial engineer are endless!
+Apply
+Request Info
+Visit
+Give
+Degrees Offered
+Bachelor of Science in Industrial Engineering and Operations Analytics, B.S.I.E.O.A.
+Master of Science in Industrial Engineering, M.S.I.E.
+Doctor of Philosophy, Ph.D.
+Master of Science in Operations Management, M.S.O.M. (100% Online or Hybrid)
+Master of Science in Engineering Management, M.S.E.M. (100% Online)
+Master of Science in Operations Analytics, M.S.O.A. (100% Online)
+Master of Science Engineering, M.S.E. (100% Online)
+10/1
+UG Student to Faculty Ratio
+974
+Students Enrolled (2024)
+*Includes Online Programs
+260
+Number of Degrees Awarded (2023)
+93%
+Graduate Employment Placement Rate
+$78,500
+Average Salary
+(BSIEOA Students)
+$25.3M
+Amount in Active Research Rewards (2023)
+Career Outlook
+Our personalized approach not only enhances your skills and knowledge but also ensures
+ that your education is relevant and fulfilling, positioning you for success in your
+ engineering career.
+What You Can Do
+Industrial Engineer
+Quality Engineer
+Operations Analyst
+Project Manager
+Data Scientist
+Consultant
+Supply Chain Manager
+Operations Manager
+Logisticians
+Operations Research Analyst
+Health Services Manager
+Engineering Manager
+Systems Engineer
+Companies Hiring Our Graduates
+Amazon
+Google
+American Airlines
+J.B. Hunt Transport
+ArcBest
+John Deere
+Boeing
+Lockheed Martin
+Mastercard
+PepsiCo
+Phillips 66
+Disney
+Sam's Club
+FedEx
+Texas Instruments
+Frito-Lay
+Walmart
+General Motors
+Research Areas
+Big Data and Data Analytics
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Big data analytics uses advanced analytics on large structured and unstructured data
+ collections to produce valuable business insights. It is used widely across industries
+ as varied as health care, education, insurance, artificial intelligence, retail, and
+ manufacturing to understand what’s working and what’s not to improve processes, systems,
+ and profitability.
+As organizations recognize the value of leveraging data for informed decision-making
+ and improved performance, the demand for professionals with expertise in big data
+ continues to rise.
+Our faculty involved in this research:
+Justin Chimka
+Chase Rainwater
+Manuel D. Rossetti
+Karl Schubert
+Haoming Shen
+Shengfan Zhang
+Reliability, Maintainability, and Quality Engineering
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+The essence of reliability, maintainability and quality (RM&Q) engineering lies in
+ shaping system design to enhance mission capability and availability while minimizing
+ logistics burdens and costs throughout the system's life cycle. Through meticulous
+ planning, RM&Q engineering mitigates cost and schedule risks by proactively addressing
+ or detecting RM&Q shortcomings in the initial stages of development. This proactive
+ approach fosters improved acquisition efficiency and boosts success rates in operational
+ testing and the overall development process.
+Our faculty involved in this research area:
+Justin Chimka
+Rob Curry
+Burak Eksioglu
+Sandra Eksioglu
+John English
+Haitao Liao
+Ed Pohl
+Kelly Sullivan
+Transportation, Logistics and Distribution
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Transportation, Logistics and Distribution engineers play a vital role in ensuring
+ the efficient movement of goods and services from production facilities to consumers.
+ Their responsibilities encompass a wide range of tasks aimed at optimizing transportation
+ networks, streamlining logistical processes, and enhancing distribution channels.
+ These engineers may design and develop transportation systems, such as roads, railways,
+ airports, and ports, with a focus on improving safety, reliability, and sustainability.
+They also analyze and optimize supply chain operations, including inventory management,
+ warehousing and order fulfillment, to minimize costs and maximize efficiency. Overall,
+ their work contributes to the smooth functioning of global supply chains and plays
+ a crucial role in facilitating economic growth and development.
+Our faculty involved in this area of research:
+Justin Chimka
+Rob Curry
+Burak Eksioglu
+Sandra Eksioglu
+Ashlea Milburn
+Heather Nachtmann
+Chase Rainwater
+Manuel Rossetti
+Kelly Sullivan
+Shengfan Zhang
+Healthcare Systems Engineering
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Healthcare Systems Engineers apply engineering principles and methodologies to optimize
+ and improve various aspects of healthcare delivery systems. Their role encompasses
+ a wide range of responsibilities aimed at enhancing patient care, operational efficiency
+ and overall healthcare outcomes.
+In general, Healthcare Systems Engineers play a crucial role in improving the efficiency,
+ quality, and accessibility of healthcare services, ultimately contributing to better
+ patient outcomes and experiences.
+Our faculty involved in this research area:
+Ashlea Milburn
+Heather Nachtmann
+Shengfan Zhang
+Engineering Management
+<span class="fa-solid fa-circle-plus"></span>
+Expand/Collapse Section
+Engineering management engineers play a crucial role in overseeing the planning, coordination,
+ and execution of engineering projects and programs within organizations. Their responsibilities
+ encompass a wide range of managerial and technical tasks aimed at ensuring the successful
+ completion of engineering initiatives.
+Our faculty involved in this research:
+Heather Nachtmann
+Kim LaScola Needy
+Greg Parnell
+Ed Pohl
+Research Centers & Labs
+View All College Research Centers & Labs
+Center for Excellence in Logistics and Distribution
+Mack-Blackwell Transportation Center
+Maritime Transportation Research and Education Center
+Arkansas Security Research and Education Institute
+System Design and Analytics Laboratory
+J.B. Hunt Innovation Center of Excellence
+<i class="fa-solid fa-truck-fast"></i>
+Industrial Engineering Research Labs
+ReliaSoft Alliance Laboratory
+Reliability and Intelligent Systems Engineering Laboratory
+Research Grants
+Research Publications
+Achievements
+Our Faculty
+View Our Staff
+View Emeritus Faculty
+View All College Faculty
+View Our Faculty
+Show
+10
+25
+50
+100
+entries
+Search:
+Photo
+Name
+Title
+Department
+Phone
+Email
+Anahita Khojandi
+Professor - Engineering
+(INEG)-Industrial Engineering
+akhojandi@uark.edu
+Ashlea Milburn
+Associate Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-3702
+ashlea@uark.edu
+Brandon Crisel
+Advanced Instructor
+(INEG)-Industrial Engineering
+(479) 575-4815
+bcrisel@uark.edu
+Richard Cassady
+University Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-6735
+cassady@uark.edu
+Chase Rainwater
+Department Head - Industrial Engineering
+(ENGR)-Engineering
+(479) 575-6029
+cer@uark.edu
+David Paulus
+Professor of Practice and Director of MSOM
+(INEG)-Industrial Engineering
+dpaulus@uark.edu
+Ed Pohl
+Dean of the Graduate School and International Education
+(VCAC)-Vice Chancellor For Academic Affairs
+(479) 575-6030
+epohl@uark.edu
+Gregory Parnell
+Professor of Practice - Engineering
+(INEG)-Industrial Engineering
+gparnell@uark.edu
+Haoming Shen
+Assistant Professor
+(INEG)-Industrial Engineering
+haomings@uark.edu
+Heather Nachtmann
+Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-3484
+hln@uark.edu
+Justin Chimka
+Associate Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-7392
+jchimka@uark.edu
+Kerry Melton
+Teaching Associate Professor
+(INEG)-Industrial Engineering
+(479) 466-6730
+kdmelton@uark.edu
+Kim Needy
+Dean of Engineering
+(VCAC)-Vice Chancellor For Academic Affairs
+(479) 575-3054
+kneedy@uark.edu
+Kelly Sullivan
+Associate Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-2563
+ksulliv@uark.edu
+Haitao Liao
+Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-6196
+liao@uark.edu
+Phillip Jones
+Assistant Director of Strategic Growth and Innovation/Instructor
+(INEG)-Industrial Engineering
+pwj001@uark.edu
+Rob Curry
+Assistant Professor
+(INEG)-Industrial Engineering
+(479) 575-3728
+rmcurry@uark.edu
+Manuel Rossetti
+University Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-6756
+rossetti@uark.edu
+Sandra Eksioglu
+Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-6042
+sandra@uark.edu
+Shengfan Zhang
+Associate Professor - Engineering
+(INEG)-Industrial Engineering
+(479) 575-3571
+shengfan@uark.edu
+Showing 1 to 20 of 20 entries
+Previous
+1
+Next
+Department News
+Department Newsletter
+Tue Nov 24 2026
+Brandon Crisel Named November 2026 Cordes Chair
+Mon Nov 23 2026
+Engineering Staff Put AI to Work on Everyday Tasks
+Wed Nov 11 2026
+Advancing Online Pedagogy: Highlights and Honorees From the MSOM 2026 Annual Faculty Meeting
+Tue Nov 10 2026
+Pohl Family Reflects on Generations of Military Service
+Mon Nov 09 2026
+Disability Awareness Awards Recognize Campus Leaders Advancing Accessibility
+Mon Nov 09 2026
+Top Honor:
+U of A
+INFORMS Chapter Wins Prestigious Global Summa Cum Laude Award
+Thu Oct 29 2026
+Before AI Was Cool: Engineering Endowed Chair Brings Nuclear and Health Projects to Arkansas
+Mon Oct 26 2026
+Faculty and Staff Invited to 'Curiosity at Work: AI in Practice Series' Sessions Nov. 9-11
+Student Organizations
+Join to gain experience, enhance your degree, connect with peers, and make a collective
+ impact.
+Alpha Pi
+Mu
+Institute of Industrial & Systems Engineers
+INFORMS
+<i class="fa-solid fa-user"></i>
+Contact Us
+ineg@uark.edu
+479-575-3156
+4207 Bell Engineering Center
+Mailing Address
+Department of Industrial Engineering
+4207 Bell Engineering Center
+1 University of Arkansas
+Fayetteville, AR 72701
+<i class="fa-solid fa-hashtag"></i>
+Follow Us
+Facebook
+Instagram
+LinkedIn
+YouTube
+Academy:
+LinkedIn
+Academy:
+Twitter/X
+Explore More
+About Us
+Academy
+Capstone Experience
+Technical Support
+Study Abroad

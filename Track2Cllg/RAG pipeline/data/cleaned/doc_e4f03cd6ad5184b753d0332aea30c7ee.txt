@@ -1,0 +1,162 @@
+Google Tag Manager (noscript) snippet added by Site Kit
+End Google Tag Manager (noscript) snippet added by Site Kit
+Skip to content
+Admissions
+Start Your Journey
+at P.I.T.
+Whether you are beginning college, transferring from another school, or returning to the classroom, our Admissions team will help you take the next step with confidence.
+Explore career-focused programs, learn about financial aid, and discover the personalized support that makes P.I.T. different.
+Incoming Freshman
+Transfer Student
+Adult Student
+Parent
+Apply Now
+Request Information
+Schedule a Visit
+Your Next Step
+Starts Here
+Applying to P.I.T. is straightforward, and our Admissions team is ready to help along the way.
+1. Explore Your Options
+Review our certificate, associate degree, and bachelor’s degree programs to find the right fit for your goals.
+2. Request Information
+Tell us what you are interested in, and an Admissions representative will help answer your questions.
+3. Apply to P.I.T.
+Complete our application and submit any required documents for your program.
+4. Plan for College
+Meet with our Financial Aid team, complete your enrollment requirements, and prepare for your first term.
+View Programs
+Request Info
+Apply Now
+A College Built Around​
+Your Success
+Personalized Attention
+Small classes and supportive faculty provide the individual attention you need to succeed.
+Career-Focused Programs
+Gain practical knowledge and skills that can help prepare you for your next professional or educational step.
+Flexible Learning Options
+Choose from on-campus, online, and hybrid programs designed for today’s students.
+Support at Every Step
+From Admissions and Financial Aid to tutoring and career services, our team is here to help you move forward.
+A College Education May Be
+More Affordable Than You Think
+Our Financial Aid team will help you understand your options and guide you through the process. Financial aid is available to those who qualify, and many P.I.T. students receive some form of financial assistance.
+Explore Financial Aid
+View Tuition & Fees
+Net Price Calculator
+Certificate Programs
+Financial Aid
+Student Support Services
+At a
+Glance
+12/5/3
+We offer 12 associate degrees, 5 certificate programs, and 3 bachelor's degrees
+1953
+For over 70 years, P.I.T. has been providing committed learners with a quality, collegiate, and career-enhancing education
+96%
+of students receive some form of financial aid
+15:1
+Student-faculty ratio
+Admissions
+Staff
+Laura Blomgren
+Vice President of Enrollment Management
+Megan Hanna
+Assistant Director of Admissions
+Alaina Facemyer
+Admissions Representative
+Mercedes Johnson
+Admissions Representative
+Abigail Miller
+Admissions Representative
+Shana Roberts
+Admissions Representative
+Office of Admissions
+800 Manchester Avenue
+Media, PA 19063-4089
+Email: info@pit.edu
+Phone: 610.892.1500
+Quick Links
+Proven Success
+Success Stories
+Quick Links
+Applying
+Tuition & Fees
+Steps For Admissions
+Preparation
+Request Info
+Open Houses
+Schedule a Visit
+Apply to
+Our College
+If you’re ready to get started at our college, apply today! We are also happy to answer any questions you may have, so feel free to contact us.
+Apply Now
+Request Info
+Visit
+Website Search​
+Main Menu
+About
+P.I.T. Information
+Campus
+Academics
+Information
+Programs
+Course Details
+Admission
+Preparation
+Applying
+Proven Success
+Financial Aid
+Information
+Support Services
+P.I.T. Information
+News
+P.I.T. Information
+Events
+P.I.T. Information
+Contact
+Programs
+News
+My P.I.T.
+Apply
+Request Info
+Visit
+Explore Our
+Programs
+Associate Programs
+Bachelor’s Programs
+Certificate Programs
+Online Programs
+Featured Event:
+Virtual Open House | December 2, 2026
+Register
+Main Menu
+About
+Academics
+Admissions
+Financial Aid
+Support Services
+Events
+News
+P.I.T. Information
+Campus
+Information
+Programs
+Preparation
+Applying
+Proven Success
+Information
+P.I.T. Information
+P.I.T. Events
+P.I.T. Information
+Visit
+Contact
+Donate
+My P.I.T
+P.I.T. mobile sticky CTA — Option C: bottom sticky bar (contrast option).
+ Mobile only (max-width: 767px). Desktop / tablet: no effect.
+ Suggested placement: same as Option A (Header template post 9, or site-wide
+ Custom Code). Link targets match the live desktop floating tabs.
+ Note: the live back-to-top (#bck-top, z-index 99) and 451.io messenger
+ (#messenger-root, z-index 2147483640) both sit in the bottom-right corner.
+Apply Now
+Request Info

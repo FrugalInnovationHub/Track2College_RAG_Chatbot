@@ -1,0 +1,258 @@
+Business Administration Degree
+Start gaining real business experience at great Vermont entrepreneurial companies like Burton Snowboards as early as your first year.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Push Your Boundaries
+Our BSBA program will allow you to experiment so you can learn how to pave your unique path as a leader in the business world.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Robert P. Stiller School of Business
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admission Information
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Gain In-Demand Business Skills That Employers Need Now
+Today’s companies are actively searching for business professionals who can solve problems, lead teams, and drive results from day one.
+At Champlain, you’ll start building these essential business skills immediately, gaining real-world experience with actual companies—while earning credentials that help you land high-paying jobs even before graduation.
+What is Business Administration?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Business Administration gives you practical skills in management, marketing, finance, and operations that companies in every industry need. Our program teaches you how businesses actually work and the specific skills required to succeed in today’s competitive job market, from financial analysis to team leadership.
+Why study Business Administration at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, you start gaining valuable business experience immediately. While students at other colleges spend their first year in general education courses, you’ll already be:
+Taking essential business classes like Accounting for Decision Making
+Working on real projects with actual companies
+Building a professional network with industry connections
+Developing skills employers are actively hiring for right now
+Our accredited Bachelor of Science in Business Administration (BSBA) program is designed to make you job-ready through hands-on training in all core business areas. You’ll also choose from career-focused concentrations like Cybersecurity or Sustainable Business that give you specialized skills that command higher salaries.
+What will I learn studying Business Administration?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate you will…
+Make confident business decisions
+– Apply financial analysis to solve real business problems
+Lead effective teams
+– Develop the management skills today’s employers demand
+Create professional presentations
+– Communicate business ideas that drive results
+Implement strategic plans
+– Turn business goals into actionable steps
+Adapt to changing markets
+– Identify opportunities and minimize risks in any environment
+Sign up for more information!
+"
+*
+" indicates required fields
+Different By Design
+01
+Real Business Experience
+Our partnerships with companies like Burton Snowboards, Ben & Jerry’s, and Seventh Generation give you hands-on experience that builds your resume and professional network. 100% of our Business Administration students complete management-level internships, with many receiving job offers before graduation.
+02
+Global Career Opportunities
+Build your international resume through our exclusive Freeman Foundation Grant, which funds internships in Asia that often lead to job offers. These global experiences give you skills that make you stand out to employers who need business professionals who can work across cultures.
+03
+Career-Focused Specializations
+Choose from high-demand concentrations that align with growing business needs:
+Cybersecurity
+– Protect businesses from digital threats
+Information Systems & Technology
+– Manage critical business technologies
+International Business
+– Operate in global markets
+Management
+– Lead teams and drive organizational success
+Sustainable Business
+– Implement profitable sustainability initiatives
+Facts & Stats
+89%
+of Business Administration majors in the Class of 2025 were employed within six months after graduation.
+5%
+Projected job growth for human resource managers between 2024–2034, according to the
+U.S. Bureau of Labor Statistics
+.
+Sample Courses in the Business Administration Degree
+Our program is designed to build your professional skills sequentially, ensuring you’re job-ready at every stage of your education.
+LEG 120
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Business Law
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+LEG 120
+Business Law
+An overview of the entire legal system, with an emphasis on contract rights. The essential elements of a contract, the breach of contracts and the remedies for breach are discussed. Business and consumer laws, including white-collar crime, landlord-tenant rights, real property interests and administrative law are presented.
+Prerequisites
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MGT 265
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Information Systems for Management
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MGT 265
+Information Systems for Management
+The course introduces students to the vital role of information technology in business and provides a foundation for the assessment of business and technology goals in an organization. It explains how newer technologies (cloud computing, social media, mobile computing, etc.) are replacing and/or complementing earlier systems. Students will evaluate new technologies, including total cost of ownership (TCO), data and systems security, usability issues and legal/ethical issues from a managerial perspective.
+Prerequisites
+Complete 30 credits and either BUS-120 or MGT-100;
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+BUS 310
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+International Bus. and Macroeconomics
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+BUS 310
+International Bus. and Macroeconomics
+To understand today’s global economy students will analyze country-specific socio-cultural, economic, political, and legal forces, as well as currency exchange rate mechanisms, tax systems, and other broad financial controls. Students will apply theories and strategies of international business and related macroeconomic principles to real-world issues and cases by conducting country risk assessments and developing foreign market entry strategies. Students will be challenged to identify their own sense of cultural identity through comparisons with differing country-level and individual cultural perspectives and recognize the implications for conducting business in varied cultural contexts.
+Prerequisites
+Take 24 credits
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MGT 425
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Problem Analysis & Decision Making
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MGT 425
+Problem Analysis & Decision Making
+Provides students with a broadly applicable framework for identifying, analyzing and resolving problems in a business context. Topics include: techniques to recognize and diagnose problems; creative thinking tools for developing fresh ideas; decision tools to guide optimal solutions; and strategies to implement solutions through action plans. Emphasizes the use of creative problem solving and divergent / convergent thinking processes throughout all phases of problem analysis. Upon completion, students should have acquired the tools to confront complex problems in many workplace and societal contexts.
+Prerequisites
+Must complete 75 credits before taking this course.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Business Administration major.
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with a Business Administration degree?
+With a Champlain Business Administration degree, you’ll be prepared for high-paying roles such as
+Procurement Officer
+Business Analyst
+Human Resources Manager
+Operations Supervisor
+Financial Services Representative
+Marketing Coordinator
+Supply Chain Specialist
+Project Manager
+Seamless Transition to Grad School
+Are you thinking about going to graduate school? Through Champlain College Online, you can seamlessly go from undergraduate to graduate student, enhancing your skills and career opportunities.
+<i class="fa-regular fak-regular fa-arrow-right"></i>
+Pathways to Advanced Degrees
+You might also be interested in these…
+Based on your interest in the Business Administration degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Game Business & Publishing Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Gaming is global, and its future requires business leaders who understand the industry. Champlain College is a hub for gaming – study Game Business & Publishing and learn alongside your future peers.
+Integrative Professional Studies Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Design your own major through Champlain’s Degree Design Lab. You’ll combine courses and real-world learning experiences to personalize your own education.
+Game Production Management Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+This one-of-a-kind program prepares you to guide the teams creating tomorrow’s games. Immerse yourself in collaborative, hands-on projects in the Game Production Management major at Champlain College.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Human Resource Management Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Discover the best practices for working with employees and management within an office while following legal requirements and effectively enforcing company policies.
+Entrepreneurship Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn how to turn ideas into profitable businesses or non-profit with an Entrepreneurship minor.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Business & Analytics
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Drive change at the intersection of information and impact with one of these majors.
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Law & Society
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Want to uphold a system of justice through meaningful public service? Check out these majors that revolve around “doing good.”
+Business Administration
+Latest News from The View
+Pre-College Summer Program: Champlain Game Academy
+The Champlain Game Academy offers an intensive residential pre-college program for high school students entering grades 10-12 and recent high school graduates. Like the Game Studio, our program emphasizes teamwork and creative collaboration across all the game development disciplines. In order to understand how a professional game development team works, students will be introduced to all aspects of game development.
+Learn More on the Pre-College Summer Program Website
+TODO: ONLY display if there is a callout cta
+<div class="row callouts-cta">
+ <div class="col-12 text-center">
+ <a href="#" class="btn btn-tertiary"><span class="btn-tertiary--arrow"><i class="fa-sharp fa-solid fa-arrow-right"></i> </span>Optional Callout Button</a>
+ </div>
+ </div>
+More Inside
+Business Administration Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Start gaining real business experience at great Vermont entrepreneurial companies like Burton Snowboards as early as your first year.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Your career in business begins now with Champlain’s Upside-Down Curriculum. Discover the difference that doing on day one has on your success.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Our Business Administration faculty go above and beyond to inspire your curiosity, learning, and growth. Small class sizes foster personal connections and mastery.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn the ins and outs of business and gain real-world experience.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

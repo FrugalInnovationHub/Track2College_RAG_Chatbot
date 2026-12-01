@@ -1,0 +1,108 @@
+accessbility skip navigation target
+#################### START CONTENT ####################
+icon menu
+/.container
+ROAR
+Become a Bengal
+Apply Today
+/.col
+/.row
+/.container
+/.masthead
+Es
+.icon-menu
+.container-fluid
+Apply
+Visit
+Cost
+Majors
+Academics
+Calendar
+Virtual tour
+.icon-menu
+/.container
+Talk to an Admissions Coordinator
+/.link-box
+/.col
+Talk to a Current Student
+/.link-box
+/.col
+Request Information
+/.link-box
+/.col
+/.row
+/.container
+/.slab
+container
+Freshman Admission
+Learn about admission requirements and the steps you need to take.
+/.card
+/.col
+Transfer Admission
+Find what you need to plan your transfer and meet the requirements.
+/.card
+/.col
+Graduate Admission
+Learn about the Graduate School's requirements and how to meet the requirements of individual departments.
+/.card
+/.col
+International Admission
+For any student coming from abroad - undergraduate, graduate, and transfer. Learn about the requirements and process for attending ISU.
+/.card
+/.col
+/.row
+/.container
+/.slab
+/.col
+Visit Campus
+We would love to see you on campus for a personalized campus visit experience. Schedule your visit any weekday that classes are in session to see what ISU has to offer you.
+Plan a Visit
+/.col
+/.row
+/.container
+/.slab
+Explore Your Options
+Want to learn more about the programs we offer? Our faculty members will tell you more.
+College of Arts and Letters
+/.card
+/.col
+College of Business
+/.card
+/.col
+College of Education
+/.card
+/.col
+College of Health
+/.card
+/.col
+College of Pharmacy
+/.card
+/.col
+College of Science and Engineering
+/.card
+/.col
+College of Technology
+/.card
+/.col
+/.row
+/.container
+/.slab
+/.container
+Need more Info?
+You have questions. We have answers. Get all the info you need to make the right decision.
+Request Information
+general-content
+/.col
+Talk to an Advisor
+Admissions Advisors have the experience and information you need to complete the admissions process.
+Admissions Coordinators
+general-content
+/.col
+/.row
+/.container
+/.slab
+/.container
+/.row
+/.container-fluid
+#################### END CONTENT ####################
+/.container

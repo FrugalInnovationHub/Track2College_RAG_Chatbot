@@ -1,0 +1,94 @@
+Hero
+Start_Module_1800
+Academics
+End_Module_1800
+sidebar
+start content
+Intro Copy
+Start_Module_1801
+Education for the mind, heart, & hands.
+The reason we go to college is to learn. But at Grove City College, we don’t just teach out of textbooks. Our signature liberal arts curriculum provides students with a unified Christian worldview across the arts and sciences, while our major programs prepare students to become leaders across a wide range of career and professional fields. It’s about educating the whole person. And it’s one of the reasons our graduates are eagerly sought by the nation’s top businesses, nonprofit organizations, and graduate schools.
+End_Module_1801
+Featured News
+Start_Module_1803
+Featured News
+More Articles
+End_Module_1803
+Start_Module_1802
+ArticleTemplate
+Finalists to face off at Elevator Pitch Competition
+/.card__img
+November 06, 2026
+Entrepreneurship
+/.card__detail
+Read More
+/.card__btn
+ArticleRepeat:After:
+End_Module_1802
+1-column tout
+1-column tout, variation with callout
+Start_Module_1805
+Science, Engineering, & Mathematics
+At Grove City College, opportunities for STEM majors are practically unlimited. Perhaps that explains why nearly 40% of the College’s 2,500 students are enrolled in a major in The Hopeman School. Find out what makes our STEM program truly one-of-a-kind.
+Science, Engineering, & Mathematics
+94%
+of 2023 STEM graduates are working or in graduate school within six months of graduation.
+End_Module_1805
+1-column tout, variation with callout
+Start_Module_1806
+Arts & Letters
+Our founders believed that those who were educated in the liberal arts were uniquely equipped to preserve and advance the values of faith and freedom. Almost 150 years later, our liberal arts commitment is as strong as it’s ever been.
+Arts & Letters
+93%
+of 2023 Arts & Letters graduates are working or in graduate school within six months of graduation.
+End_Module_1806
+1-column tout, with Featured Research
+Start_Module_4789
+Graduate & Online Programs
+Grove City College's Department of Graduate & Online Programs prepares its students to become leaders across a wide range of career and professional pursuits and provides an opportunity to achieve an advanced degree under the guidance of expert faculty mentors. Learn more about our M.S. in Accounting, Online MBA and M.S. in Business Analytics
+Graduate Programs
+End_Module_4789
+Start_Module_1807
+Undergraduate Research Opportunities
+Research, publish, and present.
+Grove City College students have the opportunity to learn from accomplished scholars who are experts in their chosen fields. Many of these professors invite students to participate in research projects outside the classroom. Find an opportunity that suits you.
+Research Opportunities
+83%
+The average Grove City College senior scores above 83% of students nationally who take the relevant Major Field Test for his or her major discipline.
+End_Module_1807
+Featured Research
+Start_Module_1811
+Featured Research
+More Research
+End_Module_1811
+Start_Module_1810
+ArticleTemplate
+Exercise Science studies garner attention, challenge conventions
+/.card__img
+May 01, 2026
+Research
+/.card__detail
+Read More
+/.card__btn
+ArticleRepeat:After:
+End_Module_1810
+Further Exploration | 3-column Cards
+Start_Module_1809
+Further Exploration
+End_Module_1809
+Start_Module_1808
+./card__img
+Admissions & Financial Aid
+/.card__detail
+Learn More
+./card__img
+Find Your Calling
+/.card__detail
+Learn More
+./card__img
+Campus Life
+/.card__detail
+Learn More
+End_Module_1808
+/.cards
+/.row

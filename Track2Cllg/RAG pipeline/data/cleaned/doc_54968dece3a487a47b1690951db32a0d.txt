@@ -1,0 +1,48 @@
+Admissions
+Request Information
+Apply
+Visit
+Financial Aid
+/.row
+/.hero-container
+Labor Day
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Monday, Sept. 7, in observance of Labor Day. Regular business hours will resume Tuesday, Sept. 8.</p></div>
+Thanksgiving
+Our office will close at noon on Wednesday, November 25, and remain closed Thursday, November 26, and Friday, November 27, for Thanksgiving break. Regular business hours will resume Monday, November 30. We wish you a safe and enjoyable Thanksgiving holiday.
+Winter Break 
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Thursday, Dec. 24, through Friday, Jan. 1, for winter break. Regular business hours will resume Monday, Jan. 4.</p></div>
+MLK Day
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Monday, Jan. 18, in observance of Martin Luther King Jr. Day. Regular business hours will resume Tuesday, Jan. 19. We wish you a safe and enjoyable holiday.</p></div>
+Spring Break
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Friday, March 12, for spring break. Regular business hours will resume Monday, March 15.</p></div>
+Memorial Day
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Monday, May 31, in observance of Memorial Day. Regular business hours will resume Tuesday, June 1. We wish you a safe and enjoyable holiday.</p></div>
+Independence Day
+<div class="alert alert-danger" role="alert"><p>Our office will be closed Monday, July 5, in observance of Independence Day. Regular business hours will resume Tuesday, July 6. We wish you a safe and enjoyable holiday.</p></div>
+This is only to be used on the new subpages
+Contact
+/.card
+Events
+/.card
+Parents & Families
+/.card
+Tuition & Scholarships
+/.card
+High School Counselors & College Advisors
+/.card
+Admitted Students Next Steps
+/.card
+/.my-shuffle-container
+All of the styles have been removed and relocated to the Styles widget. If you really need the old styles, they are in VERSION 2 of this component.
+Explore Programs
+Explore our academic programs to discover the perfect program to fit your aspirations, no matter your field. Your future begins here at UTA, where we empower you to become whatever you want to be.
+Undergraduate
+Graduate
+Online
+Certificates
+All Programs
+Admissions Outreach & Partnerships
+Our dedicated retention programs focus on empowering high school and community college students so they can advance their education and develop the leadership skills they need to thrive.
+Learn about Partnerships
+Meta Pixel Code
+End Meta Pixel Code

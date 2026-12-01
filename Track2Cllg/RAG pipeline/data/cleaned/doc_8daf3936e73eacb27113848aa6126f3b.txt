@@ -1,0 +1,133 @@
+ENTRY CONTENT
+Let's get started
+*********** TABS ACCORDION ***********
+UU ACCORDION MENU
+UU ACCORDION MENU ITEM
+Freshman Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Transfer Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Returning Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+International Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Second Bachelor's Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+High School University Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Non-Degree Seeking Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Graduate Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+Utah Asia Campus Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+UOnline Student
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+I'm Not Sure
+END UU ACCORDION MENU ITEM
+END UU ACCORDION MENU
+UU ACCORDION CONTENT
+UU ACCORDION CONTENT ITEM
+Freshman Student
+You have not previously enrolled in a regionally accredited college or university, or you have only enrolled in college courses prior to high school graduation.
+Get more information about the University of Utah.
+All first-year students can apply using our Beehive Application. Students may also apply through
+Common App
+.
+Apply With Beehive Application
+Learn More
+Request Info
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Transfer Student
+You have earned the equivalent of a high school diploma as well as attended a regionally accredited college or university, but have not yet completed a bachelor’s degree.
+APPLY
+LEARN MORE
+REQUEST INFO
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Returning Student
+Students who were previously enrolled at the University of Utah as a degree-seeking student but have been discontinued.
+If you
+deferred
+your admission or had a
+Leave of Absence
+approved, you do NOT need to submit an application. Instead,
+log into CIS
+to complete your steps to return.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+International Student
+You are on or requesting a visa, have held a permanent resident card for fewer than five years, or have refugee or asylum status.
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Second Bachelor's Student
+You have completed a bachelor’s degree from any regionally accredited college or university, including the University of Utah, and plan to earn another.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+High School University Student
+You are taking college courses at the University of Utah as part of your high school career.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Non-Degree Seeking Student
+You wish to enroll in courses, but do not plan to complete a degree at the University of Utah.
+You will not be eligible for scholarships and will have access to limited sources of financial aid.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Graduate Student
+You have completed the equivalent of a U.S. four-year bachelor’s degree at either a regionally accredited U.S. institution or a foreign institution recognized by the country’s Ministry of Higher Education.
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+Utah Asia Campus Student
+You are a student applying to study at the University of Utah Asia campus.
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+UOnline Student
+Fully-online degree programs for select undergraduate and graduate majors. Transfer, Returning, and Second bachelor’s students can apply for UOnline programs.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+I'm Not Sure
+You’re not sure what type of student you will be.
+ASK YOUR COUNSELOR
+END UU ACCORDION CONTENT ITEM
+END UU ACCORDION CONTENT
+*********** END TABS ACCORDION ***********
+18:1
+Student to Faculty Ratio
+100+
+Degree Programs
+Top 50
+Ranked Among the Nation's Public Universities
+(US News & World Report, 2022-2023)
+Track Your Application
+You can check the status of your undergraduate application with this link. To check the status of a graduate application, visit the link emailed to you upon application submission.
+Application Status
+Have Questions?
+See FAQs
+Ask Your Counselor
+Visit Campus
+Tour The U
+END ENTRY CONTENT

@@ -1,0 +1,1026 @@
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-degree-type.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-degree-type--degree--default.html.twig
+ ▪️ field--node--field-degree-type--degree.html.twig
+ ▪️ field--node--field-degree-type.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-degree-type.html.twig
+ ▪️ field--entity-reference.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Degree Type
+Undergraduate Major
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--title.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--title--degree--default.html.twig
+ ▪️ field--node--title--degree.html.twig
+ ✅ field--node--title.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--title.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+Robotics Engineering Technology
+END OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--title.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--title--degree--default.html.twig
+ ▪️ field--node--title--degree.html.twig
+ ✅ field--node--title.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--title.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+Robotics Engineering Technology
+END OUTPUT from 'core/modules/node/templates/field--node--title.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--body.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--body--degree--default.html.twig
+ ▪️ field--node--body--degree.html.twig
+ ▪️ field--node--body.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Body
+Transform the Future with Robotics Engineering Technology!
+Are you passionate about robotics and automation? Do you aspire to design, program, and implement advanced robotic systems? Purdue University's Robotics Engineering Technology major is your gateway to a dynamic and impactful career in the world of robotics.
+In this major, students develop expertise in robotics through hands-on learning in robot programming, kinematics, automation, and smart systems. They design and simulate robotic manipulators, plan motion trajectories, and solve kinematics problems. Courses explore sensor integration, real-time control, human-robot interaction, and machine learning for intelligent systems, preparing students to build and program advanced robotics for modern engineering applications.
+Graduate in three years with this major as part of our
+Degree in 3 program
+. An
+advisor
+can help explain the course load and necessary requirements to complete your degree a year earlier.
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-29.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_unformatted'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_fields'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Request Information
+Apply Now
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-30.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_unformatted'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_fields'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Program Details
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Degree Type
+Undergraduate Major
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+School/Department Offering this degree
+School of Engineering Technology
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Location of Degree
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+West Lafayette
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-fields.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-unformatted.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+AVAILABLE CONCENTRATIONS
+Concentrations allow you to focus your studies on a specific area within your major. While a concentration is not required for this program, choosing one can help you tailor your coursework to your interests and career goals. Explore the options below to see how you can personalize your degree.
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+AI and Software Concentration
+AI and Software
+The AI and Software concentration provides focused study in the computing technologies used to develop intelligent robotic systems. Students explore how software, embedded computing, data acquisition and artificial intelligence allow robots to collect information, interpret their surroundings, learn from data and make decisions.
+Students choose between pathways in data collection and analysis or machine learning. The data collection and analysis option develops expertise in microcontroller hardware and software, power electronics, computer-based data acquisition, system interfacing, programming, testing and the analysis of information collected from physical systems.
+The machine learning option emphasizes object-oriented programming, application development, data structures, software testing, user interfaces and persistent data storage. Students further specialize through coursework in mobile programming or applied machine learning, where they may build machine learning models and apply emerging technologies such as deep learning to real-world problems.
+Graduates of this concentration are prepared to develop the software, embedded applications and data-driven capabilities that support intelligent robots and automated systems. Their skills can be applied to robotic perception, monitoring and control, autonomous devices, mobile applications, industrial automation and AI-enabled technology development.
+See Requirements
+Autonomy and UXVs Concentration
+Autonomy and UXVs
+The Autonomy and UXVs concentration provides focused study in the technologies that allow robotic systems and uncrewed vehicles to perceive their surroundings, communicate, navigate and operate with limited human intervention. Students develop an understanding of the embedded electronics, signal-processing methods and wireless technologies that support autonomous robotic platforms.
+Students begin by studying microcontroller applications, including embedded hardware and software, input and output operations, peripheral devices, structured programming, troubleshooting and debugging. They then choose a pathway in either signal processing or wireless communication.
+The signal-processing option explores embedded system architecture, analog interfaces, timers, serial communication, interrupts and real-time digital signal processing. Students learn to analyze sampled signals, evaluate system behavior, design digital filters and implement signal-processing applications using specialized hardware and software.
+The wireless communication option examines modulation, transmitters, receivers, signal analysis, radio-frequency components, electromagnetic wave propagation, transmission lines, impedance matching and antenna design. Graduates are prepared to support the development of autonomous ground, aerial, marine and other robotic systems that depend on reliable sensing, embedded control and wireless communication.
+See Requirements
+Mechanisms and Controls Concentration
+Mechanisms and Controls
+The Mechanisms and Controls concentration connects mechanical design with the electrical and computational systems used to produce and regulate motion. Students develop a deeper understanding of how robotic mechanisms are designed, how forces affect mechanical components, and how control systems direct machinery to achieve precise and repeatable movement.
+Students choose between pathways in mechanism design or mechanism control. The mechanism design option focuses on engineering specifications, computer-aided design, mechanical fits, strength of materials, component selection and failure prevention. Students may study gears, shafts, bearings, belt and chain drives, motors, fatigue, buckling and structural joints as they learn to design durable mechanical assemblies.
+The mechanism control option emphasizes fluid power, industrial instrumentation, process control, feedback systems and hydraulic or pneumatic motion control. Students learn to select sensors and actuators, design control circuits, tune controllers, simulate dynamic system behavior, and integrate mechanical components with electronic inputs and outputs.
+Graduates of this concentration are prepared to contribute to robotic mechanism design, motion-control development, automated equipment integration, industrial machinery, testing and systems troubleshooting. They are equipped to connect physical machine design with the control strategies required to make robotic systems move safely and effectively.
+See Requirements
+Intelligent Manufacturing Concentration
+Intelligent Manufacturing
+The Intelligent Manufacturing concentration provides focused study in the technologies used to design products and transform digital designs into manufactured components. Students explore how robotics, computer-controlled machinery, digital production tools and quality systems work together within modern manufacturing environments.
+Students choose between pathways in design for manufacturing or manufacturing processes. Both pathways develop an understanding of manufacturing systems, material-removal processes, measurement, assembly, statistical quality control, process planning, CNC programming and automated production.
+The design for manufacturing option emphasizes engineering specifications, parametric computer-aided design, mechanical fits, technical drawings, geometric dimensioning and tolerancing, digital manufacturing and product-quality requirements. The manufacturing process option provides additional hands-on study in CNC programming and machining, computer-aided manufacturing, additive manufacturing, material and process selection, production planning, inspection and quality control.
+Graduates of this concentration are prepared to connect robotic automation with product design and manufacturing operations. Their skills can support digital manufacturing, production automation, CNC machining, additive manufacturing, process improvement, product quality and the integration of robotic systems within advanced manufacturing facilities.
+See Requirements
+IoT and Systems Concentration
+IoT and Systems
+The IoT and Systems concentration provides focused study in the connected sensors, devices, machines and computing platforms that allow robotic and industrial systems to collect, exchange and act on data. Students develop expertise in industrial instrumentation, data acquisition, automation controls, networking, cybersecurity and the Industrial Internet of Things (IIoT).
+Coursework in controls and instrumentation prepares students to evaluate sensors, select data-acquisition systems, understand closed-loop system behavior and tune proportional-integral-derivative controllers. Students learn how physical measurements and control signals are captured, transmitted and used within automated systems.
+Through a two-course sequence in industrial IoT, students examine the convergence of information technology and operational technology in smart manufacturing. Topics include industrial networks, communication protocols, reference architectures, host- and network-level security, safety systems, industry standards, and the integration of new and existing industrial equipment.
+Advanced coursework introduces edge, hybrid and cloud computing for real-time and batch processing, along with foundational machine learning applications for automated systems. Graduates are prepared to support connected robotics, industrial networking, smart manufacturing infrastructure, systems integration, automation cybersecurity and data-enabled production environments.
+See Requirements
+Smart Manufacturing Concentration
+Smart Manufacturing
+The Smart Manufacturing concentration equips students in Robotics Engineering Technology and Mechatronics Engineering Technology with the technical and analytical skills required to design, integrate and optimize intelligent production systems. The concentration connects robotics and automation with industrial networking, machine learning, data analytics and additive manufacturing technologies.
+Through coursework in the Industrial Internet of Things (IIoT), students learn how information technology and operational technology systems work together to support industrial data acquisition and connected automation. Topics include industrial networks, communication protocols, system architectures, cybersecurity controls, industry standards, and the reliable integration of devices and infrastructure within modern manufacturing environments.
+Students also explore how artificial intelligence, industrial IoT and large manufacturing datasets can support predictive analytics, process optimization, root-cause analysis and predictive maintenance. Coursework in additive manufacturing develops expertise in process and material selection, design for additive manufacturing, production planning, support structures, inspection and quality control.
+Through hands-on laboratories and applied projects, students learn to integrate robotics, automation, secure connectivity, AI-driven analytics and advanced production processes into connected manufacturing systems. Graduates are prepared to support Industry 4.0 initiatives that improve productivity, quality, reliability and system performance across modern manufacturing enterprises.
+See Requirements
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-potential-employers.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Potential Employers
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-potential-employers--degree--default.html.twig
+ ▪️ field--node--field-potential-employers--degree.html.twig
+ ▪️ field--node--field-potential-employers.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-potential-employers.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Honda
+Mercedes Benz
+Rolls Royce
+Toyota
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-potential-job-titles.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Potential Job Titles
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-potential-job-titles--degree--default.html.twig
+ ▪️ field--node--field-potential-job-titles--degree.html.twig
+ ▪️ field--node--field-potential-job-titles.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-potential-job-titles.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Robotics engineer
+Systems integrator
+Smart product designer
+Engineering consultant
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-3.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+Where You'll Learn
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_bootstrap_carousel'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Eplan Electrical Engineering Technology Projects Lab
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Furnas Foundation IOT Controls Lab
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Materials Testing Laboratory
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Polymer Processing Lab
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-accreditation.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-accreditation--degree--default.html.twig
+ ▪️ field--node--field-accreditation--degree.html.twig
+ ▪️ field--node--field-accreditation.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-accreditation.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Accreditation
+The
+manufacturing engineering technology program
+is accredited by the Engineering Technology Accreditation Commission of ABET,
+https://www.abet.org
+, under the commission’s general criteria and program criteria for Manufacturing Engineering Technology and similarly named programs.
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+EVERY GIANT LEAP STARTS WITH ONE SMALL STEP
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-active-plan-of-study-link.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-active-plan-of-study-link--degree--default.html.twig
+ ▪️ field--node--field-active-plan-of-study-link--degree.html.twig
+ ▪️ field--node--field-active-plan-of-study-link.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-active-plan-of-study-link.html.twig
+ ▪️ field--link.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+See the Plan of Study
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-request-information-link.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-request-information-link--degree--default.html.twig
+ ▪️ field--node--field-request-information-link--degree.html.twig
+ ▪️ field--node--field-request-information-link.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-request-information-link.html.twig
+ ▪️ field--link.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Request More Information
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Visit Campus
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--field-block--node--degree--field-perks.html.twig
+ ▪️ block--field-block--node--degree.html.twig
+ ▪️ block--field-block--node.html.twig
+ ▪️ block--field-block.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-perks--degree--default.html.twig
+ ▪️ field--node--field-perks--degree.html.twig
+ ▪️ field--node--field-perks.html.twig
+ ▪️ field--node--degree.html.twig
+ ▪️ field--field-perks.html.twig
+ ✅ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--image-and-card-carousel--default.html.twig
+ ✅ paragraph--image-and-card-carousel.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--image-and-card-carousel.html.twig'
+Course Highlights
+Applied Computer Vision For Sensing And Automation
+This course provides fundamental knowledge of integrated computer imaging or vision systems for sensing, quality control and automation applications. Fundamental basis of optics, illumination, camera types with associated technologies, and image acquisition to develop a customized computer imaging or vision systems will be covered. Parallel laboratory hands-on experience will allow the students to apply and validate the concepts learned in the lecture.
+Industrial Robot Programming And Applications
+This course introduces the fundamental concepts of robotics with emphasis on hands-on experience in programming and application of industrial robots. Topics covered include the introduction of robotics, robot classifications, robot programming, end-of-arm tooling, safety considerations, automation sensors, and robot and system integration.
+Smart Manufacturing Autonomous Human Robot Systems
+This course explores robot cognition with application of intelligent human-robot systems in unstructured manufacturing environments. Topics include intelligent robotics, machine learning, machine vision, and human-robot interaction with particular emphasis on applications for smart manufacturing.
+1
+2
+3
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--image-and-card-carousel.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_paragraphs/templates/field--entity-reference-revisions.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Academic Opportunities
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Study Abroad
+All students in the Purdue Polytechnic can choose to gain an enriched perspective of the global marketplace through a multitude of global experiences that both interest and benefit the student.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Minors
+Purdue Polytechnic offers minors that provide unique opportunities to expand your knowledge, broaden your experience and prepare you for success after your time at Purdue.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--two-column-right-cards.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--two-column-right-cards--full.html.twig
+ ▪️ block--block-content--type--two-column-right-cards.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--field-two-column-right-cards--two-column-right-cards.html.twig
+ ▪️ field--block-content--field-two-column-right-cards.html.twig
+ ▪️ field--block-content--two-column-right-cards.html.twig
+ ✅ field--field-two-column-right-cards.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--two-column-right-cards--default.html.twig
+ ✅ paragraph--two-column-right-cards.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+Student Organizations
+Student activities and organizations are a great way to immerse yourself in your chosen path of study. Choose from a variety of interests within the college organizations or university-level programs.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/paragraphs/paragraph--two-column-right-cards.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/field/field--field-two-column-right-cards.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--inline-block--basic.html.twig
+ ▪️ block--inline-block.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--layout-builder.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--views-block--degrees-block-20.html.twig
+ ▪️ block--views-block.html.twig
+ ▪️ block--views.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'container'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view'
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_bootstrap_carousel'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Internship and study abroad opportunities, hands-on lab experiences, independent and team projects, leadership events, mentorship opportunities with Women in Technology and the School of Engineering Technology – all of these opportunities have made me feel like a well-rounded candidate for my upcoming job."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Heather Battinich
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+The School of Engineering Technology does a great job covering the wide range of jobs I could have gone into, including manufacturing, quality control, and even theory-based jobs. Nearly all of the recruiters I have talked to are ecstatic to learn about the hands-on experience I received."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Mikey Sobczak
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'image_formatter'
+BEGIN OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/image.html.twig'
+END OUTPUT from 'core/modules/image/templates/image-formatter.html.twig'
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+The Polytechnic helped make me uniquely qualified for my new job by providing hands-on experience with automation, robotics, controls, and real-world engineering projects. Dyane Roesel has provided endless support, advice and resources; Dr. Grant Richards provided a ton of advice and is a great resource; and my major's community made labs, classes, and study sessions so much fun."
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+THEME DEBUG
+THEME HOOK: 'views_view_field'
+BEGIN OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+Syrah Nassiri
+END OUTPUT from 'core/modules/views/templates/views-view-field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/views-bootstrap/views-bootstrap-carousel.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/views/views-view.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/purdue/templates/system/container.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container_wrapper'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_container'
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+THEME DEBUG
+THEME HOOK: 'blb_section'
+FILE NAME SUGGESTIONS:
+ ✅ blb-section.html.twig
+ ✅ blb-section.html.twig
+BEGIN OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--block-content--2808557a-8bfa-4e5f-821c-85898499f96c.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+Take the Next Step. Apply Now!
+END OUTPUT from 'themes/contrib/bootstrap/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/bootstrap/templates/block/block.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-section.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container.html.twig'
+END OUTPUT from 'modules/contrib/bootstrap_layout_builder/templates/blb-container-wrapper.html.twig'

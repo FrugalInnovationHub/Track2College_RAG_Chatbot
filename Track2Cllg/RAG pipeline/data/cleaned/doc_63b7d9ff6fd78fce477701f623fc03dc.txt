@@ -1,0 +1,392 @@
+Creative Media Degree
+Develop your self-expression in our Creative Media major, and learn the business side of interdisciplinary production, digital creation, and entrepreneurship.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Push your creativity
+Get comfortable with being uncomfortable while being fearlessly creative, expanding your skill set and your artistic expression.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BFA)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Division of Communication & Creative Media
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Recommended Experiences
+Internships
+On-Campus Employment Opportunities
+Study Abroad
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Optional Portfolio Submission
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Turn Your Creativity into a Career That Pays
+In today’s creator economy, companies are competing for creative professionals who can work across multiple media platforms.
+At Champlain, you’ll develop both your artistic abilities and the professional skills needed to succeed—gaining hands-on experience with the latest tools and techniques from day one.
+What is Creative Media?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Creative Media combines traditional and digital art skills with the business knowledge needed to succeed in today’s creator economy. You’ll deepen your skill set and hone your creative process, while becoming familiar with branding, entrepreneurship, and curatorial practices. . You’ll learn to create work that stands out in the marketplace while developing the business skills to turn your creativity into a sustainable career.
+Why study Creative Media at Champlain?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, you’ll start taking creative media courses in your first semester, not waiting until junior year like at most colleges. Our program offers advantages you won’t find elsewhere:
+Customize your education by choosing two concentrations from six options: Creative Writing, Game Media, Interaction Design, Moving Image, Visual Art & Design, or Sonic Arts
+Learn both the creative and business sides of the industry from faculty with real-world experience
+Build a professional portfolio of work that showcases your unique voice and technical skills
+Develop connections with creative industry professionals through internships and projects
+What skills and techniques will I learn studying Creative Media?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will:
+Master multiple media tools
+– Combine digital and traditional approaches to create professional-quality work
+Develop business skills
+– Learn branding, entrepreneurship, and marketing strategies specific to creative fields
+Build a professional portfolio
+– Create work that showcases your unique style and technical abilities
+Think strategically
+– Connect your creative work to real-world applications and market demands
+Adapt to industry changes
+– Develop the flexibility to work across different media as technology evolve
+Sign up for more information!
+"
+*
+" indicates required fields
+Different by Design
+01
+CAREER-FOCUSED CREATIVITY
+Unlike traditional fine arts programs, we emphasize both creative expression and practical business skills—preparing you for the real demands of the creative industry marketplace.
+02
+CUSTOMIZE YOUR EDUCATION
+Choose two concentrations from six options to create a personalized program that matches your career goals and creative interests, giving you versatility that employers value.
+03
+WORK WITH REAL TOOLS
+Gain hands-on experience with industry-standard software and equipment from your first semester, developing technical skills that translate directly to the workplace.
+04
+THINK BIGGER
+You’ll be challenged to consider how artists are part of society and how they engage with important issues of today.
+Facts & Stats
+$76,000
+According to
+Glassdoor.com
+, creative media specialists earn competitive salaries, reflecting a demand for their specialized skills.
+91%
+of Creative Media graduates in the Class of 2025 were either employed or continuing their education just six months after graduation.
+104,800
+The projected number of
+job openings each year
+for Media and Communication Occupations over the next decade, according to the
+U.S. Bureau of Labor Statistics.
+Sample Courses in the Creative Media Degree
+Our career-focused curriculum combines creative exploration with practical skills that employers need right now:
+CRE 225
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Art and Social Engagement
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+CRE 225
+Art and Social Engagement
+In this hands-on production course students work collaboratively to conceptualize and produce creative media projects in response to the needs of an external community partner, or to an issue or situation in the broader community. Students will explore their own roles as creative practitioners within their local communities, and how to combine multiple media to create effective public artworks.
+Prerequisites
+Complete 27 credits; Students from other programs with 27 credits by approval.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+CRE 240
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Creative Media: Professional Practices I
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+CRE 240
+Creative Media: Professional Practices I
+Students will explore and develop a variety of topics to assist in a successful launch of their career in the creative industries. These include professional practices, identifying exhibition or publication opportunities, portfolio building, marketing oneself, and using social media tools and networking. The course allows students to work on materials specific to gaining internships and employment. Students will analyze and apply ethical codes of conduct to a variety of scenarios applicable to their industry.
+Prerequisites
+Complete 30 credits. Creative Media BFA majors only.
+Credits
+1
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+CRE 310
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Art and Global Perspectives
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+CRE 310
+Art and Global Perspectives
+In this course students undertake an exploration of themselves as creative practitioners within a changing global context. Through a combination of readings, lectures, activities, and production of creative work, students will engage with the following questions: How does the flow of ideas, information and people across borders impact aesthetic forms? How do artists represent or negotiate cultural identity in a globalizing world? How do artists respond to issues (social, political, cultural, environmental) of global significance?
+Prerequisites
+The following majors and completion of 57 credits: CRE, FLM, GDV, IXD, WRT, SON, INN or 57 credits and permission of the program administrator.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+CRE 350
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Creative Media Advanced Projects
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+CRE 350
+Creative Media Advanced Projects
+What is artistic practice? What is meant by a body of work? Through a combination of exploration, research, sustained studio practice, and class critique you will complete a major project or build a portfolio of smaller works that embody your artistic intentions.
+Prerequisites
+Creative Media Students: 57+ credits and CRE 250. Non-Creative Media majors may enroll with 57+ credits and after completing twelve credits of art/media production (ART, CRE, FLM, INN, GDV, CRE, GAA).
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Creative Media major.
+View Full Curriculum
+TODO: This is a repeater that contain multiple photos andor videos
+TODO: Set the ratio on the containing div
+Career Possibilities
+What jobs can I get with a Creative Media degree?
+Our program prepares you for in-demand roles such as:
+Arts Administrator
+Commercial Photographer
+Set Designer
+Mural Artist
+Product Designer
+Digital Content Creator
+Social Media Content Producer
+View Our Student Work
+Everlong – Mixed Media Doll
+A mixed-media doll highlighting individual layers of material created by Autumn Farmer for the Creative Media Capstone.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+Everlong – Mixed Media Doll
+Creative Media Degree
+“My artwork as a whole often centers around mixed-media, and I hardly ever create something only using one medium, method, or material. I wanted to exemplify that process with this project, highlighting the layers of material and stitching rather than hiding them, because to me the process is just as important as the finished project.” // “This is a project that I have been yearning to execute for years, and it’s exciting to realize that I finally have the skills and opportunity to do so. I put together the little bits and pieces of inspiration and ideas I’ve gathered over the years, drawing heavily from elements of nature, grunge style and art and the DIY scene that embraces traditional and “rough” artwork.”
+“Now that I’ve gotten to experiment with and learn about the process and grow my skills, doll making is something I’m excited to continue to pursue in the near future, and I hope to create a group of dolls that share the same stylistic elements that I’ve highlighted in this project.”
+Created by…
+Autumn Farmer
+Creative Media Student
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+TOUGH COOKIE / крепкий орешек – Painting
+A painting representing multiple complex mental states created by Creative Media student Iraeda Mendell.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+TOUGH COOKIE / крепкий орешек – Painting
+Creative Media Degree
+“I like to work in words and visuals, being both a writer and visual artist, I also like dealing with languages different from where I live because it represents parts of myself in ways English words cannot. Latin for my religious experiences, French for my interest in it, and Russian for my origins. I hope that people who view my work see that everyone struggles with complex mental states – not just sadness or happiness – oftentimes it can be a mix of emotions and that’s okay.”
+Created by…
+Iraeda Mendell
+Creative Media Student
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+With Your Ghost – Paper Collage
+A series of paper collages created by Creative Media student Lilli Hall, exploring interior design and room stylizing.
+TODO: Add dynamic description from each content type.
+TODO: Add button based on dynamic content type.
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-solid fa-xmark"></i>
+With Your Ghost – Paper Collage
+Creative Media Degree
+One selection from a series of paper collages. “This project was a really important step for me to develop a stronger grasp of my artistic and design style. I was especially interested in exploring interior design and stylizing rooms, with these pieces. I’m intending to pursue both art and interior design as a career, and being able to implement these interests in the same project has really helped me better understand my methodology in the creative process.”
+Created by…
+Lilli Hall
+Creative Media Student
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Gallery’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+View More Creative Media Work
+Creative Media Admissions Requirements
+As part of the application for admission into the Creative Media major, you have the option to submit a portfolio to supplement your application.
+Creative Media Portfolio Instructions
+You might also be interested in these…
+Based on your interest in the Creative Media degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Filmmaking Degree (BFA)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Master the production of motion pictures and understand the global business of filmmaking. Use the latest tools, work on real projects, and turn your vision into reality through observation, imagination, storytelling and technical skill.
+Graphic Design & Visual Communication BFA Degree (BFA)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Be a design thinker. Harness your creativity through print and digital graphics. Start building your portfolio right away.
+Writing & Publishing Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Talent is just the beginning. Today’s successful writers combine creative skills with industry knowledge and adaptability.
+Digital Humanities Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Be a digital pioneer. Bring the fullness of your human self to the study of emerging technology, including Artificial Intelligence, and make sure the digital future is humane as well as human.
+Minors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Global Studies Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Explore current issues, history, and languages of specific regions and countries around the world. Engage with theories and perspectives on political, economic, and social dynamics of globalization.
+Interactive Narrative Minor
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Discover different types of narratives that are immersive, non-linear, and engage our audience in a wholly new and unique way. Learn to design these narratives and create all new experiences.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Creative Arts & Communication
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+With many majors to choose from, you decide how to bring your ideas to life and communicate them to the world.
+Business & Analytics
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Drive change at the intersection of information and impact with one of these majors.
+Individualized Studies & Undeclared
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Learn what you love, and love what you learn with one of these professional pathways.
+Meet
+Emma Dannenberg
+Class of 2024
+More About Me
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+View More of Our People
+modal - person details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+Emma Dannenberg
+Class of 2024
+School/Division
+Division of Communication & Creative Media
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Programs
+Creative Media Degree
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Class
+2024
+Pronouns
+She/Her/Hers
+Home State
+Massachusetts
+Concentrations
+Visual Arts and Film
+Why does your field matter – how does it impact our world/the average person?
+I think separately, my study of art and environmental issues matter so much and impact the world and average person immensely. Art is a universal language, something that is loved, thought provoking, and needed in the turbulent times that we are facing so much nowadays. Art allows for expression of feelings and is also a powerful tool in education and advocating for important things that need to be discussed. I think looking at the intersection of my fields is where I have truly found my life’s passion and purpose, and where I think the world could benefit greatly. This intersection is the realm of environmental art, which is using art as a form of education on the environmental issues we are facing today, such as the climate crisis, mass extinction, deforestation, etc. I think it is an incredible way to reach large audiences and introduce these tougher topics to the mainstream population and get people to become passionate about saving our planet and all the species, including us, who call it home.
+Why did you choose Champlain to study this?
+Champlain’s smaller class sizes allow me to make connections and build relationships with professors, faculty, staff, and other students. The close connections I have made at Champlain will hopefully allow me to secure a job after college in something that will be supportive, but also something I am passionate about. Champlain’s location in Burlington allows for wonderful experiences and relationships with people, businesses, organizations, and NGOs that are both in the art world and the environmental studies and activism world.
+Describe your other professional experiences so far. Have you worked on-campus or in a work-study position?
+I have been so incredibly lucky to be a part of the Eco-Reps program as my work study on campus. It is my second year in this position and I can already confidently say that Eco-Reps has changed my life. Dr. Christina Erickson, who runs the Center for Service and Sustainability, initiated the Eco-Reps program here at Champlain and has fostered an inspiring and educational environment that I am so glad to contribute to and learn from. As an Eco-Rep, I’ve had the opportunity to grow my leadership skills, become a peer educator about sustainability practices and environmental awareness, and get to work with an amazing group of individuals. Because of Eco-Reps, I have been able to hear from so many inspiring speakers and play a part in so many amazing events. Most recently, I volunteered with Vermont Fish and Wildlife’s Beach Turtle Nesting clean up at North Hero State Park where I got to learn and be an active participant in the wildlife conservation efforts for the endangered Spiny Softshell Turtle and help release some hatchlings back into the wild. Even though my time here at Champlain isn’t quite done yet, I know that being an Eco-Rep has been one of the greatest opportunities of my experience here.
+Copy Link to Share
+<i class="icon fa-sharp fa-solid fa-link"></i>
+View this Person’s Detail Page
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+Creative Media
+Latest News from The View
+People
+How Jackson Balling ‘16 Went From Layoffs to Launchpad
+Ideas
+The Software Behind the Story: What Tools Do Animators Use?
+People
+Creative Media Alum Celebrates Solo Exhibit in Denmark
+Ideas
+The Best Tools for Graphic Design: A Complete Guide for Every Designer
+Ideas
+Creative Entrepreneur: What It Means and How to Get Started
+Ideas
+Creative Jobs Aren't Going Anywhere: Art Will Always Be Needed
+Ideas
+What Is Mixed Media Art & How Does It Differ From Multimedia Art
+Ideas
+Why Graphic Design Is Important & What You Can Do With It
+Ideas
+Graphic Design Is My Passion: A Guide to Good Design
+Ideas
+Careers in the Film Industry: Every Role on Set Explained
+People
+How Jackson Balling ‘16 Went From Layoffs to Launchpad
+Ideas
+The Software Behind the Story: What Tools Do Animators Use?
+People
+Creative Media Alum Celebrates Solo Exhibit in Denmark
+Ideas
+The Best Tools for Graphic Design: A Complete Guide for Every Designer
+Ideas
+Creative Entrepreneur: What It Means and How to Get Started
+Ideas
+Creative Jobs Aren't Going Anywhere: Art Will Always Be Needed
+Ideas
+What Is Mixed Media Art & How Does It Differ From Multimedia Art
+Ideas
+Why Graphic Design Is Important & What You Can Do With It
+Ideas
+Graphic Design Is My Passion: A Guide to Good Design
+Ideas
+Careers in the Film Industry: Every Role on Set Explained
+If we need pagination
+If we need navigation buttons
+<i class="icon fa-sharp fa-regular fa-angle-left" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-angle-right" aria-hidden="true"></i>
+Pre-College Summer Program: Filmmaking & Media Production Exploration Academy
+The Filmmaking & Media Production Exploration Academy offers students the opportunity to learn about many of the different jobs available in creating content for film, television, and streaming – including movies, web series, documentaries, commercials, social media, drama, comedy and more. By the end of the Academy, students will have a greater understanding of what it means to work in film and where their passions lie within the filmmaking process.
+This program is designed for students entering grades 10-12 and recent high school graduates.
+Learn More on the Pre-College Summer Program Website
+TODO: ONLY display if there is a callout cta
+<div class="row callouts-cta">
+ <div class="col-12 text-center">
+ <a href="#" class="btn btn-tertiary"><span class="btn-tertiary--arrow"><i class="fa-sharp fa-solid fa-arrow-right"></i> </span>Optional Callout Button</a>
+ </div>
+ </div>
+More Inside
+Creative Media Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Develop your self-expression in our Creative Media major, and learn the business side of interdisciplinary production, digital creation, and entrepreneurship.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Your career in creative media begins now with Champlain’s Upside-Down Curriculum. Discover the difference that doing on day one has on your success.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Earn a meaningful degree that will prepare you for work. Champlain offers a variety of human studies majors that will teach you how to make a difference.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+At Champlain, you can apply your creative work to a variety of different career paths.
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

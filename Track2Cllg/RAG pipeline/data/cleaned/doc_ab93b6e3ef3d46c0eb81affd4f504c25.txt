@@ -1,0 +1,93 @@
+htdig_noindex
+end #breadcrumb
+/htdig_noindex
+Physics
+College of Computer, Mathematical, & Natural Sciences
+1309 John S. Toll Physics Building
+Phone: 301-405-5979
+ugrad@physics.umd.edu
+http://umdphysics.umd.edu
+Housed within a large, diverse research university, Maryland Physics is one of the largest departments in the nation. Exploring more than 30 fields of physics, our faculty and students work together on some of today's most cutting edge physics research. Our laboratories and theoretical centers consistently generate provocative results, and collaborations with peer institutions, government agencies and private industry open up even more opportunities for discovery. From College Park to the South Pole, the University of Maryland is impacting the field of physics worldwide. Along with a rigorous academic curriculum and an ideal Washington D.C. location, this productive
+research
+program forms the foundation of a first-class educational experience. Our undergraduates are sought after by premier graduate schools and a competitive marketplace; and our graduate students advance to challenging careers in government, industry and academia.
+end #textcontainer
+Chair:
+S. Rolston (Prof)
+Professors:
+K. Agashe, S. Anlage (Dist Scholar-Teacher), T. Antonsen (Dist Univ Prof), A. Baden, P. Bedaque, E. Beise (Dist Scholar-Teacher), Z. Chacko, T. Cohen (Dist Scholar-Teacher, Assoc Chair), S. DasSarma (Dist Univ Prof, Dist Faculty Research Fellow, Prange Chair), J. Drake (Dist Univ Prof), S. Eno (Dist Scholar-Teacher), L. Fisk (College Park Prof), V. Galitski (Chesapeake Chair), S. Gates (Dist Univ Prof), M. Girvan (Dist Scholar-Teacher), J. Goodman (Dist Univ Prof, Dist Scholar-Teacher), R. Greene (Dist Univ Prof), M. Hafezi, C. Hall, A. Hassam, K. Hoffman, B. Hu, T. Jacobson (Dist Univ Prof, Dist Scholar-Teacher), C. Jarzynski (Dist Univ Prof), A. Jawahery (Dist Univ Prof, Gus Zorn Chair), X. Ji (Dist Univ Prof), K. Kim, D. Lathrop (Dist Scholar-Teacher), C. Lobb (Dist Scholar-Teacher), W. Losert, J. Mather (College Park Prof, Nobel Laureate), H. Milchberg (Dist Scholar-Teacher), C. Monroe (College Park Prof), M. Ouyang, J. Paglione, W. Phillips (Dist Univ Prof, College Park Prof, Nobel Laureate), R. Roy, E. Seo, P. Shawhan (Dist Scholar-Teacher), A. Skuja, P. Sprangle, G. Sullivan, R. Sundrum (Dist Univ Prof, Toll Chair), A. Upadhyaya, E. Waks, R. Walsworth, E. Williams (Dist Univ Prof, Dist Faculty Research Fellow), V. Yakovenko
+Associate Professors:
+M. Barkeshli, A. Belloni (Assoc Chair), D. Roberts, J. Sau
+Assistant Professors:
+Z. Davoudi, M. Franco Sevilla, A. Gromov, A. Hook, A. Kollár (Chesapeake Chair), C. Palmer, A. Philippov, N. Schine
+Senior Lecturer:
+D. Buehrle
+Lecturers:
+A. Bhatti, H. Gebremariam, N. Heidarian, S. Jabeen, S.-G. Kulin, M. Severson
+Affiliate Professors:
+A. Childs, A. Elby, D. Gottesman, W. Hill, T. Murphy, G. Oehrlein, P. O’Shea, R. Phaneuf, I. Takeuchi, J. Weeks (Dist University Professor)
+Affiliate Associate Professors:
+J. Aranda-Espinoza, J. Cumings, M. Goupell, Y. Mo, E. Rodriguez
+Affiliate Assistant Professors:
+C. Gong, T. Koeth
+Adjunct Professors:
+A. Ali, G. Bryant, R. Budhani, G. Campbell, C. Clark, F. Fatemi, P. Julienne, P. Lett, J. Lynn, J. McEnery, A. Migdall, J. Nico, J. Porto, M. Safronova, R. Silver, G. Solomon, I. Spielman, K. Srinivasan, J. Taylor, E. Tiesinga, R. Tycko, C. Williams
+Adjunct Associate Professors:
+N. Butch, A. Gorshkov, A. Gupta, G. Jenkins, P. Kuo, H. Mumm, K. Osborn, B. Palmer, S. Polyakov, W. Ratcliff, H. Shroff
+Adjunct Assistant Professors:
+V. Albert, B. Anderson, J. Britton, S. Deffner, M. Gullans, N. Linke, Y. Nam, Q. Quraishi, B. Swingle, K. Tanner, J. Williams, N. Yunger Halpern, M. Zwolak
+Research Scientists:
+E. Blaufuss, B. Kane, M. Moody, A. Smith
+Associate Research Scientist:
+S. Saha
+Assistant Research Scientists:
+C. Baldwin, I. Burenkov, Y.Z. Chou, N. Forouzani, L.P. Garcia-Pintos, A. Green, Y. Kharkov, R. Kuzmin, G. Moille, T. Sarkar, E. Sohr, R. Throckmorton, E. Townsend, S. Whitsitt
+Research Professors:
+A. Bhatti, A. Buonanno
+Associate Research Professor:
+S. Jabeen
+Assistant Research Professors:
+J. Klos, J. Radoff, C. Turpen
+Professors Emeriti:
+S. Bhagat, D. Boyd, D. Brill, G. C. Chang, C. Chang, D. Currie, A. DeSilva, J. Dorfman, A. Dragt (Res Sci), H. Drew (Res Prof), T. Einstein, G. Gloeckler (Dist Univ Prof Emeritus), O. Greenberg (Res Prof), N. Hadley, D. Hamilton (Res Prof), C. Kacser (Assoc Prof Emeritus), Y. Kim, T. Kirkpatrick, V. Korenman, C. Liu (Res Prof), G. Mason, C. Misner, R. Mohapatra (Dist Univ Prof, Dist Scholar-Teacher), L. Orozco (Res Prof), E. Ott (Dist Univ Prof Emeritus), H. Paik (Res Prof), D. Papadopoulos, J. Pati, E. Redish, J. Richard, P. Roos, R. Sagdeev (Dist Univ Prof Emeritus), S. Wallace (Res Prof), F. Wellstood, J. Yorke (Dist Univ Prof Emeritus, Res Prof)
+Visiting Faculty:
+A. Alexandru, J. Banavar, P. Barbara, D. Berley, S. Bludman, C. Brown, R. Butera, R. Caputo, B. Conrad, J. Cripe, K. Dienes, B. Dingus, M. Edwards, R. Ellsworth, T. Ferbel, J. Garreau, B. Gelman, T. Gnaupel-Herold, J. Isenberg, J. Kim, K. Kim, A. Kozhanov, P. Kunz, Z. Levine, G. Nandikotkur, S. Nussinov, C. Puzzarini, J. Schnittman, R. Sinclair, D. Sullivan, R. Teodorescu, T. Venkatesan, P. Williamson, T. Yildirim
+Major
+Physics Major
+Minor
+Physics Minor
+Advising for undergraduates is available throughout the year in Room 1309 PHY. For early registration, advising is mandatory; students should check Testudo for their early registration date and email
+ugrad@physics.umd.edu
+for information about advising appointments. Students who have been away more than two years may find that due to curriculum changes the courses they have taken may no longer be adequate preparation for the courses required to complete the major. Students in this situation must meet with the departmental advisor to make appropriate plans.
+Honors Program
+Departmental Honors in Physics
+The Departmental Honors Program in Physics was established to recognize and encourage independent and creative scholarship in physics by providing superior undergraduate physics majors the opportunity for advanced and intensive study. The central component of departmental honors in physics is participation in undergraduate research. To earn high honors in physics, students must produce and defend an honors thesis/document based on their own research. The committee's decision whether to award high honors will be based on the quality of the thesis and defense. To earn honors in physics, the student must pass an oral exam probing the depth of their understanding of physics from their courses and research involvement or complete an approved graduate level PHYS course with a grade of B or higher.
+Requirements for Graduation with Departmental Honors in Physics
+Have earned a 3.00 or higher overall GPA and a 3.30 or higher GPA for all physics major required courses at graduation time.
+Complete one of the following research courses
+PHYS386
+,
+PHYS389
+,
+PHYS399
+or
+PHYS499
+.
+For High Honors, students must complete a research project with a Physics faculty member and defend a senior thesis or paper based on their original research. A student's defense committee should include the following people: the student's research mentor, the chair of the Physics Honors Program, and an additional Physics faculty member.
+For "regular" Honors, students must either pass an oral exam given by a committee of at least two Physics faculty members or complete an approved, graduate level PHYS course with a grade of B or higher.
+Note: Students who do not meet the criteria in items 1) and 2) above may submit an appeal to the Physics Honors Committee. The Physics Honors Committee may use other considerations (instructor evaluations, research activity, etc.) to award the Honors citation. Students who do not meet the criteria and are not awarded a departmental honors citation will not receive any negative record regarding the Physics Honors Program on any official document.
+Student Societies and Professional Organizations
+Society of Physics Students (SPS); Sigma Pi Sigma
+Scholarships and Financial Assistance
+The Office of Student Financial Aid (OSFA) administers all types of federal, state and institutional financial assistance programs and, in cooperation with other university offices, participates in the awarding of scholarships to deserving students. For information, visit:
+http://financialaid.umd.edu
+. Departmental scholarships for undergraduates in Physics include the following:
+Angelo Bardasis Memorial Scholarship
+Joseph Helfand Memorial Scholarship in Physics
+Professor William M. MacDonald Physics Scholarship
+Physics PALS Scholarship
+University of Maryland Department of Physics NSF Scholarships in Science, Technology, Engineering and Mathematics
+Awards and Recognition
+Jerry B. Marion Award
+IPST Monroe Martin Prize for Undergraduate Research in Physics
+Study Abroad Program
+Physics in Florence

@@ -1,0 +1,187 @@
+Art
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Fine Arts and Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_15437793955b2181b77442b (end)
+#section_6233485425b2181b774426 (end)
+.widget-area (end)
+#element_14279153285b2181b77442e (end)
+Art at Adams State University
+The Art Department at Adams State University invites you to come be a part of a multidisciplinary, multicultural, creative community. Our department educates and mentors students to persist in a contemporary career landscape that prioritizes creative thinking and making. Students take a central role in creating our cultural center for multi-sensory, visual arts programming on campus and for Southern Colorado and Northern New Mexico. Our faculty work one-on-one with students to develop and nurture your creative potential, prepare you for a variety of professional paths, and instill a lifelong appreciation for the arts.
+Art Student for the Day
+The best way to find out if Adams State is right for you is to come and immerse yourself in our program for a day. Be an
+Art Student for a Day
+.
+Bachelor of Art, Studio Art
+This degree offers you the opportunity to explore several different art mediums and discipline areas that will challenge your creative thinking and problem-solving skills. Our program prepares you for a wide variety of creative career tracks which can be complemented by a minor in Theatre or another field.
+Bachelor of Fine Arts
+If you want to develop a creative practice and prepare for a career as a professional artist, which may include preparation for graduate school, the B.F.A. program is for you.
+Special application is required for admission into the B.F.A. program that takes place at the end of your first year in the art program, or after you complete/transfer all of your foundation art courses. A second portfolio review is required toward the end of the program before you can complete your senior B.F.A. capstone exhibition. More details about this process can be found on the
+B.F.A. Portfolio Review
+page.
+Areas of emphasis
+Graphic Design
+Photography
+Painting
+Drawing
+Form and Extended Media
+Bachelor of Art Education K-12
+Choose this degree if your goal is to specifically teach art in a K-12 classroom. As an Art Education major, you will spend time developing your personal artistic skills. However, you will also engage in educational theories, explore teaching methods, and participate in field experiences that are all required for teaching certification. Art Ed majors have an advisor in both the Art and Education departments.
+Art Minor
+The art minor consists of 18 credit hours (6 courses) that can be taken alongside your major requirements during any semester at Adams State. You can choose to take courses in any art discipline or you can take several courses within one studio area. If you are interested in adding an Art minor to your degree you will need an art faculty advisor. Contact the Department Chair for more information.
+#block_14204145745dae1a8fd7890 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_11785468875b2181b77bfe9 (end)
+Art Department
+Degree Maps
+Learning Outcomes
+Academic Catalog
+#block_21241088915b2181b77bfed (end)
+.col-sm-3 (end)
+.row (end)
+#element_291784475b2181b77442f (end)
+Please follow the Art Department on Social Media
+Facebook-
+https://www.facebook.com/adamsstateart/
+Instagram-
+https://www.instagram.com/adamsstateart/
+TikTok-
+https://www.tiktok.com/@adamsstateart
+#element_72911398161f3173c11739 (end)
+#section_5799019685b2181b77442d (end)
+Art Program Highlights
+.tb-headline (end)
+#element_4042376585b2181b774431 (end)
+Minor in Art
+Why you should minor in art…
+Employers are looking for creative thinkers.
+Exercise your full brain – if you spend most of your time thinking analytically (left brain), a switch to holistic, hands-on, right brain work can give you a break and then a boost when you switch back.
+Take some ‘you time’ – give yourself the chance to express yourself and grow in a new way. It won’t be your “easy class” but it will be fun and rewarding!
+#block_1560659035b2181b783c8b (end)
+.col-sm-9 (end)
+#block_4268772445c4600768692e (end)
+.col-sm-3 (end)
+.row (end)
+#element_15105673435b2181b774432 (end)
+#section_12790448385b2181b774430 (end)
+Art Program Outcomes
+.tb-headline (end)
+#element_10161133845b2181b774434 (end)
+.col-sm-1 (end)
+16
+Approximately 16 art exhibits per year
+.tb-milestone (end)
+#block_16583507605c4f6a8674cf0 (end)
+.col-sm-5 (end)
+4
+Approximately 4 guest lectures per year by professional artists
+.tb-milestone (end)
+#block_4806342655c4f6a8a3d736 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_19511225585b2181b774435 (end)
+Traditional jobs such as teaching, graphic design, marketing, foundry work, gallery owners, studio artists, continue to expand. Many main-stream industry leaders seek detail orientated employees with the ability to creatively problem solve and work collaboratively with others – all skills learned here. Explore more
+careers in art
+.
+#element_16112863545b2181b774436 (end)
+.col-sm-1 (end)
+<i class="fas fa-hand-holding-heart" style="width: 100px"></i>
+Faculty
+Artists who passionately share their skills and techniques to inspire their students.
+.content (end)
+.tb-icon-box (end)
+#block_13702204425b2181b7973c6 (end)
+.col-sm-5 (end)
+<i class="fas fa-paint-brush" style="width: 100px"></i>
+Careers
+Teach
+Graphic Design
+Marketing or Advertising
+Foundry Work
+Gallery Owner
+.content (end)
+.tb-icon-box (end)
+#block_19786887455b2181b799154 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_11722719055b2181b774437 (end)
+#section_17952481585b2181b774433 (end)
+Current Exhibitions
+#block_11530774725b2181b7a0396 (end)
+.col-sm-4 (end)
+Gallery and Submission Info
+#block_10684582125b2181b7a203e (end)
+.col-sm-4 (end)
+Careers in Art
+#block_20474912715b2181b7a3bd6 (end)
+.col-sm-4 (end)
+.row (end)
+#element_7830205545b2181b774439 (end)
+Artist-in-Residence Program
+#block_5171234585c4f750820a3f (end)
+.col-md-4 (end)
+Art Student for a Day
+Spend a day in the life of an Adams State University art student!
+#block_19096043345c45f75598d71 (end)
+.col-md-4 (end)
+Meet the Faculty
+#block_5095484365c45f7593294b (end)
+.col-md-4 (end)
+.row (end)
+#element_18349210265c45f73c52261 (end)
+#section_17232886125b2181b774438 (end)
+Art Program Faculty
+.tb-headline (end)
+#element_20813735b2181b77443b (end)
+Peter Costas
+Assistant Professor of Art
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_7137368056580b65e78ef2 (end)
+.col-md-6 (end)
+Annaliesa Connor-Meissner
+Art Department Chair
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_19952977206580b6998046b (end)
+.col-md-6 (end)
+.row (end)
+#element_12151867835b2181b77443c (end)
+Tony Guntren
+Assistant Professor of Art
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1004231336617194cc27cbf (end)
+.col-md-4 (end)
+Mary Wilhelm
+Assistant Professor of Art
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1739063986171950d5fceb (end)
+.col-md-4 (end)
+Kaicheng (KC) Wang
+Assistant Professor of Art
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9097385456595cc43ed486 (end)
+.col-md-4 (end)
+.row (end)
+#element_9205925175b9990cb34401 (end)
+#section_292527655b2181b77443a (end)

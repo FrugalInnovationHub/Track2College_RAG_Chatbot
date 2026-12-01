@@ -1,0 +1,65 @@
+The <div class="page"> wrap needs a modifier applied to it
+ depending on the layout - "www" vs. "microsite". The PAGEBEGIN and PAGEEND regions allow the modifier
+ to be conditionally applied via Velocity, which is not possible here
+Admissions & Aid
+For more than 100 years, Rowan University has opened doors for students ready to think bigger and make an impact. With affordable tuition, streamlined admissions and support at every step, you can rise higher here.
+Request info
+Apply Now
+Start your Rowan journey
+Whatever path you’re taking—entering college for the first time, transferring from another college, joining us from abroad or pursuing graduate or online education—Rowan will meet you where you are. Choose your student type to explore admission requirements and learn how to apply.
+First-Year
+Transfer
+International Undergraduate
+Graduate
+International Graduate
+Rowan Online
+Alternate admission pathways
+No two journeys to college look the same. That’s why Rowan University offers admission options designed to help every student reach their goals, whether you’re the first in your family to attend college, taking dual credit courses or choosing a more affordable route to your education. Discover
+alternate admission pathways
+and support services that make earning a Rowan degree possible.
+Degree in Three
+Dual Credit
+Rowan Choice
+Rise
+Visit Rowan
+Nothing compares to experiencing Rowan for yourself. Visit our campus in Glassboro, New Jersey, or take a virtual tour to explore cutting-edge research labs, creative studios, residence halls and lively community areas—and imagine yourself at the center of it all.
+Plan Your Visit
+Campus Tours
+Schedule a Campus Tour
+Virtual Visits
+Take a Virtual Tour
+Open Houses
+Attend an Open House
+Cost & Aid
+At Rowan University, we’re committed to making higher education achievable. Our affordable tuition and flexible aid options, like scholarships, grants and payment plans, help you focus on your education, not the expense. And, ranked in the top 35% for return on investment, Rowan offers a high-quality education that pays off long after graduation.
+Review Cost & Financial Aid
+Ready to learn more about Rowan?
+From helping you find the right program to understanding how to apply, we’re here to make sure you get the information you need. Fill out the form to get started!
+Loading...
+Your path to Rowan begins here
+Big opportunities start with one bold step. Find your program, plan your visit or apply today to join a community where ambition and support go hand in hand.
+Explore Programs
+Visit
+Apply Now
+Back to Top
+P: 856-256-4000
+201 Mullica Hill Road
+Glassboro, NJ 08028
+Contact Us
+Maps & Directions
+Our Campuses
+Quick Links
+Careers
+Library
+eCampus Bookstore
+Rally House at Rowan
+Resources For
+Current Students
+Military & Veterans
+Parents & Family
+Alumni
+Faculty & Staff
+Notice of Availability
+Consumer Disclosures
+Legal Notices
+©2026 Rowan University

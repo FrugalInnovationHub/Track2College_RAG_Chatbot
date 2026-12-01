@@ -1,0 +1,148 @@
+Skip to Main content
+Skip to Secondary navigation
+/.header__logo
+/.nav-secondary
+/.nav-utilities
+/.header__utilities-content
+/.search
+/.header__search
+/.navigation
+/.nav-small
+/.header__navigation-inner
+/.header__navigation js-nav-holder
+/.header__utilities
+/.header__inner
+/.container-big
+/.header
+Admissions
+On our beautiful campus, in close community, women grow into the connected, ethical leaders the world urgently needs. Join us.
+/.menu__head
+Apply
+Tuition, Scholarships and Aid
+Save Your Spot
+Visit Campus
+Admissions Events
+For Counselors
+For Parents and Families
+Accepted Students
+Request Info
+Refer a Student
+Admissions Criteria
+Meet Our Team
+/.menu__aside
+/.menu__inner
+/.container
+/.menu
+Dr. Ainsworth shows a student how to do an ultrasound on a horse.
+Students participate in Fall Step Singing.
+Admissions
+On our beautiful campus, in close community, women grow into the connected, ethical leaders the world urgently needs. Join us.
+/.box__content
+/.box-hero
+Jaiana Gray ’26 celebrates Commencement in the Quad.
+Dr. Ainsworth shows a student how to do an ultrasound on a horse.
+Students participate in Fall Step Singing.
+Admissions
+On our beautiful campus, in close community, women grow into the connected, ethical leaders the world urgently needs. Join us.
+/.box__content
+/.box-hero
+/.slider__slide
+Jaiana Gray ’26 celebrates Commencement in the Quad.
+Dr. Ainsworth shows a student how to do an ultrasound on a horse.
+Students participate in Fall Step Singing.
+Admissions
+On our beautiful campus, in close community, women grow into the connected, ethical leaders the world urgently needs. Join us.
+/.box__content
+/.box-hero
+Jaiana Gray ’26 celebrates Commencement in the Quad.
+Secondary navigation
+Apply
+Tuition, Scholarships and Aid
+Save Your Spot
+Visit Campus
+Admissions Events
+For Counselors
+For Parents and Families
+Accepted Students
+Request Info
+Refer a Student
+Admissions Criteria
+Meet Our Team
+/.section__inner
+/.container
+/.section-links
+Main content
+Upcoming Admissions Events
+February 18
+, 2027
+3:00pm
+No Location
+Vixen for a Day
+You’ve been admitted—now experience what it’s truly like to be a Vixen. Spend a day and evening immersed in campus life, attend classes, meet future classmates, and see firsthand how Sweet Briar combines academic excellence, leadership development, and a supportive community.
+until 2:00pm on February 19
+, 2027
+February 19
+, 2027
+12:00am
+No Location
+Vixen for a Day
+You’ve been admitted—now experience what it’s truly like to be a Vixen. Spend a day and evening immersed in campus life, attend classes, meet future classmates, and see firsthand how Sweet Briar combines academic excellence, leadership development, and a supportive community.
+until 2:00pm on February 19
+, 2027
+March 20
+, 2027
+11:00am
+-
+2:00pm
+No Location
+Vixen Bright VIP Scholarship Luncheon
+Exceptional students deserve an exceptional experience. The Vixen Bright VIP Scholars Event celebrates our top admitted scholarship recipients and provides an exclusive opportunity to connect with faculty, College leadership, and fellow scholars while exploring the opportunities that await at Sweet Briar.
+Have a question? Ready to apply? Give us a call at
+434-381-6142
+or
+connect with your counselor
+!
+Visit
+Experience Sweet Briar for Yourself! Come explore our spectacular campus and see what makes Sweet Briar special! We’ll help cover travel costs for you and one parent—whether you fly, drive, or take a train—and create a personalized visit agenda tailored to your interests.  Plan your visit today!
+Learn more about our “Fly-in”
+Reimbursement Program
+Please note: Our Fly-In Program is available only to domestic high school juniors, seniors, and transfer students.
+Important Dates and Deadlines
+July 1
+Early Decision (binding) application opens for
+Sweet Briar application
+Aug. 5
+Regular First Year Application Opens. Apply using the
+Sweet Briar application
+Aug. 5
+Spring 2027 Transfer Application Opens. Apply using the
+Sweet Briar application
+Oct. 1
+FAFSA opens
+May 1
+Sweet Briar National College Vixen Day
+Questions?
+p:
+434-381-6142
+e:
+admissions@sbc.edu
+Apply
+Applying is fast, easy and free. Testing is optional.
+First Year Students
+Transfer Students
+International Students
+Master of Arts in Teaching Graduate Program
+Affording Sweet Briar
+A Sweet Briar education is exceptional, career-focused, and surprisingly affordable. Our graduates leave well-prepared for success—without the heavy burden of debt.
+Connect with the Office of Financial Aid
+Learn More
+Scholarships & Grants
+Tuition & Fees
+Net Price Calculator
+International Student Aid
+Save Your Spot!
+Sweet Briar is the Perfect Fit for You—Let’s Make it Official!
+Apply Now
+/.footer
+START FOOTER SCRIPTS
+END FOOTER SCRIPTS

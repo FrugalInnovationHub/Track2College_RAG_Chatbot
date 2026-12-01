@@ -1,0 +1,59 @@
+Application for Admission
+NEW IMAGE WILL GO HERE
+First-Year Applicants
+Applicants currently in high school and graduating this academic year, or recently graduated from high school
+AND
+have not enrolled in a college/university outside of dual credit courses.
+Apply
+NEW IMAGE WILL GO HERE
+Transfer
+Applicants
+Applicants who are currently enrolled, or who have previously been enrolled, in an undergraduate institution who intend to transfer to TLU.
+Apply
+NEW IMAGE WILL GO HERE
+Graduate Applicants
+Applicants who have obtained, or will obtain, a bachelors degree prior to the enrollment term.
+Apply
+NEW IMAGE WILL GO HERE
+Doctoral Applicants
+Applicants for Ed.D. in Interdisciplinary Leadership who have obtained, or will obtain, a masters degree prior to the enrollment term.
+Apply
+NEW IMAGE WILL GO HERE
+Traditional Nursing Applicants
+Applicants transferring from an undergraduate institution, or currently enrolled TLU students who are applying for the traditional BSN nursing program at the Seguin campus.
+Apply
+NEW IMAGE WILL GO HERE
+Accelerated Nursing Applicants
+Applicants who hold an undergraduate degree applying to the ABSN or DEMSN program at the Houston, New Braunfels, or Dallas online program.
+Apply
+NEW IMAGE WILL GO HERE
+Readmission Applicants
+Applicants who were previously  enrolled at TLU and who wish to re-enroll.
+Apply
+Hide international tile
+ <div class="tile">
+ <img height="90" src="https://apply.tlu.edu/www/images/Test/4.png" style="display: block; max-width: 100%; max-height: 100%; margin: 0px; padding: 0px;" width="90" />
+ <div>
+ <p class="tile-title">
+ <b>International Applicants</b>
+ </p>
+
+ <p class="tile-desc">
+ Non-Domestic Applicants
+ </p>
+ </div>
+
+ <div class="spacer">
+ </div>
+
+ <div style="text-align: center;margin-top:auto">
+ <a class="tile-btn" href="https://tlu.test.technolutions.net/portal/international_app">Apply</a>
+ </div>
+ </div>
+ </div>
+Returning users:
+Log in
+to continue an application.
+First-time users:
+Create an account
+to start a new application.

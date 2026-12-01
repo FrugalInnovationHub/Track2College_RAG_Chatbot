@@ -1,0 +1,8 @@
+.entry-header
+Apply
+Thank you for your interest in Criswell College! We exist to equip students to influence culture for Christ. Completing your application is the first step of many you will take toward that end, and we will be there for each one.
+Whether you are applying to enter as an undergraduate freshman or graduate student, we are here to help you through the process. If you have any questions, feel free to email our
+Admissions Counselor
+. Click below to start your application.
+Start Application
+.entry-content

@@ -1,0 +1,77 @@
+cPanel 08.Mar.24
+php include_once("analyticstracking.php") ?
+Complete your 2026-27 FAFSA!
+test
+UNM Student Financial Aid Office
+We're here to help!
+We understand financial aid is a vital part of the college experience and decision process. We're here to provide the resources and guidance you and your family need. The mission of the UNM Financial Aid Office is to provide UNM students with the timely delivery of financial assistance while maintaining accountability and proper stewardship of the public, institutional, and private funds with which it is entrusted.
+Prospective
+Undergraduates
+Continuing
+Undergraduates
+Incoming Transfer
+Student
+Graduate Students
+LIVE CHAT
+UPLOAD DOCUMENTS
+VIRTUAL APPOINTMENT
+Apply for Aid
+Cost
+Types of Aid
+Forms
+73
+%
+Percentage of UNM students who received financial aid for 2022-2023
+$
+169
+M
+In Scholarships for the 2022-2023 academic year.
+$
+13
+K
+Yearly savings compared to our peer universities
+Here is a list of Quick links that may assist you:
+Code of Conduct
+Freshman Guide
+Frequently Asked Questions (Fast Info)
+CUSTOMER SATISFACTION SURVEY
+NMHED Student Complaint Process
+Upcoming Important Dates
+06/01/2026
+Summer 2026 classes begin
+06/27/2026
+Summer 2026 First Half classes end
+06/29/2026
+Summer 2026 Second Half classes begin
+07/28/2026
+Summer 2026 classes end
+08/17/2026
+Fall 2026 classes begin
+10/01/2026
+2027-2028 FAFSA Available
+10/08/2026
+October 8–9, 2026 — Fall Break
+12/12/2026
+Fall 2026 classes end
+01/18/2027
+Spring 2027 classes begin
+03/14/2027
+March 14–21, 2027 — Spring Break
+05/15/2027
+Spring 2027 classes end
+05/31/2027
+Summer 2027 classes begin
+07/27/2027
+Summer 2027 classes end
+How Do I..
+Check on my financial aid status
+Submit documents
+Get my refund
+Request a Parent PLUS loan
+Request a Graduate PLUS loan
+Find out how much money I've borrowed
+Find out the impact of dropping classes
+Submit a SAP Petition
+Contact the Financial Aid Office
+content block
+<div style="position: relative; top: 420px; margin-top: 6.1em;"><hr class="unm-turquoise" style="height: 7.25em;" />

@@ -1,0 +1,35 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Sociology, Criminology, and Criminal Justice
+In This Section
+Home
+Sociology, Criminology, and Criminal Justice
+About Us
+The
+Sociology, Criminology, and Criminal Justice
+programs at Shepherd University have a long and rich tradition of preparing students for employment in academic, governmental, non-profit, and law-enforcement organizations. The program is made up of
+full-time faculty
+and adjuncts who are dedicated to undergraduate teaching excellence and preparing students for success in careers and personal endeavors. Our diverse, experienced adjunct faculty also support the department’s majors, concentrations, and minors.  We offer two majors (both with two concentrations), as well as three minors.
+B.S. in Sociology
+B.A. in Criminal Justice
+Concentrations:
+Culture and Society
+Law Enforcement Administration
+Criminology
+Forensics
+Interested in one of our degrees?
+Click here
+to apply!
+The Department of Social and Applied Behavioral Sciences is part of the College of Arts, Humanities, and Social Sciences (CAHSS).
+START Lightbox Javascript
+END Lightbox Javascript

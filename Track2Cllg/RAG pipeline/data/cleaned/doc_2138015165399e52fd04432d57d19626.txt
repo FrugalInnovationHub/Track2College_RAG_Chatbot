@@ -1,0 +1,146 @@
+Communication & Media Studies
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelors of Arts in Communication & Media
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_4602588755b3406d96008e (end)
+#section_6481755895b3406d96008a (end)
+.widget-area (end)
+#element_10622592565b3406d960091 (end)
+Communication & Media Studies at Adams State University
+Learn to compose and produce media for various audiences through the Communication & Media program at Adams State University. The Communication & Media Studies major encourages you to apply reading, writing and critical thinking skills within a multimedia environment.
+Through coursework, student media groups, and hands-on projects, you’ll examine and appraise different media, including written, studio, and video materials. You’ll have access to broadcasting equipment and video-editing software and equipment, as well as opportunities to work for the The Paw Print student newspaper, KASF-FM student radio and more.
+Upon graduation, you’ll demonstrate competence in a variety of media forms and techniques. The skills and knowledge you gain at Adams State will prepare you for many career paths, broadcasting, video production, social media, graduate school, and a variety of other communication-oriented careers.
+Undergraduate Communication & Media Online Programs
+Why choose Communication & Media Studies at Adams State?
+Access to video, radio, and newspaper equipment and experiences, even in your first year!
+Professors who are knowledgeable about Media Studies and the media industry.
+Fun, friendly atmosphere and close-knit students.
+#block_3510486495b3406d964566 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_19920925845b3406d96539b (end)
+Degree Maps
+Degree Requirements
+Learning Outcomes
+Contact Us
+719-587-7800
+800-824-6494
+bbonnstetter@adams.edu
+#block_10310188245b3406d96539d (end)
+.col-sm-3 (end)
+.row (end)
+#element_5384121775b3406d960092 (end)
+#section_1708940555b3406d960090 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Communication & Media Studies Program Highlights
+.tb-headline (end)
+#element_14847942715b3406d960094 (end)
+The Haynie Center
+The Haynie Center is the home of the Adams State student-run media, including:
+The Paw Print
+newspaper; KASF Grizz Radio; Grizzly Video Production and the SandHill Review, literary and arts magazine. The center is located on the north end of the Student Union Building. The center is named after Brooks Haynie, Ph.D, who passed away in the fall of 2006. He taught Mass Communication at Adams State from 1998 until 2006.
+#block_4758842595b3406d969cb0 (end)
+.col-sm-9 (end)
+<i class="fas fa-microphone" style="width: 90px"></i>
+90.9 FM GRIZZ RADIO
+.content (end)
+.tb-icon-box (end)
+#block_2528746225b734240ce691 (end)
+.col-sm-3 (end)
+.row (end)
+#element_8165105835b3406d960095 (end)
+#section_19832722365b3406d960093 (end)
+Communication & Media Studies Program Outcomes
+.tb-headline (end)
+#element_6929191305b3406d960097 (end)
+.col-sm-1 (end)
+<i class="fas fa-video" style="width: 100px"></i>
+Write Your Own Story
+A Communication & Media major lays the groundwork for understanding the foundations and major principles of mass media and can lead to a mass media career and beyond. Students apply basic concepts learned in the major to any communication path they follow.
+.content (end)
+.tb-icon-box (end)
+#block_14525578165b735154278de (end)
+.col-sm-5 (end)
+<i class="fas fa-newspaper" style="width: 100px"></i>
+Traditional Media
+If you are pursuing a career in a traditional media field such as a journalism, you can apply your understanding of media learned in the sequence to a wide range of work.
+.content (end)
+.tb-icon-box (end)
+#block_212324195b7352467a045 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_4165208075b3406d960098 (end)
+You’ll analyze different forms of media, study the impact media has on our culture, and learn about media history and laws. You may also have a chance to test the waters by creating media projects of your own. Most students graduate with a well rounded portfolio.
+#element_10685559765b3406d960099 (end)
+.col-sm-1 (end)
+<i class="fas fa-bullhorn" style="width: 100px"></i>
+Campus Media
+Campus media outlets provide valuable practical experience, which prepares students for their future profession.
+The Paw Print – Newspaper
+KASF Grizz Radio
+Grizzly Video Productions
+The Haynie Center
+.content (end)
+.tb-icon-box (end)
+#block_194212665b3406d9735d9 (end)
+.col-sm-5 (end)
+<i class="fab fa-black-tie" style="width: 100px"></i>
+Careers
+Multi-media Production
+Radio
+Sports Writing
+Broadcast
+Video Production
+Social Media Manager
+.content (end)
+.tb-icon-box (end)
+#block_4139897175b3406d974358 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_7837877805b3406d96009a (end)
+#section_13250300485b3406d960096 (end)
+The Paw Print
+Student Newspaper
+#block_19616982755b3406d976903 (end)
+.col-sm-4 (end)
+KASF Grizz Radio
+Student Radio Station
+#block_9779471535b3406d97746c (end)
+.col-sm-4 (end)
+Grizzly Video Productions
+Student Video
+#block_17833916905b3406d977e42 (end)
+.col-sm-4 (end)
+.row (end)
+#element_4563858495b3406d96009c (end)
+#section_16033500825b3406d96009b (end)
+.tb-loader (end)
+.parallax-figure (end)
+Communication & Media Studies Program Faculty
+.tb-headline (end)
+#element_19421050485b3406d96009e (end)
+Beth Bonnstetter, Ph.D.
+Professor | Program Chair
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_7846238235b3406d97be41 (end)
+Paul Tunis, MFA
+Asst. Professor, Media Writing
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1825403964624c9ef93a214 (end)
+.col-md-12 (end)
+.row (end)
+#element_20297128475b3406d96009f (end)
+#section_13524150455b3406d96009d (end)

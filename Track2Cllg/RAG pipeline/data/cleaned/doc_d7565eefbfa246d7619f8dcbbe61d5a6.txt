@@ -1,0 +1,101 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+[if lte IE 9]>
+ <p class="browserupgrade">You are using an <strong>outdated</strong> browser.</p>
+ <![endif]
+Skip to Main Content
+Visit
+Apply
+Afford
+Pay Deposit
+Request Information
+About Wabash
+Majors & More
+Admissions & Aid
+Student Life
+Athletics
+Give to Wabash
+News
+Event Calendar
+Directories
+MyBash
+Wabash Employment
+Alumni & Friends
+Parents & Families
+sh
+checkpoint1
+Incoming Students
+You’ll find academic and campus information, important dates, and frequently asked questions at this one-stop source for
+information for new and incoming students
+.
+International Students
+Submit academic, financial, and written recommendation materials to
+apply to Wabash as an international student
+.
+Transfer Students
+Students in good standing at another college are welcome to apply for
+transfer admission to Wabash
+.
+Prospective Student Resources
+We know that a lot of questions will arise during your college search and exploration of Wabash, so we have put together a resource page for you! We hope you find this page helpful as you further discover Wabash and find your college fit.
+Resource Page
+First Time Freshmen
+Application for the 2026-2027 academic year
+is now open. Access application requirements and create your application account today.
+Meet Your Counselor
+Get in touch with your
+Admissions Counselor
+for all your questions about Wabash.
+Scholarships and Aid
+We strive to make a private liberal arts education possible. Our
+financial aid office
+is dedicated to helping each family realize the potential of this high-quality education.
+The Good News About Cost
+You can’t afford not to look at Wabash College. The extraordinary generosity of Wabash alumni and friends enables us to maintain outstanding merit scholarships and a robust need-based aid program. We call it the Wabash Promise.
+Find Out More
+“I love that you can really go anywhere on campus and get the help you need. I love that people are open to helping freshman, sophomores, juniors, even seniors. I love that Wabash is a small, tight-knit community.”
+— Brayden Curnutt ’25
+Apply Now
+“Wabash has given me the tools to succeed. I know what it takes to learn and I know the kind of energy and focus that requires. I’m confident that I will succeed. The liberal arts education has been meaningful in helping me be a well-rounded person.”
+— Tom Oppman ’25
+Apply Now
+“Wabash has opened my eyes to new things. I’ve traveled twice to four different countries, had research internships, and worked at hospitals. Each of these experiences has led me to look at the big picture differently and are setting up my future.”
+— Mawuli Nevis ’25
+Apply Now
+“The first time I ever set foot on campus, there was a sense that, ‘This is a place I want to spend the next four years.’ The way I saw Wabash men interacting and how they treated me and others, it felt like this place at its core shares the same values that I do: a place built on respect, and wanting to challenge ourselves.”
+— Logan Weilbaker ’25
+Apply Now
+“I love that you can really go anywhere on campus and get the help you need. I love that people are open to helping freshman, sophomores, juniors, even seniors. I love that Wabash is a small, tight-knit community.”
+— Brayden Curnutt ’25
+Apply Now
+“Wabash has given me the tools to succeed. I know what it takes to learn and I know the kind of energy and focus that requires. I’m confident that I will succeed. The liberal arts education has been meaningful in helping me be a well-rounded person.”
+— Tom Oppman ’25
+Apply Now
+“Wabash has opened my eyes to new things. I’ve traveled twice to four different countries, had research internships, and worked at hospitals. Each of these experiences has led me to look at the big picture differently and are setting up my future.”
+— Mawuli Nevis ’25
+Apply Now
+“The first time I ever set foot on campus, there was a sense that, ‘This is a place I want to spend the next four years.’ The way I saw Wabash men interacting and how they treated me and others, it felt like this place at its core shares the same values that I do: a place built on respect, and wanting to challenge ourselves.”
+— Logan Weilbaker ’25
+Apply Now
+“I love that you can really go anywhere on campus and get the help you need. I love that people are open to helping freshman, sophomores, juniors, even seniors. I love that Wabash is a small, tight-knit community.”
+— Brayden Curnutt ’25
+Apply Now
+Wabash Student Ambassadors
+Have questions? Connect with current Wabash students to learn more about life on campus, majors/minors, student organizations, and much more.
+Chat with our Students
+checkpoint2
+checkpoint3
+checkpoint4
+/.row
+sf
+Video Player
+×
+Back to Top
+Google tag (gtag.js)
+start custom footer code
+twoocean start
+twoocean end
+end custom footer code
+Connect with us
+Students
+Staff

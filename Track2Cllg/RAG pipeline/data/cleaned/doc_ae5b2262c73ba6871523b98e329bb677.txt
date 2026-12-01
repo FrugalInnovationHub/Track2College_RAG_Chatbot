@@ -1,0 +1,116 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Google Tag Manager (noscript), Foundation tracking
+End Google Tag Manager (noscript), Foundation tracking
+Skip to main content
+Skip to footer
+navigation object : Emergency
+<div id="home-header">
+ <div style="background: #444;">
+Collect the nav links, forms, and other content for toggling
+Red Bar links
+Current Students
+Faculty
+Staff
+Alumni
+Giving
+Community
+Parents
+<li><a href="/mysvsu">mySVSU</a></li>
+mySVSU
+Contact
+A-Z Index
+Quicklinks
+News
+Search
+Freshmen
+Transfer
+High School Counselors
+Other Admissions
+Get Connected
+Additional Resources
+Forms
+AP/IB/CLEP Policies
+Scholarships & Financial Aid
+Private Scholarships
+Residential Life & Housing
+Accessibility Resources & Accommodations
+Undergraduate Admissions Microsite
+Orientation
+Library
+Add Flex/Declining Balance
+Campus Map/Virtual Tour
+Book a Room/Event
+Course Catalog
+Handshake
+Network Drives
+Dining
+Print Account
+Human Resources
+Change Network Password
+Tutoring
+Email
+Self-Service
+Bookstore
+Campus Calendar
+Workday
+Manage Your Directory Info
+Box Office Tickets
+Canvas
+Submit ITS Support Ticket
+Make a Tuition Payment
+Technology Support
+Request Maintenance
+Course Lookup
+Transcript Request
+OneDrive
+Directories
+end of quicklinks
+<img src='/media/red_white_logo.png' alt="Saginaw Valley State University" style="padding: 15px 0;/* max-width: 50%; */">
+SVSU LOGO -- MAIN NAV
+masthead
+navigation object : Breadcrumbs 2013
+t4 nav .banner image
+t4 nav .introduction with content
+t4 nav .staff members
+t4 nav .Resources
+navigation object : Photo Gallery
+Apply to SVSU
+START NEW APPLICATION
+Undergraduate
+Freshman (First-Year) Students
+Transfer Students
+Re-Admit Students
+Military / Veteran Students
+Graduate Students
+All International Students
+Non-Degree Seeking Students
+Second Bachelor's Degree Students
+Begin
+SUBMIT / EDIT YOUR SAVED APPLICATION
+If you have started but not yet submitted your application to SVSU, use this link to finalize and submit your application.
+Review / Submit
+REVIEW APPLICATION CHECKLIST
+Upload application materials
+See your decision letter
+Accept or decline your offer of admission
+Review your next steps (sign up for orientation, housing and scholarships)
+Connect with your admissions advisor
+Access Application Portal
+Application Instructions for Other Types of Admissions
+Dual Enrollment
+Auditing
+Exploring the University
+T4 nav obj . Thumbnail Gallery
+/container
+end wrap
+script for adding copyright edit
+Le javascript
+==================================================
+Placed at the end of the document so the pages load faster
+<script type="text/javascript" src="/media/svsumain/styleassets/javcascript/jquery.equalizecolumns.min.js"></script>
+LOAD TEMPLATE JAVASCRIPT
+Start of compliance script to add aria-label tags to t4 direct edit links and alter title if it contains duplicate text
+End of compliance script
+Start Monsido Script
+End Monsido Script

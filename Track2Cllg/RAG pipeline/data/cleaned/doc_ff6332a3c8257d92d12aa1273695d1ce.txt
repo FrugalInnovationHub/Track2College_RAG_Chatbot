@@ -1,0 +1,133 @@
+Philosophy Major
+About our program
+Explore some of life’s deepest questions while you learn to think with clarity and precision, and to use argument as a path to deeper comprehension. You'll engage with diverse philosophical traditions, helping you to develop a broad understanding of the human condition and the fundamental nature of reality. Here, philosophy isn’t simply about discussing ancient texts. It’s also about applying ethical reasoning to make a significant positive impact in today’s world.
+At Marquette, you'll have unique opportunities for hands-on learning through internships, clubs and service-learning projects that reinforce your classroom experiences. You can also collaborate with faculty on research to explore innovative ideas.
+Students may major in philosophy without a concentration, or they may complete the major with a concentration in
+Ethics, Values and Society
+;
+Philosophy for the Health Professions
+; or
+Philosophy for the Legal Professions
+.
+And because everything we learn and do is through the lens of service to others, you’ll graduate prepared to make wise decisions that reflect deep ethical consideration and respect for the common good.
+Marquette Hall, College of Arts and Sciences
+You might like philosophy if you:
+Enjoy debate and civil argumentation
+Like tackling questions with difficult answers
+Have a logical and creative mind
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Arts and Sciences
+The ability to make significant positive change in the world requires knowing more than one area well. And since our College of Arts and Sciences is the most academically diverse college on campus,
+we're
+the perfect place to prepare for your role as a changemaker.
+So
+broaden your
+expertise
+by adding at least one
+additional
+major or minor to your degree — 73% of our students do.
+Image on the right
+What can you do with a major in philosophy from Marquette?
+Many of our graduates go on to earn master's and doctoral degrees and teach philosophy at the college level. Some notable graduates teach at Providence College, Ohio University, Villanova University, Saint Louis University, Fordham University and Marquette. Other graduates work in the fields of law, medicine, political science, theology, history, literature and social work. Of those who enter the workforce, here’s where some of our recent graduates landed.
+Chesterbrook Academy
+Epic
+Rockhurst High School
+St. Catherine of Siena Parish
+Surus Illinois
+West Monroe
+WTW (Willis Towers Watson)
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Professional experience
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Professional experience
+As a philosophy major, you'll have lots of career options. Help decide the direction you'll take — and get valuable professional experience — with an internship. Internships can include working in a variety of professional settings in Milwaukee and nationwide. Our internship program is here to help you find the best option for you.
+Check out our internship resources.
+Undergraduate research
+Here, you'll have the opportunity to work alongside faculty, assisting with their research, or conduct your own independent research project under the guidance of a faculty mentor.
+Our faculty focus their research in three primary areas:
+Ethics, values and society
+Philosophical traditions
+Science and mind
+Discover
+faculty research
+.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program sophomore year and you’ll complete a combination of leadership courses and experiences that prepare you to be the driver of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program
+.
+Study abroad
+Expand your education with a semester abroad. Study program course work at prestigious universities around the world. Other international opportunities are available for philosophy students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs
+.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

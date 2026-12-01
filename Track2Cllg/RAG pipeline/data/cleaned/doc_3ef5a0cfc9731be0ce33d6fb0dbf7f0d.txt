@@ -1,0 +1,138 @@
+Biomedical Engineering Major
+About our program
+Get directly admitted to our College of Engineering and start engineering from your first day of classes. You’ll get lots of hands-on experience here — in class, state-of-the-art labs, internships and co-ops, research, design competitions, club activities and more.
+You’ll soon find yourself at the convergence of engineering, biology and medicine, learning how to develop solutions that improve patient care and health outcomes, and building the skills to make significant advancements in healthcare technology. We have three majors within biomedical engineering: biomechanics, bioelectronics and biocomputing. And because our department unites Marquette’s renowned engineering education and research with the Medical College of Wisconsin’s medical studies and clinical practice, you’ll get an extraordinary biomedical engineering foundation.
+With a focus on ethical considerations and a commitment to improving the human condition, you'll graduate with comprehensive skills in biomedical engineering and a drive to make a positive impact in the world.
+The College of Engineering also offers two concentrations to
+all engineering majors
+: aerospace engineering and, in collaboration with the College of Business Administration, applied supply chain, engineering and technology (ASCEnT), if you want to expand your skill set in either of those areas.
+Engineering Hall, College of Engineering
+You might like biomedical engineering if you:
+Are strong in math and science
+Want to develop medical devices and health care technologies that help diagnose and treat medical and biological problems
+Like working in a multidisciplinary environment
+See what classes you'll take
+Benefits you’ll find at Marquette's College of Engineering
+In the College of Engineering, you’ll feel connected — to your classmates, your accessible professors, our alumni mentors and 500+ companies across 30+ states that engage with our college, many of which are involved with our century-old co-op program that provides you opportunities to engineer before you graduate.
+Image on the right
+What can you do with a major in biomedical engineering from Marquette?
+The majority of our biomedical engineering majors go straight into the workforce. Some recent employers of our biomedical engineering majors include:
+Abbott
+Boston Scientific
+Edwards Life Sciences
+Epic
+Fresenius Kabi
+GE HealthCare
+Mayo Clinic
+Medline
+Medtronic
+Milwaukee Tool
+Siemens
+Zimmer Biomet
+Hands-on learning for career success
+While you’re here at Marquette, preparing you for what’s next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be The Difference.
+Nav tabs
+Spaces to learn
+Co-ops and internships
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Where
+better
+to learn engineering than a masterpiece of engineering?
+Designed entirely around the needs of the student, Engineering Hall is designated as one of the most innovative places on campus.
+Its five floors are each dedicated to solving complex problems and answering questions that we are faced with today and tomorrow. And with over 30 labs,
+you’ll
+have plenty of inviting spaces waiting for your exploration,
+creativity
+and innovation.
+Co-ops and internships
+For more than 100 years, the College of Engineering has been offering co-ops and internships to offer you employment experience while you are still in school. We work with over 500 leading industry partners to provide you with a head start on your career through real-world work. Here are just a few of our partners in the biomedical engineering space:
+Boston Scientific
+GE HealthCare
+Fresenius
+Medtronic
+Explore our co-op and internship experiences.
+Undergraduate research
+As an undergrad, you can team up with a faculty member or research group to discover new information in areas of biomedical engineering that really fascinate you.
+These are the areas where Marquette faculty and students focus their research:
+Biomechanics and rehabilitation bioengineering
+Biomedical imaging
+Computational systems biology and medicine
+Medical devices and bioinstrumentation
+Molecular, cellular and tissue engineering
+Neural engineering and neurorehabilitation
+Explore all 30+ of our research centers and laboratories
+that are generating new knowledge and engineering novel applications to health
+care challenges.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program as early as your freshman year and you’ll complete a combination of leadership courses and experiences that prepare you to be the drivers of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program
+.
+Study abroad
+Participate in summer research and rehabilitation activities in designated outreach clinics around the world through our
+Global Mobility program
+. Other international opportunities are available for engineering students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

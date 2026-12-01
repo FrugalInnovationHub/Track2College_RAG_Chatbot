@@ -1,0 +1,101 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+Department of Political Science and International Affairs
+Drury University
+>
+Department of Political Science and International Affairs
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Our department provides an outstanding education in political science and international affairs, with award-winning
+faculty
+dedicated to an individualized approach to student success.
+Small class sizes allow us to work closely with students from their first day on campus.
+All students complete an original senior research project and can present their work at a professional conference.
+We prioritize internships, either in Springfield or in our signature
+Washington Center program
+.
+Get involved in
+Model United Nations
+, the
+Political Science Honorary Society
+, Pizza and Politics discussions, the
+Pre-law club
+, or
+Student Government
+.
+Our program emphasizes citizenship and community leadership, focusing on the application of political science skills to civic engagement.
+A majority of graduates continue on to law or graduate school, with a nearly 100% successful placement rate.
+The
+L.E. Meador Center for Politics and Citizenship
+promotes civic engagement through student scholarships, community programs, and a vibrant lecture series.
+Contact Us:
+Dr. Jeff VanDenBerg
+Professor of Political Science
+OEC 305
+Office: (417) 873-6947
+jvandenb@drury.edu
+Meet the Faculty
+POLITICAL SCIENCE MAJOR
+POLITICAL SCIENCE MINOR
+PRE-LAW PROGRAM
+Additional Minors & Experiential Learning
+Asian Studies
+Environment and Sustainability Minor
+Global and Transnational Studies
+Law & Society Minor
+Middle East Studies Minor
+Study Abroad
+THE MEADOR CENTER
+MODEL UNITED NATIONS
+THE WASHINGTON CENTER
+HONORS PROGRAM
+DRURY – MIZZOU LAW SCHOOL 3 BY 3 AGREEMENT
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

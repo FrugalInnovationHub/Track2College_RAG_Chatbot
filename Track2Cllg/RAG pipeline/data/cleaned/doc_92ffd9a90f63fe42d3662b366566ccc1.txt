@@ -1,0 +1,215 @@
+Marketing Degree
+Start building your professional marketing skills right away, taking hands-on courses in your first semester. Intern with local companies, and graduate career-ready.
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info
+Marketing Requires Psychology & Strategy
+Build multimedia content skills, decode consumer behavior, and gain practical experience creating integrated marketing campaigns.
+use the above to check in on this and reuse for redundant nav
+<i class="icon fa-regular fak-regular fa-angle-up"></i>
+<i class="icon fa-sharp fa-regular fa-award"></i>
+Program Type
+Major (BS)
+<i class="icon fa-sharp fa-regular fa-building-columns"></i>
+School/Division
+Robert P. Stiller School of Business
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+<i class="icon fa-sharp fa-regular fa-solar-system"></i>
+Required Experiences
+Study Abroad
+On-Campus Employment Opportunities
+Internships
+<i class="icon fa-sharp fa-regular fa-signs-post"></i>
+Let us help you find...
+Admissions
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Current Students College Catalog
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Related Majors
+<i class="fa-regular fak-regular fa-arrow-down" aria-hidden="true"></i>
+Discover your voice. Shape the narrative. Transform the marketplace.
+Discover why people buy. Shape the message. Move audiences to act. In a world overloaded with content, brands need marketers who don’t just know what works — they know why it works.
+At Champlain, you’ll study integrated marketing communication from your very first semester by exploring the psychology behind consumer decisions, understanding the messaging that moves a brand forward, and building the skills to put those insights into action. With a required internship and additional opportunities to participate in a co-op this degree prepares you for a dynamic career while experiencing everything our vibrant campus has to offer.
+What is Marketing?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+A marketing degree prepares you to reach the right people with the right message across every channel. At its core, integrated marketing communication is the practice of coordinating messaging across digital, social, and traditional media to create consistent, compelling brand experiences. And it’s changing all the time as AI advances.
+As a Champlain marketing student, you’ll move faster and stay ahead of the AI curve while you explore consumers’ decision-making and turn those insights into content marketing, digital marketing campaigns, and integrated strategies.
+Why study Marketing at Champlain College?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+At Champlain, we believe in learning by doing — right from the start. While students at other colleges are still taking basic classes, you’ll already be earning certifications, building a portfolio with real clients, mastering AI, and getting to know professors who remember your name. You’ll go deeper too — connecting consumer behavior theory with digital tactics, so you not only understand what works, but also why. With a required internship built into the curriculum, by graduation, you’ll have the work experience employers want and the personal growth that comes from a great college experience.
+What will I learn with while studying Marketing?
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+By the time you graduate, you will…
+Create integrated marketing campaigns:
+Coordinate messaging across multiple channels to achieve real organizational goals
+Apply consumer psychology:
+Use principles of influence and persuasion to build audience-centered strategies
+Make ethical choices:
+Evaluate marketing decisions through ethical frameworks and act on your values
+Execute with impact:
+Deliver real projects for actual clients, meeting professional standards
+Be ahead of the curve:
+Build AI skills, integrate emerging trends and technologies into your work so your practice never goes stale
+Sign up for more information!
+"
+*
+" indicates required fields
+Different by Design
+Learn by Doing
+You’ll work with classmates on integrated marketing campaigns for real community partners, applying strategy to client challenges — building your portfolio and college memories.
+Get Certified Early
+You’ll earn certifications like HubSpot Inbound Marketing and HubSpot Digital Marketing right in your courses, standing out to employers while still enjoying campus life.
+Understand the Psychology Behind the Strategy
+You’ll explore social influence, media psychology, and consumer behavior — giving you an edge most marketing graduates don’t have.
+Facts & Stats
+100%
+of Marketing majors in the Class of 2025 were employed within six months after graduation.
+7% Growth
+The number of market research jobs is expected to grow much faster than average over the next 10 years, according to the
+U.S. Bureau of Labor Statistics.
+Sample Courses In Marketing
+Our classes combine cutting-edge industry knowledge with broader learning. You’ll develop technical skills, creative thinking, and ethical awareness in a community that values your voice.
+MKT 270
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Integrated Marketing Communication
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MKT 270
+Integrated Marketing Communication
+Students will develop a resonant, data-driven, and ethically sound Integrated Marketing Communications Campaign for a real-world client. Utilizing all elements of the promotional mix, they will design this IMC campaign to achieve all objectives set forth by the client.
+Prerequisites
+Complete either BUS-120 or MKT-110. C-.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+BRD 230
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Production of Social Media
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+BRD 230
+Production of Social Media
+This content and hands on production class examines and creates audio and video for web cast, podcasts, and social media venues. Students will script, capture, edit, enhance and host audio and video projects for specific audiences.
+Prerequisites
+Take BRD-110
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MKT 250
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Digital Marketing
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MKT 250
+Digital Marketing
+Students will learn how to utilize digital platforms as part of a comprehensive and integrated marketing strategy. Through a mix of strategy, professional certification(s), and hands-on application, students will navigate the digital marketing ecosystem and apply best practices in the field.
+Prerequisites
+Complete MKT-110.
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+MKT 450
+<i class="icon fa-sharp fa-solid fa-arrow-up-right" aria-hidden="true"></i>
+Current Topics in Marketing
+modal - course details
+<i class="icon fa-regular fak-regular fa-xmark"></i>
+MKT 450
+Current Topics in Marketing
+Students will explore a current topic in marketing that is impacting society and business. Marketing is a dynamic field, and this course is designed to keep pace with that change by giving students the opportunity to examine a topic identified by the instructor in depth. Students will consider the ethical impact of the selected topic while learning to apply best practices in marketing. Students may take this course multiple times for credit if the topic is different.
+Prerequisites
+Complete 45 credits and MKT-110 or BUS-120
+Credits
+3
+<tr>
+ <th scope="row">Availability</th>
+ <td><strong class="course-available">Currently offered</strong></td>
+ </tr>
+<div class="modal-footer">
+ <button type="button" class="btn btn-primary btn-sm" data-dismiss="modal">Close</button>
+ </div>
+See the Learning Outcomes for the Marketing major
+.
+View Full Curriculum
+Career Possibilities
+What jobs can I get with a Marketing degree?
+With a Champlain marketing degree and all the experiences that come with it, you’ll be ready for jobs like:
+Content Marketing Specialist
+Digital Marketing Strategist
+Brand Manager
+Public Relations Specialist
+Marketing Manager
+Social Media Manager
+You’ll graduate with both the job skills employers want and the personal growth that comes from four great years in a lively campus community.
+Sarah Ramsey Strong Scholarship
+The Sarah Ramsey ’12 Strong Scholarship is open to all students at the Stiller School of Business who wish to expand their professional and international experiences through study abroad or an overseas internship program during their junior or senior year. The fund was established through gifts from family and friends in memory of Sarah Ramsey.
+<i class="fa-regular fak-regular fa-arrow-right"></i>
+About the Scholarship
+Seamless Transition to Grad School
+Are you thinking about going to graduate school? Through Champlain College Online, you can take graduate-level marketing courses while finishing your degree — getting a head start before you walk the stage.
+<i class="fa-regular fak-regular fa-arrow-right"></i>
+Pathways from Bachelor's to Master's Degree
+You might also be interested in these…
+Based on your interest in the Marketing degree, we thought you also might like to check out these other academic programs and opportunities.
+Majors
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Creative Media Degree (BFA)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Develop your self-expression in our Creative Media major, and learn the business side of interdisciplinary production, digital creation, and entrepreneurship.
+Game Business & Publishing Degree (BS)
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Gaming is global, and its future requires business leaders who understand the industry. Champlain College is a hub for gaming – study Game Business & Publishing and learn alongside your future peers.
+Areas of Study
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+Business & Analytics
+<i class="icon fa-regular fak-regular fa-arrow-right" aria-hidden="true"></i>
+Drive change at the intersection of information and impact with one of these majors.
+More Inside
+Marketing Degree
+Overview
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Start building your professional marketing skills right away, taking hands-on courses in your first semester. Intern with local companies, and graduate career-ready.
+Curriculum
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Learn the fundamentals of marketing and consumer behavior on day one with Champlain's Upside-Down Curriculum.
+Faculty
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Our Marketing faculty go above and beyond to inspire your curiosity, learning, and growth. Small class sizes foster personal connections and mastery.
+Learning Outcomes
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Build the essential skills to translate ideas and data into effective communication strategies affecting how consumers and markets interact with one another,
+Become Champlain Ready
+Take the Next Step
+<i class="icon fa-sharp fa-solid fa-arrow-right" aria-hidden="true"></i>
+Display dropdown of global "Apply" links if selected.
+Apply Now
+<i class="icon fa-regular fak-regular fa-angle-down"></i>
+How to Apply
+Champlain App
+Common App
+Common App for Transfers
+Visit Us
+Request Info

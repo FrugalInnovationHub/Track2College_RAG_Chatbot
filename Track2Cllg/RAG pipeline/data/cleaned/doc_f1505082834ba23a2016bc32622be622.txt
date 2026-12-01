@@ -1,0 +1,500 @@
+Page Header OPTIONS
+Apply to UT San Antonio
+Breadcrumb
+Home
+/
+Apply to UT San Antonio
+End Breadcrumb
+End Page Header OPTIONS
+Take the Next Step—Apply Today
+Your admissions application is the first step toward an exceptional education that will prepare you for tomorrow’s opportunities. Start your application now and take the first step toward giving your ambition the foundation it needs at UT San Antonio. Our
+admissions counselors
+are standing by to help you with a wide range of services and materials.
+Page Sidebar OPTIONS
+Color Selection Section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Undergraduate Admissions Applications
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+ApplyTexas
+CommonApp
+UT San Antonio Online (100% online programs)
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Graduate Admissions Applications
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+2026-27 Graduate Application (Starting Fall 2026, Spring 2027, Summer 2027)
+2027-28 Graduate Application (Starting Fall 2027, Spring 2028, Summer 2028)
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Health Science Center Admissions Applications
+Please visit the appropriate
+Health Science Center school’s website
+for admission application information.
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+When to Apply
+Application Deadlines
+Deadlines vary based on application type. Please review the specific
+admission requirements
+page for specific deadlines.
+Application Opens
+Admission applications become available on various dates based on student type and intended entry term.
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+Undergraduate Admissions Applications Available
+Use the chart below to find out when admission applications open for freshman, transfer, and other undergraduate students, based on your intended entry term or semester. Please note the application dates are different for our
+Health Science Center
+schools.
+Term
+ApplyTX
+Common App
+Scarlet (UT San Antonio Online)
+Spring 2027
+Closed
+Open
+Summer 2027
+Open
+Fall 2027
+Open
+Spring 2028
+Now Open
+Opens August 2027
+Now Open
+Summer 2028
+Opens August 2027
+Graduate Admissions Applications Available
+Use the chart below to find out when admission applications open for masters and doctoral students, based on your intended entry term or semester. Please note the application dates are different for our
+Health Science Center
+schools.
+Term
+Graduate Application
+Spring 2027
+Open
+Summer 2027
+Open
+Fall 2027
+Open
+Spring 2028
+Open
+Summer 2028
+Open
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+Image CTA
+Admission Requirements
+Be sure to review your admission and application requirements.
+Freshman Admissions
+Transfer Admissions
+Graduate/Doctoral Admissions
+International Admissions
+Health Science Center Admissions
+Returning Admissions
+More Admissions
+END Image CTA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+My Texas Future
+is a free resource from the Texas Higher Education Coordinating Board designed to help Texans access college and career tools to support individual education and career journeys.
+ApplyTexas
+is the statewide college application platform that allows students to apply to public universities, community colleges, and independent institutions in Texas using one online application.
+Annual Campus Security Report
+Each year The University of Texas at San Antonio publishes the
+Annual Security and Fire Safety Report
+in compliance with the Jeanne Clery Disclosure of Campus Security Policy and Crime Statistics Act. This report contains crime statistics and on-campus housing fire statistics for the three most recent calendar years. The report includes institutional policies concerning campus security, alcohol and drug use, crime prevention, crime reporting, sexual assault, and other crime-related issues. You can obtain a copy of this report by contacting the Clery Compliance Coordinator at 210-458-4153 or by accessing the
+Clery Compliance website
+.
+Consumer Information
+In accordance with Federal Student Aid regulations, our institution provides prospective and current students with clear and accessible consumer information to support informed decision‑making about their education. This includes details on financial aid availability, costs of attendance, refund policies, academic programs, accreditation, student outcomes, and campus safety. Students are encouraged to review this information carefully to understand their rights and responsibilities as aid recipients and to make well‑informed choices about enrollment. Comprehensive consumer information is available on our official website at
+https://onestop.utsa.edu/financialaid/consumer-information/
+.
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+End Color Selection Section

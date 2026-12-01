@@ -1,0 +1,199 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Economics
+The goal of the Economics Department is to educate engaged citizens who understand the economic institutions they are part of and who are able to assess and develop opportunities for responsible participation and positive social change.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+Economics students at Hamilton investigate a wide range of social and economic issues. Students might find themselves exploring the economic legacy of redlining, seeking evidence about the presence and impact of discrimination, evaluating the effects of an increase in the minimum wage, or assessing the effectiveness of policy aimed at improving the environment. In the process, economics concentrators develop strong data analysis skills and learn how to make arguments with quantitative evidence. Some students work with faculty as teaching or research assistants and a few have published collaborative work in professional journals. Economics is a STEM concentration at Hamilton.
+Students Will Learn To:
+Design a research plan to address an economic question
+Competently implement a research plan
+Communicate findings from the research plan
+END: WYSIWYG
+Courses
+A Sampling of Courses
+The Economics of Technology and Innovation
+An examination of the nature and implications of innovation and technological change. We will investigate the history and economic theory of innovation and technological progress, related policy debates, and future prospects. Particular attention to the implications of recent developments in information technology and robotics for labor markets and the distribution of economic wellbeing.
+Explore these select courses:
+Economic Theory and Evidence
+An introduction to how economists develop and test theory, with a special emphasis on theory explaining the causes and consequences of inequality. The basic concepts of probability and statistics are taught in addition to theories of the labor market, inflation/unemployment tradeoffs, impact of fiscal and monetary policy, externalities, public goods, and international trade.
+Economics of Discrimination
+Examines differences in economic outcomes by race, gender, sexual orientation, religion, or other personal characteristic. Topics include 1) identification of discrimination in different markets including (but not limited to) the labor, education, and credit/housing market, and 2) evaluation of the effectiveness of policies aimed at reducing discrimination. This course places a special emphasis on developing professional presentation and discussion skills, teaching students to discuss controversial topics in a thoughtful and respectful manner.
+Health Economics
+An analysis of the economics of health and medical care, with particular emphasis on the provision of health care in the United States. Topics include the structure of public and private health insurance programs, financing the rising costs of medical care and the impact of health status on labor supply and retirement decisions. Relates these issues to current public policy debates surrounding the health care profession.
+Environmental Economics
+An examination of issues in environmental policy from the perspective of economic theory. Topics include the measurement of benefits and costs of curtailing pollution and preserving ecosystems, the design of public policies to improve environmental quality, and the examination of past and current environmental programs in the United States and their success. Also considers sustainable growth and issues of environmental equity.
+Financial Economics
+A study of individual level investment decisions and the equilibrium determination of asset prices. Mean-variance analysis motivated by the tradeoff between risk and return. An introduction to asset pricing models, including the CAPM and multi-factor models. An introduction to derivatives, including stock options, futures and swaps. Discussions of the Efficient Markets Hypothesis, arbitrage, and contributions from behavioral finance. Other topics may include: fixed income pricing, Arrow-Debreu securities and the completeness of markets, and the binomial asset pricing model.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Emily Conover
+﻿
+Leonard C. Ferguson Professor and Chair of Economics
+econover@hamilton.edu
+Areas of Expertise
+international economic development and labor economics
+Eliane Barker
+﻿
+Assistant Professor of Economics
+ebarker@hamilton.edu
+Areas of Expertise
+Industrial organization, health economics, economics of non-profits, applied econometrics
+Cody Couture
+﻿
+Assistant Professor of Economics
+cacoutur@hamilton.edu
+Areas of Expertise
+Macroeconomics, monetary economics, macro-finance
+Jeffrey Cross
+﻿
+Assistant Professor of Economics
+jcross@hamilton.edu
+Areas of Expertise
+Environmental, energy, and behavioral economics; applied econometrics
+Kara Dimitruk
+﻿
+Assistant Professor of Economics
+kdimitru@hamilton.edu
+Areas of Expertise
+Economic history, political economy, law and economics
+Christophre Georges
+﻿
+Elias W. Leavenworth Professor of Economics
+cgeorges@hamilton.edu
+Areas of Expertise
+macroeconomics
+Paul Hagstrom
+﻿
+Associate Chair, Professor of Economics
+phagstro@hamilton.edu
+Areas of Expertise
+economics of poverty, immigration and immigrant policy
+Promise Kamanga
+﻿
+Assistant Professor of Economics
+pkamanga@hamilton.edu
+Areas of Expertise
+International trade and development economics
+Ann Owen
+﻿
+Professor of Economics and the Henry Platt Bristol Professor of Public Policy
+aowen@hamilton.edu
+Areas of Expertise
+Macroeconomics, growth, monetary policy, inequality
+Fiorella Pizzolon
+﻿
+Assistant Professor of Economics
+pizzolon@hamilton.edu
+Areas of Expertise
+Macroeconomics, monetary and fiscal policy, and international economics
+Jeffrey Pliskin
+﻿
+Associate Professor of Economics
+jpliskin@hamilton.edu
+Areas of Expertise
+profit sharing and flexible workplace practices and their effects on firm performance; prior information and biased estimation methods
+Hannah Rhodenhiser
+﻿
+Assistant Professor of Economics
+hrhodenh@hamilton.edu
+Areas of Expertise
+Macroeconomics, environmental economics
+Hannah Ruebeck
+﻿
+Assistant Professor of Economics
+hruebeck@hamilton.edu
+Areas of Expertise
+Labor economics, behavioral economics
+Evelyn Skoy
+﻿
+Assistant Professor of Economics
+eskoy@hamilton.edu
+Areas of Expertise
+Economics of education, marriage/family economics, and labor economics
+Jian Qi (Jay) Tan
+﻿
+Visiting Assistant Professor of Economics
+jtan1@hamilton.edu
+Areas of Expertise
+Labor economics, economic history
+Case Tatro
+﻿
+Visiting Assistant Professor of Economics
+ctatro@hamilton.edu
+Areas of Expertise
+Economics of education, labor economics, experimental economics
+Stephen Wu
+﻿
+Irma M. and Robert D. Morris Professor of Economics
+swu@hamilton.edu
+Areas of Expertise
+health and health care, higher education, economics of happiness
+Wei Zhan
+﻿
+Associate Professor of Economics
+wzhan@hamilton.edu
+Areas of Expertise
+behavioral and experimental economics
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Kirner-Johnson Building, also known as KJ, houses the offices for faculty members in economics. The building features an atrium, team rooms for working on group projects, and five case-method classrooms with the latest technology to support teaching and learning.
+Virtual Tour
+﻿
+Open Doors: KJ. Video by Dave Yi and music by Nick Ng '23
+Watch
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in economics are pursuing careers in a variety of fields, including:
+Senior Vice President, Morgan Stanley Dean Witter Reynolds
+Physician, Orlando Heart Center
+Assistant Professor of Economics, Williams College
+1st Lt., U.S. Marine Corps
+English Teaching Assistant, U.S. Fulbright Program
+Vice Chairman, General Electric
+Director of International Programs, Michigan State University
+Associate Director, CBS News
+Psychiatrist, Buffalo Veteran’s Hospital
+Senior Policy Analyst, Council of State Governments Justice Center
+Director, Deutsche Bank Securities
+END: WYSIWYG
+Explore Hamilton Stories
+Students Explore Career Interests in Internships Around the World
+﻿
+Hamilton students explored career interests around the world this summer. Read about a few of them here.
+An Up-Close Look at a Local Congressional Campaign
+﻿
+As an intern with the re-election campaign of U.S. Rep. John Mannion, who represents New York’s 22nd Congressional District, Lulu Effinger ’27 spent her summer and fall knocking on the door of national politics, seeing first-hand what it takes to win a seat in Congress.
+2022 Contact Info
+Contact
+Department Name
+Economics Department
+Contact Name
+Emily Conover, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4450
+Email
+economics@hamilton.edu
+END: 2022 Contact Info

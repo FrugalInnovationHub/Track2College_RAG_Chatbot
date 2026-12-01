@@ -1,0 +1,51 @@
+Removed the code below from the page-feed-excerpt to remove the caret when this isn't a link
+if ($item['type'] === 'post' && !empty($item['excerpt'])) {
+ echo '<em class="fas fa-caret-right"></em>';
+ }
+Admissions
+Your Journey Led You Here
+Reimagine What's Possible
+The Office of Admissions will guide you through the application process, your acceptance,
+ and your enrollment to FSC. We help you explore our exceptional academic programs,
+ offer you a glimpse of what it's like on campus, and share some of the opportunities
+ outside the classroom that further enhance your education and connection to the College.
+Our goal is to create a lasting one-on-one connection with you and help you reimagine
+ what's possible at FSC! The first step is to select your student type below to get
+ the information most relevant to you.
+First-Year Student
+Transfer Student
+Returning Student
+International Student
+Graduate Student
+Visiting Student
+(Non-Matriculated)
+Supporting Your Student's Next Chapter
+Parents & Families
+Your student's transition to college doesn't happen overnight, you've been preparing
+ for this moment for many years.  We understand that you want to support your college-bound
+ student by helping to research colleges, looking into potential majors, and advising
+ them on financial aid and scholarships.
+Our team is here to help guide your family through the exploration and application
+ process at FSC.
+Parents Learn More
+Working Together for Students
+School Counselors
+You are the expert and gatekeeper of knowledge!
+As you guide your students through the application process and help them to research,
+ create, and narrow down their list of potential colleges, we are here to assist you
+ in any way we can.
+Learn our requirements, the characteristics of our College, our application process,
+ and how to submit application documents.
+School Counselors Learn More
+Congratulations
+You're Accepted!
+Welcome to FSC. Learn the next steps to complete your enrollment.
+Accepted Students Learn More
+Admissions Office
+Laffin Hall
+, 2nd Floor
+934-420-2200
+admissions@farmingdale.edu
+Monday-Friday 8:30am-4:30pm
+Farmingdale State College Facebook Account
+Farmingdale State College Instagram Account

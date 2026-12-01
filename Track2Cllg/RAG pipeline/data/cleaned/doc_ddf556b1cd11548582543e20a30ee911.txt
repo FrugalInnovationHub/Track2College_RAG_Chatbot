@@ -1,0 +1,123 @@
+Hero Section
+Admissions &
+Recruitment
+Begin your journey to academic excellence and personal growth. Discover opportunities that will shape your future and unlock your potential.
+Apply Now
+Explore Options
+Feature Showcase Section
+🎓
+Your Path to Success
+We're here to guide you through every step of the admissions process. From application to enrollment, our dedicated team ensures you have the support and resources needed to make your educational dreams a reality.
+Banner Grid Section
+Requirements
+Get Started
+Admission Requirements
+Learn about our admission standards, application deadlines, and required documents. We'll guide you through everything you need to submit a successful application.
+View Requirements →
+New Freshman/Transfer
+Returning Students
+Financial Aid
+Funding Your Future
+Financial Aid & Support
+Discover scholarships, grants, work-study programs, and loan options. Our financial aid team helps make your education affordable and accessible.
+Explore Aid Options →
+Complete FAFSA
+Scholarships
+Excellence Rewarded
+Scholarships
+Recognize your achievements with our comprehensive scholarship programs. Academic excellence, leadership, and community service are all celebrated here.
+Browse Scholarships →
+Donor Sponsored Scholarships
+Campus Visits
+Experience Campus Life
+Visit Our Campus
+Take a guided tour, attend information sessions, and experience student life firsthand. See why our campus community feels like home.
+Schedule a Visit →
+Housing
+Your Home Away From Home
+Housing & Residence Life
+Explore our residence halls, dining options, and campus amenities. Find the perfect living arrangement to enhance your college experience.
+Explore Housing →
+Academics
+Academic Excellence
+Academics
+Explore majors, minors, and concentrations that challenge you to think deeply and do boldly— with faculty mentorship, research opportunities, and real-world learning baked in.
+Explore Academics →
+Explore Majors & Minors
+Student Life
+Community & Belonging
+Student Life
+Life here is more than classes—it’s community. Discover organizations, leadership paths, wellness resources, and campus traditions that help you grow, give back, and feel at home.
+Explore Student Life →
+Registrar Services
+Academic Records
+Registrar Services
+Access transcripts, verify enrollment, and manage your academic records. Our registrar's office ensures your academic journey is properly documented.
+Registrar Services →
+Stats Section
+Why Tougaloo College?
+Purpose-driven learning, faculty who know your name, and opportunities that travel with you— supported by strong programs, real-world experience, and a network that helps you lead and thrive.
+Top 15 in Mississippi
+Top
+Best Bachelor's Programs in Mississippi
+Most Affordable (verifiable option)
+Top
+Most Affordable Colleges in Mississippi
+UNCF Lifetime Earnings
+Average Additional Lifetime Earnings per Graduate
+Optional tiny source line
+Sources: University HQ 2024; Academic Influnence 2025; UNCF Impact Report 2024
+CTA Section
+Ready to Begin Your Journey?
+Join thousands of students who have chosen excellence. Take the first step toward transforming your future with a world-class education.
+Start Your Application
+/.block-content
+/.block
+/.block-content
+/.block
+/.block-content
+/.block
+ADA Accessibility Button
+Drawer Overlay
+Accessibility Drawer
+Accessibility Tools
+×
+Text Size
+📈 Increase
+📉 Decrease
+tool-section
+Text Spacing
+⬆️ Line Height
+⬇️ Line Height
+⬅️➡️ Letter Space
+➡️⬅️ Tighten
+Tool Section
+Visual Modes
+⚫ Grayscale
+🔎 Highlight Links
+🔲 Light Contrast
+🔳 High Contrast
+📖 Dyslexia Font
+🖼️ Hide Images
+🧰 CSS Off
+🛑 Stop Animations
+Tool Grid
+Tool Section
+Reset
+🔄 Reset All Settings
+Grid
+Font Size: 100% | Line Height: 1.5 | Letter Spacing: 0px
+Section
+Drawer
+/.block-content
+/.block
+/.block-content
+/.block
+=========================
+ Tougaloo Footer (Enhanced)
+ =========================
+/.block-content
+/.block
+/.block-content
+/.block
+/.content bottom

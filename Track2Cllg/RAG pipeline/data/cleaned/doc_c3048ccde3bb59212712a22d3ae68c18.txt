@@ -1,0 +1,397 @@
+OVERVIEW
+Design, Build, Secure Tomorrow's Networks with AI and Automation
+Looking to launch—or level up—a career in tech? The B.S. in Cloud and Network Engineering (BSCNE) from WGU helps you build the skills employers need most. This degree prepares you for today’s hybrid infrastructure environments, where cloud systems, on-premise networks, and AI-driven automation work together to power the modern workplace. You’ll graduate with hands-on experience, industry certifications, and the technical skills to thrive in high-demand cloud and network roles.
+You’ll develop real-world expertise in:
+Network design and security
+Cloud architecture and deployment
+Automation and AI for IT operations
+Four Concentrations to Choose From
+General Track
+: Build broad foundational skills across cloud and traditional networking. Ideal for flexible IT roles that require a wide skill set.
+AWS Track
+: Focus on Amazon Web Services technologies. Perfect for students aiming for roles in AWS cloud architecture, automation, and security.
+Azure Track:
+Specialize in Microsoft Azure environments. Designed for those pursuing careers in Azure cloud management and infrastructure.
+Cisco Track
+: Dive deep into Cisco-based networking systems. Best for students targeting careers in advanced networking, infrastructure, and systems support.
+Technology
+COMPARE
+General, Cloud and Network Engineering – B.S.
+VIEW DEGREE
+This specialization offers a balanced, multi-platform education across...
+This specialization offers a balanced, multi-platform education across core IT disciplines
+MORE DETAILS
+APPLY NOW
+In the general specialization, you will work toward career flexibility to pursue roles in IT support, network administration, or cloud operations.
+Time:
+61% of graduates finish similar programs within 36 months.
+Tuition:
+$3,925 per 6-month term.
+Courses
+: 34 courses in this specialization
+This program also includes 6 third-party certifications that will help you boost your résumé and be prepared for career success. Certifications include:
+CompTIA A+
+Linux Essentials - LPI
+ITIL (Information Technology Infrastructure Library)
+CompTIA Network+
+CompTIA Security+
+CompTIA Cloud+
+CompTIA CIOS - IT Operations Specialist
+CompTIA CCAP - Cloud Admin Professional
+CompTIA CSIS - Secure Infrastructure Specialist
+CompTIA CSCP - Secure Cloud Professional
+WGU Certified Network Technician Badge
+Technology
+COMPARE
+Azure, Cloud and Network Engineering – B.S.
+VIEW DEGREE
+In this specialization you will focus on Azure systems, processes, and...
+In this specialization you will focus on Azure systems, processes, and tools
+MORE DETAILS
+APPLY NOW
+With the Azure specialization you will gain knowledge and skills that will help you as you progress in your career.
+Time:
+61% of graduates finish similar programs within 36 months.
+Tuition:
+$3,925 per 6-month term.
+Courses
+: 34 courses in this specialization
+This program also includes third-party certifications that will help you boost your résumé and be prepared for career success. Certifications include:
+CompTIA A+
+Linux Essentials - LPI
+ITIL (Information Technology Infrastructure Library)
+Network+
+Security+
+Azure Fundamentals
+Azure Cloud Platform Solutions
+Azure Solutions Architecture
+CIOS - IT Operations Specialist (A+ and Net+)
+CSIS - Secure Infrastructure Specialist (A+, Net+, and Sec+)
+Technology
+COMPARE
+AWS, Cloud and Network Engineering – B.S.
+VIEW DEGREE
+Within this program specialization you will learn AWS best practices and...
+Within this program specialization you will learn AWS best practices and systems
+MORE DETAILS
+APPLY NOW
+In the AWS specialization you will be prepared for cloud and hybrid AWS environments
+Time:
+61% of graduates finish similar programs within 36 months.
+Tuition:
+$3,925 per 6-month term.
+Courses
+: 34 courses in this specialization
+This program also includes third-party certifications that will help you boost your résumé and be prepared for career success. Certifications include:
+CompTIA A+
+LPI Linux Essentials
+ITIL (Information Technology Infrastructure Library)
+CompTIA Network+
+CompTIA Security+
+AWS Cloud Foundations
+AWS Cloud Architecture
+AWS Cloud Deployment and Operations
+CompTIA CIOS - IT Operations Specialist
+CompTIA CSIS - Secure Infrastructure Specialist
+Technology
+COMPARE
+Cisco, Cloud and Network Engineering – B.S.
+VIEW DEGREE
+This specialization contains a unique focus on Cisco systems and processes...
+This specialization contains a unique focus on Cisco systems and processes
+MORE DETAILS
+APPLY NOW
+In the Cisco specialization, you will learn specific Cisco operating systems and networks, giving you experience with Cisco architecture.
+Time:
+61% of graduates finish similar programs within 36 months.
+Tuition:
+$3,925 per 6-month term.
+Courses
+: 34 courses in this specialization
+This program also includes third-party certifications that will help you boost your résumé and be prepared for career success. Certifications include:
+CompTIA A+
+Linux Essentials - LPI
+ITIL (Information Technology Infrastructure Library)
+CCNA (Cisco Certified Network Associate)
+Cisco Certified Cybersecurity Associate (CyberOps)
+Cisco DevNet (CCNA-Automation)
+CompTIA Cloud+
+WGU Certified Network Technician Badge
+Tuition per six-month term is
+$3,925
+Tuition charged per term—rather than per credit—helps you control the ultimate cost of earning your degree online. Finish faster, pay less!
+Cost & Time
+Ready to Start Your WGU Journey?
+Next Start Date:
+January 1
+Start Dates the 1st of Every Month
+Apply Today
+COURSES
+Cloud and Network Engineering Courses
+At WGU, we design our curriculum to be timely, relevant, and practical—all to help you show that you know your stuff.
+General Program Guide
+AWS Program Guide
+Azure Program Guide
+Cisco Program Guide
+Your courses will depend on the focus area you choose, but all are designed to teach the skills that employers are hiring for right now. From core IT foundations to advanced topics in cloud computing and network security, every course is built to help you succeed on the job.
+Our Bachelor of Science in Cloud and Network Engineering degree program was designed with input from our Information Technology Program Council and other networking expert practitioners. We‘ve also studied the job market, and the program content aligns with the network engineering and security job market and skills requirements. The program covers crucial subjects, including automation, IT fundamentals, networks and security, spreadsheets, scripting and programming, data management, operating systems, interconnecting network devices, leadership and management, web development, the business of IT, and security. This cloud and network engineering program is built to give you the technical skills to succeed in your career.
+Earning a bachelor’s degree designed by industry experts adds theoretical depth to the practical knowledge you may already have. The experts on our IT Program Council know what it takes for a graduate to be successful in the fast-paced, ever-changing world of network engineering and security.
+The B.S. Cloud and Network Engineering program is an all-online program offering hands-on experience in a virtual environment. You’ll complete program requirements independently, with instruction and support from WGU faculty, and be expected to maintain on-time progress. Each course is typically three or four units. There’s no limit on the number of units you can complete each term, so the more courses you complete in a term, the fewer terms it takes you to graduate.
+Sample Coursework
+Virtualization and IaaS
+Network and Security - Foundations
+Python for IT Automation
+AI for IT Automation and Security
+Cloud and Network Security Models
+Artificial Intelligence and Machine Learning Foundations
+WGU vs. Traditional Universities
+Compare the Difference
+Traditional Universities
+Western Governors University
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+$350*
+Included with your tuition cost
+TUITION STRUCTURE
+Per credit hour
+Flat rate per 6-month term
+SUPPORT
+Schedule and wait days or even weeks to meet with one of many counselors
+Simply email or call to connect with your designated Program Mentor who supports you from day one
+EXAMS
+Scheduled time
+Whenever you feel ready
+SCHEDULE
+Professor led lectures at a certain time and place
+Courses available anytime, from anywhere
+TIME TO FINISH
+Approximately 4 years, minimal acceleration options
+As quickly as you can master the material, typically less than 3 years
+TRANSFER CREDITS
+Few accepted, based on certain schools and specific courses
+A generous transfer policy that is based on your specific situation
+*The cost of valuable industry certification exams can range from $150 to $400. At WGU, we offer vouchers for certification exams, so the cost is included in your tuition price. Students may have to pay additional fees for membership to complete the certification requirements.
+Apply Now
+Traditional Universities
+Western Governors University
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+$350*
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+Included with your tuition cost
+TUITION STRUCTURE
+Per credit hour
+TUITION STRUCTURE
+Flat rate per 6-month term
+SUPPORT
+Schedule and wait days or even weeks to meet with one of many counselors
+SUPPORT
+Simply email or call to connect with your designated Program Mentor who supports you from day one
+EXAMS
+Scheduled time
+EXAMS
+Whenever you feel ready
+SCHEDULE
+Professor led lectures at a certain time and place
+SCHEDULE
+Courses available anytime, from anywhere
+TIME TO FINISH
+Approximately 4 years, minimal acceleration options
+TIME TO FINISH
+As quickly as you can master the material, typically less than 3 years
+TRANSFER CREDITS
+Few accepted, based on certain schools and specific courses
+TRANSFER CREDITS
+A generous transfer policy that is based on your specific situation
+Apply Now
+*The cost of valuable industry certification exams can range from $150 to $400. At WGU, we offer vouchers for certification exams, so the cost is included in your tuition price. Students may have to pay additional fees for membership to complete the certification requirements.
+Why WGU?
+You Aren't On Your Own
+WGU has Program Mentors who work with you from the day you start, all the way through graduation. They help you chart your courses, answer your questions, and ensure you can go through your program. You're not alone when you choose an online degree at WGU.
+HOW WE DO IT
+Flexibility You Need
+Students choose WGU for their online degree program because of its flexibility. Whether you already have a full-time job, have responsibilities as a parent, or just have a busy schedule, WGU can work for you.
+A FLEXIBLE SCHEDULE
+Strong Alumni Network
+When you enroll in an online degree program at WGU, you join an impressive network of alumni all around the United States.
+WHY THIS MATTERS
+Accredited, Respected,
+Recognized™
+One important measure of a degree’s value is the reputation of the university where it was earned. When employers, industry leaders, and academic experts hold your alma mater in high esteem, you reap the benefits of that respect. WGU is a pioneer in reinventing higher education for the 21st century, and our quality is institutionally recognized.
+CERTIFICATIONS
+Cloud and Network Engineering Certificates Included
+The tuition cost for the Cloud and Network Engineering bachelor's program includes the cost of third party certificates. The unique specializations include additional certificates that are designed to help you enhance your experience. All students in the Cloud and Network Engineering program will earn six certificiates from CompTIA, Linux, and ITIL. Earning certificates on the path to your degree gives you the knowledge, skills, and credentials that will immediately boost your résumé—even before you complete your degree program.
+SEE MORE ABOUT CERTIFICATIONS
+CompTIA A+
+CompTIA Network +
+CompTIA Security +
+CompTIA Cloud+
+Linux Professional Institute
+ITIL ® 4 Foundation Certification
+COST & TIME
+When We Say Affordable We Mean It
+By charging per six-month term rather than per credit—and empowering students to accelerate through material they know well or learn quickly—WGU helps students control the ultimate cost of their degrees. The faster you complete your program, the less you pay for your degree.
+Apply FREE
+Tuition Calculator
+Pay less by completing your program faster
+TOTAL COST:
+$
+16,500
+0
+.
+5
+1
+.
+5
+2
+.
+5
+3
+.
+5
+4
+YEARS
+Cost Breakdown
+Tuition
+$
+3,925
+E-Books and Resources Fee
++
+$
+200
+TOTAL (per 6-month term)
+=
+$
+4,125
+6-month terms
+X
+4
+Total Cost
+=
+$
+16,500
+A Bachelor's Degree Is Within Reach
+There is help available to make paying for school possible for you:
+The average student loan debt of WGU graduates in 2023 (among those who borrowed) was less than half* the national average.
+Responsible Borrowing Initiative
+Most WGU students qualify for financial aid, and WGU is approved for federal financial aid and U.S. veterans benefits.
+Financial Aid
+Many scholarship opportunities are available. Find out what you might be eligible for.
+Scholarships
+*
+WGU undergraduate students have approximately half the debt at graduation compared to the national average, according to the
+Institute for College Access and Success (2023).
+FLEXIBLE SCHEDULE
+A Different Way to Learn: Degree Programs Designed to Fit Your Life—and All the Demands on Your Time
+At WGU, we understand that you have professional responsibilities, family obligations, and personal commitments. That’s why we offer a personalized, flexible approach to higher education. You'll be challenged. You'll put in hours of hard work. And you'll get a solid, career-focused education that fits your life. Complete your coursework online, anytime and anywhere your schedule allows, and move through assignments and assessments as quickly as you're able.
+REQUEST MORE INFO
+"A WGU degree means doors that were previously closed have been opened, creating access to opportunities. Earning my degree from WGU has served as the 'True North,' compelling other family members to pursue their degrees at WGU as well!
+—Jerry Davis
+WGU School of Technology Graduate
+CAREER OUTLOOK
+Enter the Job Market Ready for a Leadership Role in Cloud and Network Engineering
+As the world continues to become more tech-focused, there is a growing need for visionaries and leaders within the space. That’s where we come in. WGU provides the critical skills and experience you need to thrive in your chosen sector. Increase your earning potential, enhance your resume with valuable credentials, and discover a fulfilling career with our Computer Science Master's degree.
+MORE ABOUT CAREERS
+Return on Your Investment
+Many WGU graduates may see an increase in income post-graduation
+Average income increase in annual salary vs. pre-enrollment salary from all degrees. Source:
+2024 Harris Poll
+of 1,655 WGU graduates.
+Survey was sent to a representative sample of WGU graduates from all colleges. Respondents received at least one WGU degree since 2017.
+13%
+The market for computer network architects is
+projected to grow 13%
+through 2033.
+—U.S. Bureau of Labor Statistics
+Learn About Careers for Cloud and Network Engineering Graduates
+Some of the job titles and industries a graduate of this cloud and network engineering degree program are qualified for include:
+Job Titles
+Network/Cloud/Infrastructure Engineer
+Systems Administrator
+Network Administrator
+Network Engineer
+Cloud Security Engineer
+Cloud Platform Engineer
+Infrastructure Engineer
+Network Technician
+Network Analyst
+Diverse Industries
+IT
+Telecom
+Government
+Energy
+Healthcare
+Manufacturing
+Major Employers
+AWS
+Intermountain Health
+T-Mobile
+Pfizer
+Lockeed Martin
+U.S. Army
+WGU Grads Hold Positions with Top Employers
+Explore More
+ADMISSIONS
+WGU Admission Requirements
+What We Look for in Applicants
+To be considered for enrollment into this program, you must possess a high school diploma or its equivalent AND demonstrate program readiness through
+one
+of the following:
+Option 1:
+Submit all transcripts documenting completion of college-level coursework with a minimum of 2.25 cumulative GPA or higher.
+Option 2:
+Possess a bachelor's or associate degree (A.A, A.S. or A.A.S. acceptable) from an accredited post-secondary institution.
+Option 3:
+Submit official record of completion of a transferable IT certification, some of which
+may provide transfer credit
+into various programs.
+Option 4:
+Submit all high school transcripts with a minimum cumulative GPA of 2.75
+Option 5:
+Submit all transcripts documenting completion of previous IT coursework. IT coursework must be 300 level or higher.
+NOTE: You do not need to take the ACT or SAT to be admitted to this program.
+Learn why we don't require these tests.
+GENERAL ADMISSION REQUIREMENTS
+Get Your Enrollment Checklist
+Download your step-by-step guide to enrollment.
+VIEW CHECKLIST
+Get Your Questions Answered
+Talk to an WGU Enrollment Counselor.
+CONTACT AN ENROLLMENT COUNSELOR
+Transfer Credits
+If you have taken courses, earned certifications, or received a degree from a community college or another university, you're likely already well on your way to a WGU degree.
+You can almost always transfer credits when you send accredited bachelor's or associate degree transcripts.
+WGU’s curriculum structure is competency-based, allowing you to apply your existing knowledge and skills to your education.
+Students with an Associate of Arts (A.A.) or Associate of Science (A.S.) degree usually qualify for upper-division standing at WGU.
+Depending on your degree program, you may qualify for additional requirement waivers.
+If you have completed some college coursework but have not earned a degree, WGU will conduct a transcript evaluation.
+Your experience may waive some of your requirements.
+Transfer Information
+Compare Cloud and Network Engineering Bachelor's Programs
+Average Time to Completion
+Tuition Per 6 Months
+Average Salary Increase
+Career Opportunities
+Average salary increase two years post-graduation, provided by Equifax.
+Average time for graduate completion calculated internally by WGU.
+Choose a degree
+Clear Degree Selection
+General, Cloud and Network Engineering – B.S.
+Azure, Cloud and Network Engineering – B.S.
+AWS, Cloud and Network Engineering – B.S.
+Cisco, Cloud and Network Engineering – B.S.
+Choose a degree
+Clear Degree Selection
+General, Cloud and Network Engineering – B.S.
+Azure, Cloud and Network Engineering – B.S.
+AWS, Cloud and Network Engineering – B.S.
+Cisco, Cloud and Network Engineering – B.S.
+Choose a degree
+Clear Degree Selection
+General, Cloud and Network Engineering – B.S.
+Azure, Cloud and Network Engineering – B.S.
+AWS, Cloud and Network Engineering – B.S.
+Cisco, Cloud and Network Engineering – B.S.
+Ready to Start?
+Apply Today

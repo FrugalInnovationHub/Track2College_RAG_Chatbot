@@ -1,0 +1,156 @@
+/#player-d5f1b37a-c3c1-4704-8437-377e7b6c691e
+/.player-wrapper
+Play Video
+Apply Now
+/#hero-d5f1b37a-c3c1-4704-8437-377e7b6c691e.interior-hero has-video h1080 tall
+Admissions
+Overview
+/.breadcrumbs
+Width: normal
+Admissions
+Virginia State University's mission is to promote and sustain academic programs that integrate instruction, research, and public service in a design that meets the needs and endeavors of prospective and current students.
+Like most universities, our admission requirements are dependent on your collegiate status.
+VSU is a HBCU with rolling admissions.
+Virginia State University is accredited by the Southern Association of Colleges and Schools Commission on Colleges (SACSCOC) to award baccalaureate, masters, and doctorate degrees. Degree-granting institutions also may offer credentials such as certificates and diplomas at approved degree levels. Virginia State University also may offer credentials such as certificates at approved degree levels. Questions about the accreditation of Virginia State University may be directed in writing to the Southern Association of Colleges and Schools Commission on Colleges at 1866 Southern Lane, Decatur, GA 30033-4097, by calling (404) 679-4500, or by using information available on SACSCOC’s website (
+www.sacscoc.org
+).
+/.col
+/.row
+/.container
+/.page-content
+Tiled Callout Count : 8
+Explore the Application Process
+Page: Freshman Application Process : site://vsu.edu/admissions/apply/freshman-apply/index
+Freshman Application Process
+How to apply for freshmen. The goal of the Office of Admissions is to provide you with an admissions decision as quickly as possible.  Even though we are an HBCU with a free application fee, it is in your best interest to start this process early.
+/.gallery-item-text
+/.item-top
+Freshman Application Process
+/.gallery-grid-item
+Page: Transfer Application Process : site://vsu.edu/admissions/apply/transfer-apply/index
+Transfer Application Process
+How to apply for transfer students
+/.gallery-item-text
+/.item-top
+Transfer Application Process
+/.gallery-grid-item
+Page: Graduate Application Process : site://vsu.edu/admissions/apply/graduate-apply/index
+Graduate Application Process
+How to apply for graduate students
+/.gallery-item-text
+/.item-top
+Graduate Application Process
+/.gallery-grid-item
+Page: Undergraduate International Applicants : site://vsu.edu/admissions/apply/international-apply/index
+Undergraduate International Applicants
+How to apply for international students
+/.gallery-item-text
+/.item-top
+Undergraduate International Applicants
+/.gallery-grid-item
+Page: Readmit Applicants : site://vsu.edu/admissions/apply/readmit
+Readmit Applicants
+Readmit Application Process
+/.gallery-item-text
+/.item-top
+Readmit Applicants
+/.gallery-grid-item
+Page: Trojan Introduction Program (TIP) : site://vsu.edu/orientation/index
+Trojan Introduction Program (TIP)
+Learn more about Trojan Introduction Program (TIP)
+/.gallery-item-text
+/.item-top
+Trojan Introduction Program (TIP)
+/.gallery-grid-item
+Page: Virginia College Affordability Network (VCAN) : site://vsu.edu/admissions/vcan/index
+Virginia College Affordability Network (VCAN)
+Virginia State University leads the Virginia College Affordability Network (VCAN) initiative and provides access to 275 Pell-eligible students. This opportunity is for students who live within 25 miles of the campus.
+/.gallery-item-text
+/.item-top
+Virginia College Affordability Network (VCAN)
+/.gallery-grid-item
+Page: Transfer Student Services : site://vsu.edu/admissions/apply/transfer-apply/about-us
+Transfer Student Services
+How to apply for transfer students. We provide a welcoming experience for prospective transfer students in their quest to become a Trojan!
+/.gallery-item-text
+/.item-top
+Transfer Student Services
+/.gallery-grid-item
+/.gallery-grid
+/.col
+/.crow
+/.container
+/.content-gallery
+Admissions Tools
+Callout 1 Img Name: guy_portrait_on_orange_background_hero.jpg
+ Matches: true
+Tuition Calculator
+At Virginia State University, we know cost is an important factor when making your higher education decision. Our tuition calculator is designed to help you determine the potential cost of attending VSU for the upcoming semester.
+Continue Reading
+/.callout-item
+Callout 2 Img Name: students_seating_together_hero.jpg
+ Matches: true
+Transfer Equivalency
+The transfer equivalency tool confirms if courses you have completed at a VCCS (Virginia Community College System) institution or Richard Bland College will transfer to Virginia State University.
+Confirm Today
+/.callout-item
+/.callout-items
+/.double-photo-container
+/.row
+/.container
+/.double-photo-callout
+Callout Img Name: /files/images/heroes/redesignasset7.jpg
+Matches: true
+Admitted Students
+Congratulations! Welcome to Virginia State University. We are here to provide newly admitted students all the information they need to have a successful transition to college. It is our goal to ensure your acceptance stays in effect and you are ready to begin your first semester at VSU.
+Learn More on Next Steps
+/.photo-callout
+Linksets : 4
+Items Per Row: 4
+Admissions Resources
+/.col
+/.row
+Linkset Admissions type: list
+Admissions Links: 8
+Admissions
+Apply
+Admitted Students
+Military Students
+Qualifying for In-State Tuition
+Transfer Equivalency
+VSU Enrollment FAQs
+Activate Your VISTA Account
+/.link-section
+Linkset How To Apply type: list
+How To Apply Links: 7
+How To Apply
+Apply
+Freshman Application Process
+Transfer Application Process
+Graduate Application Process
+Readmit Applicants
+Undergraduate International Applicants
+VSU Enrollment FAQs
+/.link-section
+Linkset Getting Started type: list
+Getting Started Links: 6
+Getting Started
+Enrollment Deposit
+Student Accounts
+Trojan Introduction Program (TIP)
+First Year Experience
+Prospective Students
+Current Students
+/.link-section
+Linkset Visit type: list
+Visit Links: 5
+Visit
+Open House
+Schedule A Tour
+Contact Us - Undergrad Office
+Contact Us - Grad Office
+/.link-section
+/.resource-links-container
+/.row
+/.container
+/.resource-links

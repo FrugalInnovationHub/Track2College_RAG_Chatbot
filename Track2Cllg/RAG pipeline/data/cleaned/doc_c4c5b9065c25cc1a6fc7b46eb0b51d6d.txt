@@ -1,0 +1,64 @@
+Page Header Component
+Welcome to Niner Nation!
+Join the next generation of leaders, grow as an individual and drive progress for the future.
+Apply Now
+/component-header
+CTA Component
+Real-World Learning, Lasting Impact
+UNC Charlotte fosters an environment where students confront real-world issues head-on. Our community actively engages in addressing societal challenges, translating classroom learning into genuine solutions that transform lives. Browse more than 170 majors to find opportunities available when you join Niner Nation.
+Academics at Charlotte
+/.component-cta
+Image Cards Component
+Explore UNC Charlotte
+The moment you arrive on campus, you’ll dive into a dynamic community that sparks ideas, empowers people and ignites passions. Explore our lively campus and see for yourself, either in person or with a virtual tour.
+Register Now for an In-Person Campus Tour
+Experience the energy of the Niner campus in person, and feel what it’s like to call UNC Charlotte home.
+Register Now
+/.component-buttons
+Take a Virtual Tour: Explore Campus Online
+Be a fly on the wall of Niner life. Get a look at every vibrant, welcoming corner of campus from the comfort of your home.
+VIRTUAL TOUR
+/.component-buttons
+/.component-section-content
+icon Cards Component
+Take the Next Step
+At Charlotte, we strive to keep education accessible to our students. Let us help you identify and secure grants, scholarships, loans, work-study and more to kickstart your journey.
+Scholarships
+UNC Charlotte awards more than 1,600 scholarships each year, either merit-based or need-based.
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+Financial Aid
+75% of Charlotte students utilize some form of financial aid.
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+Cost of attendance
+Looking for an average amount of what you might pay at Charlotte? This estimate will help you budget for a full-year as a full-time student.
+/.component-iconcard-item-wrapper
+/.component-iconcard-item
+/.component-iconcard-content
+/.container
+/.component-icon-cards
+Section Component
+Get Started Today
+Your connection to Undergraduate Admissions, the Future 49er Portal is your first step to applying to Charlotte and tracking your application status.
+Create Your Future 49er Portal
+/component-section
+CTA Component
+Already Been Accepted?
+Welcome to Niner Nation! Now that you’ve been accepted to UNC Charlotte, it’s time to dive into the details and start checking to-dos off your enrollment list.
+/.component-cta-description
+enrollment next steps
+/.component-button
+/.component-buttons
+/.component-cta-foreground-inside
+/.component-cta-foreground-wrapper
+Your Future in Niner Nation
+Join a community who champions innovation, tackles
+complex challenges, translates theory into action and
+drives tangible change in society. At UNC Charlotte we create solutions that transform lives.
+/.component-cta-description
+Apply Now
+/.component-button
+/.component-buttons
+/.component-cta-foreground-inside
+/.component-cta

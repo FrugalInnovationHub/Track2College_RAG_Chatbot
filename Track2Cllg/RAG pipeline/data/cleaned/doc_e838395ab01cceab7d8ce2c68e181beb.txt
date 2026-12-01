@@ -1,0 +1,33 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Close
+/.search__head
+Search Scripps College
+/.form form-/-search
+/.search__body
+/.search__inner
+/.container
+/.search
+Admission & Aid
+Apply
+/.breadcrumb
+/.col-md-12
+/.row
+/.container
+/.section section-/-breadcrumb
+Apply
+Scripps College is committed to a holistic review of applications, where we get to know you as a scholar and an active member of your community.
+If you have any questions about the application process, please contact a member of the Admission staff. We’re here to help you!
+Contact Us
+Apply
+Admission Deadlines
+First-Year Applicants
+Transfer Applicants
+QuestBridge Applicants
+International Applicants
+Homeschool Applicants
+Veteran Applicants
+First-Year FAQ
+Transfer FAQ
+/.container
+/.main

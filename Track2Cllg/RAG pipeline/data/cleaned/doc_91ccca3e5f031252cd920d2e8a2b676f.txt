@@ -1,0 +1,13 @@
+.entry-header
+.featured-image
+This is a non-thesis program, requiring 30 credit hours and a culminating experience that demonstrates your ability to apply data science concepts to solve a complex, relevant real-world problem. Choose from areas of interest such as business, biology or the environment.
+Request Information
+Fully online program
+.entry-content
+Course Schedule
+Course Descriptions
+Catalog Information
+.program-links
+Department Website
+Admission Information
+Apply

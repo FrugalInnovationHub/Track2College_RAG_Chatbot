@@ -1,0 +1,115 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Classics
+The goal of the Classics Department is to offer students an inclusive view of the ancient world and its relation to contemporary society through a focus on classical languages or classical studies.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+Concentrators pursue two of the following three areas in depth: Ancient Greek, Latin, and Classical Studies. Courses go beyond the traditional study of the languages and cultures of ancient Greece and Rome to provide a broader view of the ancient world and its relation to our own time. The skills students acquire are transferable to a wide variety of contexts.
+Students Will Learn To:
+Analyze sources, whether textual or material, in their social and historical contexts
+Demonstrate comprehension of texts written in the target language (Ancient Greek or Latin)
+Compose original scholarly arguments using appropriate research methods and types of evidence
+Critically engage with the discipline's history
+Productively juxtapose the classical past with modernity
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Pompeii
+Provides an interdisciplinary introduction to the field of classical studies, focused through the Roman site of Pompeii and the eruption of Vesuvius in 70 CE. Through Pompeii, its destruction, and its remarkable level of preservation, we will study the art, architecture, archaeology, literature, philosophy, religion, history, daily life, sexuality, food, and social structures of Rome, as well as the place of Rome in the modern imagination. Students will gain a comprehensive overview of the many approaches and sub-disciplines represented within classical studies.
+Explore these select courses:
+Elementary Latin I
+An introduction to the language and culture of ancient Rome. Thorough grounding in Latin grammar, syntax and vocabulary. Reading and discussion of elementary passages that cast light on the society and culture of ancient Rome and its empire. No knowledge of Latin required.
+History of Ancient Western Philosophy
+A study of the philosophical classics from early Greek times to the Renaissance. Emphasis on Plato and Aristotle.
+Homer and the Greek Hero
+Reading from Homer’s
+Iliad
+and
+Odyssey
+in the original Greek. Consideration of the Greek concept of heroism and the role of epic poetry, with attention to the society and culture of the Homeric world.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Anne Feltovich
+﻿
+Chair, Associate Professor of Classics
+afeltovi@hamilton.edu
+Areas of Expertise
+Greek and Roman comedy; Greek and Roman gender and sexuality; Greek archaeology
+Amy Koenig
+﻿
+Associate Professor of Classics
+akoenig@hamilton.edu
+Areas of Expertise
+Roman imperial literature, the Greek and Roman novel, ancient medicine, and Greek papyrology
+Sunil Persad
+﻿
+Visiting Assistant Professor of Religious Studies
+spersad@hamilton.edu
+Areas of Expertise
+Ancient Mediterranean religions, death and the dead, digital humanities, early Christianity, history of medicine, Late Antiquity, material culture, New Testament
+Jesse Weiner
+﻿
+Associate Professor of Classics, Chair of the Department of German, Russian, Italian, and Arabic
+jweiner@hamilton.edu
+Areas of Expertise
+Latin epic poetry, didactic poetry, drama, and reception studies
+Sophia Taborski
+﻿
+Lecturer in Classics
+staborsk@hamilton.edu
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Originally built in 1897, Root Hall houses the Classics departments and features 20 offices, five classrooms, four meeting spaces, and additional areas for studying and collaborating.
+Virtual Tour
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in classics are pursuing careers in a variety of fields, including:
+Latin Teacher, Wellesley Middle School
+Assistant Professor of Classics, University of Southern Maine
+Attorney
+Principal Dancer, Kansas City Ballet
+President, Breckinridge Capital Advisors
+Manager, Books & Manuscript Dept., Sotheby’s
+Marketing Director, Hewlett Packard Co.
+Veterinarian
+END: WYSIWYG
+Explore Hamilton Stories
+The Backcountry Life of a Park Ranger: Kayley Boddy ’22
+﻿
+A classics and archaeology major, Kayley Boddy ’22 initially thought she’d one day be working in a museum dusting off artifacts. Today, you’ll find her in the weathered orange landscape of Utah’s Arches National Park where she works as a backcountry ranger.
+Hamilton Mourns Carl Rubino, Winslow Professor of Classics Emeritus
+﻿
+In an email to the Hamilton community on Nov. 5, Provost and Dean of Faculty Ngoni Munemo announced the passing of Carl Rubino, Winslow Professor of Classics Emeritus.
+2022 Contact Info
+Contact
+Department Name
+Classics Department
+Contact Name
+Anne Feltovich, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Email
+afeltovi@hamilton.edu
+Social
+Facebook
+END: 2022 Contact Info

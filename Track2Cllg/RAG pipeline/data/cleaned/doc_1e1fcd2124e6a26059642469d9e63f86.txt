@@ -1,0 +1,22 @@
+wp:genesis-blocks/gb-column {"textAlign":"left","paddingLeft":25}
+Request Information
+wp:paragraph
+Thank you for requesting more information about Simpson University!
+We’re excited to help you explore the possibilities of higher education and guide you through the next steps on your journey.
+Your personal admissions counselor will be reaching out soon to answer any questions you may have about our programs, campus life, or the admissions process. If you provided a mailing address, keep an eye out for additional information coming your way. In the meantime, here are some helpful resources to get you started.
+Please note:
+All fields marked with an asterisk (*) are required so we can provide you with the best possible support.
+By submitting this form, you agree to be contacted using automated technology at the email address or phone number provided on this form. All email correspondence will be pertinent to Simpson University educational services. We do NOT rent, sell or share your contact information with third parties. Consent is not required as a condition of enrollment. For more information on Simpson University’s privacy policy, please
+go here
+. Your privacy is important to us.
+Simpson University, a religious non-profit institution of the Christian and Missionary Alliance denomination, has been granted a limited Title IX exemption by the U.S. Department of Education, Office for Civil Rights related to gender identity accommodations. For more information please visit
+simpsonu.edu/titleix
+.
+As a faith-based higher educational institution in California, Simpson University is also exempted by the state of California from the California Equity in Higher Education Act to the extent that the Act is not consistent with the institution’s religious tenets. For more information, please visit
+simpsonu.edu/code66270
+.
+Take the Next Step Towards Your Future
+VISIT CAMPUS
+Visit our breathtaking campus in person and witness the beauty of Northern California. Schedule the visit that fits your schedule best today.
+APPLY NOW
+Ready to become a Red Hawk? Start your application today. It’s FREE, easy to complete, and the first step toward joining the Simpson University community.

@@ -1,0 +1,6 @@
+f--field f--image
+Denise Tahara
+f--field f--cta-title
+Department Chairperson and Associate Professor, Health Science
+Interim Director, Health Informatics
+f--field f--description

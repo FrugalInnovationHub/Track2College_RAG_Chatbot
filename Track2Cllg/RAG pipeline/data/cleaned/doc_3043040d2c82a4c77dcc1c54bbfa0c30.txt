@@ -1,0 +1,160 @@
+TOP NAV
+/navigation end
+SUB NAV
+/sub navigation start
+/sub navigation end
+SMALL NAV
+EMERGENCY BANNER
+HEADER
+DEGREE-HEADER
+CHOOSE-HEADER
+VIDEO-HEADER
+EXPLORE-THIS-SECTION
+MOBILE-SUB-NAV
+LEFT NAV
+BREADCRUMB-TITLE
+Majors and Degrees
+Bachelor's Degree
+Computer Science
+DEFAULT
+Become a computational expert with a degree in computer science.
+Elevate your interest in computer systems and technology into a marketable career in one of the U.S.’s fastest-growing industries with the University of Missouri–St. Louis’ bachelor of computer science degree program. The internet is integral to our lives, and the need for companies to hire qualified computer science professionals is growing. As a computer science major, you’ll enjoy a well-rounded curriculum and gain the knowledge and skills hiring managers want.
+You’ll learn the principles of mathematics, algorithms, software development and much more. You’ll also be able to bolster your degree in computer science with electives in artificial intelligence, cybersecurity, data science, mobile apps and other specialty areas.
+Designed with the needs of all our students in mind, UMSL offers evening, hybrid and online computer science degree courses to give you the flexibility and freedom to plan your coursework around your personal, professional and academic goals.
+What is computer science?
+Unlike electrical or computer engineers, who focus mostly on computer hardware, computer science degree holders use the concepts of mathematics, science and technology to design and develop software and software systems for nearly every industry. This means that professionals with a degree in computer science are involved in almost every aspect of our lives, from ensuring our data is secure to programming our favorite video games to keeping us connected to our loved ones across the globe.
+Accelerated Program
+The accelerated program is a unique dual degree program that provides a pathway for students to earn both a bachelor’s and a master’s degree in Computer Science with fewer total credit hours than would be required to complete each degree independently. Once all requirements have been met, students will be awarded both a BS and an MS and are able to enter the job market with a competitive edge.
+Program type:
+Major, BS
+Format:
+On-Campus, 100% Evenings
+Take the next step
+Request more information below:
+Loading...
+Why earn your bachelor’s degree in computer science at UMSL?
+Computer science is one of the fasting-growing industries in the world, and UMSL is dedicated to ensuring you can meet the demands of this ever-evolving market. Designed with your success in mind, our degree in computer science pairs a high-quality education with the flexibility and support to meet your unique needs and help you take the next step in your career:
+Expert faculty.
+Our faculty are internationally recognized experts in their field with years of industry experience. They are dedicated to ensuring that you have what you need to succeed in the classroom.
+Small class sizes.
+Most courses are capped at 25 students per class, ensuring you have the personalized attention and support you need to achieve the best possible outcome.
+Experiential learning opportunities.
+All our courses are driven by hands-on projects that will help you develop the highly valued skills employers are looking for.
+What can you do with a degree in computer science?
+Earn your bachelor’s in computer science at UMSL to open the door to a high salary and a fulfilling career in one of the world’s fastest-growing industries. According to the U.S. Bureau of Labor Statistics , jobs for computer science degree holders will continue to grow over the next decade as each facet of our lives becomes increasingly connected online, adding an estimated 667,600 new jobs. From computer programming and coding to data storage and security to web and software development, graduates from UMSL’s Bachelor of Science in Computer Science program will be equipped to pursue a broad range of career options.
+124,910
+Median annual salary
+17
+Employment growth by 2032
+Career Opportunities
+Computer Network Architect
+Computer Programmer
+Computer Support Specialist
+Computer Systems Analyst
+Database Administrator
+Information Systems Analyst
+Network & Systems Administrator
+Software Developer
+Web Developer
+Panel
+Degree Information
+Plan of study
+This program is also offered as a three-year track.
+All majors must meet the general education requirements of the university in addition to completing degree-specific curriculum requirements.
+Review Full Degree Requirements
+Review Sample Four-Year Plan
+Non-Missouri Residents:
+Prospective students are responsible for reviewing the
+UMSL state authorizations page
+to see if this program is offered in their state throughout their program and to review the licensure or certification requirements for the state in which they reside.
+Student Organizations / Ways to Get Involved
+Student organizations
+Whether you are looking for leadership opportunities or to connect with like-minded people, UMSL makes it easy to get involved with one of the
+many student organizations
+on campus. As a computer science major, you may be interested in joining one of the following:
+Computing Club
+Women C.A.N.
+Student Government Association
+Students of the University of Missouri
+Honors College
+The
+UMSL Honors College
+is a certificate program that can be paired with any major without adding extra classes or extending time to graduate. Classes in the Honors College are seminar-style, meaning that they are based in reading, writing, discussion, and critical thinking. This unique class format fosters an intellectual climate centered around democracy, civility and academic excellence.
+Undergraduate research
+We encourage and support students as they engage in exciting activities in and outside of the classroom that enrich their academic and professional understanding of their chosen area of study. All majors are encouraged to participate in
+Undergraduate Research and Scholarship
+to produce discipline-specific intellectual or creative innovations to their field.
+/ Panel End
+BELOW DEFAULT
+Related Majors
+Explore more degree options.
+Computing Technology
+Cybersecurity-CS
+Cybersecurity-IST
+Information Systems & Technology
+Electrical Engineering
+Mechanical Engineering
+Civil Engineering
+COLLEGE-INFO
+College of Arts and Sciences
+UMSL Arts and Sciences transforms lives.
+About the College
+Our Faculty
+Our Alumni
+Explore Your Options
+Why choose UMSL Arts and Sciences?
+The
+College of Arts and Sciences
+offers exciting degree programs that cover the academic spectrum from fine arts, humanities and the social sciences, to the natural and 
+ applied sciences.
+An undergraduate degree from the College of Arts and Sciences provides the intellectual base for a host of career paths, advanced study and research in many academic disciplines. Our graduates are known for their professionalism on the job and their strong sense of civic responsibility.
+Active researchers, scholars and practitioners
+Our accomplished faculty provide students with a well-rounded, hands-on and practical education to best prepare them for success in the modern workforce.
+Our faculty are actively engaged in research and scholarship that advances knowledge, theory and applied methods in their fields and provides an unparalleled academic experience. Truly inspired by students’ resilience, creativity, passion for learning and desire to make a difference in their communities, our faculty are driven to educate, prepare and cultivate the innovative spirit UMSL students are so well known for.
+An inspired and accomplished Triton network
+The College of Arts and Sciences has prepared tens of thousands of graduates to become influential leaders and find career success in the region, nationally and internationally.
+The collective expertise of our alumni encompasses an impressive and comprehensive list of disciplines. They are notable journalists, writers, public relations professionals and leaders in private and public sectors. They are scientists, musicians, entrepreneurs, CEOs and much more. Committed to their organizations and communities, our graduates share a constant motivation to inspire others, drive positive change and transform the lives of others through their everyday work.
+Find your passion, chart your path
+Our wide range of academic programs are structured to provide you with the knowledge and skills you need to set yourself apart and be career ready on day one.
+The College of Arts and Sciences offers 31 baccalaureate, 16 master and seven doctoral degrees as well as dozens of minor and certificate programs designed to get you where you want to go. With dedicated academic advisors ready to create a personalized plan to help you succeed in your academic journey, you'll have a clear path from start to finish. Find the program that’s right for you and apply today.
+UMSL CTA
+MORE Flexibility. MORE Possibilities.
+When it comes to your education, we know one size doesn’t fit all.
+ Offering exceptional academics at the undergraduate, graduate, and doctoral levels, our degree programs
+ are built to fit any schedule. Whether you want to earn your degree on campus, fully online,
+ during the evening or weekends with our 4-, 8-, 12- and 16-week course offerings – UMSL will meet you when
+ and where you want.
+UMSL Rankings
+#1
+in Missouri for affordability
+(Business Insider)
+#11
+Nationally for Online Bachelor's programs
+(US News)
+60+
+non-degree certificate programs
+#1
+transfer destination in St.Louis
+#5
+nationally for adult education
+(Great Value Colleges)
+Financial Aid and Scholarships
+UMSL is committed to making education affordable. Explore our financial assistance programs.
+Explore your options
+Academic Advising
+Talk to an advisor and learn how to enroll in courses and programs that match your interests, skills and goals.
+Meet an advisor
+Calculate Tuition
+The net price calculator provides families with estimates on the total cost of attendance.
+Explore your options
+Discover UMSL
+Get started today
+Discover more at UMSL! Join a vibrant student community and gain access to world-class researchers, top-ranked degree programs and sought-after internship opportunities.
+Apply
+Request Info
+Visit Campus
+FOOTER
+======= Footer =======
+===== Footer End =====
+HAMBURGER MENU
+OFF CANVAS PANEL

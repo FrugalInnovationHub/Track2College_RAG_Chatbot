@@ -1,0 +1,6 @@
+Learn to fuse electrical engineering and computer science to develop new technology that underpins our daily lives.
+Electrical and computer engineers make a difference in the world and improve the quality of life with contributions such as smart houses, self-driving cars, and medical instruments.
+Our programs build on a strong foundation in research, development, and testing of electronic and computer components. You will encounter engaging faculty and a close-knit, collaborative environment allowing you to acquire a broad background in computer circuitry, parallel computing, software system design, information theory, digital image processing, and much more.
+You will have access to state-of-the-art research facilities and an opportunity to specialize in cutting-edge fields such as intelligent systems, renewable energy, robotics, embedded systems, VLSI design, power engineering, and optical sensors and processing.
+.entry-content
+.entry-footer

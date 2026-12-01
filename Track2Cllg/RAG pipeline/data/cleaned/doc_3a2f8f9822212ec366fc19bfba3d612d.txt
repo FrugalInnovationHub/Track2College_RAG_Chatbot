@@ -1,0 +1,158 @@
+English
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_10616190475b2d063aa5140 (end)
+#section_2434867665b2d063aa513d (end)
+.widget-area (end)
+#element_17666935635b2d063aa5142 (end)
+English at Adams State University
+Master the craft of putting thoughts into words with an English degree from Adams State University. Through a broad study of literature, criticism, and effective writing you’ll develop the critical thinking and communication skills necessary to engage many different audiences.
+Choose from many different emphases depending on your interests, including mass communication, creative writing, and secondary education. Practice developing your skills and gain real-world experience by working on the student newspaper or the campus radio station.
+Communication is crucial for any profession. Mastering the written and verbal English language and expressing yourself with ease and confidence prepares you for graduate school or an immediate career in business, government, education, public relations, advertising, and a variety of other professional industries.
+Bachelor of Arts in English
+with areas of emphasis in
+Creative Writing
+Literature
+Secondary Teacher Licensure
+Minor in English
+Join classmates who love language, literature, creative writing, artistic expression and lively debate.
+Minor in Creative Writing
+Minor in English/Communication
+#block_4082929985b2d063aa7787 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_8628675255b2d063aa801e (end)
+Degree Maps
+Degree Requirements
+Learning Outcomes
+Contact Us
+Elaine Wenta
+Administrative Assistant
+719-587-7862
+evwenta@adams.edu
+#block_7204426925b2d063aa8020 (end)
+.col-sm-3 (end)
+.row (end)
+#element_7232588345b2d063aa5143 (end)
+#section_11445287685b2d063aa5141 (end)
+.tb-loader (end)
+.parallax-figure (end)
+English Program Highlights
+.tb-headline (end)
+#element_16138291215b2d063aa5145 (end)
+Creative Writing
+Students learn various techniques of writing poetry, fiction, and other creative prose forms, to develop aesthetic standards, and to elevate their writing and that of their classmates according to their standards. The writing process, includes strategies for invention and revisions, will be emphasized, and ideas for the teaching of creative writing will be presented.
+#block_4378282855b2d063aab47c (end)
+.col-sm-9 (end)
+<i class="fas fa-pencil-alt" style="width: 80px"></i>
+Program Core
+Poetry, fiction writing, and creative nonfiction.
+.content (end)
+.tb-icon-box (end)
+#block_2623159395b7ee44cb5918 (end)
+.col-sm-3 (end)
+.row (end)
+#element_1313107755b2d063aa5146 (end)
+#section_7830870775b2d063aa5144 (end)
+English Program Outcomes
+.tb-headline (end)
+#element_10939239005b2d063aa5148 (end)
+.col-sm-1 (end)
+<i class="fas fa-paper-plane" style="width: 100px"></i>
+Diverse Career Paths
+Whether creative or analytical, poetic or detail-oriented, we provide graduates with the knowledge and skills to pursue diverse career paths.
+.content (end)
+.tb-icon-box (end)
+#block_15707613275b7ee56430265 (end)
+.col-sm-5 (end)
+<i class="fas fa-book" style="width: 100px"></i>
+Effective Communication
+Effective communication in the 21st century is informed and shaped by the efforts of previous generations of writing. Informed citizens will shape the future of our nation and our world.
+.content (end)
+.tb-icon-box (end)
+#block_12791960615b7ee569d05a3 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_10606215355b2d063aa5149 (end)
+#element_4149814425b2d063aa514a (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 100px"></i>
+Graduate Schools
+Many English majors go on to attain a master’s degree or Ph.D., but you don’t have to limit yourself to literature or writing; there are many other graduate programs you can take, such as law, business, or history.
+.content (end)
+.tb-icon-box (end)
+#block_187069575b2d063ab3b51 (end)
+.col-sm-5 (end)
+<i class="fab fa-black-tie" style="width: 100px"></i>
+Careers
+Secondary Teaching in English
+Print and Broadcast Journalism
+Public Relations
+Law School
+Author
+.content (end)
+.tb-icon-box (end)
+#block_1584938265b2d063ab4b53 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_12909402215b2d063aa514b (end)
+#section_17768816955b2d063aa5147 (end)
+Writing Studio
+#block_9403376365b2d063ab77c3 (end)
+.col-sm-4 (end)
+English Student Learning Outcomes
+#block_12004391675b2d063ab842b (end)
+.col-sm-4 (end)
+Sandhill Review
+#block_19465161305b2d063ab90bc (end)
+.col-sm-4 (end)
+.row (end)
+#element_1800834635b2d063aa514d (end)
+McDaniel Scholarship
+#block_995492624ca3683fbb2 (end)
+.col-md-6 (end)
+Meet the Faculty
+#block_20722395895c50906b90b60 (end)
+.col-md-6 (end)
+.row (end)
+#element_5911057525c5090586f581 (end)
+#section_16493088775b2d063aa514c (end)
+.tb-loader (end)
+.parallax-figure (end)
+English Program Faculty
+.tb-headline (end)
+#element_5970310785b2d063aa514f (end)
+Jessica Brown, Ph.D.
+Assistant Professor of English
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_12947808945b2d063abdc4e (end)
+.col-md-4 (end)
+Michelle Le Blanc
+Instructor of English
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_4346056985b2d063abc1ab (end)
+.col-md-4 (end)
+Lynnea King
+Assistant Professor of English
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_11822381935b2d063abcf5c (end)
+.col-md-4 (end)
+.row (end)
+#element_6530866825b2d063aa5150 (end)
+#section_12297110355b2d063aa514e (end)

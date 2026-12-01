@@ -1,0 +1,100 @@
+htdig_noindex
+end #breadcrumb
+/htdig_noindex
+Materials Science and Engineering
+A. James Clark School of Engineering
+2135 Chemical and Nuclear Engineering Building
+Phone: 301-405-5240
+mseundergrad@umd.edu
+http://mse.umd.edu
+Materials Science and Engineering (MSE, MatSci) is a multidisciplinary field focused on developing and characterizing materials and materials systems that provide the underpinnings for advancing technology and science into the future. The development of many major advances in science and technology has been predicated on advances the underlying materials systems. MSE is leading the effort in continuing this growth for the benefit of society.
+end #textcontainer
+Chair:
+class="Mso"
+Ichiro Takeuchi
+Professors:
+M. Al-Sheikhly, S. Ankem, S. Babu, L. Martinez-Miranda, G. Oehrlein, R. Phaneuf, S. Ren, E. Rodriguez, G. Rubloff, I. Takeuchi, E. Wachsman,
+Associate Professors:
+J. Cumings, I. Lloyd, Y. Mo, O. Rabin
+Assistant Professors:
+T. Koeth, C. Rios Ocampo, G. Valentino, Y. Zhang, Y. Zhou
+Affiliate Professors:
+B. Eichhorn, A. Flatau, R. Ghodssi, P. Kofinas, B. Shapiro, L. Sita, E. Smela, C. Wang , M. Zachariah
+Affiliate Associate Professors:
+J. Aranda-Espinoza, S. Lee, Z. Nie, M. Ouyang,
+Affiliate Assistant Professor:
+T. Woehl
+Adjunct Professors:
+A. Barkatt, M. Kukla, R. Livingston, J. Rush
+Adjunct Associate Professors:
+J. Cui, J. Slutsker, A. Talin
+Adjunct Assistant Professor:
+B. Pate
+Professors Emeriti:
+R. Briber, A. Christou, L. Salamanca-Riba
+Major
+Materials Science and Engineering Major
+Students choosing Materials Science and Engineering as their major should contact Adaire Parker, Program Director, Room 1111, Chemical and Nuclear Engineering Building, at 301-405-5989 or
+mseundergrad@umd.edu
+. Faculty advisors include Professors Lloyd,
+class="Mso"
+Al-Sheikhly,
+Cumings, Martinez-Miranda, and Mo. Any questions about the program should be directed to
+mseundergrad@umd.edu
+.
+Undergraduate Research Experiences
+The department strongly supports undergraduate students who wish to pursue research opportunities. The student should discuss their interest with their advisor or with Adaire Parker (Program Director) or Professor Isabel Lloyd (Undergraduate Program Director). See
+http://mse.umd.edu/research/
+.
+Internships
+The department strongly encourages students to pursue internships as part of their undergraduate experience. They should discuss an internship with their advisor as they develop their academic plan. The department will forward information about internships to our undergraduate students. Students may also receive information on internships from the Clark School's Engineering Career Services Office. See
+http://eng.umd.edu/careers/
+.
+Co-op Programs
+The Materials Science and Engineering program works with the A. James Clark School of Engineering Co-op Program. For more information, students should speak with their advisor regarding their interest in a co-op experience and consult the college's web page at
+http://eng.umd.edu/careers/students/internships/
+.
+Student Societies and Professional Organizations
+Undergraduate Societies
+The Materials Engineering Society, or MatES, is a student society primarily for Materials Science and Engineering majors at the University of Maryland College Park. MatES is the University of Maryland's Material Advantage Student Chapter. It includes recognition by several professional societies including ASM International, The Minerals, Metals, and Materials Society (TMS), the American Ceramic Society (ACerS) and the Association for Iron and Steel (AIST). More information is available at
+http://mse.umd.edu/undergraduate/current-students/student-groups/
+.
+Materials Research Society (MRS)
+The Materials Research Society (MRS), a professional research society for the field, has a student chapter in the department. The chapter organizes student research presentations, invites prospective employers for discussions, and collectively provides a forum for student-faculty interactions. More information is available by contacting Professor Salamanca-Riba at
+riba@umd.edu
+.
+Alpha Sigma Mu
+Alpha Sigma Mu is the International Professional Honor Society for Materials Science and Engineering. Students with outstanding scholarship are nominated for membership and are eligible to be nominated for scholarships. If you have any questions, contact Professor Ray Phaneuf at
+phaneuf@umd.edu
+.
+Scholarships and Financial Assistance
+The Office of Student Financial Aid (OSFA) administers all types of federal, state and institutional financial assistance programs and, in cooperation with other university offices, participates in the awarding of scholarships to deserving students. For information, visit:
+http://financialaid.umd.edu
+.
+Other scholarships are available through the A. James Clark School of Engineering's office of
+Undergraduate Recruitment and Scholarships Programs
+. There are also research internships available for students to work with faculty in the department.
+Awards and Recognition
+Each year, the department selects outstanding students for the following awards:
+Chair's Outstanding Senior Award
+Outstanding Materials Student Service and Advocacy
+Award
+Materials Science and Engineering Student Research Award
+The professional materials oriented societies sponsor awards to recognize outstanding scholarship and undergraduate research.
+ASM International
+The Minerals, Metals, and Materials Society (TMS)
+American Ceramic Society (ACerS)
+Materials Research Society (MRS)
+All students enrolled in the Materials Science and Engineering program are encouraged to work with their advisor who in their junior and senior years will guide them towards nomination for these awards.
+Academic Programs and Departmental Facilities
+The department's research facilities are available to undergraduates interested in pursuing research opportunities. Interested undergraduates are encouraged to work with a faculty member and their research team. Specific information on the facilities is available on the website:
+http://mse.umd.edu/research/labs/
+.
+A partial list of facilities available to the students in the department include:
+The George E. Dieter, Jr. Materials Instructional Laboratory
+The Keck Laboratory for Combinatorial Nanosynthesis and Multiscale Characterization
+Advanced Imaging and Microscopy Laboratory (AIMLab)
+Laboratory for Advanced Materials Processing (LAMP)
+Laboratory for Plasma Processing of Materials
+Functional Macromolecular Laboratory
+The FabLab Micro and Nano Fabrication Laboratory run by the University of Maryland NanoCenter

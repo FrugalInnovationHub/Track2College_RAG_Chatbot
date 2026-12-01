@@ -1,0 +1,134 @@
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+= = = = = = custom/artsandsciences/main.xsl body = = = = = =
+A&S DEPARTMENTS = = = = = = = = = = = = = = = = = = = = = = = custom-as-departments
+HERO CONTENT GOES HERE
+College of Arts & Sciences Department of
+Mathematics & Statistics
+BODY CONTENT GOES HERE
+ADD MAIN CONTENT BELOW THIS LINE
+From Here, It's Possible!
+The Department of Mathematics & Statistics at Texas Tech University offers students
+ a supportive and engaging environment to explore mathematics, statistics, and their
+ many applications. Our undergraduate and graduate programs provide opportunities to
+ study areas ranging from pure and applied mathematics to statistics, computational
+ mathematics, mathematical finance, and interdisciplinary fields. Students learn from
+ faculty actively engaged in research and have opportunities to participate in research,
+ collaborate across disciplines, and prepare for careers in industry, education, research,
+ and academia. Whether you are beginning your undergraduate degree or pursuing advanced
+ graduate study, our faculty are committed to helping you succeed from your first course
+ through graduation and beyond.
+The Button Component inputs will be used again on for the button on line 62
+Apply Now
+Learn about Math & Stats
+Explore the Department
+Department Highlights
+See how our faculty and graduate students are making an impact—through major awards,
+ research breakthroughs, and recognition across the discipline. Stay current with department
+ news and highlights that showcase excellence at Texas Tech.
+Learn More
+Department Events
+From invited speakers and research colloquia to conferences and weekly seminars, our
+ events bring ideas to life. Connect with the mathematical community and engage with
+ work happening right now.
+Learn More
+Meet the Department
+Meet the people behind the department—dedicated faculty, accomplished researchers,
+ and the staff who support them. Explore expertise, research areas, and the community
+ driving our success.
+Learn More
+Use the Same Inputs from the Button on Line 13
+Apply Now
+Department Open Positions
+Join our department and build your career at Texas Tech in a collaborative community
+ of mathematicians and statisticians advancing research and committed to excellence
+ in teaching. At a Carnegie R1 research institution, you’ll have opportunities to advance
+ your research, inspire undergraduate and graduate students, and collaborate across
+ disciplines.
+View Open Positions
+Prospective Faculty
+This Slide Is To Repeat Using Modern Campus Element Group
+Undergraduate Programs & Advising
+If you have a passion for Mathematics and looking for undergraduate courses to pursue
+ it, then the Department of Mathematics and Statistics is the perfect place for you!
+ We offer a wide array of undergraduate courses that will help you achieve your dream
+ of obtaining a BA or BS in Mathematics, along with options for a minor. Our highly
+ qualified advisors are committed to helping you reach your goals and are eager to
+ assist you in any way possible!
+EXPLORE PROGRAMS
+Graduate Programs & Advising
+Explore the diverse range of graduate courses offered by the Department of Mathematics
+ and Statistics. Whether you're looking to enhance your knowledge, expand your skillset,
+ or pursue your passion, we have a course that suits your needs. Discover your path
+ to success and enroll in one of our graduate programs today.
+EXPLORE PROGRAMS
+End of Cell
+Department Resources
+Academic & Research Resources
+Explore journals, research tools, funding resources, and essential university links
+ supporting mathematics, teaching, and scholarly work.
+View All Resources
+Courses & Schedules
+Explore course offerings, discover areas of study, and see what’s available this semester
+ with up-to-date schedules, instructors, and class details.
+See Current Schedule
+Photo Gallery
+Explore our department in action—events, lectures, student experiences, and more.
+ Get a closer look at the people and moments that shape Mathematics and Statistics
+ at Texas Tech.
+View Photo Albums
+This Slide Is To Repeat Using Modern Campus Element Group
+PREP - Lubbock
+The Lubbock Pre-Freshman Engineering Program (PREP), originally TexPREP-Lubbock, is
+ a mathematics, science, and engineering summer enrichment program for students in
+ grades 6 through 12.
+ 
+ PREP prepares students for college study in STEM fields through challenging coursework,
+ academic skill-building, and personal development. The Texas Tech University Department
+ of Mathematics and Statistics has hosted the program in Lubbock since 1986, with seven-week
+ summer sessions offered over a four-year sequence.
+Learn More
+Mathematical Discovery Day
+Mathematical Discovery Day builds on the legacy of Texas Tech’s Emmy Noether Days,
+ founded in 2002, reimagined to inspire the next generation. Students explore mathematics
+ through hands-on experiences, connect with faculty, and discover clear pathways into
+ STEM fields and careers.
+Learn More
+End of Cell
+Student Organizations
+The Math Club
+The Math Club is dedicated to promoting unity among students interested in mathematics
+ while fostering curiosity across a wide range of mathematical subjects. Membership
+ is open to any Texas Tech student with an interest in mathematics.
+LEARN MORE
+TTU CHAPTER OF SIAM
+The Texas Tech University Chapter of the Society for Industrial and Applied Mathematics
+ (SIAM) promotes applied mathematics, computational science, and interdisciplinary
+ research through seminars, outreach events, and professional development opportunities.
+LEARN MORE
+RAIDERS CHAPTER OF AWM
+Whether you’re studying mathematics, statistics, engineering, science, or simply enjoy
+ problem-solving, our chapter offers a place to connect, grow, and lead while promoting
+ achievement in the mathematical sciences and celebrating the contributions of women
+ in the field.
+LEARN MORE
+Give Back to Mathematics and Statistics
+By contributing to the Department of Mathematics & Statistics, you can make a significant
+ impact on the lives of over 1000 students who consider the college their academic
+ home. Your support will help provide them with the resources they need to succeed
+ and fulfill their potential. There are several avenues through which you can make
+ a real difference! Find yours today!
+Learn More About Supporting Our Department
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/math/includes/contacts.php
+Department of Mathematics & Statistics
+Address
+Texas Tech University, 1108 Memorial Circle, Lubbock, TX 79409-1042
+Phone
+806.742.2566
+Email
+math.dept@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Sep 15, 2026
+1:38 PM

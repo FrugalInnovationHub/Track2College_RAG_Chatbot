@@ -1,0 +1,924 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--clocktower-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/blocks/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--1069--full.html.twig
+ ▪️ node--1069.html.twig
+ ▪️ node--content-page--full.html.twig
+ ✅ node--content-page.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/node--content-page.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-content--content-page.html.twig
+ ▪️ field--node--field-content.html.twig
+ ▪️ field--node--content-page.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Learning. Discovery. Engagement.
+"I would found an institution where any person can find instruction in any study."
+—Ezra Cornell, 1868
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+At Cornell University, students from all walks of life come together to create a collaborative community like no other. The diversity of cultural, geographic, and socio-economic backgrounds ensures that you'll be exposed to a wide range of perspectives and ideas. As
+New York state’s land-grant institution
+— the only such institution in the Ivy League — Cornell is charged with advancing the lives and livelihoods of the state’s citizens through teaching, research, and public service. By joining this community, you join a network of Cornellians that spans the globe. No matter what you hope to achieve, Cornell will help you get there.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__threecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--threecol.html.twig
+ ✅ layout--threecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-stacked--default.html.twig
+ ✅ paragraph--card-stacked.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/stacked/stacked.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-tag--card-stacked.html.twig
+ ▪️ field--paragraph--field-tag.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-tag.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+From Every Walk of Life
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-stacked.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+An Inclusive Community
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+We strive for a campus community where individuals from all backgrounds and experiences can contribute and thrive. Our
+admissions team
+provides guidance and resources during the admissions process, and our
+financial aid
+programs ensure Cornell is accessible to all at an affordable cost.
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-stacked--default.html.twig
+ ✅ paragraph--card-stacked.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/stacked/stacked.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-tag--card-stacked.html.twig
+ ▪️ field--paragraph--field-tag.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-tag.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Knowledge for the Greater Good
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-stacked.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Academic Breadth
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Whatever your interests, you can pursue them here alongside an engaged community of scholars. From Anthropology to Mechanical Engineering, you will find academic programs that fit your passions. With
+80 majors
+, our multidisciplinary approach allows you to try new things, discover new passions, and get practical experience.
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-stacked--default.html.twig
+ ✅ paragraph--card-stacked.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/stacked/stacked.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-tag--card-stacked.html.twig
+ ▪️ field--paragraph--field-tag.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-tag.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Entirely Unique
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-stacked.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-stacked.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+The Cornell Experience
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Live and learn with fellow Cornellians on our beautiful, residential campus nestled in the Finger Lakes region in upstate New York. You’ll enjoy top-notch dining and housing, unique traditions, and a vibrant social scene. Discover what makes
+life at Cornell
+so exciting.
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/stacked/stacked.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/stacked/paragraph--card-stacked.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--banner-gallery--default.html.twig
+ ✅ paragraph--banner-gallery.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/banners/gallery/paragraph--banner-gallery.html.twig'
+THEME DEBUG
+COMPONENT: @components/banners/gallery/banner_gallery.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/banners/gallery/banner_gallery.twig'
+Ready to Visit Cornell?
+Experience Cornell through our dynamic virtual and on-campus visit options to learn about our academics, unique students, and the scenic beauty of the Finger Lakes region.
+Visit in-person
+Explore Virtually
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/banners/gallery/banner_gallery.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/banners/gallery/paragraph--banner-gallery.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__threecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--threecol.html.twig
+ ✅ layout--threecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-flipcard--default.html.twig
+ ✅ paragraph--card-flipcard.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/flipcard/flipcard.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+U.S. Military Veterans & Current Service Members
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Veterans & Service Members
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Cornell has a rich military history, having served veterans from the university's inception. Today, Cornell is home to a growing and engaged community of undergraduate student veterans. Join our community of veteran scholars.
+Join our Community of Veteran Scholars
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+U.S. Military Veterans & Current Service Members
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Close Close
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Veterans & Service Members
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Cornell has a rich military history, having served veterans from the university's inception. Today, Cornell is home to a growing and engaged community of undergraduate student veterans. Join our community of veteran scholars.
+Join our Community of Veteran Scholars
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-flipcard--default.html.twig
+ ✅ paragraph--card-flipcard.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/flipcard/flipcard.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+First-Generation and Low-Income Students
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+An Inclusive Community
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Cornell University is committed to fostering an inclusive and welcoming environment for first-generation students and students from all economic backgrounds. If you need support as you navigate the college search or application process, our team can help.
+Explore Support Resources
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+First-Generation and Low-Income Students
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Close Close
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+An Inclusive Community
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Cornell University is committed to fostering an inclusive and welcoming environment for first-generation students and students from all economic backgrounds. If you need support as you navigate the college search or application process, our team can help.
+Explore Support Resources
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-flipcard--default.html.twig
+ ✅ paragraph--card-flipcard.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/flipcard/flipcard.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+International Students
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+A Global Community
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+At Cornell, we take great pride in the diversity of our international student body. Approximately 10% of our students come to Cornell from more than 125 countries. Consider joining our global network.
+Join our Community of Global Scholars
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/system/templates/image.html.twig'
+END OUTPUT from 'core/modules/responsive_image/templates/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-flipcard.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+International Students
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+Close Close
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-back-heading--card-flipcard.html.twig
+ ▪️ field--paragraph--field-back-heading.html.twig
+ ▪️ field--paragraph--card-flipcard.html.twig
+ ▪️ field--field-back-heading.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+A Global Community
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+At Cornell, we take great pride in the diversity of our international student body. Approximately 10% of our students come to Cornell from more than 125 countries. Consider joining our global network.
+Join our Community of Global Scholars
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/flipcard/flipcard.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/flip/paragraph--card-flipcard.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--paragraph--field-header--section.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--section.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/field--paragraph--field-header--section.html.twig'
+Quick Facts
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/field--paragraph--field-header--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__threecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--threecol.html.twig
+ ✅ layout--threecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-user-graduate
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-user-graduate" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i>
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Alumni Network
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+More than
+250,000 alumni
+— your lifetime connections around the world.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-hockey-stick-puck
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-hockey-stick-puck" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i>
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Student Involvement
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+More than 1,150 student organizations,
+37 varsity sports teams
+, plus a
+vibrant Greek community
+.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--card-quickfact--default.html.twig
+ ✅ paragraph--card-quickfact.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+THEME DEBUG
+COMPONENT: @components/cards/quickfact/quickfact.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-icon--card-quickfact.html.twig
+ ▪️ field--paragraph--field-icon.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-icon.html.twig
+ ▪️ field--fontawesome-icon.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicons'
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+THEME DEBUG
+THEME HOOK: 'fontawesomeicon'
+FILE NAME SUGGESTIONS:
+ ✅ fontawesomeicon.html.twig
+INVALID FILE NAME SUGGESTIONS:
+ See https://api.drupal.org/api/drupal/core!lib!Drupal!Core!Render!theme.api.php/function/hook_theme_suggestions_alter
+ fontawesomeicon__fa-book-open-reader
+BEGIN OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+<i class="fa-solid fa-book-open-reader" data-fa-transform="" data-fa-mask="" style="--fa-primary-color: #000000; --fa-secondary-color: #000000;" aria-hidden="true"></i>
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicon.html.twig'
+END OUTPUT from 'modules/contrib/fontawesome/templates/fontawesomeicons.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-header--card-quickfact.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'core/modules/system/templates/field.html.twig'
+Hands-on Learning
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--card-quickfact.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--card-quickfact.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Join over 4,000 Cornellians engaging in
+meaningful research
+, starting as early as your first year.
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/cards/quickfact/quickfact.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/cards/quickfact/paragraph--card-quickfact.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--threecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ✅ field--paragraph--field-header--section.html.twig
+ ▪️ field--paragraph--field-header.html.twig
+ ▪️ field--paragraph--section.html.twig
+ ▪️ field--field-header.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/field--paragraph--field-header--section.html.twig'
+Information For...
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/field--paragraph--field-header--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--link-button-group--default.html.twig
+ ✅ paragraph--link-button-group.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/link-group/paragraph--link-button-group.html.twig'
+THEME DEBUG
+COMPONENT: @components/link-group/link-group.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/link-group/link-group.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/link-group/link-group.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/link-group/paragraph--link-button-group.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--section--default.html.twig
+ ✅ paragraph--section.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+THEME DEBUG
+THEME HOOK: 'layout__onecol'
+FILE NAME SUGGESTIONS:
+ ✅ layout--onecol.html.twig
+ ✅ layout--onecol.html.twig
+ ▪️ layout.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text--default.html.twig
+ ✅ paragraph--text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+THEME DEBUG
+COMPONENT: @components/text/text.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-content--text.html.twig
+ ✅ field--paragraph--field-content.html.twig
+ ▪️ field--paragraph--text.html.twig
+ ▪️ field--field-content.html.twig
+ ▪️ field--text-long.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+Follow Cornell Admissions on Instagram
+Follow
+on Instagram
+Subscribe to Cornell Admissions on YouTube
+Subscribe
+on YouTube
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/field--paragraph--field-content.html.twig'
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/components/text/text.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/text/paragraph--text.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/layout/layout--onecol.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/paragraphs/section/paragraph--section.html.twig'
+END OUTPUT from 'core/modules/system/templates/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/node--content-page.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/blocks/block.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/Clocktower/templates/region.html.twig'
+THEME DEBUG
+COMPONENT: @regions/navigation/resource/menu-resource.twig
+💡 BEGIN ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/regions/navigation/resource/menu-resource.twig'
+Top Enrollment Resources
+Admissions
+Expand Menu
+How to Apply
+Financial Aid
+Expand Menu
+Office of Financial Aid
+Registrar
+Expand Menu
+Office of the Registrar
+Still need help? Look at the
+Frequently Asked Questions
+, or
+contact us
+.
+END ⚙️ COMPONENT TEMPLATE OUTPUT from 'themes/custom/Clocktower/src/patterns/regions/navigation/resource/menu-resource.twig'

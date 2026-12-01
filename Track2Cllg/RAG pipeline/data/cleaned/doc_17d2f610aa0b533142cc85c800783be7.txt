@@ -1,0 +1,91 @@
+English
+Español
+end widget-span
+end row
+end row-wrapper
+On-Campus Undergraduate Admissions
+Graduate Admissions
+Online Undergraduate Admissions
+Request information
+Start my application
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+May 11, 2026
+JBU Admissions
+Get started at JBU
+Earn your bachelor's or master's degree on campus or online at one of the nation's leading Christian universities.
+Start my application
+Request information
+Schedule a visit
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Admissions details
+The future you starts at JBU
+end widget-span
+end row
+end row-wrapper
+On-campus undergraduate
+In-person bachelor's degrees. Best for recent high school graduates and transfer students looking for a traditional on-campus college experience.
+Admission details
+Graduate
+In-person and online master's degrees and certificates in business, counseling, cybersecurity and education. Best for professionals and college graduates.
+Admission details
+Online undergraduate
+Fully online bachelor's degrees. Best for students looking to earn their first degree in a flexible online format.
+Admission details
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Join JBU's Contact List
+Sign up for personalized information and deadline reminders
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Apply to JBU
+Start-to-finish, the JBU application takes less than 15 minutes!
+Start your application
+Visit JBU
+Experience life as JBU student and see if we're a good fit!
+Schedule a visit
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span

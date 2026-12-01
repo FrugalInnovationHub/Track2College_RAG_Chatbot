@@ -1,0 +1,137 @@
+Digital Media Major
+About our program
+If you're drawn to the buzz of media and the potential of digital platforms, the digital media major is your launch pad to a fascinating career. Dive into hands-on learning from day one with access to state-of-the-art studios and equipment, and explore TV and film, corporate video, public broadcasting, social media and other cutting-edge media industries. Round out your experience with internships right here in Milwaukee, or in other major media markets such as New York, Chicago, Los Angeles and Atlanta.
+Here, you won’t just study media — you'll be crafting the stories and mastering the emerging technologies that will shape its future. And because you’ll be grounded in ethical values, you’ll know how to use your skills and creativity to influence media landscapes with integrity and a commitment to social justice.
+Johnston Hall, College of Communication
+You might like digital media if you:
+Are energetic with a creative edge
+Want to work in a dynamic field
+Have a passion for storytelling
+See what classes you'll take
+Benefits you’ll get from Marquette’s College of Communication
+At the College of Communication, you'll be immersed in your discipline from your first day on campus, practicing in our studios and stages, connecting with alumni and other professionals, and marrying theory and skill to master changing technology and communication across fields. Get more hands-on experience through an internship—84% of our students do them.
+Image on the right
+What can you do with a major in digital media from Marquette?
+Career opportunities for digital media majors exist in a number of fields, including radio, television, film, theatre, public broadcasting, social media and emerging media industries.
+Some recent employers
+of our graduates
+include:
+Brady Corp.
+Celadon Books
+ESPN
+E! Entertainment Television
+The Jim Henson Co.
+Milwaukee Bucks
+NBC
+Plum Media
+The Rave
+Hands-on learning for career success
+While
+you’re
+here at Marquette, preparing you for
+what’s
+next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be
+The
+Difference
+.
+Nav tabs
+Spaces to learn
+Fine Arts minor
+Internships
+Diederich Experiences
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Learn hands-on in Johnston Hall — home to some of the country’s most cutting-edge technology (and one of the most historic buildings on campus). We’re preparing you to be an agile communicator in a technologically advanced world, so we’re putting you in that world right away. And by right away, we mean starting your first year.
+Here's just some of what Johnston Hall offers:
+Black Box Studio
+Virtual production studio
+A/V control center
+Green screen room
+Motion capture and animation
+High-end workstations for design motion graphics and 3D modeling
+Professional cameras, audio and lighting equipment
+Fine Arts minor
+Supercharge your creativity, learn more about the arts and follow your artistic inspiration with a minor in graphic design or fine studio art. Both programs give you a unique blend of creative conceptualizing, execution, theory and technology. The fine arts minor is a collaboration between Marquette and the nearby Milwaukee Institute of Art and Design (MIAD).
+Learn more about our Fine Arts minor.
+Internships
+Put communication theory into practice and get real work experience while exploring the career possibilities in digital media. And graduate with a resume that stands out.
+Here are just a few of the places our students have completed internships recently:
+Radio and television news stations (national and local)
+Independent production companies
+Plum Media
+371 Productions
+Television Academy (Emmys)
+Milwaukee Bucks
+No Studios
+Explore our internship experiences.
+Diederich Experiences
+Through the unique travel opportunities of the Diederich Experiences, you can engage with our amazing alumni from across the country who work in your specific area of interest.
+These distinctive trips build your network, introduce you to job options, and provide excellent insight and advice that will get you wherever you want to go. Annual experiences include LA, Chicago, New York and Puerto Rico, and cover several of our majors.
+Leadership learning
+Good leaders communicate. And great communicators lead. Join our C-Lead program sophomore year and you’ll complete a combination of leadership development activities, mentorship and rewarding course work to unleash your leadership potential. You'll make yourself a more competitive candidate and create relationships that will exponentially further your career.
+Explore our C-Lead program.
+Study abroad
+Expand your communication education with a semester abroad. Study program course work at prestigious universities around the world. Other international opportunities are available for digital media students through core courses, summer study, language study, faculty-led programs or research.
+Check out our study abroad programs.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

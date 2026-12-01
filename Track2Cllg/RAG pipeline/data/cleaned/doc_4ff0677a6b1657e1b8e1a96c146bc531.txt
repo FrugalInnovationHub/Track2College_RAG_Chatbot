@@ -1,0 +1,190 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Biology
+The goal of the Biology Department is to inspire and prepare our students for lifelong learning as professionals in the biological sciences and as scientifically informed citizens, as well as to advance understanding of the natural world through original research.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At all levels, biology at Hamilton aims to offer a stimulating, thought-provoking experience, and classes are small. The emphasis on lab work and research gives students ample opportunities to apply what they learn outside the classroom. Many pursue summer research with professors, and all biology majors complete a research project through the Senior Program.
+Students Will Learn To:
+Analyze and interpret original and published biological data
+Apply the scientific method in a way that demonstrates comprehension
+Communicate effectively about fundamental biological concepts using scientific language
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Explorations in Biology: The Secret Life of Plants
+A thematic course exploring five fundamental features of all biological systems, including structure and function, information flow, energy and matter, interactions, and evolution. Most ecosystems on Earth are shaped by plant life. While it may not seem like it, plants constantly do the same things we do: search for nutrients, secrete hormones, and defend themselves. In this course, we will explore the incredible adaptations plants use to survive and grow, compare these to adaptations of animals, and examine how plants provide the foundation for both ecosystems and human society.
+Explore these select courses:
+Biodiversity: Crisis and Solutions
+Biodiversity is one of our planet's most striking features, and both natural ecosystems and human society are structured by diversity in genes, species, and habitats. In lecture, we will explore global patterns of biodiversity and the biological processes driving these patterns. Additionally, we
+will examine how people are threatening biodiversity across the planet, causing a new mass extinction event. For each threat to biodiversity, we will also discuss conservation and restoration strategies that can be used to protect biodiversity. In lab, we will quantify biodiversity in campus forests, and develop recommendations to guide the college's conservation and restoration efforts.
+Developmental Genetics
+In this course we will integrate classical genetics, epigenetics, cell and molecular biology, and organismal approaches to the study of development. We will analyze a diversity of mechanisms, ranging from ones that set up pattern formation in the unfertilized egg to those governing morphogenesis of organ systems. Topics covered include embryogenesis, gene regulation, axis specification, morphogen signaling, stem cells, cloning, limb formation, and sex determination, as well as congenital defects and issues in human development.
+Cellular Neurobiology
+A study of the fundamental functions of eukaryotic cells. The interrelationships of cellular structure and function, the cell cycle, protein trafficking and cellular communication will be examined through the study of neurons, the basic unit of the nervous system. Additional topics will include specialized activities of neurons. Three hours class and three hours of laboratory.
+Seminar in Disease and Behavior
+The relationship between animal behavior and disease is bidirectional: behavior can affect the likelihood of acquiring a disease, and disease can subsequently alter behavior. In this class, we examine the fundamentals of animal behavior (e.g., sexual selection, kin selection, social evolution, communication and signals, reproductive strategies) and apply them to current research on the ecology and evolution of disease. Discussion of foundational readings and the primary literature.
+Seminar in Bioinformatics
+Study of computer-based approaches to molecular investigations: sequence variation, molecular evolution, functional and comparative genomics, and computational biology. Both literature-based lecture and training on the use of bioinformatic software are included.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Rhea Datta
+﻿
+Chair and Associate Professor of Biology
+rdatta@hamilton.edu
+Areas of Expertise
+gene regulation; patterning and morphogenesis; transcription factors and DNA-binding; regulatory DNA; developmental genetics; molecular biology; embryology; eye development
+Ivan Bochkov
+Visiting Assistant Professor of Biology
+ibochkov@hamilton.edu
+Wei-Jen Chang
+﻿
+Winslow Chair of Modern Science and Professor of Biology
+wchang@hamilton.edu
+Areas of Expertise
+molecular biology; molecular evolution; genome structures; and bioinformatics
+Peter Guiden
+﻿
+Assistant Professor of Biology
+pguiden@hamilton.edu
+Areas of Expertise
+Climate change; invasive species; novel ecosystems; plant-animal interactions; seed predation
+Ariel Kahrl
+﻿
+Assistant Professor of Biology
+akahrl@hamilton.edu
+Areas of Expertise
+evolutionary biology, reproductive physiology, and herpetology
+Kyle Martin
+﻿
+Assistant Professor of Instruction Biology, Director of Microscopy
+ksmartin@hamilton.edu
+Areas of Expertise
+Microscopy, Biomedical Engineering
+Mike McCormick
+﻿
+Joel W. Johnson Family Professor of Environmental Science, Professor of Biology, Chair of Physics
+mmccormi@hamilton.edu
+Areas of Expertise
+Environmental geomicrobiology, specifically cell/mineral interactions; fate of environmental contaminants; solid-state respiration by bacteria; and molecular microbial ecology
+Nicole McDaniels
+﻿
+Assistant Professor of Instruction in Biology
+nmcdanie@hamilton.edu
+Natalie Nannas
+﻿
+Associate Dean of Faculty and Associate Professor of Biology
+njnannas@hamilton.edu
+Areas of Expertise
+Genetics, molecular and cellular biology, bioethics, meiotic and mitotic chromosome segregation, spindle dynamics, fluorescence microscopy and live imaging
+Noelle Relles
+﻿
+Assistant Professor of Instruction in Biology
+nrelles@hamilton.edu
+Areas of Expertise
+biochemistry, genetics, and ecology labs; subject matter expert for McGraw Hill Education in physical and biological sciences
+Patrick Reynolds
+﻿
+Stephen Harper Kirner Professor of Biology
+preynold@hamilton.edu
+Areas of Expertise
+Marine invertebrate biology, particularly the evolution of Mollusca
+Elena Tonc
+﻿
+Assistant Professor of Biology
+etonc@hamilton.edu
+Areas of Expertise
+Immunology, cellular and molecular biology, neuroimmunology of pain, cancer biology and immunology, flow cytometry
+Andrea Townsend
+﻿
+Associate Professor of Biology
+aktownse@hamilton.edu
+Areas of Expertise
+behavioral ecology, disease ecology
+Jason Townsend
+﻿
+Associate Professor of Instruction in Biology
+jtownsen@hamilton.edu
+Areas of Expertise
+Conservation biology, agroecology, ornithology, Nearctic-Neotropical migratory birds, and ecotoxicology
+Beth Eischen
+﻿
+Visiting Instructor of Biology
+beischen@hamilton.edu
+Areas of Expertise
+Human anatomy
+Christina Schubert
+﻿
+Laboratory Coordinator and Lecturer in Biology
+cschuber@hamilton.edu
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Taylor Science Center houses the offices for faculty members in biology. The complex contains an atrium with a coffeehouse, an auditorium, a greenhouse, and more than 100 teaching and student research laboratories.
+Jade Joyce takes you through a tour of the Taylor Science Center.
+Watch
+﻿
+Taylor Science Center
+﻿
+Virtual Tour
+﻿
+Take a quick tour of a few of the more than 100 labs that students and faculty members use to conduct research at the Taylor Science Center.
+Watch
+﻿
+The
+Microscope Imaging Facility
+has many fantastic microscopes and support equipment that are open and free to all Hamilton faculty members and their students.
+This past summer, four Hamilton students studied bacteria samples from the lake, which is exceptional for being meromictic.
+Watch
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in biology are pursuing careers in a variety of fields, including:
+Zoology Professor, Ohio Wesleyan University
+VP Investments, Smith Barney
+Cinematographer/ Microbiologist, Wilderness Film & Video Productions
+Editor,
+Horticulture Magazine
+Dean for Translational Biomedical Sciences, Mount Sinai School of Medicine
+Orthopedic Surgeon
+Chief, Post Conviction Unit, Philadelphia District Attorneys Office
+Director, Wildlife Conservation Society
+Professor of Clinical Anesthesiology, UCLA
+Senior Policy and Research Analyst, Presidential Commission for the Study of Bioethical Issues
+END: WYSIWYG
+Explore Hamilton Stories
+Something to Crow About
+﻿
+More than 100 students have conducted research at the Hamilton Aviary since it first opened in 2014. The Aviary has also evolved over time and is now home to three permanent residents; American Crows Asher, Poe, and Lenore.
+Kudos! 2025-26 Student Achievements
+﻿
+Biology students and faculty presented at the Society for Integrative and Comparative Biology annual meeting, and Associate Professor of Biology Natalie Nannas and two grads published a paper in the MDPI journal, Education Sciences.
+2022 Contact Info
+Contact
+Department Name
+Biology Department
+Contact Name
+Rhea Datta, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Email
+biology@hamilton.edu
+END: 2022 Contact Info

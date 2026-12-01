@@ -1,0 +1,1200 @@
+Biomedical engineering (BME) is the application of engineering tools for solving problems in biology and medicine. BMEs apply their multidisciplinary expertise to problems such as designing new medical instruments and devices, understanding and repairing the human body, and applying resourceful and cross-disciplinary approaches to age-old problems in the fields of medicine, biology, and beyond. A biomedical engineer can expect to work in a wide variety of multidisciplinary teams with professionals such as physicians, biologists, researchers, nurses, therapists, mathematicians, administrators, and many others while working in industry, as entrepreneurs, in the medical profession, and in academia.
+To prepare students for such careers, the 128-credit, four-year BME undergraduate degree emphasizes engineering design; access to cooperatives/internships at local or national medical device manufacturers, hospitals, or laboratories; continuous advising; flexibility in engineering specialization areas; participation in program evaluation and improvement; study-abroad opportunities; and an option to complete a one-year MS degree following the undergraduate program.
+The backbone of the BME program is its unique, seven-semester design curriculum. Students take an advising/design project course in their first year and every semester their fourth year (with options to work in industry and/or focus on pre-health requirements). A faculty member advises small teams of students, serving as advisor/consultant/mentor, to guide them through real-world design projects solicited from clients throughout the university, medical profession, industry, and the community. These clients serve as resources for students in their projects, conduct discussions, and expose the students to various aspects of the BME field. Over the course of each semester, teams design, fabricate, and ultimately present a product that meets the needs of the client. This novel approach gives students an exceptionally balanced education by incorporating clinical and biomedical industry experience, thus expanding their network. Overall, the design experiences highlight the very multidisciplinary nature of BME.
+Within the program, BME students choose a course of study that emphasizes one of the following four specializations within the field:
+Bioinstrumentation and medical devices is the application of electronics, measurement principles, and techniques to develop devices used in diagnosis and treatment of disease. Examples include the electrocardiogram, brain–computer interface, implantable electrodes, sensors, tumor ablation, and other medical devices. Neuroengineering, a subfield, involves using engineering technology to study the function of neural systems and the development of implantable technology for neuroprosthetic and rehabilitation applications.
+Biomedical imaging and optics involves the design and enhancement of systems for noninvasive anatomical, cellular, and molecular imaging. In addition to common imaging techniques such as magnetic resonance imaging (MRI), computed tomography (CT), and positron emission tomography (PET), biomedical imaging includes topics such as biophotonics, optics, and multimode imaging, and is now expanding to serve functional and therapeutic purposes as well. Advanced capabilities result when fundamentals of engineering, physics, and computer science are applied in conjunction with the expertise of clinical collaborators.
+Biomechanics applies engineering mechanics for understanding biological processes and for solving medical problems at systemic, organ, tissue, cellular, and molecular levels. This includes the mechanics of connective tissues (ligament tendon, cartilage, and bone) as well as orthopedic devices (fracture fixation hardware and joint prostheses), vascular remodeling, muscle mechanics with injury and healing, human motor control, neuromuscular adaptation (with age, injury, and disease), microfluidics for cellular applications, cellular motility and adhesion, and rehabilitation engineering.
+Biomaterials, cellular and tissue engineering involves the characterization and use of structural materials, derived from synthetic or natural sources, to design medical products that safely interact with tissues for therapeutic or diagnostic purposes such as artificial blood vessels, heart valves, orthopedic joints, and drug delivery vehicles. Tissue engineers understand structure–function relationships in normal and pathological tissues to engineer living tissues and/or biological substitutes to restore, maintain, or improve function. At the cellular and molecular level this includes the study or manipulation of biological processes such as the cell’s differentiation, proliferation, growth, migration, apoptosis, and can involve genetic and stem cell engineering.
+Although the various disciplines within BME can be separately defined, solving a biomedical program requires an overall understanding of the field. For example, the design of an artificial hip requires an understanding of the forces and biomechanics of human movement as well as the mechanical and material properties of the prosthetic device. The material choice and topography play a critical role in cellular and tissue integration, which ultimately leads to long-term stability of the implant. In addition, biomedical imaging techniques are required to characterize the morphology of the diseased hip and the success of the procedure. Finally, instrumentation devices are utilized during the hip replacement surgery.
+Students choose the biomedical engineering field to be of service to people; for the excitement of working with living systems; and to apply advanced technology to the complex problems of medical care. Students in the BME program can expect to develop skills in innovative thinking, critical analysis of ethics, project management, and technical writing, all in an environment that cultivates creativity, teamwork, and curiosity. With many possible focuses within the major, BME students have the opportunity to explore and cultivate their interests in specific topics while applying the concepts of engineering to medical applications, hands-on projects, and cutting-edge research.
+Students successfully completing the BS degree in BME with an overall GPA of 3.0 or a GPA of 3.25 for the last 60 credits of the BS program are eligible to apply for the one-year MS degree.
+end #textcontainer
+How to Get in
+Admission to the College as a First-Year Student
+Students
+applying to UW–Madison
+need to indicate an
+engineering major
+as their first choice in order to be considered for direct admission to the College of Engineering. Direct admission means that students get to start their college career in the engineering program of their choice and have access to engineering-specific resources and facilities. Students who are directly admitted need to meet
+progression requirements
+at the end of the first year to guarantee advancement in that program.
+Current UW-Madison Students (Cross-Campus Transfer to Engineering)
+Undergraduate How to Get in - Requirements
+Requirements
+Details
+How to get in
+Application required. Meeting the requirements listed below does not guarantee admission. (
+https://engineering.wisc.edu/admissions/undergraduate/cross-campus-students
+/)
+Application restrictions
+Students may apply a maximum of two times.
+Students who have earned more than 72 course credits at UW-Madison (as indicated on the UW-Madison transcript) at the time of application are not eligible to apply for admission to the College of Engineering. Course credits in progress at the time of application are not included in the COE Credit Limit.
+Students may apply to only one engineering degree program per admissions cycle.
+Students who meet course/credit requirements and have a Core GPA below 2.500 would not be considered for admission in their selected engineering degree program (major) without an appeal process. All graded UW-Madison courses referenced in the Foundational Courses List and any degree program engineering courses level 200 or higher will be counted in the Core GPA (excludes E P D, INTEREGR, special topics, independent study, and seminar courses). All graded UW-Madison courses count in the Overall GPA. For one and only one of these core courses that a student has repeated, the more recent of the two grades will be used in the calculation of Core and Overall GPAs for admission purposes. Students may not be considered for admission if on academic probation for GPA reasons at time of review.
+Credits required to get in
+24 graded credits completed at UW-Madison, including at least one full-time (12 credit) semester. English as a Second Language course credits count toward the 24 credit minimum.
+Courses required to get in
+Engr Comm 1 (Comm A) requirement taken on a graded basis at UW-Madison. If the Comm A requirement has been satisfied through placement test, AP/IB, or transfer credit, then a liberal studies course of at least 3 credits (breadth designation of Humanities, Literature, or Social Sciences) must be taken on a graded basis at UW-Madison.
+Math course sequence through
+MATH 222
+.
+Four foundational courses completed on a graded basis at UW-Madison, as defined in the Foundational Courses List below.
+Foundational courses list
+Four Foundational Courses must be completed at UW-Madison as defined in 1. and 2.
+1. Math Foundation
+A minimum of two math courses numbered 221 or higher; one math course 300 level or higher; or calculus sequence completed through
+MATH 234
+. Excludes
+MATH 228
+,
+MATH/​HIST SCI  473
+, special topics, independent study, seminar, pass/fail, and credit/no credit courses.
+2. Engineering Foundation
+A minimum of two courses as defined below:
+Chemical Engineering:
+(i) one course must be
+CHEM 104
+or higher
+(ii) one course must be
+PHYSICS 201
+/
+E M A 201
+or higher
+If the above two course requirements are completed with transfer or test credit, select from additional engineering foundation courses in (ii) below.
+Aerospace Engineering, Biomedical Engineering, Civil Engineering, Computer Engineering, Electrical Engineering, Engineering Mechanics, Engineering Physics, Environmental Engineering, Geological Engineering, Industrial Engineering, Materials Science and Engineering, Mechanical Engineering, Nuclear Engineering:
+(i) one course must be
+CHEM 104
+or higher OR
+PHYSICS 201
+/
+E M A 201
+or higher
+(ii) one other engineering foundation course from the following subject codes:
+Chemistry
+E M A 201
+,
+E M A 202
+,
+E M A 303
+PHYSICS 201
+or higher
+Statistics, calculus-based
+COMP SCI 200
+,
+COMP SCI 220
+,
+COMP SCI 300
+or higher, excluding
+COMP SCI 304
+excludes special topics, independent study, seminar, pass/fail, and credit/no credit courses
+3. Additional foundational course options, if applicable
+If the math and engineering foundational courses for the degree program are complete, then degree program engineering courses 200 level or higher can be taken to complete the Four Foundational Courses requirement. Excludes EPD, InterEGR, special topics, independent study, seminar, pass/fail, and credit/no credit courses.
+Additional considerations
+Cross-campus admission is selective. The admissions committee considers applicants’ grades/grade trends, academic rigor, and personal statement. The College of Engineering offers an
+online information tutorial and advising
+for students to learn about the cross-campus transfer process.
+Undergraduate How to Get in - Application Deadlines
+Semester
+Deadline to apply
+Decision notification timeline
+To apply for a fall start
+Mid May
+Late June
+To apply for a spring start
+Late December/Early January
+Late January
+To apply for a summer start
+This program does not accept applications to start in the summer.
+Off-Campus Transfer to Engineering
+With careful planning, students at other accredited institutions can transfer coursework that will apply toward engineering degree requirements at UW–Madison. Off-campus transfer applicants are considered for direct admission to the College of Engineering by applying to the Office of Admissions with an engineering major listed as their first choice. Those who are admitted to their intended engineering program must meet
+progression requirements
+at the point of transfer or within their first two semesters at UW–Madison to guarantee advancement in that program. Transfer admission to the College of Engineering is selective. A minimum of 30 credits in residence in the College of Engineering is required after transferring, and all students must meet all requirements for their engineering major.
+The College of Engineering has dual degree transfer agreements with select four-year UW System campuses and a transfer agreement with Madison College. Eligible students in COE's transfer agreements automatically meet progression at the point of transfer.
+Off-campus transfer students are encouraged to discuss their interests, academic background, and admission options with the Transfer & Academic Program Manager in the College of Engineering:
+ugtransfer@engr.wisc.edu
+.
+Second Bachelor's Degree
+The College of Engineering does not accept second undergraduate degree applications.
+Second degree student
+s
+might explore the Biological Systems Engineering program at UW–Madison, an undergraduate engineering degree elsewhere, or a graduate program in the College of Engineering.
+On This Page
+University Requirements
+College of Engineering Degree Granting Programs’ Common Requirements
+Biomedical Engineering, BS Curriculum
+University Requirements
+All undergraduate students must complete both the following Core General Education (Core GenEd) and University Degree and Quality of Work requirements. The requirements below apply to students whose first term at UW-Madison or whose earliest post-high school college attendance at any institution is Summer 2026 or later.
+Students whose first term at UW-Madison or whose earliest post-high school college attendance at any institution occurred before Summer 2026 should refer to the
+archived Guide
+for the requirements that apply to them.
+Core General Education (Core GenEd) Requirements
+University General Education Requirements
+Requirements
+Detail
+Civics & Perspectives
+3 credits of Civics & Perspectives coursework.
+Communication & Literacy
+6 credits of Communication & Literacy coursework. This requirement may be partially satisfied by a qualifying placement test score. More information:
+https://go.wisc.edu/qualifyingenglishplacement
+Humanities & Arts
+6 credits of Humanities & Arts coursework.
+Mathematics & Quantitative Reasoning
+6 credits of Mathematics & Quantitative Reasoning coursework. This requirement may be partially satisfied by a qualifying placement test score. More information:
+https://go.wisc.edu/qualifyingmathplacement
+Natural Science & Wellness
+Complete both:
+6 credits of Natural Science & Wellness or Natural Science & Wellness + Laboratory coursework.
+one course must be in Natural Science & Wellness + Laboratory coursework.
+Social & Behavioral Science
+3 credits of Social & Behavioral Science coursework.
+Total Credits
+30 credits.
+For more information see the
+policy
+.
+University Degree and Quality of Work Requirements
+All undergraduate degree recipients must complete the following minimum requirements. Requirements for some programs will exceed these requirements; see program requirements for additional information.
+University General Education Requirements
+Requirements
+Detail
+Total Degree
+120 degree credits.
+Residency
+Complete 30 credits in residence. A course is considered “in residence” if it is taken when in undergraduate degree-seeking status and:
+is offered by UW-Madison and completed on the UW-Madison campus or at an approved off-site location, or
+is offered by UW-Madison in an online or distance format, or is completed during participation in a UW-Madison study abroad/study away program.
+Quality of Work
+Achieve at least the minimum grade point average specified by the school, college, and/or academic program.
+Math
+Demonstrate minimal mathematics competence by:
+placing above
+MATH 96
+, or,
+successfully completing
+MATH 96
+, or
+successfully completing a more advanced mathematics course such as
+MATH 112
+,
+MATH 113
+,
+MATH 114
+,
+MATH 141
+,
+MATH 211
+, or
+MATH 221
+.
+English Language
+If required to take the UW-Madison English as a Second Language Assessment Test (MSN-ESLAT), demonstrate minimal English language competence by:
+earning credit for
+ESL 118
+, or
+achieving a qualifying MSN-ESLAT placement test score.
+Language
+Complete one:
+2 high school units of a single language other than English, or
+one course with the second semester Language designation.
+Major Declaration
+Declare and complete the requirements for at least one major.
+College of Engineering Degree Granting Programs’ Common Requirements
+The College of Engineering departments collaborated and adopted a common set of guidelines in their degree granting program (major) requirements. Engineering departments incorporate specific coursework within their curricula to meet these guidelines. Students should refer to specific coursework detailed below the Summary of Requirements.
+College of Engineering Degree Granting Programs’ Common Requirements
+University General Education Requirements
+Requirements
+Detail
+Communication
+All College of Engineering majors require two levels of communication coursework:
+Engineering Communication 1: one course with the Communication A designation or satisfaction of Communication A based on eligible UW Placement Score.
+Engineering Communication 2: each major specifies one course (e.g.
+INTEREGR 397
+) which also carries the Communication B designation.
+Quantitative Reasoning
+All College of Engineering majors require a math sequence that incorporates two levels of quantitative reasoning.
+Humanities or Literature
+All College of Engineering majors require a minimum of 6 credits with the Humanities or Literature breadth designations. See major Liberal Studies Electives Requirement below.
+Social Sciences
+All College of Engineering majors require a minimum of 3 credits with the Social Sciences breadth designation. See major Liberal Studies Electives Requirement below.
+Natural Sciences
+All College of Engineering majors require specific coursework that incorporates a minimum of 6 credits with the Biological, Natural, or Physical Science breadth designations.
+Ethnic Studies
+All College of Engineering majors require at least one course of at least 3 credits with the Ethnic Studies designation. This course may also be used to satisfy the Social Sciences or Humanities or Literature requirement.
+Biomedical Engineering, BS Curriculum
+This curriculum applies to students admitted to the degree program this Guide academic year. Curricular requirements for students admitted in previous semesters are available in the
+Archive
+section of Guide.
+Summary of Requirements
+Course List
+Code
+Title
+Credits
+Mathematics
+19
+Science
+32
+Communication Skills and Liberal Studies Electives
+21
+Introduction to Engineering
+3
+Engineering Mechanics Core Courses
+6
+Biomedical Engineering Core Courses
+23
+Biomedical Engineering Area Technical Electives AND Advanced Biomedical Engineering Technical Elective
+18
+Engineering Technical Elective
+2
+Free Electives
+4
+Total Credits
+128
+Mathematics
+Course List
+Code
+Title
+Credits
+MATH 221
+&
+MATH 222
+&
+MATH 234
+Calculus and Analytic Geometry 1
+and Calculus and Analytic Geometry 2
+and Calculus--Functions of Several Variables
+13
+MATH 320
+Linear Algebra and Differential Equations
+3
+or
+MATH 319
+Techniques in Ordinary Differential Equations
+B M E 325
+Applied Statistics for Biomedical Engineers
+3
+or
+STAT 324
+Introduction to Statistics for Science and Engineering
+or
+STAT/​MATH  431
+Introduction to the Theory of Probability
+Total Credits
+19
+Science
+Course List
+Code
+Title
+Credits
+COMP SCI 220
+Data Science Programming I
+3-4
+or
+COMP SCI 200
+Programming I
+or
+COMP SCI 300
+Programming II
+PHYSICS 202
+General Physics
+5
+or
+PHYSICS 208
+General Physics
+General Chemistry - select one option:
+5-9
+CHEM 109
+Advanced General Chemistry
+CHEM 103
+&
+CHEM 104
+General Chemistry I
+and General Chemistry II
+CHEM 343
+Organic Chemistry I
+3
+Biology - select one option:
+5-6
+ZOOLOGY/​BIOLOGY  101
+&
+ZOOLOGY/​BIOLOGY  102
+Animal Biology
+and Animal Biology Laboratory
+ZOOLOGY/​BIOLOGY/​BOTANY  151
+Introductory Biology
+BIOCORE 381
+&
+BIOCORE 383
+Evolution, Ecology, and Genetics
+and Cellular Biology
+Human Physiology/Systems Biology - select one option:
+5
+ANAT&PHY 335
+Physiology
+BIOCORE 485
+&
+BIOCORE 486
+Principles of Physiology
+and Principles of Physiology Laboratory
+Advanced Biology/Life Science elective - select one option:
+3
+ANAT&PHY 337
+Human Anatomy
+BIOCORE 587
+Biological Interactions
+BIOCHEM 501
+Introduction to Biochemistry
+BIOCHEM 507
+General Biochemistry I
+BIOCHEM 508
+General Biochemistry II
+BIOCHEM/​M M & I  575
+Biology of Viruses
+GENETICS 466
+Principles of Genetics
+ZOOLOGY 470
+Introduction to Animal Development
+ZOOLOGY/​PSYCH  523
+Neurobiology
+ZOOLOGY 570
+Cell Biology
+Science Elective - select one option:
+3
+ANAT&PHY 337
+Human Anatomy
+BIOCHEM 501
+Introduction to Biochemistry
+BIOCHEM 507
+General Biochemistry I
+BIOCHEM 508
+General Biochemistry II
+BIOCHEM/​M M & I  575
+Biology of Viruses
+CHEM 327
+Fundamentals of Analytical Science
+CHEM 329
+Fundamentals of Analytical Science
+CHEM 345
+Organic Chemistry II
+CRB 640
+Fundamentals of Stem Cell and Regenerative Biology
+CRB 650
+Molecular and Cellular Organogenesis
+CRB 670
+Biology of Cardiac Function and Disease
+COMP SCI 300
+Programming II
+COMP SCI 320
+Data Science Programming II
+COMP SCI 400
+Programming III
+GENETICS 466
+Principles of Genetics
+GENETICS 467
+General Genetics 1
+GENETICS 468
+General Genetics 2
+GENETICS 520
+Neurogenetics
+KINES 531
+Neural Control of Movement
+MICROBIO 101
+General Microbiology
+MICROBIO 303
+Biology of Microorganisms
+M M & I 341
+Immunology
+M M & I/​PATH-BIO  528
+Immunology
+ZOOLOGY 470
+Introduction to Animal Development
+ZOOLOGY/​PSYCH  523
+Neurobiology
+ZOOLOGY 570
+Cell Biology
+Total Credits
+32-38
+Communication Skills and Liberal Studies Electives
+Course List
+Code
+Title
+Credits
+Engr Comm 1
+Complete one of the following courses:
+3
+INTEREGR 156
+Introduction to Writing, Speaking, and Ethics for Engineers
+or
+LSC 100
+Science and Storytelling
+or
+COM ARTS 100
+Introduction to Speech Composition
+or
+ENGL 100
+Introduction to College Composition
+or
+ESL 118
+Academic Writing II
+Engr Comm 2
+Complete one of the following courses:
+3
+B M E 301
+Biomedical Engineering Design and Communication (if taken Fall 2023 or later)
+ZOOLOGY/​BIOLOGY/​BOTANY  152
+Introductory Biology
+BIOCORE 384
+Cellular Biology Laboratory
+At least 15 credits of liberal studies electives following the College of Engineering guidelines
+15
+Total Credits
+21
+Engineering Courses
+Course List
+Code
+Title
+Credits
+Introduction to Engineering
+INTEREGR 170
+Design Practicum
+1
+3
+Engineering Mechanics Core Courses
+E M A 201
+Statics
+2
+3
+or
+PHYSICS 201
+General Physics
+or
+PHYSICS 207
+General Physics
+E M A 303
+Mechanics of Materials
+3
+B M E Core Courses
+B M E 200
+Biomedical Engineering Design
+2
+B M E 201
+Biomedical Engineering Design and Fundamentals
+3
+B M E 300
+Biomedical Engineering Design and Leadership
+3
+B M E 310
+Bioinstrumentation
+3
+B M E 315
+Biomechanics
+3
+B M E 400
+Capstone Design Course in Biomedical Engineering
+3
+B M E 402
+Biomedical Engineering Capstone Design II
+3
+B M E 430
+Biological Interactions with Materials
+3
+Biomedical Engineering Area Technical Electives (see below) AND
+One Advanced B M E Technical Elective from any area (see complete list below)
+18
+Engineering Technical Elective: Any engineering course(s) from a degree-granting engineering program
+4
+2
+Total Credits
+52
+1
+Students transferring from other engineering majors may count their previous program's introduction to engineering course(s) here (
+CBE 150
+Introduction to Chemical Engineering
+,
+E C E 210
+Introductory Experience in Electrical Engineering
+,
+E C E/​COMP SCI  252
+Introduction to Computer Engineering
+,
+E M A 200
+Introduction to Aerospace Engineering
+,
+G L E 171
+Introduction to Geological Engineering
+,
+INTEREGR 170
+Design Practicum
+,
+I SY E 191
+The Practice of Industrial Engineering
+,
+M E 201
+Introduction to Mechanical Engineering
+,
+M S & E 260
+Materials Experience
+, and
+NAV SCI 301
+Naval Engineering
+).
+2
+It is highly recommended that students take
+E M A 201
+Statics
+instead of
+PHYSICS 201
+General Physics
+.
+E M A 201
+Statics
+is a requisite for
+E M A 303
+Mechanics of Materials
+and thus taking
+PHYSICS 201
+/
+PHYSICS 207
+General Physics
+alone is not recommended.
+3
+A course can only count towards either a student’s Science Elective or their Advanced Biology/Life Science elective. A single course cannot satisfy both requirements.
+4
+The number of credits in this area can range from 2 or more such that at least 2 credits are met here and 48 engineering credits are met overall. This number of credits depends on how students decide to fulfill various requirements when they enter or progress into program, and if they study abroad. Examples that may add additional credits include (and are not limited to): Taking
+PHYSICS 201
+General Physics
+instead of
+E M A 201
+Statics
+may add 3 credits. Transfer students are not required to take
+INTEREGR 170
+Design Practicum
+, which may add 3 credits. Students who study abroad may miss a design course which may add credit. Regardless of the choices made, all students must have at minimum 48 credits of engineering courses from degree-granting programs.
+InterEGR courses are not included in this category except
+INTEREGR 170
+Design Practicum
+.
+Only 3 credits of an engineering independent study may count (e.g.,
+B M E 399
+Independent Study
+,
+B M E 489
+Honors in Research
+,
+CBE 699
+Advanced Independent Studies
+, etc.) toward the 48 engineering credit count.
+Special topics courses must have prior approval of the B M E Curriculum Committee.
+Biomedical Engineering Area Technical Elective Requirements
+Choose area technical electives from one of the following areas below and at least one advanced B M E elective from any area as shown in the complete list below for a total of 18 credits.
+Introduction to engineering courses (
+CBE 150
+,
+E C E 210
+,
+E C E/​COMP SCI  252
+,
+E M A 200
+,
+G L E 171
+,
+INTEREGR 170
+,
+I SY E 191
+,
+M E 201
+,
+M S & E 260
+, and
+NAV SCI 301
+), seminar courses, and research credits cannot count in these areas. Special topics courses must have prior approval of the BME Curriculum Committee. All courses must be numbered 200 or higher.
+Bioinstrumentation and Medical Devices:
+Course List
+Code
+Title
+Credits
+Required Area Elective
+E C E 230
+Circuit Analysis
+4
+Area Electives in Bioinstrumentation
+11
+Choose from any ECE course, the courses below, and from the advanced BME electives in this area
+M E 445
+Mechatronics in Control & Product Realization
+3
+Advanced B M E Area Technical Electives in Bioinstrumentation and Medical Devices
+B M E/​E C E  462
+Medical Instrumentation
+3
+B M E/​E C E  463
+Computers in Medicine
+3
+B M E/​MED PHYS  535
+Introduction to Energy-Tissue Interactions
+3
+B M E 550
+Introduction to Biological and Medical Microsystems
+3
+B M E 556
+Systems Biology: Mammalian Signaling Networks
+3
+B M E 603
+Special Topics in Bioinstrumentation and Medical Devices
+1-3
+B M E 640
+Medical Devices Ecosystem: The Path to Product
+3
+Biomedical Imaging and Optics:
+Course List
+Code
+Title
+Credits
+Required Area Elective
+E C E 330
+Signals and Systems
+3
+Area Electives in Biomedical Imaging and Optics
+Choose from the following and from the advanced BME electives in this area
+12
+E C E 203
+Signals, Information, and Computation
+3
+E C E 204
+Data Science & Engineering
+3
+E C E 331
+Introduction to Random Signal Analysis and Statistics
+3
+E C E 431
+Digital Signal Processing
+3
+E C E/​COMP SCI  533
+Image Processing
+3
+B M E/​H ONCOL/​MED PHYS/​PHYSICS  501
+Radiation Physics and Dosimetry
+3
+B M E/​MED PHYS  566
+Physics of Radiotherapy
+3
+B M E/​MED PHYS  573
+Mathematical Methods in Medical Physics
+3
+B M E/​MED PHYS  580
+The Physics of Medical Imaging with Ionizing Radiation
+4
+N E 305
+Fundamentals of Nuclear Engineering
+3
+N E 408
+Ionizing Radiation
+3
+N E 427
+Nuclear Instrumentation Laboratory
+2
+Advanced B M E Area Technical Electives in Biomedical Imaging and Optics
+B M E/​MED PHYS  535
+Introduction to Energy-Tissue Interactions
+3
+B M E/​MED PHYS  578
+Non-Ionizing Diagnostic Imaging
+4
+B M E 604
+Special Topics in Biomedical Imaging and Optics
+1-3
+B M E/​MED PHYS/​PHMCOL-M/​PHYSICS/​RADIOL  619
+Microscopy of Life
+3
+B M E 651
+Biophotonics Laboratory
+3
+Biomechanics:
+Course List
+Code
+Title
+Credits
+Required Area Elective
+E M A 202
+Dynamics
+3
+Area Electives in Biomechanics
+Choose from any E M A or M E course, the courses below, and from the advanced B M E electives in this area
+12
+M S & E 350
+Introduction to Materials Science
+3
+or
+M S & E 351
+Materials Science-Structure and Property Relations in Solids
+M S & E/​CHEM  421
+Polymeric Materials
+3
+CBE 320
+Introductory Transport Phenomena
+4
+or
+B M E 330
+Engineering Principles of Molecules, Cells, and Tissues
+CBE 324
+Transport Phenomena Lab
+3
+Advanced B M E Area Technical Electives in Biomechanics
+B M E/​M E  414
+Orthopaedic Biomechanics - Design of Orthopaedic Implants
+3
+B M E/​M E  415
+Biomechanics of Human Movement
+3
+B M E/​M E  505
+Biofluidics
+3
+B M E/M E 516
+Finite Elements for Biological and Other Soft Materials
+3
+B M E/​MED PHYS  535
+Introduction to Energy-Tissue Interactions
+3
+B M E/​I SY E  564
+Occupational Ergonomics and Biomechanics
+3
+B M E/​M E  605
+Special Topics in Biomechanics
+1-3
+B M E/​M E  615
+Tissue Mechanics
+3
+B M E/​I SY E  662
+Design and Human Disability and Aging
+3
+Biomaterials, Cellular and Tissue Engineering:
+Course List
+Code
+Title
+Credits
+Required Area Elective
+B M E 330
+Engineering Principles of Molecules, Cells, and Tissues
+4
+or
+CBE 320
+Introductory Transport Phenomena
+Area Electives in Biomaterials, Cellular and Tissue Engineering
+Choose from any CBE or M S & E course, the courses below, and from the advanced B M E electives in this area
+11
+M E 417
+Transport Phenomena in Polymer Processing
+3
+M E 418
+Engineering Design with Polymers
+3
+B M E 511
+Tissue Engineering Laboratory
+1
+Advanced B M E Area Technical Electives in Biomaterials, Cellular and Tissue Engineering
+B M E/​M E  505
+Biofluidics
+3
+B M E 510
+Introduction to Tissue Engineering
+3
+B M E/​M E  516
+Finite Elements for Biological and Other Soft Materials
+3
+B M E 520
+Stem Cell Bioengineering
+3
+B M E 545
+Engineering Extracellular Matrices
+3
+B M E 550
+Introduction to Biological and Medical Microsystems
+3
+B M E 556
+Systems Biology: Mammalian Signaling Networks
+3
+B M E/​CBE  560
+Biochemical Engineering
+3
+B M E 606
+Special Topics in Biomaterials, Cellular and Tissue Engineering
+1-3
+B M E/​M E  615
+Tissue Mechanics
+3
+B M E/​MED PHYS/​PHMCOL-M/​PHYSICS/​RADIOL  619
+Microscopy of Life
+3
+One Advanced B M E Technical Elective from any area (complete list) - 1 course:
+Course List
+Code
+Title
+Credits
+Required 1 course
+3
+B M E/​M E  414
+Orthopaedic Biomechanics - Design of Orthopaedic Implants
+3
+B M E/​M E  415
+Biomechanics of Human Movement
+3
+B M E/​E C E  462
+Medical Instrumentation
+3
+B M E/​E C E  463
+Computers in Medicine
+3
+B M E/​M E  505
+Biofluidics
+3
+B M E 510
+Introduction to Tissue Engineering
+3
+B M E/​M E  516
+Finite Elements for Biological and Other Soft Materials
+3
+B M E 520
+Stem Cell Bioengineering
+3
+B M E/​MED PHYS  535
+Introduction to Energy-Tissue Interactions
+3
+B M E 545
+Engineering Extracellular Matrices
+3
+B M E 550
+Introduction to Biological and Medical Microsystems
+3
+B M E 556
+Systems Biology: Mammalian Signaling Networks
+3
+B M E/​CBE  560
+Biochemical Engineering
+3
+B M E/​I SY E  564
+Occupational Ergonomics and Biomechanics
+3
+B M E/​MED PHYS  578
+Non-Ionizing Diagnostic Imaging
+4
+B M E 603
+Special Topics in Bioinstrumentation and Medical Devices
+1-3
+B M E 604
+Special Topics in Biomedical Imaging and Optics
+1-3
+B M E/​M E  605
+Special Topics in Biomechanics
+1-3
+B M E 606
+Special Topics in Biomaterials, Cellular and Tissue Engineering
+1-3
+B M E/​M E  615
+Tissue Mechanics
+3
+B M E/​MED PHYS/​PHMCOL-M/​PHYSICS/​RADIOL  619
+Microscopy of Life
+3
+B M E 640
+Medical Devices Ecosystem: The Path to Product
+3
+B M E 651
+Biophotonics Laboratory
+3
+B M E/​I SY E  662
+Design and Human Disability and Aging
+3
+Honors in Undergraduate Research Program
+Qualified undergraduates may earn an Honors in Research designation on their transcript and diploma by completing 8 credits of undergraduate honors research, including a senior thesis. For more information about the program and the application form, visit:
+https://go.wisc.edu/bme-honors-application
+Learning Outcomes
+an ability to identify, formulate, and solve complex engineering problems by applying principles of engineering, science, and mathematics
+an ability to apply engineering design to produce solutions that meet specified needs with consideration of public health, safety, and welfare, as well as global, cultural, social, environmental, and economic factors
+an ability to communicate effectively with a range of audiences
+an ability to recognize ethical and professional responsibilities in engineering situations and make informed judgments, which must consider the impact of engineering solutions in global, economic, environmental, and societal contexts
+an ability to function effectively on a team whose members together provide leadership, create a collaborative and inclusive environment, establish goals, plan tasks, and meet objectives
+an ability to develop and conduct appropriate experimentation, analyze and interpret data, and use engineering judgment to draw conclusions
+an ability to acquire and apply new knowledge as needed, using appropriate learning strategies
+Four-Year Plan
+Sample Four-Year Plan
+First Year
+Fall
+Credits
+Spring
+Credits
+INTEREGR 170
+1
+3
+INTEREGR 170
+1
+3
+or Liberal Studies Elective
+Med
+or Liberal Studies Elective
+Med
+MATH 221
+5
+MATH 222
+4
+Engr Comm 1
+3
+E M A 201
+,
+PHYSICS 201
+, or
+PHYSICS 207
+2
+3
+CHEM 109
+(or CHEM 103 and CHEM 104)
+5
+CHEM 343
+3
+COMP SCI 200
+,
+220
+, or
+300
+3
+16
+Second Year
+Fall
+Credits
+Spring
+Credits
+B M E 200
+4
+2
+B M E 201
+3
+MATH 234
+4
+MATH 320
+or
+319
+3
+PHYSICS 202
+or
+208
+5
+E M A 303
+3
+Science Elective
+Med
+3
+Liberal Studies Elective
+3
+B M E 325
+,
+STAT 324
+, or
+STAT 431
+3
+Free-General Elective Credits
+Med
+2
+B M E 310
+5
+3
+17
+Third Year
+Fall
+Credits
+Spring
+Credits
+B M E 300
+4
+3
+Select one of the following options:
+5
+Select one of the following options:
+5
+B M E 301
+(3 cr) & Free-General Elective (2 cr)
+ZOOLOGY/​BIOLOGY  101
+&
+ZOOLOGY/​BIOLOGY  102
+ZOOLOGY/​BIOLOGY/​BOTANY  152
+Med
+ZOOLOGY/​BIOLOGY/​BOTANY  151
+Med
+BIOCORE 383
+&
+BIOCORE 384
+Med
+BIOCORE 381
+&
+BIOCORE 382
+(the first lab - 382 - is recommended not required)
+Med
+Liberal Studies Elective
+3
+Liberal Studies Elective
+3
+Free-Engineering Technical Elective
+2
+B M E 315
+5
+3
+B M E 430
+5
+3
+Area-Required Engineering Technical Elective
+3
+Area-Engineering Technical Elective
+3
+17
+16
+Fourth Year
+Fall
+Credits
+Spring
+Credits
+B M E 400
+3
+B M E 402
+4
+3
+Select one of the following options:
+5
+Advanced Biology/Life Science Elective
+3
+ANAT&PHY 335
+Liberal Studies Elective
+Med
+3
+BIOCORE 485
+&
+BIOCORE 486
+Advanced Biomedical Engineering Technical Elective
+3
+Area-Engineering Technical Elective
+3
+Area-Engineering Technical Elective
+3
+Area-Engineering Technical Elective
+3
+14
+15
+Total Credits 128
+Footnotes
+Med
+These courses are identified as requirements for most medical schools and are included within the 128 degree credits. Students not wishing to attend medical school may choose any of the listed options. Choosing other options will affect the total number of credits.
+Medical schools have varying requirements. Liberal studies electives, free-general electives, and science electives can often be used to satisfy these.
+Check requirements early
+and start planning during your first year. For example: science elective and free elective for
+CHEM 345
+and
+CHEM 344
+; liberal studies electives for psychology, sociology, English and writing; advanced life science for biochemistry; engineering technical free elective for research; and one of the recommended biology sequences (noted with Med) taken earlier than shown. A good resource is:
+http://prehealth.wisc.edu/
+.
+1
+INTEREGR 170
+Design Practicum
+is required only for students directly admitted to B M E as freshmen and counts toward the 48 engineering credits. It can be taken in the fall or the spring semester.
+2
+It is highly recommended that students take
+E M A 201
+Statics
+instead of
+PHYSICS 201
+General Physics
+.
+E M A 201
+Statics
+is a requisite for
+E M A 303
+and thus taking
+PHYSICS 201
+/
+PHYSICS 207
+General Physics
+alone is not recommended.
+3
+It is recommended that students needing additional core course options for progression take computer sciences in the first year. Additionally,
+STAT 324
+Introduction to Statistics for Science and Engineering
+counts as a science core course.
+B M E 325
+Applied Statistics for Biomedical Engineers
+is not a science core course, but is preferred.
+B M E 325
+is open to first year students.
+MATH/​STAT  431
+Introduction to the Theory of Probability
+is only recommended for students interested in a math certificate or second major.
+4
+Students who are admitted late to the program and/or students who take part in another experience (such as co-op and/or study abroad), missing
+B M E 200
+Biomedical Engineering Design
+or
+B M E 300
+Biomedical Engineering Design and Leadership
+, or students who may graduate early missing
+B M E 402
+Biomedical Engineering Capstone Design II
+on a rare approved exception, may substitute for these courses for the semester they are not in the program or at UW-Madison. Students in these situations must still take four of the six BME design courses.
+Approved substitutions include:
+B M E 1
+Cooperative Education Program
+, engineering research credit, or any course numbered 200 or above additional engineering technical elective lab or design experience.
+For more information on the unique design sequence see:
+http://bmedesign.engr.wisc.edu/about/
+.
+5
+The three core courses are all required:
+B M E 310
+Bioinstrumentation
+,
+B M E 315
+Biomechanics
+,
+B M E 430
+Biological Interactions with Materials
+, but they can be taken in any order. It is recommended that students take the one in their track of interest first, or as early as possible.
+Advising and Careers
+Advising
+Every College of Engineering undergraduate has an assigned
+academic advisor
+.
+Academic advisors support and coach students through their transition to college and their academic program all the way through graduation
+.
+Advisors
+help students navigate the highly structured engineering curricula
+and course sequencing,
+working with
+them
+to
+select courses each semester.
+When facing a challenge or making a plan toward a goal, students can start with their academic advisor. There are many outstanding resources at UW
+–
+Madison, and academic advisors are trained to help students navigate these resources. Advisors not only inform students about the various resources, but they help reduce the barriers between students and campus resources to help students feel empowered to pursue their goals and communicate their needs.
+Students can find their assigned advisor in their
+MyUW
+Student Center.
+Engineering Career Services
+(ECS) assists students in
+finding
+work-based learning experiences such as co-ops and summer
+internships,
+exploring
+and applying to graduate or professional school,
+and finding full-time professional employment.
+ECS offers two large career fairs per year, assists students with resume building and developing interviewing skills, hosts skill-building workshops, and meets one-on-one with students to discuss offer negotiations.
+Students are encouraged to engage with the ECS office early in their academic careers. For more information on ECS programs and workshops, visit:
+https://ecs.wisc.edu
+.
+Accreditation
+Accredited by the Engineering Accreditation Commission of
+ABET
+, https://www.abet.org, under the commission's General Criteria and Program Criteria for Bioengineering and Biomedical and Similarly Named Engineering Programs.
+Program Educational Objectives for the Bachelor of Science in Biomedical Engineering
+We recognize that our graduates will choose to use the knowledge and skills that they have acquired during their undergraduate years to pursue a wide variety of career and life goals, and we encourage this diversity of paths. Whatever path graduates choose, be it a job, postgraduate education, or volunteer service, be it in engineering or another field, we have for our graduates the following objectives, that they will:
+continue to exhibit strong skills in problem solving, leadership, teamwork and communication;
+use these skills to contribute to their communities;
+make thoughtful, well-informed career choices;
+demonstrate a continuing commitment to and interest in their own and others’ education
+Note: Undergraduate Student Outcomes, number of degrees conferred, and enrollment data are made publicly available at the
+Biomedical Engineering Undergraduate Program website
+. (In this Guide, the program's Student Outcomes are available through the "Learning Outcomes" tab.)

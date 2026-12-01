@@ -1,0 +1,21 @@
+Application Management
+OCU Application Landing Page — paste into the Slate portal/page content block.
+ Brand colors are set once below in .ocu-apply; swap in the official OCU hex values if they differ.
+Apply to Ohio Christian University
+Thank you for your interest in OCU — we're glad you're here! Create an account and start your application so we can get to know you. First, choose the path that fits you best.
+Middle/High School Students
+Dual Enrollment / College Credit Plus
+For current middle/high school students (grades 7 - 12) who want to earn college credit through Trailblazer Academy while completing their high school diploma.
+On Campus
+Undergraduate
+For students under 23 who want to take undergraduate courses at OCU, full-time or part-time, as a first-time freshman, transfer, or returning student.
+Point this at the on-campus application (or remove if the account form sits below this block)
+100% Online
+Online, Adult & Graduate Studies
+More than 45 associate, bachelor's, and master's degrees in an accelerated format designed for busy adults — every class fully online.
+Returning users:
+To complete your application:
+Log in
+First-time users:
+To start your application:
+Create an account

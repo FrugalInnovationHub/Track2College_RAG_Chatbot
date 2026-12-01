@@ -1,0 +1,49 @@
+START THE_CONTENT
+Our students are prepared for careers in the computing industry and for advanced study in Computer Science.
+Computer Science covers a wide range of topics, such as programming and programming languages, data structures and algorithms, assembly language, computer architecture, networking, operating systems, compilers, software engineering, and more. Graduates are prepared for both careers in the computing industry and for advanced study in Computer Science. Students have the opportunity to participate in funded research projects, including those conducted in the Emerging Analytics Center at UA Little Rock.
+Apply
+Visit
+Scholarships
+Curriculum
+In-Person
+Online
+Degrees
+Computer Science, A.S.
+Computer Science, B.S.
+Computer Science, GAME, B.S.
+Undergraduate Certificates
+Certificates
+Computer Science Certificate of Proficiency
+Advanced Software Development Technical Certificate
+Game Design and Development Advanced Technical Certificate
+Game Design and Development Certificate of Proficiency
+Minors
+Computer Science Minor
+Graduate Degrees
+Graduate Certificates
+Request Information
+Request more information about the Computer Science program at UA Little Rock.
+Career Opportunities for Computer Science Students
+Career Opportunities
+Computer Programmer
+Computer Software Engineer
+Computer Systems Analyst
+Database Administrator
+Machine Learning Software Engineer
+Security Analyst
+Potential Employers
+Acxiom
+Dillard’s Technology
+First Orion
+FIS
+Mainstream Technologies
+<div class="module full-width fixed-width-padding academic-program-video-container bg-white">
+ <div class="fixed-width academic-program-video-intro">
+ <h2 class="text-center">Learn More About Art at UA Little Rock</h2>
+ </div>
+ <div class="fixed-width academic-program-video text-center">https://www.youtube.com/watch?v=8camfd0bINI</div>
+</div>
+Learn more about the Computer Science program
+<div class="post-category">View more stories in </div>
+ <div class="fixed-width post-tags"><span class="tags-title"><strong>Tags:</strong></span></div>
+END THE_CONTENT

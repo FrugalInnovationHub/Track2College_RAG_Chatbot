@@ -1,0 +1,110 @@
+BEGIN: IMPACT AREA
+NOTE: Image Alt, and Image Src are dynamic.
+NOTE: Base Required Image
+NOTE: Overlay Title, Overlay Subheading, and Link Text are dynamic.
+Admissions and
+Aid
+IF: NO Caption - Use PAGE TITLE Field
+IF: Overlay Box
+WYSIWYG
+Your Someday is Now.
+Explore the programs Husson University has to offer, take a
+virtual tour
+, or schedule an in-person visit.
+Programs
+Visit Options
+For information about our fully
+Online
+programs,
+follow this link.
+END IF: Overlay Content
+END IF: Optional Caption
+END: IMPACT AREA
+Our graduates are career-ready from day one. We make this happen by introducing hands-on learning early, guided by faculty who have practiced in the field. From healthcare simulation labs to audio engineering studios, our students participate in real-world scenarios, training them for future careers.
+Take the first step toward an exceptional educational journey by exploring the opportunities at Husson University. Our Admissions and Financial Aid team is ready to assist you throughout the process and help you embark on a path of growth, discovery, and success. Join us and discover your potential as a Husson Eagle!
+Request Info
+Apply Now
+Net Price Calculator
+BEGIN: Infographics
+Proof is in the numbers
+99%
+of students receive financial aid
+16:1
+Student-to-Faculty Ratio
+29%
+of students are the first generation in their family to go to college
+97%
+of students are employed or in graduate school within one year of graduation
+END: Infographics
+Undergraduate Admissions
+Transfer
+International
+Veterans
+Early College Access Program (ECAP)
+Tuition and Costs
+Schedule a Visit
+Meet with a Counselor on the Road
+Visit Undergraduate Admissions
+Graduate Admissions
+Programs
+Schedule a Visit
+Visit Graduate Admissions
+Financial Aid
+Scholarships
+Net Price Calculator
+Tuition and Costs
+Sample Tuition and Costs
+Visit Financial Aid
+Additional Information
+BEGIN: Accordion Item Control Example
+NOTE: CMS SETUP: IF SECTION TITLE, CHANGE ROW ITEM H2's to H3. THE CSS STYLES FOR THESE NEED TO BE THE SAME.
+NOTE: ARIA Controls attribute, ID attribute, and Accordion Title are dynamic.
+Visiting Information
+END: Accordion Item Control Example
+BEGIN: Accordion Item Content Example
+NOTE: ARIA Labelledby attribute must match ID attribute in Item Control, ID attribute must match ARIA Controls attribute in Tab Control. Reuse Item Control Title for H2.
+Visit Husson
+Maps/Directions
+Transportation and Accommodations
+About Bangor, Maine
+Open House
+END: Accordion Item Content Example
+BEGIN: Accordion Item Control Example
+NOTE: CMS SETUP: IF SECTION TITLE, CHANGE ROW ITEM H2's to H3. THE CSS STYLES FOR THESE NEED TO BE THE SAME.
+NOTE: ARIA Controls attribute, ID attribute, and Accordion Title are dynamic.
+SAT AND ACT SUBMISSION POLICY
+END: Accordion Item Control Example
+BEGIN: Accordion Item Content Example
+NOTE: ARIA Labelledby attribute must match ID attribute in Item Control, ID attribute must match ARIA Controls attribute in Tab Control. Reuse Item Control Title for H2.
+Husson University is test optional and will not require the submission of SAT or ACT scores to apply for admission. Please
+click here
+for additional information.
+END: Accordion Item Content Example
+BEGIN: Accordion Item Control Example
+NOTE: CMS SETUP: IF SECTION TITLE, CHANGE ROW ITEM H2's to H3. THE CSS STYLES FOR THESE NEED TO BE THE SAME.
+NOTE: ARIA Controls attribute, ID attribute, and Accordion Title are dynamic.
+Admissions FAQ
+END: Accordion Item Control Example
+BEGIN: Accordion Item Content Example
+NOTE: ARIA Labelledby attribute must match ID attribute in Item Control, ID attribute must match ARIA Controls attribute in Tab Control. Reuse Item Control Title for H2.
+Get quick answers to common questions about admissions and the application process by checking out our
+Admissions FAQ page
+.
+END: Accordion Item Content Example
+Student Testimonials
+Hear it from Eagles
+Get to know Husson from those who know it best - our students! You'll quickly find that we welcome people from all walks of life and that Eagles would choose Husson over and over again.
+Play Christian Video
+Why did you choose Husson?
+Christian
+Play Mara Video
+Why did you choose Husson?
+Mara
+Play Wegahta Video
+Why did you choose Husson?
+Wegahta
+Your Someday
+is Now
+At Husson University, we believe in the transformative power of education and the opportunities it brings. Our Admissions department is here to guide you through the exciting journey of becoming a part of our vibrant community. Whether you're a high school student planning your future or a transfer student seeking new horizons, we're dedicated to helping you every step of the way.
+Apply Now
+Request Information

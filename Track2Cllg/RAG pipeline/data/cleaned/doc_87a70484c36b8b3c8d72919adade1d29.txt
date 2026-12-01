@@ -1,0 +1,273 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-rutgers-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--230--full.html.twig
+ ▪️ node--230.html.twig
+ ✅ node--alternative-home--full.html.twig
+ ▪️ node--alternative-home.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--alternative-home--full.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--title--alternative-home.html.twig
+ ✅ field--node--title.html.twig
+ ▪️ field--node--alternative-home.html.twig
+ ▪️ field--title.html.twig
+ ▪️ field--string.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/rutgers_custom/templates/field/field--node--title.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/rutgers_custom/templates/field/field--node--title.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-singleton--alternative-home.html.twig
+ ✅ field--node--field-singleton.html.twig
+ ▪️ field--node--alternative-home.html.twig
+ ▪️ field--field-singleton.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--full-width-hero--default.html.twig
+ ▪️ paragraph--alternative-home--full-width-hero.html.twig
+ ▪️ paragraph--full-width-hero--default.html.twig
+ ✅ paragraph--full-width-hero.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--full-width-hero.html.twig'
+f--field f--ambient-video
+Undergraduate Admissions
+f--field f--page-title
+c--component c--full-width-hero
+cc--component-container cc--full-width-hero
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--full-width-hero.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-ah-alternative-components--alternative-home.html.twig
+ ▪️ field--node--field-ah-alternative-components.html.twig
+ ▪️ field--node--alternative-home.html.twig
+ ▪️ field--field-ah-alternative-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--promo-50-50--default.html.twig
+ ▪️ paragraph--alternative-home--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+It All Starts Right Here
+f--field f--section-title
+Standing among the nation’s leading research universities, Rutgers is acclaimed for the excellent achievements of our people and for their contributions to society in the pursuit of education, research, and health care. No matter what your path, Rutgers opens the door to a bright future.
+f--field f--description
+How to Apply
+f--field f--link
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--promo-50-50--default.html.twig
+ ▪️ paragraph--alternative-home--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+Visit Rutgers
+f--field f--section-title
+As The State University of New Jersey, Rutgers makes its presence known throughout the Garden State with three regional campuses offering their own distinct personality and collegiate environment.
+f--field f--description
+Discover Rutgers–Camden
+f--field f--link
+Discover Rutgers–Newark
+f--field f--link
+Discover Rutgers–New Brunswick
+f--field f--link
+c--component c--cta-link-list
+cc--component-container cc--cta-link-list
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--promo-50-50--default.html.twig
+ ▪️ paragraph--alternative-home--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+Important Dates and Deadlines
+f--field f--section-title
+October 1: First-Year and Transfer (Spring Semester)
+November 1: First-Year Early Action (Fall Semester)
+December 1: First-Year Regular Decision (Fall Semester)
+January 15: Free Application for Federal Student Aid (FAFSA) Priority Filing Deadline for Rutgers Students
+February 1: Transfer (Fall Semester)
+f--field f--description
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--promo-50-50--default.html.twig
+ ▪️ paragraph--alternative-home--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+Paying for Rutgers
+f--field f--section-title
+Rutgers remains committed to accessibility and affordability, as quality education should be within reach of all admitted students. We offer a range of financial aid options, scholarships, and support services to help students and families manage the cost of a Rutgers education.
+f--field f--description
+Tuition and Fees
+f--field f--link
+Explore Financial Aid Opportunities
+f--field f--link
+Explore Scholarships
+f--field f--link
+c--component c--cta-link-list
+cc--component-container cc--cta-link-list
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--promo-50-50--default.html.twig
+ ▪️ paragraph--alternative-home--promo-50-50.html.twig
+ ▪️ paragraph--promo-50-50--default.html.twig
+ ✅ paragraph--promo-50-50.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+Middle States Accreditation
+f--field f--section-title
+Rutgers University is accredited by the
+Middle States Commission on Higher Education (MSCHE)
+. MSCHE is the regional accreditation authority for the mid-Atlantic region of the United States and is one of six regional accrediting bodies in the United States for four-year institutions. The goal of accreditation is to ensure that institutions of higher education meet acceptable levels of quality approved by Middle States member institutions.
+f--field f--description
+Learn more about Rutgers’ accreditation
+f--field f--link
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+f--field f--image
+c--component c--promo-50-50
+cc--component-container cc--promo-50-50
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--promo-50-50.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--descriptive-links--default.html.twig
+ ▪️ paragraph--alternative-home--descriptive-links.html.twig
+ ▪️ paragraph--descriptive-links--default.html.twig
+ ✅ paragraph--descriptive-links.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+Still Have Questions?
+f--field f--section-title
+We have answers. Take the next step.
+f--field f--description
+Request Information
+f--field f--link
+Contact Us
+f--field f--link
+FAQ
+f--field f--link
+c--component c--descriptive-links
+cc--component-container cc--descriptive-links
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--alternative-home--descriptive-links--default.html.twig
+ ▪️ paragraph--alternative-home--descriptive-links.html.twig
+ ▪️ paragraph--descriptive-links--default.html.twig
+ ✅ paragraph--descriptive-links.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+Upcoming Events
+f--field f--section-title
+f--field f--description
+All Events
+f--field f--link
+c--component c--descriptive-links
+cc--component-container cc--descriptive-links
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--descriptive-links.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--alternative-home--full.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'

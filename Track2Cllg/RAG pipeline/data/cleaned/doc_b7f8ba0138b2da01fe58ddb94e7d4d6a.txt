@@ -1,0 +1,154 @@
+<link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
+<link href="/admissions/assets/calendly.css" rel="stylesheet" />
+ <![CDATA[<script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript"></script>]]>
+Find Your Admissions Specialist
+Every future Aggie has one admissions specialist assigned to them.
+Which type of student are you?
+Change student type
+First-Year
+First-year students have not attended a college or university before, not counting concurrent enrollment.
+Transfer
+Transfer students have earned college credit after graduating from high school.
+Returning
+Returning students attended USU, did not graduate, and have been away for more than three years.
+Concurrent Enrollment
+Concurrent enrollment students want to take USU courses while still in high school, or are taking them now and plan to finish an undergraduate degree at USU.
+Graduate
+Graduate students have completed a bachelor's degree and are pursuing a master's or doctoral degree.
+International
+International students live outside the United States, including US citizens living abroad.
+Home School
+Home school students completed their secondary education at home or through a home school organization.
+Non-Degree
+Non-degree students take courses for personal development or to transfer elsewhere, without pursuing a USU degree.
+Certificate
+Certificate students are pursuing an undergraduate, graduate, technical education, or microcredential certificate.
+Your state or territory
+Select a state
+Alabama
+Alaska
+American Samoa
+Arizona
+Arkansas
+Armed Forces Americas
+Armed Forces Europe
+Armed Forces Pacific
+California
+Canal Zone
+Colorado
+Connecticut
+Delaware
+District of Columbia
+Florida
+Georgia
+Guam
+Hawaii
+Idaho
+Illinois
+Indiana
+Iowa
+Kansas
+Kentucky
+Louisiana
+Maine
+Marshall Islands
+Maryland
+Massachusetts
+Michigan
+Micronesia
+Minnesota
+Mississippi
+Missouri
+Montana
+Nebraska
+Nevada
+New Hampshire
+New Jersey
+New Mexico
+New York
+North Carolina
+North Dakota
+Northern Mariana Islands
+Ohio
+Oklahoma
+Oregon
+Palau
+Pennsylvania
+Puerto Rico
+Rhode Island
+South Carolina
+South Dakota
+Tennessee
+Texas
+U.S. Minor Outlying Islands
+U.S. Virgin Islands
+Utah
+Vermont
+Virginia
+Washington
+West Virginia
+Wisconsin
+Wyoming
+Your Utah county
+Select a county
+Beaver County
+Box Elder County
+Cache County
+Carbon County
+Daggett County
+Davis County
+Duchesne County
+Emery County
+Garfield County
+Grand County
+Iron County
+Juab County
+Kane County
+Millard County
+Morgan County
+Piute County
+Rich County
+Salt Lake County
+San Juan County
+Sanpete County
+Sevier County
+Summit County
+Tooele County
+Uintah County
+Utah County
+Wasatch County
+Washington County
+Wayne County
+Weber County
+Your ZIP code
+Required
+Five digits. U.S. ZIP only.
+Use my state instead
+I live outside the U.S.
+How to Reach Us
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-map-marker-alt fa-stack-1x text-primary"></i>
+Location:
+0160 Old Main Hill
+TSC 102
+Logan, UT 84322-0160
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-phone fa-stack-1x text-primary"></i>
+Phone:
+1-800-488-8108
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-print fa-stack-1x text-primary"></i>
+Fax:
+435-797-3708
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-envelope fa-stack-1x text-primary"></i>
+Email:
+admit@usu.edu
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-file fa-stack-1x text-primary"></i>
+Request Info
+Submit Request
+<i class="fas fa-circle fa-stack-2x text-white"></i>
+<i class="fas fa-user fa-stack-1x text-primary"></i>
+Admissions Staff
+Directory

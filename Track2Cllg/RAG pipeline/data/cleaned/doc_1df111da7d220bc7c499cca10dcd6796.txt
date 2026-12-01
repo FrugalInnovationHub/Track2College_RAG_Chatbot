@@ -1,0 +1,139 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Admissions & Financial Aid
+Next level opportunities start here.
+Admissions
+Begin your journey with us.
+COLLEGE OF
+CHIROPRACTIC
+Make a difference in healthcare and start working towards a Doctor of Chiropractic degree today.
+COLLEGE OF
+HEALTH SCIENCES
+Our College of Health Sciences offers undergraduate and graduate degrees across multiple fields of study.
+Step 1: Learn About CUKC
+Step 2: Schedule a Tour
+Step 3: Connect with an Advisor
+Step 4: Apply to CUKC
+Changes to Federal Loans take effect July 1, 2026. Learn More Today!
+Be The Difference
+At CUKC, we pride ourselves on being a small, private university dedicated to chiropractic and the health sciences. With a tight-knit community, and personalized attention from faculty, we provide an exceptional learning environment that fosters growth, innovation, and success.
+Discover the transformative power of a Cleveland University-Kansas City education. Join us and become the difference in healthcare. Apply now and embark on a journey that will shape your future and empower you to make a lasting impact on the lives of others.
+Scholarships Available
+Student to Faculty Ratio
+Start Dates per year
+Financial Aid
+We have a solution for you.
+GRADUATE AID
+Don’t let financial concerns disrupt your dreams. Apply now and unlock a world of possibilities in the chiropractic and health sciences fields.
+UNDERGRADUATE AID
+At CUKC, we offer a range of financial aid solutions for our undergraduate population, ensuring that all students have access to the support they need.
+Step 1: Apply for Admission
+Step 2: Complete FAFSA
+Step 3: Apply for cukc Scholarships
+*Students are responsible for notifying the University about any change of address.
+*Online courses at Cleveland University-Kansas City are not available to students located in California.
+VETERANS
+BENEFITS
+At CUKC, we honor and value the sacrifices made by our veterans. We are committed to providing the necessary support to help you achieve your academic and professional goals. Join our inclusive and supportive community, where you can receive exceptional education, hands-on training, and the financial assistance you need to succeed.
+Take advantage of the financial aid programs, including the G.I. Bill® and the Yellow Ribbon Program, at Cleveland University-Kansas City. Start your journey with us, and open doors to endless opportunities in the healthcare field. Apply now and let us support you in reaching new heights in your career.
+<div class="navbar-bottom">
+ <div class="container">
+ <div class="row">
+ <div class="footer_address col-lg-4 col-md-6 col-sm-12">
+ <img src="https://www.cleveland.edu/wp-content/uploads/2019/02/logo-footer.png" alt="white CUKC logo">
+ <p><p>10850 Lowell Avenue<br />
+Overland Park, KS 66210<br />
+<a style="padding-left: 0px;" href="tel:1-800-467-2252">(800) 467-2252</a></p>
+</p>
+ <a href="https://www.cleveland.edu/about-us/contact-cleveland/" class = "footer_contact">Contact Us <i class="fas fa-angle-double-right"></i></a>
+ <div class ="footer_links">
+ <a href="https://www.facebook.com/clevelandunivkc" target="_blank"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+ <a href="https://instagram.com/clevelandunivkc/" target="_blank"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+ <a href="https://twitter.com/ClevelandUnivKC" target="_blank"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+ </div>
+ </div>
+ <div class="footer_links col-lg-4 col-md-6 col-sm-12 pt-0">
+ 
+ <p>I'd like to</p>
+ <ul>
+ <li><a href="https://www.cleveland.edu/alumni/cleveland-foundation-giving/annual-giving-fund" data-page-name="Annual Giving Fund">Give</a></li>
+ <li><a href="https://shop.cleveland.edu" target="_blank" data-page-name="Shop CUKC Merch">Shop CUKC Merch</a></li>
+ <li><a href="https://www.cleveland.edu/alumni-events/send-a-student" data-page-name="Send A Student">Refer a Student</a></li> 
+ <li><a href="https://www.cleveland.edu/alumni/request-transcript" data-page-name="Request Transcript">Request my Transcript</a></li>
+ <li><a href="https://www.cleveland.edu/campus-life/it-support-help-desk" data-page-name="IT Support Desk">IT Support Desk</a></li>
+ </ul>
+ </div>
+ <div align="left" class="footer_health col-lg-4 col-md-12">
+ <h3>CHIROPRACTIC HEALTH CENTER</h3>
+ <p>Offering affordable chiropractic and wellness care to the community.</p>
+ <a href="https://chirohealthkc.com/" target="_blank">Schedule an Appointment <i class="fas fa-angle-double-right"></i></a>
+ </div>
+ </div>
+ </div>
+ <div class="footer_copyright container-fluid">
+ <div class="container">
+ <div class="row">
+ <div align="" class="col-md-9">
+ <ul>
+ 
+ <li>
+ <a href="https://www.cleveland.edu/about-us/employment" data-page-name="Employment">Employment</a>
+ </li>
+ <li>
+ <a href="https://www.cleveland.edu/privacy-policy" data-page-name="Privacy Policy">Privacy Policy</a>
+ </li>
+ <li>
+ <a href="https://www.cleveland.edu/terms-of-use" data-page-name="Term of Use">Terms of Use</a>
+ </li>
+ <li>
+ <a href="https://www.cleveland.edu/terms-of-sale" data-page-name="Terms of Sale">Terms of Sale</a>
+ </li>
+ <li>
+ <a href="https://www.cleveland.edu/about-us/consumer-information" target="" title="Consumer Information">Consumer Information</a>
+ </li> 
+ <li>
+ <a href="#" data-toggle="collapse" data-target="#nondiscrimination" aria-expanded="false" aria-controls="nondiscrimination" title="Nondiscrimination-statement">
+ Nondiscriminatory Policy
+ <img class = "caret" src = "https://www.cleveland.edu/wp-content/uploads/2023/07/Caret_white.svg" width = "12px" height="16px" style="margin-bottom:0px;" alt="click to rotate">
+ </a> 
+ </li> 
+ </ul>
+ <div id="nondiscrimination" class="collapse" style="padding:20px">
+ <p>Cleveland University-Kansas City believes in the principle and practice of equal employment opportunity and equal educational opportunity. The University does not discriminate on the basis of race, color, religion, age, national origin, ancestry, gender, sexual orientation or preference, disability, pregnancy, Vietnam-era or other military status, or any other legally protected status in its admission, treatment, and evaluation of students or in its hiring, supervision, evaluation, placement, training or promotion of employees.</p>
+<p>
+The University has designated the academic dean to coordinate this institution’s efforts to comply with the regulations implementing Title VI, Title VII, Title IX, Section 504, Americans with Disabilities Act, and the Age Discrimination Act. Persons may also contact the Assistant Secretary for Civil Rights, U.S. Department of Education, in Washington, D.C.
+</p>
+<p>
+This policy applies in all matters, including admission and education of students; availability of student loans, grants, scholarships, and job opportunities; employment and promotion of teaching and non-teaching personnel; and student and faculty housing situated on-premises owned or occupied by the University.</p>
+<a href = "https://www.cleveland.edu/wp-content/uploads/2021/11/Non-Discrim-Anti-Harassment-Policies-2020.pdf" target="_blank" style="color:#fff; text-decoration:underline;"> Non-discrimination, Anti-harassment and Sexual Harassment Policies</a> 
+</div>
+ </div>
+ <div align="" class="col-md-3">
+ <p>© 2008-2025 Cleveland University-Kansas City</p>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+</footer>
+Call Us
+Request Information
+Start of Async HubSpot Analytics Code
+End of Async HubSpot Analytics Code
+ShiftNav #shiftnav-main
+× Close Panel
+/.shiftnav-inner
+/.shiftnav #shiftnav-main
+JS
+<script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+Scripts
+<script type="text/javascript">
+ jQuery(function($) {
+
+ var nav = responsiveNav(".nav-collapse", {
+ customToggle: "#menu-toggle"
+ });
+
+ });
+ </script>

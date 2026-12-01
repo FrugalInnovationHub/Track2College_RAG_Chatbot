@@ -1,0 +1,6 @@
+Re-Enrollment Application
+f--field f--sub-title
+If you’ve previously enrolled in a Rutgers undergraduate degree program (other than the School of Health Professions) and wish to return to undergraduate courses, use the Re-Enrollment Application.
+f--field f--description
+Re-Enroll
+f--field f--link

@@ -1,0 +1,379 @@
+Contact Directory
+hidden widget 377-2d23b2e
+advanced-sidebar-menu/core-template
+About Us
+Alumni
+Center for Faith and Spirituality
+Contact Directory
+Contact Us
+Department and Services
+Dignity, Mercy, and Solidarity
+Giving
+Strategic Plan
+Why SJC
+End .child-sidebar-menu
+End .parent-sidebar-menu
+BEGIN SCRIPT
+Search by Name
+GO
+OR Browse by Department
+ABSN
+Academic Affairs
+Admissions
+Alfond Center
+Aquatics
+Athletics
+Athletics - Club Sports
+Baggot Street Cafe
+Brand Studio - Marketing
+Business Administration
+Campus Life
+Campus Min. & Mercy Cen.
+Campus Safety
+Campus Services
+Campus Store
+Counseling Services
+Criminal Justice
+Education
+English
+Events
+Facilities/Maintenance
+Faculty
+Finance & Administration
+Financial Aid
+Fine Arts
+Grounds Maintenance
+GRSTEM Grant
+Health & Wellness Center
+History & Political Sci
+Housekeeping
+HRSA Grant
+Human Resources
+Information Technology
+Institutional Advancement
+Integrative Aging Inst.
+Library, Wellehan
+Mathematics
+Nursing
+Online Admissions
+Online Advising
+Online Business Admin
+Online Education
+Online General Studies
+Online Health Admin
+Online Nursing
+Online Social Work
+Online Theology
+Pearson's Cafe
+Philosophy
+President's Office
+Psychology
+PT Hourly-NSF NOYCE
+Registrar's Office
+Sciences
+Social Work
+Sport/Exercise Science
+Student Financial Svcs
+Tech-Enhanced Instruction
+The Academic Center
+Theology
+Treasurer's Office
+OR Browse by Letter
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+END SCRIPT
+Academic Center for Excellence (ACE) – Access and Accommodations
+Harold Alfond Hall
+hidden widget 9791-10f008c
+hidden widget 9791-30d4a49
+askace@sjcme.edu
+hidden widget 9791-67320a6
+Academic Dean’s Office
+Harold Alfond Hall
+207-893-6643
+hidden widget 388-30d4a49
+academics@sjcme.edu
+hidden widget 388-67320a6
+Admissions – Campus Undergraduate
+Saint George Hall
+207-893-7746
+800-338-7057
+admissions@sjcme.edu
+hidden widget 394-67320a6
+Admissions – Online Undergraduate and Graduate
+Putnam Hall
+207-893-7841
+800-752-4723
+onlineadmissions@sjcme.edu
+hidden widget 395-67320a6
+Alfond Recreation Center
+Harold Alfond Center
+207-893-6650
+hidden widget 396-30d4a49
+alfondcenter@sjcme.edu
+hidden widget 396-67320a6
+Alumni
+Xavier Hall
+207-893-7890
+hidden widget 397-30d4a49
+alumni@sjcme.edu
+hidden widget 397-67320a6
+Aquatics
+Harold Alfond Center
+207-893-7551
+207-893-6669
+sjcaquatics@sjcme.edu
+hidden widget 398-67320a6
+Archives
+Heffernan Center
+Sr. Mary George O’Toole
+207-893-7708
+hidden widget 399-30d4a49
+hidden widget 399-1a282c9
+hidden widget 399-67320a6
+Athletics
+Harold Alfond Center
+207-893-6674
+hidden widget 401-30d4a49
+athleticwork@sjcme.edu
+hidden widget 401-67320a6
+Brand Studio
+Scully Hall
+207-893-7644
+hidden widget 402-30d4a49
+brandstudio@sjcme.edu
+hidden widget 402-67320a6
+Campus Ministry (Mercy Center)
+Heffernan Center (second floor)
+207-893-7794
+hidden widget 403-30d4a49
+mercy@sjcme.edu
+hidden widget 403-67320a6
+Campus Safety Administration
+201A Feeney Hall
+207-893-6686
+hidden widget 404-30d4a49
+bchaddock@sjcme.edu
+hidden widget 404-67320a6
+Campus Safety Operations
+102 Standish Hall
+207-893-6687
+hidden widget 405-30d4a49
+sjcsecurity@sjcme.edu
+hidden widget 405-67320a6
+Campus Store
+Harold Alfond Center
+207-893-6653
+hidden widget 407-30d4a49
+campusstore@sjcme.edu
+hidden widget 407-67320a6
+Career Studio
+Harold Alfond Hall
+207-893-7563
+hidden widget 406-30d4a49
+careerstudio@sjcme.edu
+hidden widget 406-67320a6
+Community-Based Learning
+Harold Alfond Hall
+207-893-7789
+hidden widget 408-30d4a49
+cbl@sjcme.edu
+hidden widget 408-67320a6
+Corporate Relations
+Xavier Hall
+207-893-7890
+hidden widget 409-30d4a49
+corporate@sjcme.edu
+hidden widget 409-67320a6
+Counseling Center
+Putnam Hall
+207-893-6631
+hidden widget 411-30d4a49
+counselingcenter@sjcme.edu
+hidden widget 411-67320a6
+Dining (Pearson’s Cafe)
+Mercy Hall
+207-893-6680
+hidden widget 412-30d4a49
+pearsonscafe@sjcme.edu
+hidden widget 412-67320a6
+Event Services
+Xavier Hall
+207-893-6617
+hidden widget 414-30d4a49
+events@sjcme.edu
+hidden widget 414-67320a6
+Facilities and Housekeeping
+Service Building
+207-893-6620
+hidden widget 415-30d4a49
+workorder@sjcme.edu
+hidden widget 415-67320a6
+Financial Aid
+Scully Hall
+207-893-6612
+800-752-1266
+finaid@sjcme.edu
+hidden widget 416-67320a6
+Health & Wellness Administration
+109 O’Connor Hall
+207-893-7697
+hidden widget 417-30d4a49
+healthcenter@sjcme.edu
+hidden widget 417-67320a6
+Health & Wellness Programming
+107 O’Connor Hall
+207-893-6627
+hidden widget 418-30d4a49
+wellness@sjcme.edu
+hidden widget 418-67320a6
+Health Center
+O’Connor Hall
+207-893-6634
+hidden widget 419-30d4a49
+healthcenter@sjcme.edu
+hidden widget 419-67320a6
+Housing (Residential Living)
+Heffernan Center
+207-893-6608
+hidden widget 420-30d4a49
+resliving@sjcme.edu
+hidden widget 420-67320a6
+Human Resources
+Cassidy Hall
+207-893-7757
+hidden widget 421-30d4a49
+humanresources@sjcme.edu
+hidden widget 421-67320a6
+Information Technology
+Service Building
+207-893-7851
+hidden widget 422-30d4a49
+iteam@sjcme.edu
+hidden widget 422-67320a6
+Institute for Integrative Aging
+Harold Alfond Hall
+207-893-7642
+hidden widget 423-30d4a49
+iia@sjcme.edu
+hidden widget 423-67320a6
+Institutional Advancement
+Xavier Hall
+207-893-7890
+877-SJC-ALUM
+hidden widget 424-1a282c9
+hidden widget 424-67320a6
+Library
+Heffernan Center
+207-893-7725
+800-343-5498
+library@sjcme.edu
+hidden widget 425-67320a6
+Mail/Print Services
+Service Building
+207-893-7717
+hidden widget 426-30d4a49
+copycenter@sjcme.edu
+hidden widget 426-67320a6
+Nursing Department
+Mercy Hall
+207-893-7957
+hidden widget 427-30d4a49
+nursing@sjcme.edu
+hidden widget 427-67320a6
+Office of Diversity, Equity, and Inclusion
+Harold Alfond Hall
+207-893-7707
+hidden widget 429-30d4a49
+jedi@sjcme.edu
+hidden widget 429-67320a6
+Office of Sponsorship and Mission Integration
+Harold Alfond Hall
+207-893-7705
+hidden widget 430-30d4a49
+vpmission@sjcme.edu
+hidden widget 430-67320a6
+Online Advising
+Putnam Hall
+207-893-7800
+800-343-5498
+onlineadvising@sjcme.edu
+hidden widget 431-67320a6
+President’s Office
+Xavier Hall
+207-893-7711
+hidden widget 432-30d4a49
+president@sjcme.edu
+hidden widget 432-67320a6
+Public Safety and Security
+Standish Hall
+Emergency Line: 207-893-7911
+Main Number: 207-893-6687
+sjcsecurity@sjcme.edu
+hidden widget 433-67320a6
+Registrar
+Scully Hall
+207-893-7798
+hidden widget 434-30d4a49
+registrar@sjcme.edu
+hidden widget 434-67320a6
+Residential Living & Community Standards
+Heffernan Center (second floor)
+207-893-6608
+hidden widget 435-30d4a49
+resliving@sjcme.edu
+hidden widget 435-67320a6
+Student Accounts
+Scully Hall
+207-893-7732
+hidden widget 436-30d4a49
+studentaccounts@sjcme.edu
+hidden widget 436-67320a6
+Student Engagement
+Heffernan Center (second floor)
+207-893-6609
+hidden widget 437-30d4a49
+studentengagement@sjcme.edu
+hidden widget 437-67320a6
+Student Life Deans’ Office
+113 Mercy Hall
+207-893-6606
+207-893-6601
+jpulsifer@sjcme.edu
+hidden widget 438-67320a6
+Technology-Enhanced Instruction
+Heffernan Center
+207-893-7828
+hidden widget 440-30d4a49
+asktei@sjcme.edu
+hidden widget 440-67320a6
+Title IX Office
+113 Mercy Hall
+207-893-6606
+hidden widget 441-30d4a49
+titleix@sjcme.edu
+hidden widget 441-67320a6

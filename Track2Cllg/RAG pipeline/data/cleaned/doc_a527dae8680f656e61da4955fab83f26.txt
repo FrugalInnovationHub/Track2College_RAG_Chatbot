@@ -1,0 +1,12 @@
+*First Name
+*Last Name
+*Email
+*Password
+*Confirm Password
+Sign Up
+
+Register to fill out the application, and receive personalized information and support.
+
+Already have an account?
+
+Register

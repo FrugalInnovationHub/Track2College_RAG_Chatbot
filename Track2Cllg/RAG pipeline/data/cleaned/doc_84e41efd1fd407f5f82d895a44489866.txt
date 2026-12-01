@@ -1,0 +1,164 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+M
+Minor
+Spanish Minor
+Open the door to international communication within your field of study by mastering the Spanish Language.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Spanish Minor
+<div id="contentFullscreen">
+Intro Content
+Language, a God-given means of conversing with our Creator and our fellow creatures, provides essential communicative skills for understanding, appreciating, and working with millions of people who speak languages other than English in the United States and outside of our borders.
+Be a bridge builder by developing better understanding and communication with people from Spanish-speaking communities.
+Program Facts
+Build Valuable Language Skills
+Foreign languages erect bridges leading to successful business and international/national relationships.
+Gain Cultural Insight
+Learn to value and share the varieties of wisdom, vision and experience that God has distributed among us.
+Study Abroad
+Endorsed programs in Quito, Ecuador (EQUIP), and Seville, Spain (Semester in Spain), and Living and Learning International provide opportunities for students to study abroad in Christian community.
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Intermediate Spanish I and II
+Learn the Spanish language by listening and speaking and further develop reading and writing abilities
+Advanced Spanish Conversation
+Development of oral and aural language skills through free and directed class conversation
+Culture and Civilization of Spanish America
+A survey of the cultural patterns of Spanish America from the pre-Columbian period to the present time
+Hispanic Film
+Study of Latin American films, focusing on cultural themes and the development of language skills
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Wendy Shidemantle
+Administrator and Associate Professor of Language Studies
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Course Options
+Benefits
+With nearly 500 million native Spanish speakers in the world, a minor in Spanish will give you a key advantage in relating to these individuals within your field of work. A Spanish minor helps prepare for careers in business, government, missions, science, social service, and teaching.
+The emphasis of the program is on communication skills, and the demand for these skills in areas such as education, international banking, multinational commerce, government translation, criminology, and missions makes a Spanish minor in conjunction with any of the college’s other majors an attractive combination of study.
+A Spanish minor consists of six courses for a total of 18 credit hours. Students may fulfill their Spanish minor requirements by taking 9 credits in Geneva’s Spanish minor and 9 credits of Spanish courses abroad. Additionally, students can choose to plan an independent Spanish major Geneva alongside any major at Geneva (except Secondary Education) by completing 18 credits in the Spanish minor at Geneva and 18 credits of Spanish courses in a semester study abroad program.
+Students wishing to obtain a Spanish minor must take six of the following courses for a total of 18 credit hours:
+Course Title
+Credits
+SPA 201 - Intermediate Spanish I
+3
+SPA 202 - Intermediate Spanish II
+3
+SPA 315 - Culture and Civilization of Spanish America
+3
+SPA 319 - Advanced Spanish Conversation
+3
+SPA 320 - Advanced Spanish Composition
+3
+SPA 321 - Advanced Spanish Grammar
+3
+SPA 330 - Hispanic Film
+3
+Who can benefit from picking up a minor in Spanish?
+Business majors:
+knowledge of Spanish opens up doors to both national and international commerce in many parts of the U.S.
+Education majors:
+in many parts of the U.S., a minor in Spanish will give you the ability not only to better teach your Hispanic students, but also to interact with their parents.
+Missions and Student Ministries majors:
+perhaps your call is to serve in Latin America or in the US where there is a large Hispanic population—you will have a greater effect speaking their native language.
+Communication, Criminal Justice, Human Services, Political Science, Psychology, and Science majors:
+in many jobs relating to these fields knowledge of Spanish is a critical skill.
+end Tabbed Region
+Tell Me More
+Discover more about our
+Spanish Minor
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

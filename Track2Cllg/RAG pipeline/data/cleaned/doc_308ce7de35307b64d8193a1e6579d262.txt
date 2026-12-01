@@ -1,0 +1,73 @@
+Start hero-basic
+Cost and Financial Aid
+Get a breakdown of SHSU tuition, fees and living costs, plus an overview of financial aid options like scholarships and loans.
+End hero-basic
+Start fast-facts
+Get help paying for college
+We provide a wide variety of financial aid options to help you fund your education. Most SHSU undergraduate students receive some form of aid!
+64%
+of undergraduate students receive financial aid
+Full-time students only
+$13,679
+Average financial aid award per student
+’23-’24 award year
+$200 million
+in financial aid provided to SHSU students
+’23-’24 award year
+End fast-facts
+Start WYSIWYG
+Average cost of attendance
+Earning your degree at SHSU gives you a big advantage: We have one of the lowest in-state tuition rates of any four-year institution in Texas, making us one of the best values in the state.
+View Cost of Attendance
+End WYSIWYG
+Start callout
+Applying for financial aid
+It all starts with filling out a Free Application for Federal Student Aid (FAFSA). We’ll take you through the steps to help you feel confident submitting your application.
+Get the details
+End callout
+Start card-grid
+Types of aid
+Your financial aid package may consist of a variety of different elements.
+Grants
+Grants are a form of financial aid that’s typically awarded based on financial need and doesn’t have to be repaid.
+Loans
+If you receive a loan as part of your aid package, you’ll have to pay the money back with interest after you leave SHSU.
+Scholarships
+You can apply for scholarships based on academic merit, financial need, or other forms of qualification.
+Work-Study
+Work-Study lets you earn a portion of your education expenses by working part-time while you’re in college.
+End card-grid
+Start callout
+calculate your cost to attend SHSU
+Use our Cost Calculator tool to estimate the tuition, fees and basic living expenses you could pay for an academic year.
+Try it now
+End callout
+Start card-grid
+Financial Help For Students!
+Bearkat Assistance Program
+SHSU’s Bearkat Emergency Fund offers quick financial support for students facing unexpected emergencies through the Bearkat Assistance Program.
+Bearkats Helping Bearkats
+The Bearkats Helping Bearkats initiative is a compassionate response to students in crisis—providing emergency aid, resources, and hope when it’s needed most.
+End card-grid
+Start contact-standard
+Contact us
+Visit
+Address
+1903 University Ave
+Estill Bldg, Suite 201
+Huntsville, TX 77341
+Get directions
+Call
+Local
+(936) 294-1774
+Toll-free
+(866) BEARKAT
+Mail or Fax
+Mailing Address
+Box 2328
+Huntsville, TX 77341
+Fax
+(936) 294-3668
+End contact-standard
+Start media
+End media

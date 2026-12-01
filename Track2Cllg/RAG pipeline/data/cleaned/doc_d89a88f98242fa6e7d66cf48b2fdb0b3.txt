@@ -1,0 +1,93 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+Financial Aid
+Drury University
+>
+Financial Aid
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Drury University offers multiple scholarships and financial aid opportunities for its students. To access financial aid forms, please reach out to your high school counselor or visit the Office of Financial Aid.
+We strongly recommend completing and submitting these forms as soon as possible. The earlier we receive your forms, the greater your chances of securing financial assistance.
+Invest in Your Future
+Drury University consistently ranks among the top universities in the Midwest.
+90% of our classes have fewer than 25 students. We are not interested in throwing our students into large lecture halls and not creating dialogues between their peers and professors. Our smaller class sizes provide significant opportunities for real connections, community building, and cultivating leadership.
+Who Are Our Students?
+Our student body is diverse, hailing from various regions across the nation and the world and representing multiple economic backgrounds.
+Incoming freshmen may apply to the undergraduate school via the Drury application any time beginning in the June before their senior year or via the Common Application starting August 1 of the same year. We admit students on a rolling basis, with notification of admission decisions within two weeks, beginning September 1.
+We take a personalized approach to reviewing each financial aid package, ensuring you receive the maximum amount of scholarships and financial assistance for which you are eligible.
+Application Process
+Contact Us:
+Office of Financial Aid
+Office: (417) 873-7312
+Fax: (417) 873-6909
+fa@drury.edu
+Office Hours:
+Monday-Friday
+8 a.m.-5 p.m.
+Loans
+Scholarships
+Aid Descriptions
+Resources
+FAQ
+FAFSA
+Net Price Calculator
+Code of Conduct
+Verification
+Glossary
+Forms
+Helpful Websites
+Satisfactory Academic Progress
+Consumer Information & Disclosures
+Cost of Attendance
+Professional Judgment
+TUITION & FEES
+GRADUATE & POST-BACCALAUREATE STUDENTS
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

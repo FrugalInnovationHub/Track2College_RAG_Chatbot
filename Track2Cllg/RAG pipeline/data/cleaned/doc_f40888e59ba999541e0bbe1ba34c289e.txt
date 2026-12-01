@@ -1,0 +1,199 @@
+ALL PROGRAMS
+|
+Robinson College of Business Programs
+Program Ranking
+#8 in the U.S., #6 public university program
+(U.S. News & World Report, 2026)
+What does it cost?
+Check out our
+cost calculator
+or visit
+Student Financial Services
+for information on estimated costs.
+How long will it take?
+The degree requires completion of 120 credit hours. A student can expect to complete the degree in four years by taking 15 credit hours per semester (fall and spring).
+Where can I take classes?
+Atlanta Campus
+Application Deadlines
+Students may enter the program in the fall, spring, or summer.
+Find your deadline
+View Admissions Requirements
+Robinson College of Business
+Computer Information Systems, B.B.A.
+Department of Computer Information Systems
+Alicia Gholar, administrative specialist – academic
+agholar@gsu.edu
+404-413-7398
+For help with the admissions process,
+contact your admissions counselor
+.
+Computer information systems (CIS) brings together business, digital technology, and artificial intelligence. Digital tools drive innovation and are essential for modern organizations to compete, adapt, and grow. Robinson’s B.B.A. program teaches students how to use digital technology and artiﬁcial intelligence to make wiser decisions and to solve real business and societal problems. CIS majors understand technology, systems, and strategy – a rare combination in high demand across every industry.
+Robinson’s CIS majors get to specialize by selecting one or two concentrations: Artificial Intelligence and Analytics, Digital Innovation & Business Transformation, Application Development, and/or Cybersecurity. Students learn a depth of skills that prepares them for the job market that few other undergraduate programs provide.
+Students pursuing a CIS major choose one or more areas of specialization.
+Artificial Intelligence and Analytics
+The data analytics concentration covers technical and managerial subjects related to the acquisition, management, and analysis of large-scale data in modern business environments. It involves structured and unstructured data; introduces essential computational tools and techniques; and emphasizes critical concepts and hands-on programming skills for data visualization, machine learning, and database systems. The data analytics concentration prepares students for various in-demand career opportunities, such as business/marketing analyst and data analyst/engineer/scientist roles.
+Cybersecurity
+The cybersecurity concentration teaches students to recognize the threats and vulnerabilities present in information systems. Students also learn how to manage the use of information assets securely and to support the goals and objectives of their organizations through effective information security governance, risk management, and regulatory compliance. Cybersecurity concentration students are likely to find jobs in network security, vulnerability assessment, data loss prevention, security information and event management, and security consulting, among other sectors.
+Cybersecurity Is a National Priority
+Leading tech companies across the country are making billion-dollar investments in cybersecurity. A huge piece of this is hiring talent who are skilled in this critical space.
+President Biden even refers to cybersecurity infrastructure as a “core national security challenge.”
+Through the cybersecurity concentration, you’ll gain the knowledge and tools needed to land a job in an exciting, rapidly growing field.
+Digital Innovation and Business Transformation
+The digital innovation concentration teaches students how to model existing and proposed business processes, improve business processes using in-demand methodologies, use business process management platforms to design IT systems that can digitize business processes, and implement digital business process management solutions. Digital Innovation concentration students may find careers in management and technology consulting, as well as careers helping companies undergo digital business transformations. Typical entry-level jobs are business analyst, technology analyst, and consultant.
+Application Development
+The application development concentration provides students with skills to program and maintain websites, computer applications, and mobile applications, and to build software applications using cloud computing services. Application development concentration students can start a career in application programming and software development. After several years of experience, students may have the skills to start their own IT consulting business.
+Hands-On Opportunities
+For their capstone course, B.B.A. in Computer Information Systems students choose between two classes, both of which include real-world projects:
+Apprenticeship in Artificial Intelligence
+CIS 4960
+– Working under faculty supervision, each student or small team partners with an external organization to define an AI problem, acquire and prepare data, develop and train models, evaluate performance and deploy a solution. Throughout the apprenticeship, students apply human‑centered design and socially responsible computing to ensure their solutions are technically sound and socially responsible.
+System Development Projects
+CIS 4980
+– In groups of three to six and under the supervision of a faculty member, students consult with real companies that need help solving a complex IT issue. Over the course of the semester, students evaluate the business’ IT processes and operations as well as security policies. As part of a team led by the client, students aid in developing and implementing the proposed solution.
+Field Study in Computer Information Systems
+CIS 4970
+– Over the course of a semester-long internship or through work at a full-time or part-time job, students assist a company with the planning and/or implementation of IT projects. To receive field study credit, students will apply what they have learned in the CIS undergraduate program and demonstrate how their position is related to information systems. That is, the position needs to be involved in the information system side such as user requirement analysis, system design, data analysis and reporting, project management, database modeling and design, business process modeling for IT innovation, information system security, etc.
+Row Backgrounds
+Program Highlights
+Ranked 3rd in the World
+for publications in premier information systems journals
+#8 in the U.S., #6 public university program
+for best undergraduate program by
+U.S. News & World Report
+, 2026.
+Ranked among the most ethnically diverse
+in the country as well as the
+only top 10 program nationwide
+with its primary source of diversity as African American. (Collegefactual.com)
+Program Details
+Admissions Requirements
+Curriculum
+Tuition
+Goals & Outcomes
+High School Seniors and Recent Graduates
+If you’re a senior in high school or graduated from high school within the last two years, you’ll apply using Georgia State’s Common Application.
+Find out more about applying
+International students
+International applicants are students who are in the U.S. on a non-immigrant visa (B-1, H-1, J-1, etc.), students who are living outside the U.S. and will require an F-1 visa to study in the U.S., students who are in the process of applying for Permanent Residency status but have not yet received the Permanent Residency card, or students who have been educated outside the U.S.
+Learn more about the application process
+Transfer Students
+If you’re already in college but need a change, transferring to Georgia State can provide you with the opportunities you need to succeed — in school and after graduation.
+View the details
+Required Major Courses
+CIS 3001 – Managing with Artificial Intelligence
+CIS 3100 – Generative AI for Business
+CIS 3205 – CIS Professional Development
+CIS 3260 – Introduction to Programming
+CIS 3300 – Systems Analysis
+CIS 3730 – Database Management for Artificial Intelligence
+CIS 3980 – CIS Intermediate Professional Development
+One of the following three courses:
+CIS 4960 – Apprenticeship for Artificial Intelligence
+CIS 4970 – Field Study in Information Systems (This can be completed as an internship within an IT organization, or as a part- or full-time industry job).
+CIS 4980 – Systems Development Projects (Completing real-world Digital Project)
+At least three additional CIS courses, all as part of one concentration.
+Recommended Elective Courses
+Students must take three classes within one concentration. Students have the option to complete two concentrations without adding another semester of study or incurring additional fees.
+Artificial Intelligence and Analytics Concentration:
+CIS 4394 – Agentic Artificial Intelligence
+CIS 4930 – Data Science Foundation
+CIS 4730 – Deep Learning for Business
+Cybersecurity Concentration:
+CIS 4680 – Intro to Security
+CIS 4688 – Protecting Business Systems and Networks
+CIS 4684 – Cybersecurity Tools and Solutions
+Digital Innovation and Business Transformation Concentration:
+CIS 4120 – Business Process Innovation
+CIS 4140 – Design and Build Innovative IT Systems
+CIS 4190 – Digital Business Transformation
+Application Development Concentration:
+CIS 3270 – Application Programming
+CIS 4280 – Mobile Application Programming
+CIS 4850 – Cloud Computing & Application Development
+VIEW SUGGESTED COURSE SCHEDULE
+VIEW CATALOG INFORMATION
+Check out our
+cost calculator
+or visit
+Student Financial Services
+for information on estimated costs.
+Financial Aid
+Contact Student Financial Services
+We are here to help you understand the cost of your program, the payment schedule, and financing opportunities.
+Visit the
+Student Financial Management Center Virtual Events
+to schedule a virtual appointment, or call
+404-413-2600
+for more information.
+Scholarships
+Robinson Scholarships
+Robinson offers several scholarships through the Office of the Dean as well as the individual academic departments.
+Learn More and Apply
+Search Georgia State’s Database
+Georgia State offers a robust searchable database containing scholarships offered through the university as well as external websites.
+Search the Database
+Loans
+Federal Direct Loans and online FAFSA application for Federal Student Aid
+Private Education Loans
+Our Computer Information Systems program prepares students to solve real business problems using digital technology. Students learn how to analyze business needs, design systems, and manage data. Students can build skills in cybersecurity, artificial intelligence and analytics, application development, and digital innovation and business transformation. Our students practice clear communication with both technical and non-technical people – from developers to decision-makers. They think critically and work well in teams. Graduates leave ready to adapt, innovate, and create business value from day one.
+Careers
+Program graduates work for a variety of well-respected companies including Accenture, Amazon, BlackRock, Deloitte, EY, Delta Air Lines, Georgia-Pacific, JPMorgan Chase, Microsoft, NCR, Onetrust, The Home Depot, UPS, and Warner Media.
+Learn more about salaries and growth opportunities:
+Computer and Information Systems Managers
+Computer and Information Technology Occupations
+Information Security Analyst
+Information Systems Job Index
+VIEW SAMPLE JOB TITLES
+associate technical architect
+business consultant
+business technology analyst
+cyber defense analyst
+IT systems specialist
+senior software engineer
+systems engineer
+technology consultant
+UI developer
+Related Student Organizations
+Association for Information Systems GSU Student Chapter (AIS GSU)
+The Association for Information Systems (AIS) serves society through the advancement of knowledge and the promotion of excellence in the practice and study of information systems. The AIS GSU Student Chapter serves its members through networking events, knowledge workshops, conferences and competitions, and professional development.
+Association of Information Technology Professionals GSU Student Chapter (AITP GSU)
+The purpose of the Association of Information Technology Professionals (AITP) is to create connections and a strong network, which are essential to finding employment after graduation.
+Women in Technology GSU Student Chapter (WIT GSU)
+Georgia State’s Women in Technology is an organization for female students in undergraduate and graduate programs related to STEAM – Science, Technology, Engineering, Arts & Mathematics. We provide members with outreach and networking opportunities, promote awareness on issues that affect women in technology fields, and create opportunities for professional development and advancement. The primary goal of the organization is to empower women to succeed and thrive in technology fields.
+STARS Ignite GSU
+STARS Ignite GSU is part of the
+STARS Computing Corps
+and is funded by the National Science Foundation (NSF). This Student Chapter is dedicated to increasing computing persistence and promoting career advancement for all students at Georgia State University.
+Row Backgrounds
+Meet Some of Our Recent Graduates
+Angel Amadi
+class of 2020
+systems engineer, Dell Technologies
+Nisarg Bhatt
+class of 2019
+analyst, BlackRock
+Omar Byron
+class of 2020
+associate vice president, data scientist I, Truist Financial
+Thien Vo
+class of 2018
+senior technologist, Eli Lilly and Company
+Row Backgrounds
+Contacts
+For help with the admissions process,
+contact your admissions counselor
+.
+Alicia Gholar, administrative specialist – academic
+agholar@gsu.edu
+404-413-7398
+35 Broad St NW
+Atlanta, GA 30303
+Row Backgrounds
+START YOUR APPLICATION
+REQUEST INFORMATION
+VISIT GSU
+BACK TO TOP
+Row Backgrounds
+START YOUR JOURNEY HERE
+BACK TO TOP
+Row Backgrounds

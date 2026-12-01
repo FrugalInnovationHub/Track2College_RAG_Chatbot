@@ -1,0 +1,96 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+[if lte IE 9]>
+ <p class="browserupgrade">You are using an <strong>outdated</strong> browser.</p>
+ <![endif]
+Skip to Main Content
+Visit
+Apply
+Afford
+Pay Deposit
+Request Information
+About Wabash
+Majors & More
+Admissions & Aid
+Student Life
+Athletics
+Give to Wabash
+News
+Event Calendar
+Directories
+MyBash
+Wabash Employment
+Alumni & Friends
+Parents & Families
+Apply
+Admissions & Financial Aid
+Admissions
+Pay Deposit
+Apply
+Deposit
+Prospective Student Resources
+Admitted Student Resources
+Majors
+See Our Campus
+For Counselors
+Meet The Staff
+Request Information
+Transfer Students
+ROTC
+Contact
+Visit Us
+Financial Aid
+International
+./academic-list-items
+sh
+checkpoint1
+First Time Freshmen
+Transfer
+International
+Common Application
+The 2026-2027 Application for Admission is available NOW.
+If you have already created an application, you can access your
+existing account HERE
+.
+FIRST TIME FRESHMEN APPLICATION REQUIREMENTS
+Wabash or Common Application
+Official High School Transcript
+Secondary School Report
+Official ACT/SAT Scores (OPTIONAL)
+Written Statement/Essay (OPTIONAL)
+Wabash College practices test-optional admission. Applicants are not required to submit standardized test scores as part of their application for admission.  Additionally, the
+application is FREE
+.
+Students who choose not to submit standardized test scores will still be considered for merit-based scholarships. This review will place additional weight on the rigor of the applicant's high school curriculum, as well as his performance in his college preparatory courses.
+All standardized test score submissions will be super-scored.
+Application Deadlines
+EARLY DECISION
+Application Deadline is November 15
+Priority admission consideration. Additional scholarship.
+Complete the FAFSA
+Decision mailed by December 5
+$400 Deposit due on January 15
+EARLY ACTION
+Application Deadline is December 1
+Decision mailed by December 31
+$400 Deposit due on May 1
+REGULAR ADMISSION
+Application Deadline is January 15
+Decisions mailed on rolling basis starting on January 18
+$400 Deposit due on May 1
+checkpoint2
+checkpoint3
+checkpoint4
+/.row
+sf
+Video Player
+×
+Back to Top
+Google tag (gtag.js)
+start custom footer code
+twoocean start
+twoocean end
+end custom footer code
+Connect with us
+Students
+Staff

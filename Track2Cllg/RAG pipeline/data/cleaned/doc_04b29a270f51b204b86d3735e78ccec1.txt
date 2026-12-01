@@ -1,0 +1,68 @@
+Part of:
+Math & Computer Science Department
+<p><strong>Offered as:</strong> Major, Minor</p>
+Offered as:
+Major, Minor
+<p><strong>Degree:</strong> Bachelor of Science</p>
+Degree:
+Bachelor of Science
+Western Colorado University’s Computer Science program focuses on software engineering, information security, and machine learning. You’ll gain hands-on experience with core concepts, languages, and tools that reflect current industry trends to prepare you with the skills and expertise you’ll need to thrive in a career in software development, systems engineering, or information technology. This experience will prepare you with the skills and expertise needed to thrive in careers such as software engineering, cybersecurity, and machine learning. Each track within the Computer Science program is built on a core of programming in standard languages like Python, C++, and Java, with additional focus on current languages such as Kotlin, Go, and Rust. Students also develop key skills in computational theory, machine learning algorithms, data analysis, system security protocols, network security analysis, big data processing, database management, full-stack development, and software engineering.
+To put your knowledge to practice, you’ll execute challenging projects in software engineering, work with machine learning techniques including neural networks and natural language processing, learn state-of-the-art security methods, and become proficient with leading industry hardware and software systems. You’ll gain hands-on experience through competitive internships and research projects, including machine learning model development, computational geometry challenges, and full-stack web development for local businesses.
+Real-World Math & Computer Science Projects
+Team up to develop sensor solutions that combine coding, data analysis, and innovative technology — applying your skills to support environmental stewardship.
+Read More
+Major
+Minor
+A major is your primary field of study, focusing on a specific subject like biology or business. This differs from a degree, which is the overall qualification you earn (for example, a bachelor’s degree). Your major determines the specialized courses you will take in college. To complete your degree, a major must be paired with a minor.
+Program Requirements
+Degree Plan
+A minor complements your major by allowing you to explore a secondary field of interest. It requires fewer courses than a major, making it a flexible way to broaden your knowledge, diversify your skills, or pursue a personal passion alongside your primary area of study.
+Program Requirements
+Scholarships by Department
+The Western Colorado University Foundation offers scholarships for this program. Explore eligibility requirements and funding opportunities.
+View Department Scholarships
+General Western Scholarships
+Western Colorado University offers merit—and need-based scholarships, recognizing achievement, financial need, and special talents.
+View General Western Scholarships
+1
+Top Skills
+Programming Proficiency (e.g., Python, Java, C++)
+Data Structures and Algorithms
+Software Development Methodologies (e.g., Agile, Waterfall)
+Problem Solving
+Mathematical Foundations (Discrete Math, Logic, Calculus)
+Computer Architecture
+2
+Career Pathways
+Software Engineer/Developer
+Web Developer
+Mobile App Developer
+Data Scientist/Analyst
+Machine Learning Engineer
+Systems Engineer
+Cracking the Code: How Quinn Davis Created Community with Western’s Game Jam
+It was after hours in Western Colorado University’s Quigley Hall on a recent Wednesday, and a couple of dozen students filled their plates from a…
+Read More
+Dr. Forest Mannan Receives 2025 Early Career Teaching Award
+At first, it didn’t seem like a big change. But when Western’s Dr. Forest Mannan started referring to ‘office hours’ as ‘student hours’, it revealed…
+Read More
+NSA names Western as Center of Academic Excellence in Cyber Defense
+One of only two universities on the Western Slope with the designation. The National Security Agency (NSA) recently designated Western Colorado University as a National…
+Read More
+Samuel Micka, PhD
+Assistant Professor of Computer Science
+Andrew Nere, PhD
+Assistant Professor of Computer Science
+Amy Peerlinck, PhD
+Lecturer
+Marc Rubin, PhD
+Professor of Computer Science
+Mallory Weber, MS
+Lecturer in Computer Science
+Department Chairperson
+Jeremy Muskat
+Rady Building Administrative Assistant
+Kelley Jones
+970.943.2400
+kelley.jones@western.edu
+Rady Building 272

@@ -1,0 +1,87 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+BEGIN:: SCREENREADER
+Skip To Main Site Navigation
+Skip to Content
+Skip To Footer
+END:: SCREENREADER
+START: IMPACT
+The numbers don't lie
+Mathematics
+Major • Minor
+END:: PAGE IMPACT AREA
+Menu
+With Apologies for Stating the Obvious
+We learned it a decade ago. (The rest of the world is just now figuring it out.) Teaching math works better without lectures. Here, you will learn math by
+doing
+math, and not just by hearing someone talk about it.
+Try this on for size: at Berry you will experience a personalized, goal-oriented, inquiry-based exploration of calculus, linear algebra, combinatorics and knot theory. Sound good? We thought it might.
+Hands
+On
+When you teach, you learn. Work with local high school and middle school students in the Viking Math Tutoring Enterprise, or be a tutor through the Open Door Home program.
+Learn More about Berry's
+Work Program
+BEGIN:: LIFE AFTER BERRY
+Mathematics
+FACULTY
+Associate Professor of Mathematics Education
+Dr. Jill Cochran
+Associate Professor of Mathematics Education
+Dr. Jill Cochran
+Teacher, researcher and passionate advocate for her students, Dr. Cochran leads STEMTeach, a program that provides scholarships and post-graduate support to Berry students preparing to teach science, technology, engineering and mathematics in high-need school districts (an initiative made possible by a $1.2 million National Science Foundation grant.)
+Read about all our celebrated
+Mathematics Faculty
+END:: LIFE AFTER BERRY
+Math in
+Motion
+Our makerspace, HackBerry Lab, is your hands-on playground for bringing mathematical thinking to life. Our campus also doubles as a “math trail,” where you can work with school-age visitors to build excitement about the possibilities of mathematics.
+See what else Berry's
+27,000 Acres
+have to offer
+BEGIN:: COURSE SELECT
+Mathematics
+Courses
+MAT 305 I
+Proof Structures and Techniques
+Become familiar with various types of mathematical proofs and the techniques used to develop them—including elementary symbolic logic, predicates, quantifiers, mathematical induction, direct proofs and constructive proofs.
+MAT 319
+Combinatorial Mathematics
+Explore a range of topics, including generating functions, combinatorial designs, graph theory, tree traversals, networks, computation theory, coding theory and Polya counting.
+MAT 461
+Topology
+Topology is the study of properties of a geometric object that are preserved by continuous deformations in space. Explore open and closed sets, continuity, compactness and connectedness.
+See the full list of
+Mathematics Courses
+END:: COURSE SELECT
+BEGIN:: LIFE AFTER BERRY
+Mathematics
+LIVES
+CLASS OF 2016
+Anna Helton
+When math major
+Anna
+Helton
+’16 took a course to complete her degree pathway, a professor recognized how her strengths aligned with software development. She loved to solve problems, but without his encouragement she never would have considered software engineering as a career.
+“I was greatly challenged by the classes required for the math major,” she says. “Not only did I learn to be comfortable not knowing an answer, but I also discovered tools and methods to find the answer. I became quite acquainted with failure, although my professors helped instill determination to push through failure. The computer science classes in my math major encouraged me to be open to guidance from those more experienced and willing to guide those less experienced.”
+CLASS OF 2016
+Anna Helton
+Read how Berry prepared Anna for a
+LIFE OF PURPOSE
+END:: LIFE AFTER BERRY
+Related
+Programs
+Education
+Creative Technologies
+Physics
+START: PROMO
+PICTURING YOURSELF
+HERE?
+Schedule a
+Campus Visit
+Learn How To
+Apply to Berry
+END:: PROMO
+Back to Top
+Mobile Only Bottom Menu
+START:: SCRIPTS
+END:: SCRIPTS

@@ -1,0 +1,140 @@
+cid:553328,sid:1191,ct:449,ly:text/html
+Undergraduate Admission
+Headquartered in the most innovative place on earth, Silicon Valley, Santa Clara University blends high-tech innovation with a social consciousness grounded in the Jesuit educational tradition. Broncos are driven to build a better, kinder, more humane, and sustainable planet.
+/cid:553328
+cid:553329,sid:1191,ct:223,ly:text/html
+Get More Information
+Our admission counselors are happy to answer any questions you may have.
+Start Your Application
+Manage your application process seamlessly with the Common App.
+Visit SCU
+SCU is open for visits! Navigate to our Campus Tours page to learn more.
+Advocating for Students
+For CBO representatives, mentors to applicants, supervisors and others who would like to advocate on behalf of a student applicant.
+/cid:553329
+cid:553326,sid:1191,ct:304,ly:text/html
+/cid:553326
+cid:553319,sid:1191,ct:304,ly:text/html
+/cid:553319
+cid:554980,sid:1191,ct:304,ly:text/html
+/cid:554980
+cid:997320,sid:1191,ct:304,ly:text/html
+/cid:997320
+cid:553324,sid:1191,ct:449,ly:text/html
+/cid:553324
+cid:867685,sid:1191,ct:479,ly:text/html
+SCU Application Portal
+Thank you for applying to Santa Clara University, click on the button below to check the status of your application!
+SCU Application Portal
+/cid:867685
+cid:553321,sid:1191,ct:449,ly:text/html
+Prepare To Be Pushed
+Inspiration unfolds around us every day at Santa Clara University. Faculty and students work together, challenge each other, and grow through teamwork. Graduates thrive in every career path imaginable. Find out why SCU is the right fit for you.
+/cid:553321
+cid:553337,sid:1191,ct:223,ly:text/html
+First-Year
+Transfer
+/cid:553337
+cid:553314,sid:1191,ct:279,ly:text/html
+/cid:553314
+cid:553315,sid:1191,ct:279,ly:text/html
+/cid:553315
+cid:553335,sid:1191,ct:449,ly:text/html
+/cid:553335
+cid:553333,sid:1191,ct:449,ly:text/html
+Opportunities Await
+Whatever you’re searching for, you’ll find a community of students on the same quest.
+/cid:553333
+cid:553334,sid:1191,ct:223,ly:text/html
+First Gen College Student
+International
+Veterans
+/cid:553334
+cid:553332,sid:1191,ct:171,ly:text/html
+/cid:553332
+cid:553342,sid:1191,ct:171,ly:text/html
+/cid:553342
+cid:553331,sid:1191,ct:171,ly:text/html
+/cid:553331
+cid:553336,sid:1191,ct:449,ly:text/html
+/cid:553336
+cid:553313,sid:1191,ct:449,ly:text/html
+Deadlines
+/cid:553313
+cid:553312,sid:1191,ct:223,ly:text/html
+First-Year Deadlines
+Transfer Deadlines
+/cid:553312
+cid:592618,sid:1191,ct:171,ly:text/html
+/cid:592618
+cid:592652,sid:1191,ct:171,ly:text/html
+/cid:592652
+cid:553311,sid:1191,ct:449,ly:text/html
+/cid:553311
+cid:553341,sid:1191,ct:447,ly:text/html
+Life at SCU
+Hear from current students, faculty, and alumni in our Life Invented series.
+Podcasts and Videos
+/cid:553341
+cid:553338,sid:1191,ct:449,ly:text/html
+Academics
+Our people and programs enable you to build a powerful foundation, one that kick-starts your career and sends you out to lead the life you’ve imagined.
+/cid:553338
+cid:553340,sid:1191,ct:223,ly:text/html
+College of Arts and Sciences
+School of Engineering
+Leavey School of Business
+/cid:553340
+cid:553345,sid:1191,ct:171,ly:text/html
+/cid:553345
+cid:553339,sid:1191,ct:171,ly:text/html
+/cid:553339
+cid:553343,sid:1191,ct:171,ly:text/html
+/cid:553343
+-error: ReferenceError: "endingHTMLID" is not defined.-
+cid:553344,sid:1191,ct:449,ly:text/html
+/cid:553344
+cid:746788,sid:1191,ct:477,ly:text/html
+Transforming STEM Education
+Featuring flexible labs, collaboration hubs, an Innovation Zone, and multidisciplinary project spaces, the Sobrato Campus for Discovery and Innovation is one of the largest STEM facilities in the country.
+Explore STEM
+/cid:746788
+cid:553323,sid:1191,ct:449,ly:text/html
+This Could Be Your View
+Beautiful, sunny, and full of opportunity.
+/cid:553323
+cid:553325,sid:1191,ct:158,ly:text/html
+/cid:553325
+cid:553327,sid:1191,ct:449,ly:text/html
+/cid:553327
+cid:553347,sid:1191,ct:447,ly:text/html
+Office of Undergraduate Admission
+The Undergraduate Admission Office is responsible for attracting, evaluating, and enrolling an academically strong, diverse, and socially conscious undergraduate student population in alignment with Santa Clara University’s mission, values, and enrollment goals.
+Santa Clara University is a selective admission university that admits new students based on past performance, potential for future academic success, and contribution to the campus community consistent with the mission and Jesuit tradition of the University. Applicants are admitted as full-time, degree-seeking students. Santa Clara does not have a part-time undergraduate program option and does not enroll non-degree students except international non-degree students participating in an approved international partnership.
+Building:
+Patricia A. & Stephen C. Schott Admission and Enrollment Services
+Front Desk:
+408-554-4700
+Fax: 408-554-5255
+Email:
+admission@scu.edu
+/cid:553347
+cid:596966,sid:1191,ct:447,ly:text/html
+The Office of Equal Opportunity and Title IX
+: Santa Clara University does not discriminate in its employment practices or educational programs or activities on the basis of sex/gender. SCU also prohibits retaliation against any person opposing discrimination or participating in any discrimination investigation or complaint process internally or externally. Reports of misconduct, questions regarding Title IX, and concerns about noncompliance should be directed to
+Kassandra Alberico, Director of Equal Opportunity and Title IX Coordinator
+. For a complete copy of the university's policy and more information, contact the university Director of Equal Opportunity and Title IX Coordinator or the Assistant Secretary of Education within the Office for Civil Rights (OCR).
+/cid:596966
+cid:731138,sid:1191,ct:158,ly:text/html
+Embed code item
+included CSS and JS
+/cid:731138
+cid:1173606,sid:1191,ct:158,ly:text/html
+Embed code item
+/cid:1173606
+cid:1140577,sid:1191,ct:477,ly:text/html
+Make More Than a Living. Make a Difference.
+Visit
+Apply Now
+Request Information
+/cid:1140577

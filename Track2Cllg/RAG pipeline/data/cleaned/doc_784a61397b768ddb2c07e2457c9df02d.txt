@@ -1,0 +1,524 @@
+Financial Aid
+BEGIN: PAGE CONTENT
+BEGIN: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+/
+Financial Aid
+END: LAYOUT/BREADCRUMBS/BREADCRUMBS-1
+BEGIN: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+Financial Aid Menu
+Home
+Director's Message
+<li class="c-dropdown">
+
+ <a href="#" class="c-toggler">Learn About Financial Aid
+
+ <span class="c-arrow"></span>
+
+ </a>
+
+ <ul class="c-dropdown-menu">
+
+ <li><a href="grants.aspx">Grants</a></li>
+
+ <li><a href="loans.aspx">Loans</a></li>
+
+ <li><a href="work-study.aspx">Federal Work-Study</a></li>
+
+ <li> <a href="default-prevention.aspx">Financial Literacy and Default Prevention</a> </li>
+
+ <li><a href="/scholarships/">Scholarships</a></li>
+
+ <li><a href="study-abroad.aspx">Financial Aid and Study Abroad</a></li>
+
+ <li><a href="return-funds.aspx">Withdrawing & Return Funds</a></li>
+
+ <li><a href="https://www.hesc.ny.gov/dream" target="_blank">New York State DREAM Act</a></li> 
+
+ <li><a href="https://www.hesc.ny.gov/dream/" target="_blank">New York State DREAM Act</a></li>
+
+ </ul>
+
+ </li>
+Learn About Financial Aid
+Grants
+Loans
+Federal Work-Study
+Financial Literacy and Default Prevention
+Scholarships
+Financial Aid and Study Abroad
+Withdrawing & Return Funds
+<li><a href="https://www.hesc.ny.gov/dream" target="_blank">New York State DREAM Act</a></li>
+New York State DREAM Act
+How To Apply
+After You Apply
+The Award Letter
+The Basic Expenses
+<li>
+
+ <a href="circumstances.aspx">Special Circumstances</a>
+
+ </li>
+Satisfactory Academic Progress (SAP)
+Tap Appeals Process
+Special Circumstances
+Resources and Tools
+Certificate Information: Gainful Employment
+<li>
+
+ <a href="forms.aspx">Downloadable Forms</a>
+
+ </li>
+Information Guides
+Student Aid Index (SAI)
+Financial Aid Payment Calendar
+Important Websites
+CUNY Net Price Calculator
+Glossary
+Document Upload
+2026–2027 ProVerifier+ Document Upload Portal
+Downloadable Forms
+FAQs
+Student Forms FAQs
+ANNOUNCEMENTS
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Summer_2025_Pell_Grant_Information.pdf">
+ Summer 2025 Pell Grant Brochure
+ </a>
+ </p>
+<p class="c-padding-t-10"><i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Summer_2025_Federal_Work_Study_Placement.pdf">
+ Summer 2025 Federal Work Study Placement
+ </a></p>
+<p class="c-padding-t-10"><i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Fall_25_FWS_Flyer_081925.pdf">
+ Fall 2025 Federal Work Study Placement
+ </a></p>
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Paying_for_College_Guide_2024_25.pdf">
+ Paying for College 2024 &mdash; 2025 Guide
+ </a>
+ </p>
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Summer_Pell_2026_27_Rev 4_21_26.pdf">
+ Federal Pell Grant for Summer 2026
+ </a>
+ </p>
+Dropping/Withdrawing from Classes Fall 2026
+Special Circumstances
+<div class="c-border-bottom"></div>
+
+ <p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Spring 2025 FAFSA and TAP Completion Event.pdf">
+ Citytech CUNYFAST Events Important Information
+ </a>
+ </p>
+-<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Spring_2026_Documents_Processing_Deadlines.pdf">
+ SPRING 2026 Documents Processing deadlines and Loans Processing Deadlines
+ </a>
+ </p>
+<div class="c-border-bottom"></div>
+
+ <p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/SPRING_2025_document_submission_deadlines.pdf">
+ Spring 2025 Document Submission
+ Deadline
+ </a>
+ </p>
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Dropping_and_Withdrawing_Fall_2025.pdf">
+ Fall 2025 Dropping/Withdrawing from Classes
+ </a>
+ </p>
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Dropping_and_Withdrawing_Spring_2025.pdf">
+ Spring 2025 Dropping/Withdrawing from Classes
+ </a>
+ </p>
+Federal Work-Study Fall 2026 Placement
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a class="pdf" target="_blank"
+ href="docs/announcements/Federal_Work_Study_2025-2026_Payroll_Calendar.pdf">
+ 2025 - 2026 Federal Work-Study Payroll Calendar
+ </a>
+ </p>
+2026-2027 Financial Aid Payment Refund Calendar
+Financial
+ Aid Survey
+<div class="c-border-bottom"></div>
+
+ <p class="c-padding-t-10"><i class="fa fa-chevron-right"></i> <a target="_blank" class="pdf"
+ href="docs/announcements/types_financial_aid.pdf">Types of Financial Aid</a></p>
+<p class="c-padding-t-10">
+ <i class="fa fa-chevron-right"></i> <a target="_blank"
+ href="https://www.cuny.edu/financial-aid/federal-and-state-grants/federal-grants/crrsaa-student-emergency-grant/">
+ CARES
+ Act Student Emergency Grant
+ </a>
+ </p>
+
+ <div class="c-border-bottom"></div>
+Net Price Calculator
+Student Guide to CUNYfirst
+CONTACT US
+300 Jay Street
+Namm Hall, Room NG-13
+Brooklyn, NY 11201
+Phone: 718-260-5700
+Fax: 718-254-8525
+financialaid@citytech.cuny.edu
+<div class="c-font-bold"><u>IN-PERSON HOURS</u></div>
+<p class="c-font-bold c-font-red">Please note the office will be open for in-person services on Wednesday
+ November 22nd from 9am-5pm and 3pm-5pm for virtual zoom services</p>
+IN-PERSON HOURS
+Monday
+9:00 AM - 5:00 PM
+Tuesday
+9:00 AM - 5:00 PM
+Wednesday
+9:30 AM - 6:30 PM
+Thursday
+9:00 AM - 5:00 PM
+Friday
+9:00 AM - 5:00 PM
+ZOOM HOURS
+Monday
+10:00 AM - 12:00 PM
+<td>9:00 AM - 5:30 PM</td>
+Tuesday
+2:00 PM - 4:00 PM
+<td>9:00 AM - 5:30 PM</td>
+Wednesday
+3:00 PM - 5:00 PM
+Thursday
+1:00 PM - 3:00 PM
+<td>9:00 AM - 5:30 PM</td>
+Friday
+CLOSED
+PHONE HOURS
+Phone Number:
+718-260-5700
+<tr>
+ <td class="c-font-bold">Monday</td>
+ <td>10:00 AM - 12:00 PM</td>
+ </tr>
+ <tr>
+ <td class="c-font-bold">Tuesday</td>
+ <td>2:00 PM - 4:00 PM</td>
+ </tr>
+ <tr>
+ <td class="c-font-bold">Wednesday</td>
+ <td>3:00 PM - 5:00 PM</td>
+ </tr>
+ <tr>
+ <td class="c-font-bold">Thursday</td>
+ <td>1:00 PM - 3:00 PM</td>
+ </tr>
+ <tr>
+ <td class="c-font-bold">Friday</td>
+ <td>CLOSED</td>
+ </tr>
+Monday
+9:00 AM - 5:00 PM
+Tuesday
+9:00 PM - 5:00 PM
+Wednesday
+9:00 AM - 5:00 PM
+Thursday
+9:00 AM - 5:00 PM
+Friday
+9:00 AM - 5:00 PM
+WEB-LAB HOURS
+Financial Aid Web-Lab Schedule (NG-08A):
+Monday
+2:00 PM - 4:00 PM
+Tuesday
+10:00 AM - 12:00 PM
+Wednesday
+11:00 AM - 1:00 PM
+Thursday
+3:00 PM - 4:30 PM
+Friday
+10:00 AM - 12:00 PM
+FEDERAL WORK STUDY HOURS
+Location: Room NG-08A (Financial Aid Web-Lab):
+Monday
+11:00 AM - 1:00 PM
+Tuesday
+2:00 PM - 4:00PM
+Thursday
+11:00 AM - 2:00 PM
+<p class="c-padding-t-5"><strong>Financial Aid Office Hours <br>(June 15&ndash;19, 2026):</strong> <br>
+ Monday&ndash;Thursday, 9:00 AM&ndash;5:00 PM. <br> Closed Friday.</p>
+
+ <div class="c-border-bottom c-margin-b-10"></div>
+ <div>
+ <p class="c-font-bold" style="color:#dc3545">College Closed Dates:</p>
+ <div>
+ <p><strong>Memorial Day</strong><br>
+ <small>Monday, May 25</small></p> 
+
+ <p><strong>Juneteenth</strong><br>
+ <small>Friday, June 19</small></p>
+ 
+ <p><strong>Independence Day Observed</strong><br>
+ <small>Friday, July 3</small></p>
+ </div>
+ </div>
+ 
+ <div class="c-border-bottom c-margin-t-10 c-margin-b-10"></div>
+FAFSA:
+002696
+TAP:
+1405
+BEGIN: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: CONTENT/BLOG/BLOG-SIDEBAR-1
+END: LAYOUT/SIDEBARS/SIDEBAR-MENU-1
+BEGIN: PAGE CONTENT
+<div class="highlight-section">
+
+ <p>Dear Students,</p>
+
+ <p>
+ Welcome to City Tech!
+ </p>
+
+ <p>
+ Due to inclement weather, the Financial Aid Office will be providing services <b>virtually</b> on
+ <span class="highlight">Monday, January 26th</span>. Our virtual advising hours have been
+ extended and will be available from <span class="c-font-bold">9:00 a.m. to 5:00 p.m.</span>
+ </p>
+
+ <div class="section">
+ <p>
+ To speak with a financial aid counselor, please visit our website and join us using the
+ Zoom link below:
+ </p>
+
+ <p class="highlight">
+ <a href="https://zoom.us/my/citytechfinancialaid7182605700" target="_blank">
+ Join Financial Aid Zoom Session
+ </a><br>
+ Meeting ID: 718 260 5700
+ </p>
+ </div>
+
+ <div class="section">
+ <p>
+ <span class="c-font-bold">Please note:</span> Students must have both video and audio enabled
+ and be prepared to present a valid photo ID during their session.
+ </p>
+ </div>
+
+ <div class="section">
+ <p>
+ We encourage you to continue checking our website regularly for updates regarding
+ processing times and email response timelines.
+ </p>
+ <p>
+ We will also be available by phone from <span class="c-font-bold">9:00 a.m. to 5:00 p.m.</span>
+ at <span class="c-font-bold">718-260-5700</span>. Email inquiries will be monitored throughout
+ the day; you may contact us at
+ <a href="mailto:financialaid@citytech.cuny.edu">financialaid@citytech.cuny.edu</a>.
+ </p>
+ </div>
+
+ <div class="section">
+ <p>
+ Additionally, the office will offer dedicated virtual assistance for completing the
+ <span class="c-font-bold">FAFSA and TAP applications</span> today from
+ <span class="c-font-bold">2:00 p.m. to 4:00 p.m.</span>.
+ If you need help with either application, please join us on Zoom during that time.
+ </p>
+ </div>
+
+ <div class="section c-padding-t-20">
+ <h2>
+ Federal Work-Study Placement Notice.</h2>
+ <p>
+ Due to inclement weather, the Federal Work Study Team will be providing <strong>virtual service</strong> today, Monday, January 26th. <br> Our virtual hours will be from <strong>9:00 a.m. to 5:00 p.m.</strong><br>
+ Please use the Zoom link below to speak with us.<br>
+ UN: FWSJOBS@citytech.cuny.edu<br>
+
+ Meeting ID: 767 808 7694<br>
+ Meeting Link: <a href="https://us02web.zoom.us/my/citytechfws" target="_blank">https://us02web.zoom.us/my/citytechfws</a> <br>
+
+ </p>
+ <p><strong>Please note</strong>: Students must have both video and audio enabled and be prepared to present a valid photo ID during their session.</p>
+ </div>
+
+ <div class="signature">
+ <p>
+ We look forward to assisting you and supporting your success at City Tech.
+ </p>
+ <p>
+ Sincerely,<br>
+ Anita Maharaj<br>
+ Director of Financial Aid
+ </p>
+ </div>
+ 
+ </div>
+Welcome to Financial Aid
+<div class="item">
+ <a href="docs/NEED HELP APPLYING FOR THE 2024-2025 AND 2025-2026 FAFSA.pdf"
+ target="_blank">
+ <img src="images/NEED HELP APPLYING FOR THE 2024-2025 AND 2025-2026 FAFSA.png"
+ alt="NEED HELP APPLYING FOR THE 2024-2025 AND 2025-2026 FAFSA" />
+ </a>
+ </div>
+<div class="item">
+ <a href="docs\announcements\2026-27_How_to_Apply_for_Financial_Aid_pdf_rev_10_27_25.pdf"
+ target="_blank">
+ <img src="images/26-27-financial-aid.png"
+ alt="26-27 Financial Aid" />
+ </a>
+ </div> 
+ <div class="item">
+ <a href="docs\announcements\Fall_25_FWS_Flyer_081925.pdf"
+ target="_blank">
+ <img src="images/FWS_Fall_2025_Placement.png"
+ alt="FWS Fall 2025 Placement" />
+ </a>
+ </div>
+<div class="item">
+ 
+ <img src="images/federal_pell_grant.png" alt="Federal Pell Grant">
+ 
+ </div>
+<div class="item">
+ <a href="https://www.cuny.edu/financial-aid/student-forms/#account" target="_blank">
+ <img src="images/campus_logic_fall_2024.jpg" alt="campus logic student forms">
+ </a>
+ </div>
+ <div class="item">
+
+ <img src="images/2025_important_financial_aid_information.jpg"
+ alt="2025_important_financial_aid_info">
+
+ </div>
+<div class="item">
+ <a href="docs/announcements/Fall_2024_FWS.pdf" target="_blank"><img
+ src="images/Fall_2024_FWS.jpg" alt="Fall 2024 Federal Work-Study"></a>
+ </div>
+<div class="item"><a href="docs/announcements/FWS_Announcement_Fall2023.pdf" target="_blank">
+ <img src="images/FWS_Announcement_Fall2023.jpg"
+ alt="Fall 2023 FWS Announcement"></a>
+ </div>
+ <div class="item"><a href="docs/announcements/Winter_Session_2023-2024.pdf" target="_blank">
+ <img src="images/Winter_Session_2023-2024.jpg"
+ alt="Winter Sessions 2023-2024"></a>
+ </div>
+New York City College of Technology (NYCCT) participates in all
+ federal and
+ state financial aid programs. Financial aid is available to students in the form of grants, loans
+ and work-study. Grants provide funds that do not have to be repaid. Loans must be repaid. Federal
+ Work-Study consists of part-time employment, either on campus or in an outside agency.
+Financial aid helps pay to attend college.
+Learn more.
+Learn how to file your FAFSA, TAP applications successfully.
+Financial Aid for 2026-2027
+Financial Aid for 2027-2028
+Campus Logic Student Forms
+The Financial Aid office provides services via Zoom, in-person and email. Our staff will be
+ available to answer your financial aid questions.
+Below you will find our contact information, Zoom link and hours of operations. Contact us at
+financialaid@citytech.cuny.edu
+and you
+ will get a response within 3-5 business
+ days.
+Join us via Zoom using the link below or manually enter the 10-digit meeting number.
+https://zoom.us/my/citytechfinancialaid7182605700
+(phone or
+ computer).
+Join
+ Meeting ID:
+ 7182605700
+Note: You must have both video/audio turned
+ on with a photo identification available. Please continue to
+ check our website often for any changes in processing time and email response time.
+Important Deadlines
+Fall 2026
+Spring 2027
+March 31, 2027
+Deadline to submit Satisfactory Academic Progress (SAP) Appeals for Spring 2027.
+May 7, 2027
+Last day to submit a Direct Loan Application for Spring 2027 ONLY.
+Pending
+Last day to submit all documents if you are attending ONLY the Spring 2027 semester, are not selected for Verification, and attended through the last day of the semester.
+Pending
+Last day to submit all documents/information if you are selected for Verification.
+.
+<tr>
+ <th>November 14th, 2025</th> 
+ <td>Deadline to submit Satisfactory Academic Progress (SAP) Appeals for Title IV for Fall 2025.</td>
+ </tr>
+ <tr>
+ <th>December 13th, 2025 </th>
+ <td>Last day to submit Direct loan application for Fall 2025 ONLY.</td>
+ </tr>
+ <tr>
+ <th>December 22nd, 2025</th>
+ <td>Last day to submit all documents if you ARE: enrolled for the Fall 2025; will not be enrolled for Spring 2026; are <strong>NOT SELECTED FOR VERIFICATION:</strong> and you are enrolled on the last day of the semester.</td>
+ </tr>
+ 
+ <tr>
+ <th>March 23rd, 2026</th>
+ <td>Last day to submit all documents/information if you are <strong>SELECTED FOR VERIFICATION</strong> for Fall 2025 and you are enrolled on the last day of the semester.</td>
+ </tr>
+August 7, 2026
+Last day to submit Direct Loan application for Summer 2026 ONLY.
+August 10, 2026
+Deadline to submit Satisfactory Academic Progress (SAP) Appeals Summer 2026.
+December 4, 2026
+Last day to submit all documents if you are attending only the Fall 2026 semester, are not selected for Verification, and attended through the last day of the semester.
+November 13, 2026
+Deadline to submit Satisfactory Academic Progress (SAP) Appeals for Fall 2026.
+December 11, 2026
+Last day to submit Direct Loan application for Fall 2026 ONLY.
+March 29, 2027
+Last day to submit all documents/information if you were selected for Verification and attended through the last day of Fall 2026 classes.
+March 29, 2027
+Last day to submit documents/information for the 2026-2027 award year, including students enrolled in Summer 2027 classes.
+<p class="c-font-bold c-font-red">**Be advise if you withdraw from ALL your classes
+ you have 120 days from the day
+ you withdrew to submit your VERIFICATION DOCUMENTS**. </p>
+Emails:
+The office will respond to your email within 3-5 business days. Please continue to check our
+ website often for any changes in processing time and email response time.
+<p>We are open to providing services both in-person and virtual services. Please see our ZOOM
+ information under Contact Us for virtual services hours as well as in-person hours.</p>
+
+ <p>Our staff will be available to answer your financial aid concerns. Please join us using
+ the link below or
+ manually enter the 10-digit meeting number. We look forward to seeing you online. Be well
+ and stay safe!</p>
+ <p class="c-font-18 c-font-bold"><a href="https://zoom.us/my/citytechfinancialaid7182605700"
+ target="_blank">https://zoom.us/my/citytechfinancialaid7182605700</a> (phone or
+ computer).<br> Join
+ Meeting ID:
+ 7182605700</p>
+ <p class="c-font-18 c-font-bold c-font-red"><u>Note:</u> You must have both video/audio turned
+ on with a photo
+ identification available.</p>
+Disclaimers:
+***
+All documents must be uploaded by using Student Forms. Any documents
+ sent by
+ mail, email, or fax will not be reviewed.
+***
+Based on the number of students waiting for services on a given day we
+ may close our services
+earlier
+than the announced service
+ hours.
+***
+END: PAGE CONTENT

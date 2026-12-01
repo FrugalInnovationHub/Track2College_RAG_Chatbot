@@ -1,0 +1,59 @@
+Output current section Name
+Theatre
+.main .section
+** End T4 Header **
+** Start T4 live content **
+** Text Only content type 2016-text/html **
+Picture yourself in the role of a lifetime
+Acting. Directing. Designing. Playwriting. The Division of Theatre at Texas Woman’s University will prepare you for a future on stage, screen or behind the scenes with experienced faculty mentors and once-in-a-lifetime performance opportunities.
+We are committed to developing well-rounded artists who have the ability to function creatively and skillfully in a variety of theatre situations. In addition to pursuing your primary passion here at TWU, you will gain expertise in every aspect of the production process.
+** Text Only content type 2016-text/html **
+Degree programs and certificates
+Undergraduate degrees and certificates in theatre
+Graduate degrees in theatre
+** Text Only content type 2016-text/html **
+2026-27 season
+Here's Texas Woman's University Theatre's productions for the 2026-27 season:
+The Night Witches
+by Steven Young, Oct. 21-25
+Bleachers
+by Noah Haidle, Nov. 18-22
+Who's Afraid of Virginia Woolf?
+by Edward Albee, Feb. 17-21
+Godspell
+conceived by John-Michael Tebelak and music and lyrics by Stephen Schwartz, Apr. 8-10 and Apr. 16-18
+Tickets for all plays are $10 for adults and $5 for students and seniors. Musicals are $15 for adults and $7.50 for students and seniors. TWU Theatre offers a pay-what-you-can option available at every Saturday 2 p.m. performance.
+Get tickets for our 2026-27 productions
+Take a
+virtual tour
+of the Redbud
+Explore the Redbud Theater Complex with
+interactive, panoramic photos
+featuring just a few of our state-of-the-art classroom, practice and performance spaces.
+Why study Theatre at TWU?
+Master your craft
+TWU is one of only five universities in Texas to offer a
+master’s degree in theatre
+. And if you seek the convenience and flexibility of online learning, a unique hybrid program established in 2008 is one of only a few in the nation allowing students to earn a Master of Arts in Theatre degree
+almost entirely online
+.
+Develop lasting friendships
+As a TWU theatre student, you will be encouraged to team up with your peers and engage in community service through membership in
+Alpha Psi Omega
+, an honorary theatre fraternity on campus. Among their projects, fraternity members help with fundraising for department scholarships and work on an annual holiday gift drive for local families in need.
+Kick-start your career
+Over the summer, you can learn on the job and network with professionals in your field while completing an apprenticeship or internship with a local theater company. Because TWU has a strong relationship with the local arts community, our students find work at prestigious venues in Denton, Dallas and Fort Worth.
+Find your calling
+A degree from TWU’s Division of Theatre could lead to Broadway, Hollywood or beyond. The skills acquired with a background in theatre arts could open doors to a surprising number of creative and educational careers, including, but not limited to:
+Actor
+Stage manager
+Technical director
+Theatre teacher
+Artistic director
+Scenic or costume designer
+Request more information
+navigation object : Date Modified
+Page last updated 4:34 PM, August 21, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

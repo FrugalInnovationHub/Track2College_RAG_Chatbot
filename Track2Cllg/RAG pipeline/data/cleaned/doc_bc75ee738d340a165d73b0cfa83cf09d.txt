@@ -1,0 +1,16 @@
+.entry-header
+.featured-image
+Our students learn to develop computer systems that drive the modern world. We develop better ways to route Internet traffic, improve data security and integrity, provide clear cell phone reception and even predict the weather. Our students learn to combine hardware concepts from electrical engineering with software concepts from computer science to design these systems and others.
+Request Information
+Optional bachelor's to master's in five years
+Accreditation
+The Computer Engineering program is accredited by the Engineering Accreditation Commission of ABET
+.entry-content
+Course Schedule
+Course Descriptions
+Advising
+Catalog Information
+.program-links
+Department Website
+Admission Information
+Apply

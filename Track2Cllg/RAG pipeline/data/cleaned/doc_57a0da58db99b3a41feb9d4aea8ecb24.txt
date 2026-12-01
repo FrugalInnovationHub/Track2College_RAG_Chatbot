@@ -1,0 +1,75 @@
+Prescott College
+>
+Admissions
+Admissions Key Info
+Deadlines
+?xml encoding="utf-8" ?
+Undergraduate
+Graduate
+Preview Days
+On-Campus Undergraduate Preview Days
+Saturday, October 24, 2026
+Friday, November 13, 2026
+Saturday November 14, 2026
+Contact:
+admissions@prescott.edu
+?xml encoding="utf-8" ?
+Find Your Admissions Counselor
+?xml encoding="utf-8" ?
+Apply
+Schedule a Visit
+/ .container
+/ .group
+/ .container
+/ .group
+Our Admissions Process:
+Finding the Right Fit
+At the core of our admissions process is
+who you are
+and
+how we fit together
+.
+Our students
+are inquisitive, adventurous, accepting, creative, self-driven, and forward-thinking.
+Our faculty and staff
+are experts, mentors, and supporters who will rejoice in your success as if it were their own.
+Our programs
+are experiential, interdisciplinary, and project-based, rooted in real-world learning.
+?xml encoding="utf-8" ?
+INFO FOR ADMITTED STUDENTS
+More Information
+Undergraduate Admissions
+Graduate Admissions
+/ .list
+Applications
+Apply now
+to begin your Prescott journey. After you submit the application, you’ll get access to your Application Status Portal where you’ll submit the required materials.
+All Degree-Seeking Students
+All Non-Degree Seeking Students
+/ .list
+Additional Information for International Students
+?xml encoding="utf-8" ?
+Request more info
+Take the Next Step
+Come Visit!
+Touch grass, meet your people, and experience Prescott.
+?xml encoding="utf-8" ?
+Schedule a Vist
+Got Questions?
+We’re here for you. We’ll get you the answers.
+?xml encoding="utf-8" ?
+Schedule a Virtual Meeting
+Apply for Financial Aid
+Even with our relatively low tuition, we encourage you to complete the FAFSA and include
+Prescott’s school code –  013659.
+Email our helpful financial aid office –
+finaid@prescott.edu
+.
+?xml encoding="utf-8" ?
+Submit YOUR FAFSA
+Start Your Journey
+We provide an education that spans areas of study and brings together knowledge from various fields.
+?xml encoding="utf-8" ?
+Find Your Program
+/ .container
+/ .group

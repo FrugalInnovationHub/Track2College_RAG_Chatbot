@@ -1,0 +1,224 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Business Administration: Artificial Intelligence, MBA Online
+NEC’s 40-credit Master of Business Administration (MBA) in Artificial Intelligence (AI) equips professionals with the leadership and technical insight needed to thrive in today’s fast-changing business world. This program uniquely combines business strategy with hands-on AI applications, preparing graduates to lead with confidence in data-driven environments.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Business Administration Department
+End Title
+List
+Title
+Director of Graduate Management Programs
+End Title
+Text
+Dr. Lina Parra
+lparra@nec.edu
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your MBA with an AI Focus?
+What Can You Do with an Online MBA in Artificial Intelligence?
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Online MBA in Artificial Intelligence Program Overview
+This fully online MBA in Artificial Intelligence (AI) blends core business training with specialized courses in AI. Students explore the foundations of AI and its business applications—gaining skills to evaluate opportunities, improve decision-making, and drive innovation. The curriculum emphasizes ethical, strategic, and operational perspectives to prepare graduates for leadership at the nexus of business and technology.
+Who Should Enroll
+Designed for working professionals and recent graduates seeking flexibility, the MBA in AI can be completed online in as little as 18 months. It’s especially well suited for those looking to stand out in management, consulting, or sectors where AI knowledge is becoming a critical advantage.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Online MBA in Artificial Intelligence
+Program Highlights
+100% Online
+Comprehensive
+Efficient
+Build your educational path around your busy schedule.
+Curriculum blends practical AI literacy with core business leadership training.
+Complete the program in as little as 18 months.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your MBA with an AI Focus?
+An MBA in AI degree combines proven business leadership development with practical AI literacy—an increasingly in-demand skill set. According to the 2025 State of AI report from McKinsey & Co., 88% of organizations are using AI in at least one business function. NEC graduates are prepared for high-growth roles that require both strategic oversight and the ability to apply AI in real-world business contexts.
+Online MBA in Artificial Intelligence Learning Outcomes
+Students in NEC’s online Artificial Intelligence MBA program will learn to:
+Demonstrate professional-level knowledge of business administration functions
+Formulate data-driven strategic decisions
+Synthesize business concepts and methods to achieve organizational objectives
+Demonstrate professional-level business writing skills
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with an
+Online MBA in Artificial Intelligence
+?
+AI is an increasingly critical component of effective business strategy. While the impact of this concept on employment in various sectors remains unknown, its integration will create unique opportunities for MBA holders. This influence can be felt through the many professional roles that can be pursued with an MBA in AI.
+Operations Research Analysts
+$91,290*
+Database Architect
+$123,100*
+Business Intelligence Manager
+$114,220**
+*Salary data from the U.S. Bureau of Labor Statistics as of May 2024
+**Salary data from Payscale as of December 2025
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Best MBA Program
+New England College in New Hampshire has earned recognition as one of the best master’s in business program in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Top Master’s Program
+New England College in New Hampshire has earned recognition as a leading college in the state for Master of Business Administration program, as acknowledged by
+University HQ
+, a credible source for evaluating higher education programs.
+NEC Ranked Top MBA Program
+New England College in New Hampshire has earned recognition as a top online master’s in business program in NH, as acknowledged by
+U.S. News and World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Top Online College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best Online Colleges in New Hampshire, as acknowledged by
+Forbes Advisor,
+a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Business Administration: Artificial Intelligence, MBA
+Location(s):
+Online
+Program Description
+New England College's Master of Business Administration program provides working professionals and recent graduates with the proven leadership skills needed for today's rapidly changing global environment. This 40‐credit MBA can be completed in less than two years. The course delivery and structure are specifically designed for working professionals to make the most efficient use of time and to optimize the learning experience.
+Our MBA carries forward NEC's legacy of creating well-rounded management professionals. With an emphasis on practical knowledge and skills, students will learn from faculty experts who are active business leaders. Our student-focused curriculum positions graduates to achieve positive career outcomes with a background in strategic thought and analysis, analytical decision-making, leadership theory and practice, and organizational dynamics in management. Students can choose a concentration in a specific field or can select elective courses from a wide range of options.
+The degree is designed to further students' knowledge of key leadership elements including problem solving, effective communication, motivation of employees, and negotiation. Through the MBA program, students further their career by developing advanced strategic leadership techniques, leadership tools and skills, and a deep understanding of organizational dynamics in management.
+Learning Outcomes
+1. Demonstrate professional-level knowledge of business administration functions.
+2. Formulate data-driven strategic decisions.
+3. Synthesize business concepts and methods to achieve organizational objectives.
+4. Demonstrate professional-level business writing skills.
+Artificial Intelligence Concentration
+The MBA Concentration in Artificial Intelligence (AI) is designed for students who want to understand AI technologies and their applications in business. The program includes courses that explore the theoretical and conceptual foundations of artificial intelligence. Students will gain insights into the ethical, strategic, and operational aspects of AI integration across various industries. These courses aim to equip students to address real-world challenges, improve decision-making processes, and stimulate innovation through data-driven strategies.
+Course Map
+Please visit the course map by term for this program here:
+Program Requirements
+(40 credits)
+MBA Core Requirements
+(28 credits)
+MG 5120 - Organizational Leadership and Change
+Close
+AC 5250 - Managerial Accounting
+Close
+MG 5610 - Economics for Decision Making
+Close
+FI 6310 - Finance for Leaders
+Close
+MG 5310 - Strategic Marketing
+Close
+MG 6610 - Strategic Planning and Policy
+Close
+MG 6970 - Capstone Project
+Close
+Artificial Intelligence Concentration
+(12 credits)
+AI 5120 - Introduction to Artificial Intelligence
+Close
+Choose 2 from:
+AI 5230 - Data Science for Artificial Intelligence
+Close
+AI 6650 - Ethics in Artificial Intelligence
+Close
+AI 6710 - Artificial Intelligence Applications in Industry
+Close
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the online MBA in Artificial Intelligence program?
+Full-time students typically complete NEC’s MBA in AI program in as little as 18 months.
+How is the online MBA in Artificial Intelligence program structured?
+NEC’s MBA in AI program requires completion of 40 credits, as follows:
+MBA Core Requirement courses (28 credits)
+Artificial Intelligence Concentration courses (12 credits)
+What are the benefits of an MBA in AI?
+Earning an MBA in AI can fully prepare you to be at the forefront of corporate development. The increased integration of AI into business strategy demands effective leadership to maximize its impact, and earning an AI-focused MBA can prepare you for that leadership.
+How do I enroll in the online MBA in Artificial Intelligence program?
+You can enroll in NEC’s online MBA in AI program by applying directly on the university website. NEC doesn’t charge an application fee, and it doesn’t require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Earning an online MBA in AI can prepare you to lead in business innovation. Discover how NEC can help you prepare to make a unique impact on business.
+End Content
+Footer
+Apply Today
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

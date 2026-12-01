@@ -1,0 +1,365 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--centralstate-enrollmentfuelmatchback.html.twig
+ ▪️ block--block-content--c705cc02-f708-4e21-8d2b-0af6750cda62.html.twig
+ ▪️ block--block-content--id-view--centralstate-enrollmentfuelmatchback--full.html.twig
+ ▪️ block--block-content--id--centralstate-enrollmentfuelmatchback.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+enrollmentFUEL matchBACK WIRE Begin
+enrollmentFUEL matchBACK WIRE End
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--centralstate-enrollmentfuelmsclarity.html.twig
+ ▪️ block--block-content--3d289fc0-5c10-4405-8f3b-5dff6c1c1176.html.twig
+ ▪️ block--block-content--id-view--centralstate-enrollmentfuelmsclarity--full.html.twig
+ ▪️ block--block-content--id--centralstate-enrollmentfuelmsclarity.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+enrollmentFUEL MS Clarity Begin
+enrollmentFUEL MS Clarity End
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--centralstate-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ▪️ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block--centralstate_content.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--8--full.html.twig
+ ▪️ node--8.html.twig
+ ✅ node--landing-page--full.html.twig
+ ▪️ node--landing-page.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/content/node--landing-page--full.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+Home
+Admissions and Aid
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-components--landing-page.html.twig
+ ✅ field--node--field-components.html.twig
+ ▪️ field--node--landing-page.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/field/field--node--field-components.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--spacer--default.html.twig
+ ✅ paragraph--spacer.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--spacer.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--spacer.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-rich-text--rich-text.html.twig
+ ▪️ field--paragraph--field-rich-text.html.twig
+ ▪️ field--paragraph--rich-text.html.twig
+ ▪️ field--field-rich-text.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+What’s next on your path to Central State?
+Explore options to attend Central State University on our scenic campus in Wilberforce, Ohio, or the Dayton, Trotwood, or Xenia satellite locations. You can also expand your horizons from the comfort of your home by completing an online degree program with Central State Global, our online learning unit. The choice is yours, and your journey begins by
+starting your application today
+.
+Whether you are a high school student enrolling in
+College Credit Plus
+, or an undergraduate, transfer, international, graduate, or online student, you have a place at Central State. Other types of learners are re-admitted students, Strategic Ohio Council for Higher Education (SOCHE) students, and other non-degree-seeking students.
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--full-width-cta--default.html.twig
+ ✅ paragraph--full-width-cta.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--full-width-cta.html.twig'
+Your future awaits
+Applying to Central State University has never been easier. We are here to guide you through the process. If you have questions or need assistance with your application, contact the Office of Admissions at
+admissions@centralstate.edu.
+A team member will reply to your email.
+Get Started
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--full-width-cta.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-rich-text--rich-text.html.twig
+ ▪️ field--paragraph--field-rich-text.html.twig
+ ▪️ field--paragraph--rich-text.html.twig
+ ▪️ field--field-rich-text.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+Who is considered a first-year student?
+Apply as an on-campus first-year undergraduate student if you:
+Plan to study for a bachelor’s degree; and
+Have a high school diploma or GED, including if you are a recent high school graduate.
+Apply Now
+When to apply
+The admissions application for fall semester becomes accessible approximately one year in advance, therefore, we encourage future Marauders to submit their application as soon as they determine they may want to attend Central State University. For many first-year students, this means applying at the beginning of their senior year of high school. The sooner we receive your application, the sooner you will be notified of your admissions decision and of the next steps towards the enrollment process.
+Admissions requirements
+Here’s what you need to apply as a first-year undergraduate:
+A high school diploma or GED
+A Cumulative Unweighted GPA of at least 2.2.
+Applying for scholarship funding
+You may need to submit an ACT or SAT score with a minimum ACT score of 18 or SAT equivalent for various academic programs.
+Start getting your documents together. You’ll need to submit your high school transcript and test scores (optional) by the Aug. 1 deadline to begin during the Fall Term.
+Where to submit your documents
+To be considered official, transcripts must be sent through one of two secure online platforms listed below or emailed by a school official.
+Transcripts emailed to the admissions department by the student will not be accepted as an official document.
+Email
+Admissions
+Recruitment Specialists
+Admissions Processors
+Secure online platforms
+Parchment
+National Student Clearinghouse
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--50-50-split-cta--default.html.twig
+ ✅ paragraph--50-50-split-cta.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--50-50-split-cta.html.twig'
+Make your move
+Take the first step into your future
+If you are a first-year student on campus, or a transfer, readmit, international, or Central State Global online student, we are ready to welcome you as a Marauder. Apply today using our new, easy application process, or read on if you are another type of student.
+Apply Now
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--50-50-split-cta.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--50-50-split-cta--default.html.twig
+ ✅ paragraph--50-50-split-cta.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--50-50-split-cta.html.twig'
+Other students
+Students earning high school and college credits simultaneously through College Credit Plus and graduate and non-degree-seeking students in certificate-only programs can apply using the application below.
+Apply Today
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--50-50-split-cta.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--video-with-text--default.html.twig
+ ✅ paragraph--video-with-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--video-with-text.html.twig'
+See for yourself
+Get ready to experience Central State University like never before! In just 30 seconds, discover the essence of our vibrant campus, passionate community, and the pursuit of excellence that defines us.
+Book a Tour
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--video-with-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--text-link-listing--default.html.twig
+ ✅ paragraph--text-link-listing.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--text-link-listing.html.twig'
+Calculate your costs
+Financial Aid and Scholarships
+Tuition and Costs
+Net Price Calculator
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--text-link-listing.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--paragraph--field-rich-text--rich-text.html.twig
+ ▪️ field--paragraph--field-rich-text.html.twig
+ ▪️ field--paragraph--rich-text.html.twig
+ ▪️ field--field-rich-text.html.twig
+ ▪️ field--text-long.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+Opportunity for all
+As a public university, Central State welcomes all students who want to further their education and contribute to the university community. Our doors are open to applicants of any age, ancestry, race, color, disability, gender identity or expression, genetic information, HIV/AIDS status, marital or family status, military status, national origin, political beliefs, religion, sex, sexual orientation, or veteran status.
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--full-width-image-text--default.html.twig
+ ✅ paragraph--full-width-image-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--full-width-image-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'responsive_image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+THEME DEBUG
+THEME HOOK: 'image'
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/image.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/responsive-image.html.twig'
+What's next?
+Newly admitted students
+Now's the time to take care of business — orientation, housing, health records, financial aid, and more.
+Welcome Home
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--full-width-image-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--social-media-feed--default.html.twig
+ ✅ paragraph--social-media-feed.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--social-media-feed.html.twig'
+@centralstate87
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/paragraphs/paragraph--social-media-feed.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/field/field--node--field-components.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/content/node--landing-page--full.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block--centralstate_content.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--centralstate-connoisseurmediatrackerforpublicrelations20260521.html.twig
+ ▪️ block--block-content--c35a1442-87bd-4ed8-a5c0-791301223e41.html.twig
+ ▪️ block--block-content--id-view--centralstate-connoisseurmediatrackerforpublicrelations20260521--full.html.twig
+ ▪️ block--block-content--id--centralstate-connoisseurmediatrackerforpublicrelations20260521.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--centralstate-accessibilitytweakfocusindicator.html.twig
+ ▪️ block--block-content--c58dba49-29d0-473a-bbfb-5a3c8be7cb51.html.twig
+ ▪️ block--block-content--id-view--centralstate-accessibilitytweakfocusindicator--full.html.twig
+ ▪️ block--block-content--id--centralstate-accessibilitytweakfocusindicator.html.twig
+ ▪️ block--block-content--view-type--basic--full.html.twig
+ ▪️ block--block-content--type--basic.html.twig
+ ▪️ block--block-content--view--full.html.twig
+ ▪️ block--block-content.html.twig
+ ✅ block.html.twig
+💡 BEGIN CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--block-content--body--basic.html.twig
+ ▪️ field--block-content--body.html.twig
+ ▪️ field--block-content--basic.html.twig
+ ▪️ field--body.html.twig
+ ▪️ field--text-with-summary.html.twig
+ ✅ field.html.twig
+BEGIN OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END OUTPUT from 'themes/contrib/stable/templates/field/field.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/block/block.html.twig'
+END CUSTOM TEMPLATE OUTPUT from 'themes/custom/centralstate/templates/layout/region.html.twig'

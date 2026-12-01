@@ -1,0 +1,85 @@
+Apply Now
+Request Info
+Estimated Cost of Attendance
+Already admitted to MSU-Northern? Check out our
+Admitted Student page
+!
+Welcome to Montana State University-Northern!
+We know that college is about more than just getting that fancy piece of paper. It's
+ about getting
+HIRED
+after you graduate. That's where we come in. After graduation, our students go on
+ to earn 50% more per year than graduates of all four year colleges in Montana. Combined
+ with a
+job placement rate of 94%
+, the numbers show that Northern provides an education that works!
+In addition to earning more post-graduation, you can also have less debt after college
+ with our affordable tuition.
+Our tuition is among the lowest in Montana
+and well below the national average.
+***************************************************************************************************************** 
+<h2 style="text-align: center; margin-top: 15px;">College Application Process</h2>
+<div class="mydropdown"><button class="dropbtn">I am a...</button>
+<div class="mydropdown-content"><a href="#"><strong>Freshman</strong> - I am a high school senior of first-time-in-college student</a> <a href="#"><strong>Transfer</strong> - I am an undergraduate student transferring with existing credits</a> <a href="#"><strong>Readmit</strong> - I'm a former MSUN student who did not attend last semester</a> <a href="#"><strong>Adult</strong> - I'm 21+ years old and not a high school graduate</a> <a href="#"><strong>Dual Enrollment</strong> - I'm a high school student looking to earn college credit</a> <a href="#"><strong>Graduate</strong> - I've received an undergraduate degree and am pursuing additional education</a> <a href="#"><strong>Native American</strong> - I'm and incoming Native American student</a> <a href="#"><strong>Home School</strong> - I'm a home-schooled senior or first-time-in-college student</a> <a href="#"><strong>International</strong> - I'm a non-U.S. citizen seeking an undergraduate degree</a></div>
+</div>
+*****************************************************************************************************************
+Ready to Apply?
+Freshman
+I am a high school senior or first-time-in-college student.
+Transfer
+I am an undergraduate college student transferring with credits.
+Readmit
+I'm a former MSUN student who did not attend last semester.
+Adult
+I'm 21+ years old and not a high school graduate.
+Dual Enrollment
+I'm a high school student looking to earn college credit.
+Graduate
+I've received an undergraduate degree and am pursuing additional education.
+Native American
+I'm an incoming Native American student.
+Home School
+I'm a home-schooled senior and a first-time college student.
+International
+I'm a non-U.S. citizen seeking an undergraduate degree.
+Non Degree
+I am an undergraduate student not seeking a degree.
+Western Undergraduate Exchange
+I am a resident of a western state eligible for reduced tuition rate.
+Not Ready to Apply Yet?
+*****************************************************************************************************************
+Check Out Our Programs!
+Financial Aid & Scholarships
+Contact Us
+*****************************************************************************************************************
+Admissions Checklist
+Tuition & Fees
+Academic Calendar
+<hr />
+<table style="width: 100%;" data-oufunction="snippet" data-snippet-name="multi-column" data-snippet-version="1.0"><caption style="background-color: #ddd; text-align: center; cursor: not-allowed; -webkit-user-select: none;" contenteditable="false">Multi-Column Layout</caption>
+<tbody>
+<tr>
+<td>
+<p style="text-align: center;"><strong style="font-size: larger;">Admissions</strong></p>
+<p style="text-align: center;">MSU-Northern<br />P.O. Box 7751<br />Havre, MT 59501-7751<br />406.265.3703</p>
+</td>
+<td>
+<p style="text-align: center;"><strong>Location:</strong><br />Cowan Hall 220</p>
+<p style="text-align: center;"><strong>Hours:</strong><br />Monday-Friday<br />8 a.m. - 5 p.m.</p>
+</td>
+</tr>
+</tbody>
+<tfoot style="background-color: #cfe3e7; cursor: not-allowed; -webkit-user-select: none;" contenteditable="false">
+<tr>
+<th colspan="2">Instructions</th>
+</tr>
+<tr>
+<td colspan="2">
+<ul>
+<li>Add or remove unwanted columns such that 1, 2, 3, 4, 6, or 12 columns exist in the table.</li>
+<li>Add or remove unwanted rows from the table.</li>
+</ul>
+</td>
+</tr>
+</tfoot>
+</table>

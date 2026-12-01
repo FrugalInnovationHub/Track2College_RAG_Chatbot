@@ -1,0 +1,75 @@
+TemplateBeginEditable name="highlighted"
+Highlighted
+TemplateEndEditable
+TemplateBeginEditable name="hero"
+TemplateEndEditable
+TemplateBeginEditable name="herogroup1"
+Hero group 1
+TemplateEndEditable
+TemplateBeginEditable name="herogroup2"
+Hero group 2
+TemplateEndEditable
+TemplateBeginEditable name="maincontentarea"
+Applications Are Open
+Apply to Nebraska
+We want you to join our Husker community! Apply to the University of Nebraska–Lincoln by submitting the undergraduate application for admission.
+Nebraska's Application
+Nebraska's Application may be used to apply directly to the University of Nebraska–Lincoln.
+Available For:
+First-Year Students
+Transfer Students
+Readmitted Students
+Visiting Students
+Intensive English Program (IEP) Students
+Apply Using Nebraska's Application
+Common App
+The Common App may be used to apply to multiple universities nationwide.
+Available For:
+First-Year Students
+International Students
+Apply Using Common App
+Application Dates and Deadlines
+Spring 2027 Term
+Spring semester application dates
+Date
+Description
+May 1, 2026
+Spring 2027 application for admission opens.
+December 1, 2026
+Spring 2027 application for admission deadline.
+Fall 2027 Term
+Fall semester application dates
+Date
+Description
+August 1, 2026
+Fall 2027 application for admission opens.
+May 1, 2027
+Fall 2027 application for admission deadline.
+View All Admission Dates and Deadlines:
+First-Year
+Transfer
+Admission Requirements
+Review the academic qualifications, core courses and transcripts needed to gain admission. You are not required to submit an ACT/SAT score to be considered for admission.
+First-Year
+Admission Requirements
+Transfer
+Admission Requirements
+International
+Admission Requirements
+See More Admission Requirements
+Prepare to Apply
+Get essential tips that will help you successfully complete your application to Nebraska.
+View Application Tips
+Your Admission Checklist
+Stay on track with your next steps to Nebraska.
+See Your Admission Checklist
+Advanced Credit Options
+The University of Nebraska–Lincoln offers methods to maximize the college credit you've already earned. National credit-by-exam programs include the Advanced Placement (AP) Program, International Baccalaureate (IB), the College Level Examination Program (CLEP), DSST (formerly DANTES Subject Standardized Tests), and Cambridge International Exams (A-Levels). Learn more about how your credit will transfer.
+Explore Types of Credit
+Check Your Admission Status
+MyRED
+is an online portal designed to support your enrollment and help you complete the essential business of being a Husker—including completing your application and submitting your enrollment deposit.
+Log in to MyRED
+to check your admission status, review financial aid offers, submit your supplemental Scholarship Application and more.
+Visit MyRED
+TemplateEndEditable

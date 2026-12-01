@@ -1,0 +1,157 @@
+START | CT:57 | text/header
+<div class="page_header">
+ <div class="page_header_inner">
+ <div class="page_header_content_wrapper">
+ <div class="page_breadcrumb">
+ <div class="page_breadcrumb_inner">
+ <div class="breadcrumb">
+ <nav class="breadcrumb_nav" aria-label="Breadcrumbs">
+ <ol class="breadcrumb_list" aria-label="Breadcrumbs">
+ <li class="breadcrumb_item breadcrumb_item_home">
+ <a href="/">
+ <span>
+ <span class="breadcrumb_pill_icon" aria-hidden="true">
+ <svg class="icon icon_home">
+ <use href="/media/website/main-site-assets/images/icons.svg#home" />
+ </svg>
+ </span>
+ <span>Home</span>
+ </span>
+ </a>
+ <span class="breadcrumb_divider" aria-hidden="true">/</span>
+ </li>
+ <li class="breadcrumb_item">Admission &amp; Aid</li>
+ </ol>
+ </nav>
+ </div>
+ </div>
+ </div>
+ <div class="page_intro">
+ <div class="fs-row">
+ <div class="fs-cell fs-lg-10 fs-lg-justify-center">
+ <div class="page_intro_inner">
+ <h1 class="page_title" id="page_title" tabindex="-1">Admission &amp; Aid</h1>
+ 
+ </div>
+ </div>
+ </div>
+ </div>
+
+ </div>
+ <div class="page_nav">
+ <div class="fs-row">
+ <div class="fs-cell">
+ <div class="page_nav_inner">
+ <a class="skip_link skip_subnav" id="skip_sub_link" href="#page_content">Skip Sub Navigation</a>
+
+ <div class="js-sub-nav-group sub_nav_group">
+
+ <button class="js-sub-nav-toggle js-swap sub_nav_toggle " data-swap-target=".js-sub-nav-group">
+ <span class="sub_nav_toggle_inner_default sub_nav_toggle_inner">
+ <span class="sub_nav_toggle_label_default sub_nav_toggle_label">Explore This Section</span>
+ <span class="sub_nav_toggle_icon_default sub_nav_toggle_icon" aria-hidden="true">
+
+ <svg class="icon icon_angle_down icon-menu">
+ <use href="#menu"></use>
+ </svg>
+
+ </span>
+ </span>
+ <span class="sub_nav_toggle_inner_active sub_nav_toggle_inner">
+ <span class="sub_nav_toggle_label_active sub_nav_toggle_label">Close</span>
+ <span class="sub_nav_toggle_icon_active sub_nav_toggle_icon" aria-hidden="true">
+
+ <svg class="icon icon_angle_down icon-close">
+ <use href="#close"></use>
+ </svg>
+
+ </span>
+ </span>
+ </button>
+ <nav class="js-sub-nav sub_nav" aria-label="Secondary">
+ <div class="js-sub-nav-body sub_nav_body">
+ <div class="js-sub-nav-body-inner sub_nav_body_inner">
+<ul class="js-sub-nav-list sub_nav_list" aria-label="Secondary"><li class="sub_nav_item"><a href="/admission--aid/first-year-students/">First-Year Admission</a></li><li class="sub_nav_item"><a href="/admission--aid/transfer-students/">Transfer Students</a></li><li class="sub_nav_item"><a href="/admission--aid/transfer-students/weekendevening--online-college/" target="_self">Weekend/Evening &amp; Online Admission</a></li><li class="sub_nav_item"><a href="/admission--aid/nursing-admission/">Nursing Admission</a></li><li class="sub_nav_item"><a href="/admission--aid/international-students/">International Students</a></li><li class="sub_nav_item"><a href="/admission--aid/graduate-admission/">Graduate Admission</a></li><li class="sub_nav_item"><a href="/admission--aid/financial-aid/">Financial Aid</a></li><li class="sub_nav_item"><a href="https://admissions.msmu.edu/portal/visit-msmu" target="_blank">Visit the Mount</a></li><li class="sub_nav_item"><a href="/mpower/">(M)POWER</a></li></ul>
+</div>
+ </div>
+ </nav>
+ </div>
+ </div>
+ </div>
+ </div>
+</div>
+ </div>
+ <div class="page_header_shapes">
+ <div class="shape_one"></div>
+ <div class="shape_two"></div>
+ </div>
+</div>
+END | CT:57 | text/header
+START | CT:462 | text/image
+Admission & Aid
+Skip Sub Navigation
+Explore This Section
+Close
+END | CT:462 | text/image
+At Mount Saint Mary's University, Los Angeles, we're committed to empowering you with the education, support and opportunities to become
+UNSTOPPABLE
+. Whether you're applying as a first-year student, transferring from another college or pursuing a graduate degree, you'll find a community that believes in your potential and invests in your success.
+Apply now
+Visit campus
+Request info
+Find your admission path
+Choose the admission process that matches your educational journey.
+First-year applicants
+﻿
+For students graduating from high school and ready to begin their college experience.
+Transfer applicants
+﻿
+Transfer your college credits and continue your education at the Mount.
+Nursing applicants
+﻿
+Learn about admission requirements for our Traditional BSN, Accelerated BSN and RN to BSN programs.
+International applicants
+﻿
+Find admission requirements, visa information and resources.
+Explore academic programs
+Discover what inspires you
+40+ undergraduate majors and minors.
+12+ graduate degree programs and certificates.
+Find your program
+Invest in your future
+Affordable education with personalized support. Your education is one of the most important investments you'll make, and we're committed to making it accessible through scholarships, grants, financial aid and personalized support.
+Cost of attendance
+$52,598 undergraduate tuition & fees
+$17,494 food & housing
+$51,091 was the average undergraduate financial aid package for 2025-26.
+100% of admitted undergraduate students receive a merit scholarship.
+Explore financial aid & scholarships
+(M)POWER
+A signature four-year experience that connects coursework, coaching and real-world opportunities so you graduate confident, connected and career ready.
+Only available at the Mount.
+Discover (M)POWER
+A personalized college experience
+Mount Saint Mary's University is ranked among the top 10 private universities in California, where 69% of students are the first in their families to attend college- making academic excellence accessible to those who need it most.
+1,737
+Undergraduate students
+542
+Graduate students
+8:1
+Student-to-faculty ratio
+15
+Average class size
+Visit campus
+The best way to discover MSMU is to visit. Schedule a campus visit or take a virtual tour, meet our students and faculty and discover what it means to become an Athenian.
+Schedule your visit
+Chalon campus
+Nestled in the Santa Monica Mountains, Chalon offers a scenic, close-knit campus community with inspiring spaces to learn, live and connect. Surrounded by nature, it's not uncommon to spot deer roaming the hillsides, adding to the peaceful beauty and charm of campus life.
+Doheny campus
+Located near Downtown Los Angeles, Doheny blends historic architecture with access to the cultural, creative and professional opportunities of the city. The campus is also home to a beloved community of friendly cats, including Lollipop, a 15-year-old campus favorite who has become a cherished part of the MSMU community.
+Meet your admission counselor
+Your journey starts with a conversation
+Choosing a college is a big decision, and you don't have to navigate it alone. Our admission counselors are here to answer your questions, guide you through the application process and help you find the path that's right for you.
+Whether you're just starting your college search or ready to apply, we're here to support you every step of the way.
+Find your admission counselor as a:
+First-year student
+Transfer student
+Graduate student

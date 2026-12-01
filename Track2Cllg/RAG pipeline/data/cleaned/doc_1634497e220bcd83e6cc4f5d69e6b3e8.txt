@@ -1,0 +1,63 @@
+Output current section Name
+Merrilee Alexander Kick College of Business and Entrepreneurship
+.main .section
+** End T4 Header **
+** Start T4 live content **
+At the MAK College, your education goes beyond the classroom.
+With small classes, supportive faculty, and a strong community, you’ll gain the skills and confidence to thrive in today’s fastest-growing industries.
+Accreditations & Memberships
+The MAK College is an accredited member of AACSB International —The Association to Advance Collegiate Schools of Business (AACSB). The Health Care Administration program is accredited by the Commission on Accreditation of Healthcare Management Education (CAHME), which serves the public by advancing the quality of healthcare management education globally.
+Rankings
+The Merrilee Alexander Kick College of Business & Entrepreneurship and many of its programs are consistently
+recognized
+in national publications and online guides.
+10th-ranked online MBA program among Texas public universities
+U.S. News & World Report's 2026 "Best Online Programs" listing
+10th-best online bachelor’s programs in business in Texas
+U.S. News & World Report's 2026 "Best Online Programs" listing
+Health Care Administration ranked nationally
+U.S. News & World Report's 2026 "Best Graduate Programs" listing
+Feature CTA II (General) ID #512
+Two departments, one program, 20+ degree options
+The MAK College offers a variety of programs, designed to foster the skills and confidence needed to thrive in today's business landscape.
+Accounting & Finance
+Health Care Administration
+Management & Marketing
+end CTA links
+Feature CTA II (General) ID #512
+Featured Events (General) Content Type #260
+Featured Events
+See all events
+No events found
+/.section
+BEGIN script to remove Featured Events section when it contains no events
+END script to remove Featured Events section when it contains no events
+Feature Department News (310) 2016-text/listing-page
+Featured News
+More news & events
+^^ Department featured news listing #267 ^^
+News Teaser(308) 2016-text/featured-news
+U.S. News: TWU again scores high for social mobility
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Symposium offers TWU student global experience in business
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Texas Woman’s and Dallas Trinity FC launch partnership
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Case competition was spark for student’s college experience
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Yelkur honored with international business award
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+MAK College hosts third annual Best in Business Banquet
+/ News Teaser(308) 2016-text/featured-news
+^^ End Department featured news listing #267 ^^
+/ Featured Department News (310) 2016-text/listing-page
+navigation object : Date Modified
+Page last updated 2:22 PM, November 20, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

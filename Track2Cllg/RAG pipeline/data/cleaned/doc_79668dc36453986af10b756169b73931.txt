@@ -1,0 +1,219 @@
+Majors & Minors
+Visual and Performing Arts Programs
+Menu Toggle
+Art
+Graphic Design
+Music
+Music for Social Change
+Musical Theater
+Theater
+Behavioral and Social Science Programs
+Menu Toggle
+Deaf Studies
+Disability Studies
+Global Studies
+Psychology
+Social Work
+Sociology
+Women’s & Gender Studies
+Business Programs
+Menu Toggle
+Accounting
+Business
+Entrepreneurship
+Marketing
+Sport Management
+Communication, English and Film Programs
+Menu Toggle
+Broadcasting
+Communication
+Film Production
+Journalism
+Multimedia Communication
+Computer & Technology Programs
+Menu Toggle
+Computer Science
+Game Development
+Information Technology
+Education Programs
+Menu Toggle
+Education – Elementary
+Physical Education
+Education: Secondary and All-Grade
+Teaching English to Speakers of Other Languages (TESOL)
+English & Writing Programs Overview
+Menu Toggle
+English
+Writing
+History Programs
+Menu Toggle
+History
+History Pre-Law
+Political Studies
+Language Programs
+Menu Toggle
+Sign Language Interpreting
+Spanish
+Nursing and Public Health Programs
+Menu Toggle
+Exercise Science
+Nursing
+Pre-Dentistry
+Pre-Medicine
+Pre-Pharmacy
+Pre-Physical Therapy
+Public Health
+Peace & Justice Programs
+Menu Toggle
+Conflict Transformation
+Criminal Justice and Restorative Justice
+Peace and Justice Studies
+Peace, Justice & Conflict Studies
+Science Programs
+Menu Toggle
+Biology
+Chemistry
+Environmental & Marine Science
+Molecular Biology & Biochemistry
+Pre-Veterinary
+Sustainability
+Undecided
+Interdisciplinary Studies
+Engineering Physics
+Mathematics
+Physics
+Anabaptist-Mennonite Studies
+Religion
+Music in Worship
+Theological Studies and Christian Ministries
+Course Listings
+Computer Science
+A major and a minor in Computer Science are available.  See also the major and minor in Information Technology.
+Major in Computer Science
+51 credit hours
+COSC 216
+Programming I
+4
+COSC 316
+Programming II
+4
+COSC 346
+Human Computer Interaction
+3
+COSC 356
+Computer Networking & Security
+3
+COSC 357
+Data Privacy and Security
+3
+COSC 360
+Operating Systems
+4
+COSC 365
+Analysis of Algorithms
+3
+COSC 366
+Database Design
+3
+COSC 406
+Systems Analysis
+3
+COSC 409
+Internship
+3
+COSC 410
+Senior Seminar
+1
+COSC 416
+Project Management
+3
+MATH 205
+Discrete Mathematics
+3
+MATH 211
+Calculus I
+4
+MATH 301
+Linear Algebra
+3
+PHYS 304
+Electronics
+4
+Student Learning Outcomes
+Graduates with a major in Computer Science will:
+Demonstrate proficiency in programming, software engineering, database design, networking, security, human computer interaction, operating systems, algorithm analysis, electronics, and systems analysis.
+Demonstrate proficiency with the mathematical principles underlying computer science concepts and techniques.
+Effectively communicate complex computing concepts orally, visually and in writing.
+Function effectively in teams to accomplish programming project goals.
+Design programs, implement, and evaluate said programs within systems and other software to meet the needs of organizations.
+Analyze the local and global impact of computing technology on individuals, organizations, and society.
+Demonstrate proficiency in engaging and using research from published literature and other resources to engage in a career in computing.
+Planning Guide
+Students may not double major in computer science and information technology with a concentration in programming. Students may doubled major in computer science and information technology with a concentration in business.
+First Year
+Goshen Core
+Computational Thinking (if needed)
+Programming I
+Calculus I or Discrete Math
+Second & Third Years
+Goshen Core
+Upper level computing and related courses
+SST
+Fourth Year
+Balance of Goshen Core
+Remaining computing and related courses
+Internship
+Senior Seminar
+Minor in Computer Science
+18 credit hours
+COSC 216
+Programming I
+4
+COSC 316
+Programming II
+4
+Any computer science courses (9 credits must be upper level)
+12
+Student Learning Outcomes
+Graduates with a minor in Computer Science will:
+1. Demonstrate proficiency in programming and some other aspects of computer science
+2. Effectively communicate complex computing concepts orally, visually, and in writing.
+3. Function effectively in teams to accomplish programming project goals.
+Planning and Advising Notes
+If combining this minor with an Information Technology major or minor, there must be at least 8 unique credits in the computer science minor not double-counting with the information technology major or minor. Students may not double major in computer science and information technology with a concentration in programming. Students may double major in computer science and information technology with a concentration in business.
+Course descriptions
+COSC 216 Programming I
+COSC 216 Programming I at Goshen College builds programming skills in a high-level language: functions, recursion, iteration and files.
+COSC 316 Programming II
+COSC 316 Programming II at Goshen College teaches object-oriented design, classes, inheritance, algorithm analysis and data structures.
+COSC 346 Human Computer Interaction
+COSC 346 Human Computer Interaction at Goshen College covers designing and evaluating user interfaces: user-centered design, accessibility and prototyping.
+COSC 356 Computer Networking & Security
+COSC 356 Computer Networking and Security at Goshen College covers network structure, packet switching and security, preparing for an industry exam.
+COSC 357 Data Privacy and Security
+COSC 357 Data Privacy and Security at Goshen College covers security attacks and defenses for people, data, networks and devices, and security policy.
+COSC 360 Operating Systems
+COSC 360 Operating Systems at Goshen College covers process control, memory management, I/O and concurrency across LAN and WAN environments.
+COSC 365 Analysis of Algorithms
+COSC 365 Analysis of Algorithms at Goshen College covers designing efficient algorithms: sorting, search trees, hashing, dynamic programming and more.
+COSC 366 Database Design
+COSC 366 Database Design at Goshen College teaches database design and SQL, plus forms, reports, data warehousing, data mining and user security.
+COSC 406 Systems Analysis
+COSC 406 Systems Analysis at Goshen College teaches a structured approach to designing information systems that meet the needs of a real organization.
+COSC 409 Internship
+COSC 409 Internship gives Goshen College computer science and IT students work experience in the computer field, arranged individually with the instructor.
+COSC 410 Senior Seminar
+COSC 410 Senior Seminar is the computer science capstone at Goshen College, examining computing's impact on society and professional responsibility.
+COSC 416 Project Management
+COSC 416 Project Management at Goshen College puts students in charge of the system life cycle for a local organization, from design to implementation.
+MATH 205 Discrete Mathematics
+MATH 205 Discrete Mathematics at Goshen College introduces mathematical reasoning: logic, sets, functions, algorithms, combinatorics and probability.
+MATH 211 Calculus I
+MATH 211 Calculus I at Goshen College covers differential calculus of one and two variables and integration, applied to natural and social sciences.
+MATH 301 Linear Algebra
+MATH 301 Linear Algebra at Goshen College covers linear systems, vector spaces, matrices, determinants, eigenvalues and eigenvectors, with applications.
+PHYS 304 Electronics
+PHYS 304 Electronics at Goshen College covers analog and digital circuits and robotics, programming microcontrollers for sensors and mobile robots.
+Ready to get started?
+Apply
+Back to program overview

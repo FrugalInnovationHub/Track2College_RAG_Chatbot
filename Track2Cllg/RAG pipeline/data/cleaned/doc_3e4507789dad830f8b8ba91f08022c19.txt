@@ -1,0 +1,108 @@
+Main content = = = = = = = = = = = = = = = = = = = = = = =
+= = = = = = custom/artsandsciences/main.xsl body = = = = = =
+A&S DEPARTMENTS = = = = = = = = = = = = = = = = = = = = = = = custom-as-departments
+HERO CONTENT GOES HERE
+College of Arts & Sciences Department of
+Physics & Astronomy
+BODY CONTENT GOES HERE
+Our Vision
+The Texas Tech Physics & Astronomy Department is driven by a bold mission: to become
+ a leading force in physics and astronomy through world-class research and transformative
+ education. From groundbreaking discoveries like the Higgs boson and gravitational
+ waves to innovative work in nanotechnology, astrophysics, and beyond, our faculty
+ and students are advancing knowledge on a global scale. As a Carnegie-designated R1
+ institution, we combine cutting-edge research with hands-on learning to prepare the
+ next generation of scientists and leaders.
+The Button Component inputs will be used again on for the button on line 62
+Learn More About Our Vision
+Learn, discover, and innovate in one of Texas Tech's leading research departments.
+Discover Our Research
+Undergraduate Programs
+Build a strong foundation in physics and astronomy through hands-on learning, research
+ opportunities, and faculty mentorship that prepare you for a wide range of careers
+ and graduate studies.
+View Programs
+Graduate Programs
+The Department of Physics & Astronomy offers M.S. and Ph.D. programs designed to support
+ a wide range of academic and career goals, with flexible degree options, hands-on
+ research opportunities, and expert faculty mentorship.
+View Programs
+Areas of Research
+The Department of Physics & Astronomy advances discovery across five core areas: Astrophysics,
+ High Energy Physics, Condensed Matter Physics, Biophysics, and Physics Education.
+ Our faculty and students explore the universe from the largest scales to the smallest,
+ bridging fundamental theory and experiment.
+Learn More
+Use the Same Inputs from the Button on Line 13
+Learn More About Our Vision
+This Slide Is To Repeat Using Modern Campus Element Group
+Texas Tech University System 3 Rivers Ranch
+Texas Tech University System 3 Rivers Ranch presents significant research, educational
+ and community engagement opportunities for the entire TTU System family, including
+ the system’s five institutions: Texas Tech University, Texas Tech University Health
+ Sciences Center, Angelo State University, Texas Tech University Health Sciences Center
+ El Paso and Midwestern State University.
+Learn More
+South Pole Telescope Detects Energetic Stellar Flares Near Center of Galaxy
+Researchers from the South Pole Telescope project, including Dr. Maccarone, have found
+ short-burst stellar flares coming from the center of the Milky Way Galaxy.
+View Story
+End of Cell
+News
+This Instance Is To Repeat Using Modern Campus Element Group
+07/16/2026
+Drs. Bolmatov and Huang Earn Competitive WelchX Pilot Grant
+Learn More
+07/13/2026
+Drs. Sokolovskii and Aydi Secure NASA Grant
+Learn More
+07/10/2026
+Dr. Nihan Pol Earns NSF–NANOGrav Support for Gravitational Wave Research
+Learn More
+07/01/2026
+Texas Tech Now: TTU Researcher Helps Confirm Distant "Super-Jupiter" Exoplanet
+Learn More
+More News
+View Current and Previous News
+View More
+End Of Instance To Be Repeated Using Modern Campus Element Group
+Events
+This Instance Is To Repeat Using Modern Campus Element Group
+02/27/2026
+South Plains Science Fair
+The South Plains Regional Science and Engineering Fair (SPRSEF) is an academic competitive
+ event that takes place in Lubbock, Texas in February each year.
+View Event
+01/31/2026
+TTU AstroNights Spring 2026
+The Department of Physics and Astronomy at TTU is pleased to invite you to join our
+ Astro Nights at the Lubbock Lake.
+View Event
+12/12/2025
+Department Winter Holiday Party
+View the gallery from our past holiday Christmas Party.
+View Gallery
+11/06/2025
+Family STEM Night
+Family STEM Night is a free, annual, come-and-go event for K-12 students and their
+ families.
+View Gallery
+More Events
+View More Upcoming and Past Events
+View More
+End Of Instance To Be Repeated Using Modern Campus Element Group
+ADD MAIN CONTENT BELOW THIS LINE
+ADD MAIN CONTENT ABOVE THIS LINE
+End Main Content = = = = = = = = = = = = = = = = = = = = =
+Contact Info = = = = = = = = = = = = = = = = = = = = = = = = = https://www.depts.ttu.edu/phas/includes/contacts.php
+Department of Physics and Astronomy
+Address
+Texas Tech University, Department of Physics & Astronomy, Box 41051, Lubbock, TX 79409-1051
+Phone
+806.742.3767
+Email
+physics.astronomy.webmasters@ttu.edu
+Footer = = = = = = = = = = = = = = = = = = = = = = = = =
+© 2026  Texas Tech University
+Jul 29, 2026
+11:06 PM

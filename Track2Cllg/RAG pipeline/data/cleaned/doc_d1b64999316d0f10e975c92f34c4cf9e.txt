@@ -1,0 +1,142 @@
+Artificial Intelligence (B.S.)
+Discover the interdisciplinary aspects of machine learning, natural learning processing, computer vision, and more with Illinois Tech’s artificial intelligence bachelor’s degree.
+Home
+Academics
+Academic Programs
+Artificial Intelligence (B.S.)
+Program Type
+Bachelor's
+School
+School of Computing
+Program
+Computing and Technology
+Science
+Artificial Intelligence
+Program Location
+On Campus
+Contact Us
+computerscience@illinoistech.edu
+STEM Designated
+Yes
+Learn more about STEM designated programs and their advantage for international students.
+Meets F-1 Visa Requirements
+Yes
+Request Info
+Visit
+Apply
+Immerse Yourself in Foundational AI with Illinois Tech’s Artificial Intelligence Bachelor's Degree
+Artificial intelligence tools are quickly being adopted by businesses in all fields to increase productivity. Master the technical and foundational concepts in AI and understand its interdisciplinary nature to build the tools of the future that will help businesses grow and expand with Illinois Tech’s B.S. in Artificial Intelligence. Prepare to enter a career or conduct research in artificial intelligence, data science, data analytics, or other computer science areas as a student at Chicago’s leading tech university.
+Program Overview
+Build a firm technical foundation in artificial intelligence through introductory courses in programming, computer science, mathematics, and statistics as part of Illinois Tech's B.S. in Artificial Intelligence. Using those foundational skills, explore core AI concepts and techniques through hands-on competitions and real-world projects as you prepare to become an in-demand professional in a rapidly growing field.
+Career Opportunities
+Students who complete the B.S. in Artificial Intelligence program have a multitude of career paths available to them, including:
+AI/machine learning engineer
+AI/machine learning practitioner
+Data Analyst
+Artificial Intelligence
+# Program Widget AI Summary
+Program: Artificial Intelligence, B.S.
+Location: National
+Featured career: Computer and Information Systems Managers
+Earnings Potential:
+- Median Hourly Wage: $87/hr
+- Median Hourly Wage Range: $54/hr to $134/hr
+Employment data:
+- Projected outlook: +16%
+- Job Openings: 62,082
+- Currently Employed: 692,219
+Top related careers: Computer and Information Systems Managers, Software Developers, Robotics Engineers
+Top skills:
+- Hard skills: Governance, Artificial Intelligence, Scalability, Automation, Computer Science
+- Soft skills: Leadership, Communication, Operations, Management, Influencing Skills
+Disclaimer for prospective students, please read.
+The information provided is sourced from a third party, Lightcast, and is provided here for informational and educational purposes only. Please be advised that the inclusion of the Lightcast resource on this website does not imply endorsement by Illinois Institute of Technology (Illinois Tech), nor is it a guarantee of the accuracy of this information. Illinois Tech makes no representation, warranty or guarantee, express or implied, that the information presented herein is reflective of the outcomes you can expect if you enroll in or graduate from an Illinois Tech program. Illinois Tech expressly disclaims any liability regarding Lightcast, or in connection with any actual or potential employment opportunity stemming from information on this site and you hereby irrevocably waive any claim(s) against the Illinois Tech for the same. Your use of this web page is an acknowledgement of your understanding and acceptance of the terms and conditions set forth herein. You are encouraged to conduct your own thorough research into job opportunities and outcomes in your field of study.
+Click to Open
+Curriculum
+Here are just three of our most popular courses in artificial intelligence:
+CS 480 Introduction to Artificial Intelligence
+This course serves as an introduction to computational methods for intelligent control of autonomous agents and the use of programming paradigms that support the development of flexible and reactive systems. You will explore topics such as heuristic search, knowledge representation, constraint satisfaction, probabilistic reasoning, decision-theoretic control, and sensor interpretation.
+CS 481 Artificial Intelligence Language Understanding
+Explore the theory and programming paradigms that enable systems to understand human language texts and extract useful information and knowledge in this course, including the extraction of structured event representations from news stories or discovering new research hypotheses by analyzing thousands of research articles. You will also explore a variety of text analysis and text mining methods, with an emphasis on building working systems.
+CS 484 Introduction to Machine Learning
+You will learn to build a foundation in machine-learning concepts and algorithms through this course, including classification, clustering, and regression; k-means clustering; nearest neighbors classification; decision trees; naive Bayes; logistic regression; support vector machines; and neural networks. The focus of the course is on the practical aspects of machine learning, including data preparation, experimental design, and modern tools for building machine learning systems.
+View Details
+Click to Open
+Admission Requirements
+Admission to all undergraduate programs at Illinois Tech is evaluated via a holistic approach that takes various factors under consideration, including your high school performance and essays. Your choice of major will impact this process as well, because each major has its own criteria for admission.
+To learn more about our admission selection process, recommended high school coursework, and our admitted student profile,
+please visit our admission website
+.
+SPARC Scholarships are available for this program
+Learn more
+Tuition and Fees
+Learn more about the university’s general tuition and fees, visit the
+Student Accounting website
+.
+To get a more in-depth idea of the tuition and fees for the B.S. in Artificial Intelligence, you can utilize the net price calculator tool.
+Explore the Net Price Calculator
+Pranav K. Says...
+"Illinois Tech feels like a place for people who like building things. Classes are small enough that professors know your name, and it is normal to be working on real projects instead of just textbook examples. The mix of a tight-knit campus with a big city next door creates a place where it is easy to try ideas, find collaborators, and build something useful."
+Pranav Kuchibhotla, B.S. AI
+Frequently Asked Questions (FAQs)
+Does the B.S. in Artificial Intelligence prepare me for graduate school in AI or related fields?
+Illinois Tech’s B.S. in Artificial Intelligence can prepare you for advanced degree programs in AI, computer science, data science, and even mathematics.
+Are there internship opportunities at Illinois Tech?
+Students enrolled in Illinois Tech’s artificial intelligence undergraduate program have found internships with a variety of companies, such as IBM, and with public institutions, such as NASA. Illinois Tech’s proximity to downtown Chicago, a growing tech hub, helps students make the connections they need to find internship opportunities.
+Do I need programming experience before starting my B.S. in Artificial Intelligence?
+No. Illinois Tech’s B.S. in Artificial Intelligence covers programming basics, although some students may need to take a prerequisite programming course to begin.
+Our alumni hit the ground running
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+See Previous Outcome
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+Bold Ideas
+For Devyani Gauri, artificial intelligence is an exciting field that allows her to explore not only how to develop this technology but also its ethical use.
+Devyani Gauri
+(Artificial Intelligence ’21)
+Real-World Experience
+Coursework in artificial intelligence helped Maggie Barclay secure an internship with IBM, where she developed skills to achieve her long-term goals in the field.
+Maggie Barclay
+(AI/M.A.S. AI ’22)
+See Next Outcome
+Get In Touch
+To learn more about the program, please contact
+computerscience@illinoistech.edu
+.

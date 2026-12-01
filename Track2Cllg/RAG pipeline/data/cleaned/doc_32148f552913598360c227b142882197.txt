@@ -1,0 +1,422 @@
+OVERVIEW
+An ABET-Accredited Online Computer Science Degree with an AI Focus
+Earn your computer science bachelor's degree from WGU and increase your earning potential, job security, and opportunities for advancement. Our online
+Bachelor of Computer Science
+program prepares you to design, develop, and optimize systems that meet industry needs while giving you the opportunity to earn multiple industry-recognized certifications.
+Designed with input from industry experts, WGU's computer science bachelor's degree program has received
+ABET accreditation
+. The program provides a solid foundation in the in-demand skills employers are looking for, including:
+AI optimization for computer scientists
+Linear algebra
+Math for programmers
+Advanced Java
+Agile for software engineering
+Data structures and algorithms
+Linux
+A computer science degree remains one of the most versatile, challenging, and high-earning paths in higher education. Computer science degrees are available as a bachelor of science (B.S.) or bachelor of arts (B.A.). The bachelor of computer science degree offered by WGU is a B.S., which means it digs deeper into technical specialization. The program is mathematically intensive, covering discrete math, calculus, linear algebra, and statistics. Across the category, this degree leads to some of the strongest starting salaries of any bachelor's discipline, averaging over $81,000.* The field continues to grow. Depending on the career path you choose, job growth is projected to expand from 9% to over 20%.** While AI has reduced the demand for basic coding tasks, a bachelor's in computer science provides the systems-thinking mindset, architectural training, and credentials still valued by large employers and government agencies and needed for specialized roles in machine learning, cybersecurity, and cloud computing.
+*National Association of Colleges and Employers 2026 Salary Survey
+**Bureau of Labor Statistics Occupational Outlook
+Have questions?
+Attend our prospective student webinar to learn more about our programs.
+ACCELERATED DEGREE OPTION
+Earn Your Bachelor's and Master's Faster
+Want to take your computer science education even further? WGU offers an accelerated pathway that allows eligible students to earn both a Bachelor of Science in Computer Science and a Master of Science in Computer Science in less time.
+By completing select graduate-level coursework as part of your bachelor's program, you can make progress toward your master's degree while strengthening your advanced computer science skills.
+Build expertise in areas such as:
+Applied algorithms and reasoning
+Computer architecture and systems
+Artificial intelligence and machine learning foundation
+Choose Your Path
+You can continue with the B.S. Computer Science program outlined on this page—or explore an accelerated option that lets eligible students begin graduate-level coursework while completing their bachelor’s degree.
+.
+Technology
+COMPARE
+Accelerated Computer Science Bachelor's and Master's Degree
+VIEW DEGREE
+Earn both your bachelor’s and master's in computer science to enhance your...
+Earn both your bachelor’s and master's in computer science to enhance your experience and skillset.
+MORE DETAILS
+APPLY NOW
+Time:
+Approximately 5 years.
+Tuition
+: $4,195 per 6-month term for the bachelor's degree; $4,625 per term for the master's portion.
+Courses:
+48 total courses in this program.
+Certifications included in this program at no additional cost:
+ITIL
+Linux Essentials
+WGU Back-End Developer
+WGU AI Optimization Developer
+WGU Java Developer
+Skills for your résumé that you will learn in this program:
+Computer system design
+System development
+Computer architecture
+Data structures
+Project management
+This program allows students to earn their bachelor's degree in computer science and move directly into a master's degree in computer science, cutting down on the total number of courses to complete.
+62% of graduates finish within
+25 months
+WGU lets you move more quickly through material you already know and advance as soon as you're ready. The result: You may finish faster.
+Flexible Schedule
+Tuition per six-month term is
+$4125
+Tuition charged per term—rather than per credit—helps students control the ultimate cost of their degree. Finish faster, pay less!
+Cost & Time
+Average salary increase is
+$24,565
+WGU computer science graduates report an average salary increase of $24,565 after completing this degree program.
+Career Outlook
+Ready to Start Your WGU Journey?
+Next Start Date:
+January 1
+Start Dates the 1st of Every Month
+Apply Today
+COURSES
+Computer Science Courses
+Program consists of 39 courses
+At WGU, we design our curriculum to be timely, relevant, and practical—all to help you show that you know your stuff.
+Program Guide
+WGU's ABET-accredited online B.S. in Computer Science program combines theoretical depth with technical know-how. The industry experts in our IT Program Council understand what it takes to design an online degree program that ensures your success in computer science. You'll enhance your practical knowledge while you gain more experience and certifications.
+You'll develop skills across key areas of computer science, including algorithms and data structures, AI optimization, software development, databases, computer architecture, operating systems, and more. Through projects with real-world, industry-relevant technologies, you'll gain practical experience applying what you've learned.
+In this fully online computer science bachelor's degree program, you'll progress by demonstrating competency while receiving instruction and support from WGU faculty. Build on what you already know as you master new computer science concepts.
+WHAT ABOUT TRANSFER CREDITS?
+Program consists of:
+39 courses
+An unofficial estimated 11 courses are fulfilled by your associate degree leaving 28 courses.
+I Have an Associate Degree
+Estimate My Transfer Credits
+Courses Fulfilled By Your Associate Degree
+This is an unofficial estimate of your transfer credits. You may receive more or less credits depending upon the specific courses taken to complete your degree and other credits you may have.
+Below are the anticipated courses that will be fulfilled based on your indication that you have earned an associate’s degree. During the enrollment process this information will be verified.
+General Education
+Health, Fitness, and Wellness
+Health, Fitness, and Wellness focuses on the importance and foundations of good health and physical fitness, particularly for children and adolescents. This course addresses health, nutrition, and fitness, and substance use and abuse.
+Applied Probability and Statistics
+Applied Probability and Statistics is designed to help students develop competence in the fundamental concepts of basic statistics including: introductory algebra and graphing; descriptive statistics; regression and correlation; and probability. Statistical data and probability are often used in everyday life, science, business, information technology, and educational settings to make informed decisions about the validity of studies and the effect of data on decisions. This course discusses what constitutes sound research design and how to appropriately model phenomena using statistical data. Additionally, the content covers simple probability calculations, based on events that occur in the business and IT industries. No prerequisites are required for this course.
+Calculus I
+This course guides candidates to apply theoretical concepts of calculus to real-world situations, demonstrating a developing mathematical mindset. This course focuses on limits, derivatives, integrals, and differential equations; it also prepares students for Discrete Mathematics. Prerequisites may include an entrance exam that assesses pre-calculus skills, or readiness; alternatively, completion of pre-calculus within the past 3 – 5 years.
+Discrete Mathematics I
+Discrete Mathematics I helps candidates develop competence in the use of abstract, discrete structures fundamental to computer science. In particular, this course will introduce candidates to logic and proofs; Boolean algebra and functions; set theory; finite and infinite sequences and series; and relations, graphs, and trees. The course emphasizes applications in computer science. Calculus I is a prerequisite for this course.
+Introduction to Communication: Connecting with Others
+Welcome to Introduction to Communication: Connecting with Others! It may seem like common knowledge that communication skills are important, and that communicating with others is inescapable in our everyday lives. While this may appear simplistic, the study of communication is actually complex, dynamic, and multifaceted. Strong communication skills are invaluable to strengthening a multitude of aspects of life. Specifically, this course will focus on communication in the professional setting, and present material from multiple vantage points, including communicating with others in a variety of contexts, across situations, and with diverse populations. Upon completion, you will have a deeper understanding of both your own and others’ communication behaviors, and a toolbox of effective behaviors to enhance your experience in the workplace.
+Discrete Mathematics II
+Discrete Mathematics II addresses abstract, discrete, computational methods used in computer science. In particular, this class introduces searching and sorting algorithms; big-O estimates; number theory and cryptography; recursion and induction; counting and advanced counting techniques; discrete probability; and modeling computation. This course emphasizes applications in computer science. Discrete Mathematics I is a prerequisite for this course.
+Composition: Successful Self-Expression
+Welcome to Composition: Successful Self-Expression! In this course, you will focus on four main topics: professional writing for a cross-cultural audience, narrowing research topics and questions, researching for content to support a topic, and referencing research sources. Each section includes learning opportunities through readings, videos, audio, and other relevant resources. Assessment activities with feedback also provide opportunities to check your learning, practice, and show how well you understand course content. Because the course is self-paced, you may move through the material as quickly or as slowly as you need to gain proficiency in the seven competencies that will be covered in the final assessment. If you have no prior knowledge or experience, you can expect to spend 30-40 hours on the course content. You will demonstrate competency through a performance assessment. There is no prerequisite for this course and there is no specific technical knowledge needed.
+Natural Science Lab
+This course provides students an introduction to using the scientific method and engaging in scientific research to reach conclusions about the natural world. Students will design and carry out an experiment in the natural sciences to investigate a hypothesis by gathering quantitative data. They will also research a specific topic in the natural sciences using academic sources and draw conclusions from their findings.
+Introduction to Systems Thinking and Applications
+Introduction to Systems Thinking and Applications provides learners with the skills required to engage in a holistic systems-based approach to analyzing complex problems and solutions. This course introduces the foundational concepts and principles of systems thinking and provides opportunities to use a systems thinking approach to analyze and evaluate real-world case studies. The course will culminate with using systems thinking to develop a solution to an authentic complex problem. This course has no prerequisites, but general education math (C955 or C957) is preferred. Because the course is self-paced, learners may move through the material as quickly or as slowly as needed, with the goal of demonstrating proficiency in the five competencies covered in the final assessment. If learners have no prior knowledge of this material, they can expect to spend 30 to 40 hours on the course content.
+American Politics and the US Constitution
+American Politics and the U.S. Constitution examines the evolution of representative government in the United States and the changing interpretations of the civil rights and civil liberties protected by the Constitution. This course will give candidates an understanding of the powers of the branches of the federal government, the continual tensions inherent in a federal system, the shifting relationship between state and federal governments, and the interactions between elected officials and the ever-changing electorate. This course will focus on such topics as the role of a free press in a democracy, the impact of changing demographics on American politics, and the debates over and expansion of civil rights. Upon completion of the course, candidates should be able to explain the basic functions of the federal government, describe the forces that shape American policy and politics, and be better prepared to participate in America’s civic institutions. This course has no prerequisite.
+Ethics in Technology
+Ethics in Technology examines the ethical considerations of technology use in the 21st century and introduces students to a decision-making process informed by ethical frameworks. Students will study specific cases related to important topics such as surveillance, social media, hacking, data manipulation, plagiarism and piracy, artificial intelligence, responsible innovation, and the digital divide. This course has no prerequisites.
+Data Management
+Data Management - Foundations
+Data Management Foundations offers an introduction in creating conceptual, logical and physical data models.  Students gain skills in creating databases and tables in SQL-enabled database management systems, as well as skills in normalizing databases. No prerequisites are required for this course.
+Data Management - Applications
+Data Management - Applications covers conceptual data modeling and introduces MySQL. Students will learn how to create simple to complex SELECT queries, including subqueries and joins, and how to use SQL to update and delete data. Topics covered in this course include exposure to MySQL; creating and modifying databases, tables, views, foreign keys and primary keys (FKs and PKs), and indexes; populating tables; and developing simple Select-From-Where (SFW) queries to complex 3+ table join queries. The following course is a prerequisite: Data Management - Foundations.
+Operating Systems
+Linux Foundations
+Linux Foundations prepares learners for the LPI Linux Essentials certification, and is an introduction to Linux as an operating system as well as an introduction to open-source concepts and the basics of the Linux command line. Learners will gain skills in identifying the fundamentals of open-source software and to develop resources for data access and security.
+Web Development
+Web Design Fundamentals
+Web Design Fundamentals provides students with essential web development skills, guiding them through the creation of accessible, responsive, and interactive web pages. This course will enable students to gain hands-on experience in HTML, CSS, and foundational JavaScript. The course will also focus on teaching students how to structure content, apply styling, and add dynamic functionality to enhance user engagement. Emphasizing industry best practices, this course covers key aspects of web accessibility, focusing on WCAG compliance, along with core UX and UI principles to ensure usability for diverse audiences. By the end of the course, students will have a comprehensive toolkit for designing web pages that are not only visually compelling but also technically sound and adaptable to various devices and user needs. There are no prerequisites for this course.
+IT Fundamentals
+Foundations of Programming (Python)
+Foundations of Programming (Python) introduces students to the fundamental principles of programming using Python. This course is designed to equip students with the essential skills needed to write, troubleshoot, and debug simple Python programs. Students will explore the syntax and structure of Python, develop an understanding of variables, loops, and conditional statements, and learn to work within different development environments, including integrated development environments (IDEs) and text editors. By the end of the course, students will be able to create functional Python programs, manipulate data structures, and apply debugging techniques across various platforms. There are no prerequisites for this course.
+Mathematics Content
+Mathematics for Programmers
+This course bridges mathematics and programming by using Python to develop mathematical reasoning skills. Students create and evaluate functions to model relationships, analyze and graph algebraic and trigonometric functions, and solve problems that build readiness for calculus and object-oriented programming while using computational tools to explore patterns, precision, and real-world applications.
+Mathematics
+Linear Algebra for Engineers
+This course develops foundational linear algebra knowledge and applies it to engineering and computing problems. Learners use matrix methods to formulate and solve systems of linear equations, analyze vector spaces and linear transformations to represent and manipulate multidimensional data, and determine eigenvalues, eigenvectors, and matrix factorizations to evaluate system behavior and optimize solutions. Emphasis is placed on applying mathematical principles to model, analyze, and solve real world problems, including applications in data representation, optimization, and the mathematical foundations of machine learning. The course builds on prior coursework in calculus for engineering and programming.
+Computer Science
+Practical Applications of Prompt
+The Practical Applications of Prompt course introduces learners to generative artificial intelligence (AI). This course aims to allow learners to gain skills for writing effective prompts and develop more effective conversations with artificial intelligence. Practical Applications of Prompt will lead learners to explore why prompt engineering is necessary. The course also aims to help learners, regardless of background, increase prompt fluency, which is fluency in using prompt effectively. The course teaches learners how to create effective prompts to elicit information with consideration of scope, specificity, and context; additionally, it teaches learners to evaluate the medium of the prompt and adjust prompts to output relevant results. The last section of the course focuses on ways to evaluate the efficacy of prompts and improve the depth and quality of analytical investigations. This approach prepares students to navigate the complexities of working with generative AI and use these skills effectively throughout their careers.
+Introduction to Computer Science
+Introduction to Computer Science introduces learners to the field of computer science and its essential concepts. In this course students will explore, among other topics, programming basics through language-agnostic pseudocode, computational thinking and problem-solving, algorithms, hardware, and social and ethical considerations in the field. This course is designed for beginners to gain a solid understanding of computer science principles and their applications and prepare students for further study in the field. There are no prerequisites for this course.
+Computer Architecture
+Computer Architecture introduces students to concepts and characteristics of organization and architecture applied to modern computer systems, including performance, processor, memory, I/O, and multiprocessors to optimize system design, performance, and efficiency.
+Operating Systems for Computer Scientists
+Operating Systems for Computer Scientists focuses on the intricacies of operating systems. This comprehensive course for computer science students covers core principles such as processes, threads, memory management, and file systems, providing students with insights into CPU scheduling algorithms, deadlock handling, and system performance optimization. Additionally, the course delves into security mechanisms, addressing common threats and preventative measures. Through a blend of theoretical concepts and practical applications, students emerge equipped to adeptly navigate operating system features and prepared for real-world challenges in computer science.
+Data Structures and Algorithms I
+Data Structures and Algorithms I covers the fundamentals of dynamic data structures, such as bags, lists, stacks, queues, trees, and hash tables with their associated algorithms. This course discusses object-oriented design and abstract data types as design paradigms. The course emphasizes problem-solving and techniques for designing efficient, maintainable software applications. Students will implement simple applications using the techniques learned.
+Data Structures and Algorithms II
+Data Structures and Algorithms II explores the analysis and implementation of high-performance data structures and supporting algorithms, including graphs, hashing, self-adjusting data structures, set representations, and dynamic programming. The course also introduces students to NP-complete problems. The course discusses how to use Python techniques to implement software solutions for problems of memory management and data compression. This course has two prerequisites: Data Structures and Algorithms I and Discrete Math II.
+Introduction to AI for Computer Scientists
+Introduction to AI for Computer Scientists provides an overview of critical terminology and key concepts for artificial intelligence (AI). The course explores the history and evolution of AI, elements of code, and the process for understanding algorithmic approaches to AI. The course presents topics of bias, ethical issues, and security concerns. Contextualized examples offer students an opportunity to see these concepts in professional scenarios; identifying issues within code, understanding the steps within an AI design, and understanding the different features, limitations, and benefits for a multitude of AI applications.
+Artificial Intelligence Optimization for Computer Scientists
+Artificial Intelligence Optimization for Computer Scientists guides students through the implementation and optimization of artificial intelligence (AI) solutions for various applications. Through extensive research, students will explore different AI approaches and determine the most applicable solutions for specific scenarios. Practical, hands-on exercises will enable students to implement and rigorously test AI solutions, thus honing their skills in optimizing AI models for enhanced performance and efficiency. Additionally, this course delves into creating data assumptions and interpretations that are crucial for predictive analytics and future data forecasting. Finally, students will adapt and extend AI solutions to address diverse application scenarios, ensuring their readiness to tackle real-world challenges in AI optimization and deployment. Introduction to Artificial Intelligence for Computer Scientists is a prerequisite to this course.
+Advanced AI and ML
+Advanced AI and ML provides an opportunity for students to exercise their knowledge and skills in the design and development of artificial intelligence (AI) and machine learning (ML) solutions for real-world business problems. Through a hands-on project, students delve into the design and execution planning stages. The course culminates with the development of a fully functional AI/ ML product.
+Computer Science Project Development with a Team
+Computer Science Project Development with a Team has students prepare a prior project for submission to a mock technical and executive leadership team. This course expands on the coding work done in a previous course, asking students to submit three artifacts. The final artifact is a business proposal aimed at convincing stakeholders to implement the project, which includes an executive summary of product requirements directed at the IT audience, as well as a technical report of the fully functional data product intended to solve a real-world problem. Artifacts are evaluated by peer team members prior to submission, and students practice giving, receiving, and integrating feedback into their work process.
+Secure Systems Analysis & Design
+Fundamentals of Information Security
+Fundamentals of Information Security lays the foundation for understanding terminology, principles, processes, and best practices of information security at local and global levels. It further provides an overview of basic security vulnerabilities and countermeasures for protecting information assets through planning and administrative controls within an organization.
+Software
+Scripting and Programming - Applications
+In this undergraduate course students explore the various aspects of the C++ programming language by examining its syntax, the development environment, and tools and techniques to solve some real-world problems.
+Java Fundamentals
+Java Fundamentals introduces you to object-oriented programming in the Java language. You will create and call methods, design Java classes, and other object-oriented principles and constructs to develop software that meets business requirements. This course requires foundational knowledge of programming including variables, type, program flow and debugging.
+Java Frameworks
+Java Frameworks builds object-oriented programming expertise and introduces powerful new tools for Java application development. Students will execute exception handling, Java frameworks, and other object-oriented principles and constructs to develop a complete application including a user interface. This course requires foundational knowledge of object-oriented programming and the Java language.
+Back-End Programming
+Back-End Programming introduces students to creating back-end components of a web application with the support of framework packages. This course also teaches students how to implement database functionality in a web application and how to create web services. This course requires intermediate expertise in object-oriented programming and the Java language.
+Advanced Java
+Advanced Java builds on object-oriented programming expertise by emphasizing multithreaded development and the use of Java frameworks to create scalable, maintainable applications. Learners will apply advanced Java techniques to design and implement software solutions that meet organizational and business requirements. The course also introduces deployment strategies using modern cloud services, enabling learners to deliver and manage applications in distributed environments. This course requires intermediate proficiency in Java and object-oriented programming.
+Software Design and Quality Assurance
+Software Design and Quality Assurance applies a QA focus to every phase of the software development life cycle. This course investigates best practices for quality analysis, quality planning, and testing strategies as they pertain to the everyday practice of software development. Students will come to understand how their work fits into the bigger picture: how QA, testing, and code-writing practices interact within specific process models; the potential impact of new code on existing code or on other applications; the importance of usability and the influence users have on the ultimate success of an application. Students will explore test plans, test cases, unit tests, integration tests, regression tests, usability tests, and test and review tools.
+Full Stack Engineering
+Version Control
+Version control is critical to maintaining software and enabling scalability solutions. A best practice for any programming project that requires multiple files uses version control. Version control enables teams to have collaborative workflows and enhances the software development lifecycle. This course introduces students to the basics of publishing, retrieving, branching, and cloning. There are no prerequisites for this course.
+Network and Security
+Network and Security - Foundations
+Network and Security - Foundations introduces learners to the basic network systems and concepts related to networking technologies. Learners will gain skills in applying network security concepts for business continuity, data access, and confidentiality, and in identifying solutions for compliance with security guidance.
+Cloud and Virtualization
+AWS Developer
+AWS Developer examines the skills and knowledge needed to effectively implement automated and continuous testing processes for software deployments with cloud solutions. Students will learn to design software with Amazon Web Services (AWS), software development kits (SDKs), and command line interface (CLI), and to implement authentication, encryption, and authorization within an AWS environment. Students will also learn to design cloud service deployments with AWS infrastructure services, platform services, and features. Students will learn skills to monitor automated testing for quality control and to perform root cause analysis on testing or production failures. There are no prerequisites for this course.
+Programming
+Agile for Software Engineering
+This course introduces the application of Agile methodology in software engineering, focusing on Scrum, Kanban, and collaborative team practices. Learners apply agile leadership frameworks, communication strategies, and agile processes to contribute effectively to software engineering projects and foster an agile team culture. Successful completion of this course may support learners in pursuing Agile or Scrum‑related certifications offered by the Scrum Alliance.
+39 Courses
+Program consists of 39 courses
+At WGU, we design our curriculum to be timely, relevant, and practical—all to help you show that you know your stuff.
+Program Guide
+Teamwork Project
+Special requirements for this program
+At the end of your program, you will complete a teamwork project that represents the culmination of all your hard work—a project that allows you to take what you’ve learned and apply it to a real-world situation, proposing a solution to an actual issue faced to your peers and incorporate their feedback.
+Request Info
+WGU vs. Traditional Universities
+Compare the Difference
+Traditional Universities
+Western Governors University
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+$350*
+Included with your tuition cost
+TUITION STRUCTURE
+Per credit hour
+Flat rate per 6-month term
+SUPPORT
+Schedule and wait days or even weeks to meet with one of many counselors
+Simply email or call to connect with your designated Program Mentor who supports you from day one
+EXAMS
+Scheduled time
+Whenever you feel ready
+SCHEDULE
+Professor led lectures at a certain time and place
+Courses available anytime, from anywhere
+TIME TO FINISH
+Approximately 4 years, minimal acceleration options
+As quickly as you can master the material, typically less than 3 years
+TRANSFER CREDITS
+Few accepted, based on certain schools and specific courses
+A generous transfer policy that is based on your specific situation
+*The cost of valuable industry certification exams can range from $150 to $400. At WGU, we offer vouchers for certification exams, so the cost is included in your tuition price. Students may have to pay additional fees for membership to complete the certification requirements.
+Apply Now
+Traditional Universities
+Western Governors University
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+$350*
+AVG. cost
+For 3RD PARTY IT CERTIFICATIONS
+Included with your tuition cost
+TUITION STRUCTURE
+Per credit hour
+TUITION STRUCTURE
+Flat rate per 6-month term
+SUPPORT
+Schedule and wait days or even weeks to meet with one of many counselors
+SUPPORT
+Simply email or call to connect with your designated Program Mentor who supports you from day one
+EXAMS
+Scheduled time
+EXAMS
+Whenever you feel ready
+SCHEDULE
+Professor led lectures at a certain time and place
+SCHEDULE
+Courses available anytime, from anywhere
+TIME TO FINISH
+Approximately 4 years, minimal acceleration options
+TIME TO FINISH
+As quickly as you can master the material, typically less than 3 years
+TRANSFER CREDITS
+Few accepted, based on certain schools and specific courses
+TRANSFER CREDITS
+A generous transfer policy that is based on your specific situation
+Apply Now
+*The cost of valuable industry certification exams can range from $150 to $400. At WGU, we offer vouchers for certification exams, so the cost is included in your tuition price. Students may have to pay additional fees for membership to complete the certification requirements.
+Why WGU?
+Affordability
+WGU tuition is charged per six-month term, not per credit. That means if you want to move faster through the online computer science degree program, you'll pay less.
+PAYING FOR SCHOOL
+On Your Schedule
+No class times, no assignment deadlines. You are in charge of your learning and schedule. You can move through your courses as quickly as you master the material, meaning you can graduate faster.
+A FLEXIBLE SCHEDULE
+Entirely Online
+Your bachelor’s degree at WGU is 100% online, which means it works wherever you are. You can do your coursework at night after working at your full-time job, on weekends, while you're traveling the world or on vacation—it's entirely up to you.
+ADMISSIONS INFO
+Accredited, Respected,
+Recognized™
+The flexibility you need. The respect you deserve. Earn a degree and IT certifications at the same time with WGU. Boost your résumé and showcase your talents to impress employers and set yourself apart from the competition.
+IT CERTIFICATIONS
+Certifications Included with Your Degree
+As part of your
+B.S. in Computer Science
+, you’ll earn certifications that complement your degree and help you demonstrate practical skills in computer science, software development, AI, and IT.
+Included certifications:
+Linux Essentials
+AWS Certified Developer—Associate
+WGU Java Developer
+WGU Back-End Developer
+WGU Artificial Intelligence Optimization Developer
+These certifications provide additional credentials that demonstrate your skills to employers—all while you work toward your degree.
+SEE MORE ABOUT CERTIFICATIONS
+COST & TIME
+An Affordable CS Degree
+By charging per six-month term rather than per credit—and empowering students to accelerate through material they know well or learn quickly—WGU helps students control the ultimate cost of their degrees. The faster you complete your program, the less you pay for your degree.
+Apply FREE
+Tuition Calculator
+Pay less by completing your program faster
+TOTAL COST:
+$
+17,300
+0
+.
+5
+1
+.
+5
+2
+.
+5
+3
+.
+5
+4
+YEARS
+Cost Breakdown
+Tuition
+$
+4125
+E-Books and Resources Fee
++
+$
+200
+TOTAL (per 6-month term)
+=
+$
+4,325
+6-month terms
+X
+4
+Total Cost
+=
+$
+17,300
+A College Degree Within Reach
+There is help available to make paying for school possible for you:
+The average student loan debt of WGU graduates in 2022 (among those who borrowed) was less than half* the national average.
+Responsible Borrowing Initiative
+Most WGU students qualify for financial aid, and WGU is approved for federal financial aid and U.S. veterans benefits.
+Financial Aid
+Many scholarship opportunities are available. Find out what you might be eligible for.
+Scholarships
+*
+WGU undergraduate students have approximately half the debt at graduation compared to the national average, according to the Institute for College Access and Success (2022).
+FLEXIBLE SCHEDULE
+A Different Way to Learn: Degree Programs Designed to Fit Your Life—and All the Demands on Your Time
+Professional responsibilities. Family obligations. Personal commitments. At WGU, we understand schedules are tight and often unpredictable for adult students. That’s why we offer a
+flexible, personalized
+approach to how education should be. No rigid class schedules. Just a solid, career-focused teaching program that meshes with your current lifestyle. You'll be challenged. You'll work hard. But if you commit yourself and put in the hours needed, WGU makes it possible for you to earn a
+highly respected degree
+as a busy working adult.
+REQUEST MORE INFO
+"Online classes were great. Sometimes I would have difficulty on a subject and was able to promptly contact my instructor for further help. Scheduling a phone call was also easy."
+—Lehi Toskin
+B.S. Computer Science
+CAREER OUTLOOK
+Computer Scientists Are in High Demand
+The field of computer science is rapidly expanding into some truly exciting areas, including
+artificial intelligence, robotics, intelligent systems, and human-computer interaction
+. Increase your earning potential,
+boost your résumé with valuable credentials
+, and find a career you love with the help of a computer science degree.
+When you’ve completed WGU’s online Bachelor of Science in Computer Science degree program, you’ll
+find yourself in demand
+because of the skills, knowledge, and certifications you’ve gained. Stand out from the competition and become a vital player on a team with the help of the right program.
+MORE ABOUT CAREERS
+Return on Your Investment
+Many WGU graduates may see an increase in income post-graduation
+Average income increase in annual salary vs. pre-enrollment salary from all degrees. Source:
+2024 Harris Poll
+of 1,655 WGU graduates.
+Survey was sent to a representative sample of WGU graduates from all colleges. Respondents received at least one WGU degree since 2017.
+20%
+The market for computer and information research scientists is projected to grow 21% through 2031.
+—U.S. Bureau of Labor Statistics
+Learn About Careers for Computer Science Graduates
+Some of the job titles and industries a graduate of this computer science bachelor’s degree program are qualified for include:
+Job Titles
+Software developer
+AI engineer
+Computer and information systems manager
+AI systems engineer
+Business intelligence analyst
+Machine learning engineer
+Diverse Industries
+Technology
+Aerospace
+Banking and finance
+Military
+Consulting
+Major Employers
+Amazon
+JPMorganChase
+Microsoft
+Apple
+Northrop Gruman
+WGU Grads Hold Positions with Top Employers
+Explore More
+ADMISSIONS
+Computer Science Admission Requirements
+Students must be able to use key calculus principles, rules, and applications while in the B.S. Computer Science program. Students must meet the following admission requirements for admittance to this program:
+1.    Possess a high school diploma or its equivalent.
+2.    Demonstrate readiness through completion of
+one
+of the following:
+Option 1
+: Submit all transcripts documenting completion of college-level coursework with a minimum of 2.25 cumulative GPA or higher, AND successful and verifiable completion of a precalculus (or higher level) course from a WGU-approved third-party provider with a grade C or better.
+Option 2
+:
+A high school cumulative GPA of 2.75 or higher, AND successful, verifiable completion of a precalculus (or higher level) advanced mathematics course with a grade of B or better.
+If no previous precalculus course has been completed by the time of application, students can complete this course through
+WGU Academy
+for a $25 course fee prior to matriculation."
+NOTE: You do not need to take the ACT or SAT to be admitted to this program.
+Learn why we don't require these tests
+.
+GENERAL ADMISSION REQUIREMENTS
+Get Your Enrollment Checklist
+Download your step-by-step guide to enrollment.
+VIEW CHECKLIST
+Get Your Questions Answered
+Talk to a WGU Enrollment Counselor.
+CONTACT AN ENROLLMENT COUNSELOR
+Transfer Credits
+If you have taken courses, earned certifications, or received a degree from a community college or another university, you're likely already well on your way to a WGU degree.
+You can almost always transfer credits when you send accredited bachelor's or associate degree transcripts.
+WGU’s curriculum structure is competency-based, allowing you to apply your existing knowledge and skills to your education.
+Students with an Associate of Arts (A.A.) or Associate of Science (A.S.) degree usually qualify for upper-division standing at WGU.
+Depending on your degree program, you may qualify for additional requirement waivers.
+If you have completed some college coursework but have not earned a degree, WGU will conduct a transcript evaluation.
+Your experience may waive some of your requirements.
+Transfer Information
+Ready to Start Your WGU Journey?
+Apply Now

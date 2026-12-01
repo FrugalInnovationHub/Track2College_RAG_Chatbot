@@ -1,0 +1,166 @@
+Global Undergrad Header Content
+Experience our campus.
+Visit us in person or explore an open house event virtually from your home.
+Visit
+Achieve your goals.
+When you apply, you begin an exciting process that unlocks future possibilities. We can’t wait to read your application!
+Apply
+Find your purpose.
+At EMU, leaders are developed, mentored, supported and challenged to make the world a better place TOGETHER. Take your next steps today!
+Life at EMU
+Individual Visits
+Monday-Saturday
+Learn More & Register
+Open House 3
+April 17, 2026
+Learn More & Register
+end top container
+begin anchor buttons
+Financial Aid & Scholarships
+About the Area
+DEI
+Student Support
+Fast Facts
+Majors & Minors
+☰
+Financial Aid & Scholarships
+About the Area
+DEI
+Student Support
+Fast Facts
+Majors & Minors
+end anchor buttons
+lead together section
+At EMU, we believe in and celebrate the
+power of community
+as we learn in classrooms, across campus and around the globe. We begin to
+see the possibilities
+together. We honor our differences and care for each other. We
+listen, explore and create
+. Together, our ideas are transformed, our assumptions tested, our values strengthened, our faith activated and our lives enriched. At EMU, leaders are developed, mentored, supported and challenged to
+make the world a better place TOGETHER
+.
+<div class="button-wrap"><a class="button-link" href="https://emu.tfaforms.net/4876814">
+<div class="admissions-button no-margin-left">Request <br class="removable-breaks-400" />Info</div>
+</a> <a class="button-link" href="/admissions/accepted/">
+<div class="admissions-button">Already <br class="removable-breaks-400" />Admitted?</div>
+</a> <a class="button-link" href="https://emu.textbookx.com/institutional/index.php?action=apparel-and-gifts#/apparel">
+<div class="admissions-button no-margin-right">Apparel <br class="removable-breaks-400" />&amp; Gifts</div>
+</a></div>
+first year students
+Request Info
+Already Accepted?
+Athletics
+campus visits
+CAMPUS VISITS AND OPEN HOUSES
+We take the health and well-being of our students and community members seriously. In addition to taking appropriate precautions for on-campus visits, we continue to offer online visits. We invite you to explore all of the options below.
+Individual
+Visit
+Open
+House
+Admitted
+Student Day
+Bring a Group
+to Campus
+<h1 class="cv-header">CAMPUS VISITS AND OPEN HOUSES</h1>
+<p class="cv-paragraph">Come visit our safe and friendly campus and see for yourself why EMU is a university like no other! <br id="visit-section-break"/>We have several options for your busy schedule, including summer visits and Saturday visits.</p>
+<div class="white-circle-containers">
+<a href="/admissions/campus-visit/daily/"><div class="cv-white-circles"><div class="white-circle-inner-text">Daily<br/>Visit</div></div></a>
+<a href="/admissions/campus-visit/glance/"><div class="cv-white-circles"><div class="white-circle-inner-text">At-A-Glance<br/>Visit</div></div></a>
+<a href="/admissions/campus-visit/programs/"><div class="cv-white-circles"><div class="white-circle-inner-text">Open<br/>House</div></div></a>
+</div>
+financial section
+Financial
+Assistance
+Learn More
+Scholarships
+Net Price Calculator
+Academic Scholarships
+More Scholarships
+end financial section
+under graduate admissions photogrid
+Undergraduate Admissions
+About the Area
+DEI
+Student Support
+spaces between here
+<div class="meet-admissions-button"><a class="meet-button-link" href="/admissions/counselors/">Contact Admissions</a></div>
+space between here
+EMU IMPACT facts section
+THE
+EMU
+IMPACT
+this button is invisible on the editor!!!
+Outcomes
+virtual tour section
+Launch Experience
+Admission's Meet Your Counselors section, https://emu.edu/admissions/
+Meet Your Counselor
+.emu-card
+Hannah
+Landes Beck
+Senior Admissions Counselor; Counselor for: Broadway; Women's Softball, Women's Volleyball
+.emu-card-text
+.emu-card-body
+.emu-card
+Lexi
+Brown
+Interim Director of Undergraduate Admissions and Recruitment; Counselor for: Men's Volleyball, Women's Basketball
+.emu-card-text
+.emu-card-body
+.emu-card
+Jacob
+Horsley
+Assistant Director of International Admissions; Counselor for: all international students; all transfer students; all readmit students; Men's Cross Country/Track & Field, Women's Cross Country/Track & Field/Triathlon
+.emu-card-text
+.emu-card-body
+.emu-card
+Merry
+Yirga
+Assistant Director of Admissions for Community Partnerships; Counselor for: CA, GA, FL, MD, NC, PA, TX; HHS, Rocktown, Spotswood, Turner Ashby; Central/Southeastern/Western Virginia; Men's Soccer
+.emu-card-text
+.emu-card-body
+.emu-card
+Alaiyis
+Jasper
+Admissions Counselor; Counselor For: Southern/Northeast Virginia; DC; Women's Field Hockey, Women's Lacrosse, Women's Soccer
+.emu-card-text
+.emu-card-body
+.emu-card
+Judith
+Hoffman
+Admissions Counselor; Counselor For: AL, AK, AR, CT, DC, DE, HI, ID, IL, IN, IA, KS, KY, LA, ME, MA, MI, MN, MS, MO, MT, NE, NJ, NV, NH, NM, NY, ND, OH, OK, OR, RI, SC, SD, TN, UT, VT, WA, WI, WV, WY; Northern Virginia; EMHS; East Rockingham; Men's Baseball, Men's Basketball; music majors
+.emu-card-text
+.emu-card-body
+.emu-card
+.counselor-list
+.bg-dark-gray
+.emu-cards-container
+learn more section
+Learn More
+Majors & Minors
+Intercultural Study
+Apparel & Gifts
+Download the EMU Viewbook
+Visit
+Apply
+We use cookies to analyze traffic and improve your experience. By continuing without changing your cookie settings, you agree to this convention. For more information, please see our
+Privacy Notice Policy
+.
+Ok, Got It
+social media section
+Adroll Pixel
+End Adroll Pixel
+Google tag (gtag.js)
+google tag
+Google Tag Manager
+End Google Tag Manager
+NRCCUA (Matt & Mia) Eastern Mennonite University JavaScript Conversion; Goal ID: 'admissions'
+outcomesScript.js
+masterScript.js
+globalFooter.js
+globalNavigation.js
+cookieScript.js
+admissionsScript.js
+undergradNavScript.js
+©

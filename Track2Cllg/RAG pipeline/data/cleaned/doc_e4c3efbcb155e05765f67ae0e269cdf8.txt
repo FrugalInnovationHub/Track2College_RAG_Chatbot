@@ -1,0 +1,14 @@
+The Future
+Is A Glow
+At JCSU, your future shines brighter because you'll have the resources that will take your goals to vibrant new levels. We encourage and give full consideration to all applicants for admission, financial aid, and employment.
+Apply Now
+Request Information
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ * links--node.html.twig
+ x links--inline.html.twig
+ * links--node.html.twig
+ * links.html.twig
+BEGIN OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'
+END OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'

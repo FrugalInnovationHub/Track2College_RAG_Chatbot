@@ -1,0 +1,474 @@
+Added by GoogleTagManager integration
+/Added by GoogleTagManager integration
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+Faculty Portal
+Student Portal
+Donor Portal
+Alumni
+Magazine
+Athletics
+News/Events
+Visit
+end widget-span
+540-338-1776
+end layout-widget-wrapper
+end widget-span
+<form class="header-search-form search-form-gsc" action="/search" method="GET">
+<input style="margin: 3px 0;padding: 5px 8px;" type="search" placeholder="Search phc.edu" name="q">
+</form>
+Custom Search
+Sort by
+Relevance
+Date
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+Events
+News
+LearnPHC
+Teen Camps
+Alumni
+Student Portal
+Faculty Portal
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+About
+The Formula
+Mission & History
+Statement of Faith
+Statement of Biblical Worldview
+Philosophy of Education
+Accreditation
+Facts About PHC
+Leadership
+Administration
+Contact Us
+Social Media
+Admissions
+Admissions Team
+Visit PHC
+Apply
+Cost of Attendance
+Scholarships
+International Students
+Student Loans
+Virtual Campus Tour
+Preparing for College
+Teen Leadership Camps
+Student Financial Services
+Academics
+Academics at PHC
+Unique Core Curriculum
+Majors
+Minors
+Online Courses
+Global Studies & Service
+Forensics at PHC
+Pre-Law Advising
+Music
+Internships
+Career Resources
+Faculty Directory
+Library
+Academic Affairs Team
+College Catalog
+Academic Calendar
+Academic Award Recipients
+Student Life
+Explore Student Life
+Spiritual Life
+Athletics
+Student Organizations
+Student Government
+Social Activities
+Campus Safety
+Student Services
+Student Life Team
+Student Handbook
+Student Life Manual
+Give
+Support PHC
+Give Now!
+Contact Us
+Alumni
+Annual Report
+More
+Teen Leadership Camps
+Bookstore
+Blog Posts
+Webcasts
+Dining Hall
+Founders Magazine
+Ministry Partners
+Job Openings
+Employers
+Information Technology Services
+Registrar
+In Memoriam
+Events/Reservations
+Chancellor's Corner
+Reference Links
+Student Achievement
+Quick Links
+Faculty Portal
+Student Portal
+Donor Portal
+Alumni
+Magazine
+Athletics
+News/Events
+Visit
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end header
+end header wrapper
+Admissions
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+admissions@phc.edu
+|  540.441.8110
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Future Students
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+Preparing For College
+Scholarships
+Degree Programs
+Visiting College
+Application Process
+Preparing For College
+Applying to colleges can be daunting - we want to reduce that load for you. Below you will find four helpful steps to prepare yourself for the college application process.
+1. Start Early
+Most students don’t start seriously looking at colleges until senior year. This means that they are searching for colleges, applying for scholarships, and finishing high school coursework while trying to spend time with family and friends before graduation.
+Even if you are unsure of your major, starting your search during your sophomore or junior year can save you time and stress. So start early
+—
+it helps!
+2. Visit Colleges on Your List
+In addition to reading our website and brochures, you can learn even more when you visit Patrick Henry College. Be sure to notice the campus community, the spiritual life of the students, and the depth of the faculty and staff.
+3. Don't Neglect High School
+College research is important, but don’t forget: they will ask for your high school transcript. So study hard, pay attention in class, and finish strong.
+4. Apply Early in the Year
+Here at Patrick Henry College, we waive the application fee through November 1st. In addition, early admitted students receive priority consideration for available scholarships.
+Scholarships
+We are committed to working with students to help make Patrick Henry College affordable. Whether you're interested in finding out more about scholarships, student loans, or student employment options, the Financial Aid Office can answer questions from you and your family.
+HubSpot Call-to-Action Code
+PHC Scholarships
+end HubSpot Call-to-Action Code
+A Degree Unlike Any Other
+Patrick Henry College was founded to offer parents and students a credible alternative to the status quo in higher education—an alternative that lifts high both faith and reason.
+HubSpot Call-to-Action Code
+Explore Our Programs
+end HubSpot Call-to-Action Code
+Visit Campus
+The best way to get to know PHC is to see it for yourself! Experience a community that challenges your mind, sharpens your faith, and develops your calling.
+HubSpot Call-to-Action Code
+Visit PHC
+end HubSpot Call-to-Action Code
+Application Process
+You can complete your entire PHC application in as little as 20 minutes
+—
+as long as you have prepared the required documents in advance.
+Our admissions team is ready to help you through the process! Please feel free to contact our office or your admissions counselor Monday through Friday, 8:30am-5:30pm EST.
+HubSpot Call-to-Action Code
+Apply Now
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+HubSpot Call-to-Action Code
+Apply
+end HubSpot Call-to-Action Code
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Guide for High School Students
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+HubSpot Call-to-Action Code
+Download the Guide
+end HubSpot Call-to-Action Code
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end layout-widget-wrapper
+end widget-span
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Discovering PHC
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+Patrick Henry College sits on the edge of Purcellville, a small town in Northern Virginia. Fifty miles to the east lies Washington D.C., and ten miles to the west lies the Appalachian Trail and the Shenandoah Valley.
+From campus you have access to a mix of urban and rural environments. Leesburg, a city supporting the local area, provides many restaurants and shops. The Shenandoah Valley provides hiking trails and historical sites. With Washington D.C. so close, you not only have the ability to visit the nation's capital, but you also have the opportunity to pursue prestigious internships.
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+HubSpot Call-to-Action Code
+Student Life
+end HubSpot Call-to-Action Code
+end layout-widget-wrapper
+end widget-span
+HubSpot Call-to-Action Code
+Alumni Stories
+end HubSpot Call-to-Action Code
+end layout-widget-wrapper
+end widget-span
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Tour Our Dorms
+Patrick Henry College's six Williamsburg-style residence halls are well-equipped to provide students with all the comforts of a full college experience.
+Click here to view our virtual dorm tour
+.
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+HubSpot Call-to-Action Code
+Apply
+end HubSpot Call-to-Action Code
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end body
+end body wrapper
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+About
+The Formula
+Mission & History
+Statement of Faith
+Statement of Biblical Worldview
+Philosophy of Education
+Accreditation
+Facts About PHC
+Leadership
+Administration
+Contact Us
+Social Media
+Admissions
+Admissions Team
+Visit PHC
+Apply
+Cost of Attendance
+Scholarships
+International Students
+Student Loans
+Virtual Campus Tour
+Preparing for College
+Teen Leadership Camps
+Student Financial Services
+Academics
+Academics at PHC
+Unique Core Curriculum
+Majors
+Minors
+Online Courses
+Global Studies & Service
+Forensics at PHC
+Pre-Law Advising
+Music
+Internships
+Career Resources
+Faculty Directory
+Library
+Academic Affairs Team
+College Catalog
+Academic Calendar
+Academic Award Recipients
+Student Life
+Explore Student Life
+Spiritual Life
+Athletics
+Student Organizations
+Student Government
+Social Activities
+Campus Safety
+Student Services
+Student Life Team
+Student Handbook
+Student Life Manual
+Give
+Support PHC
+Give Now!
+Contact Us
+Alumni
+Annual Report
+More
+Teen Leadership Camps
+Bookstore
+Blog Posts
+Webcasts
+Dining Hall
+Founders Magazine
+Ministry Partners
+Job Openings
+Employers
+Information Technology Services
+Registrar
+In Memoriam
+Events/Reservations
+Chancellor's Corner
+Reference Links
+Student Achievement
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+News/Events
+LearnPHC
+Teen Camps
+Alumni
+Magazine
+Student Portal
+Faculty Portal
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+© 2021 Patrick Henry College
+540-338-1776
+|
+communication@phc.edu
+10 Patrick Henry Circle | Purcellville | VA | 20132
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end layout-widget-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end footer
+end footer wrapper
+HubSpot performance collection script
+Start of HubSpot Analytics Code
+End of HubSpot Analytics Code
+Generated by the HubSpot Template Builder - template version 1.03

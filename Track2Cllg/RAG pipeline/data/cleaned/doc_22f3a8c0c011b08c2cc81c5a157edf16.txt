@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/08/Kristina-Adams-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/08/Kristina-Adams-scaled.jpg", local=false
+Kristina Adams
+Associate Professor & Coordinator of Educator Preparation

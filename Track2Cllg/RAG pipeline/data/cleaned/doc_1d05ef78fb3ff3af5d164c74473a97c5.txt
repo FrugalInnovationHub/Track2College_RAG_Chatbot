@@ -1,0 +1,13 @@
+Become a
+business
+leader
+The Department of Business Administration goal is to equip the next generation of industry leaders with the knowledge and skills to meet the dynamic challenges in our global society.
+THEME DEBUG
+THEME HOOK: 'links__node'
+FILE NAME SUGGESTIONS:
+ * links--node.html.twig
+ x links--inline.html.twig
+ * links--node.html.twig
+ * links.html.twig
+BEGIN OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'
+END OUTPUT from 'themes/composer/bootstrap_barrio/templates/navigation/links--inline.html.twig'

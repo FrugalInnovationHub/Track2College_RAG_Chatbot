@@ -1,0 +1,107 @@
+ADMISSIONS
+Apply to USAO
+Your future starts here. Discover a university where your ambitions become possibilities.
+Hero CTA buttons
+APPLY NOW
+STUDENT PORTAL LOG IN
+Home
+USAO 2026 Landing Page Test
+Intro text component
+At USAO, your education is about more than earning a degree. It’s about discovering
+ your potential, exploring new perspectives, and preparing to make a meaningful impact.
+ Here, you’ll find a community that encourages curiosity, celebrates individuality,
+ and helps you turn your ambitions into achievements.
+How to apply component
+Section introduction
+How to Apply to USAO
+Your next chapter starts here.
+Taking the next step toward your future is easier than you think. Whether you’re beginning
+ your college journey or exploring new opportunities, we’re here to help you get started.
+ Before applying, take a moment to review what you’ll need and how the process works.
+Application preparation cards
+Requirements
+01
+What You’ll Need
+Your Information:
+Complete the free online application and short essay prompt.
+Academic Records:
+Submit your high school transcript.
+Official Test Scores:
+Send your ACT or SAT score (if applicable).
+Completion time
+02
+Time to Complete
+Time:
+Only 25–30 minutes to complete.
+Cost:
+Always 100% free.
+Design:
+Fast,
+straightforward,
+and easy to navigate.
+Device recommendation
+03
+Best Experience
+Recommended Device:
+Desktop or laptop computer for optimal navigation and document uploads.
+Mobile Option:
+Mobile devices may be used if necessary.
+Portal Credentials:
+Keep track of your username and password for quick access next time.
+Information for component
+Feature and statistics component
+An Education Within Reach
+We believe a quality education should open doors, not create barriers. With affordable
+ tuition, scholarship opportunities, and personalized support, we’re committed to helping
+ students pursue their goals and build a brighter future.
+Explore Tuition & Financial Aid
+20+ majors and minors
+1200 undergraduate students
+75% of all students receive financial aid
+40+ ways to get involved
+Undergraduate admissions component
+Section introduction
+Undergraduate Admissions
+Education is personal at USAO. As Oklahoma’s only public liberal arts university,
+ we bring small classes, dedicated faculty, and interdisciplinary curriculum together
+ to encourage you to think beyond the ordinary. Here, you’ll discover new perspectives,
+ pursue your passions, and build the foundation for whatever comes next.
+Admissions CTA
+Explore Admissions
+Statistics and image
+Statistics
+13:1
+Student-to-faculty ratio
+93%
+Of faculty hold the highest degree in their field
+1,200
+Students enrolled in Fall 2026
+#7
+Most affordable small colleges west of the Mississippi
+Feature image
+International students component
+Section introduction
+International Students
+Whether you’re traveling across the globe or discovering Oklahoma for the first time,
+ you’ll find a welcoming community, dedicated faculty, and personalized support to
+ help you succeed. Your journey may begin far from home, but at USAO, you’ll find a
+ place to belong.
+At USAO, students from around the world come together to learn, grow, and share their
+ perspectives. Our close-knit campus community celebrates different cultures and experiences,
+ creating an environment where you can feel at home while exploring new opportunities.
+APPLY HERE
+Image and statistics
+Statistic 1
+66
+Countries represented in our campus community
+Statistic 2
+88
+International students enrolled at USAO
+Statistic 3
+30+
+Years of welcoming students from around the world
+Background image
+Section content
+Ready To Become a Drover?
+Decorative divider
+Navigation buttons

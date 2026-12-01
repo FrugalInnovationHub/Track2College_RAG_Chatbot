@@ -1,0 +1,148 @@
+<p>
+<em style="display: block;" class="ou-je-component ou-je-placeholder pill mceNonEditable" data-ou-component-isWysiwygRender="false" data-ou-component-version="15" data-ou-component-id="22855" data-ou-component-instance-id="7" data-ou-component-name="Carousel">Carousel</em> 
+</p>
+<style>.green-callout {
+ border-style: solid;
+ border-width: 1px;
+ border-color: #e6e6e6;
+ padding: 1.55rem;
+ background: #f6f6f6;
+ color: #333333;
+ margin-bottom: 1.8rem;
+ max-width:1440px; 
+ margin-left:auto;
+ margin-right:auto;
+ margin-top:2rem;
+}
+</style>
+<div class="green-callout">
+<div>
+<p><strong>Although the UNT campuses are currently closed due to inclement weather, the One Stop team remains available to support students by <a title="UNT One Stop" href="https://www.unt.edu/onestop/">phone</a> and through <a title="Scrappy Says" href="https://scrappysays.unt.edu/s/">Scrappy Says</a>. Many services are also accessible online through the <a href="https://my.unt.edu/">myUNT student portal</a>.</strong></p>
+</div>
+</div>
+UNT will close at noon on Wednesday, Nov. 25 for Thanksgiving Break. We will reopen
+ on Monday, Nov. 30 at 8 a.m.
+For answers to frequently asked questions, please visit
+Scrappy Says
+or email our team directly at
+onestop@mail.unt.edu
+.
+<div>
+Freshman
+Applicants applying to college for the first time.
+</div>
+<div>
+Transfer
+Applicants previously enrolled at another college or university after graduating
+ high school.
+</div>
+<div>
+Graduate
+Applicants with a bachelor's degree or equivalent and are pursuing further studies.
+</div>
+<div>
+International
+Applicants on a temporary visa, who do not have a U.S. permanent resident card
+ (green card).
+</div>
+<div>
+Non-Degree Seeking
+Applicants who wish to take courses but do not plan to earn a degree at UNT.
+</div>
+<div>
+Former/Returning
+Applicants previously enrolled at UNT and have not attended the prior two long semesters.
+</div>
+We are here for you.
+Choose to take classes online or at a location that works best for you. Program offerings
+ vary by location.
+Denton
+Frisco
+Online
+Start your application today!
+<div>
+Undergraduate Application
+Freshmen and transfer students can use Apply Texas or the Common Application to apply
+ for admission to UNT.
+Apply Texas
+Common Application
+</div>
+<div>
+Graduate Application
+Submit your application to get started. Learn
+how to apply
+.
+Spring 2027
+Summer 2027 or Fall 2027
+</div>
+Parents and Family
+Join the UNT Family Portal to learn more about the admissions process and the many
+ ways we’ll support your student.
+UNT Family Portal
+Explore UNT
+See campus from wherever you are.
+Take a self-guided virtual tour of UNT's classrooms, residence halls, student spaces
+ and iconic landmarks. When you're ready, visit campus in person to experience the
+ Mean Green community firsthand.
+Virtual Campus Tour
+Schedule an In-Person Tour
+Ways to Pay for College
+Knowing more about ways to pay for college is important; let us help you find what
+ works best for you!
+<div>
+Cost Estimator
+Estimate how much tuition, fees and living expenses will cost.
+</div>
+<div>
+Types of Financial Aid
+Explore the various ways to pay for your college experience.
+</div>
+<div>
+Scholarships
+Discover scholarship opportunities and apply today.
+</div>
+<ouc:component name="split-image" data-ouc-regions="left,right,main,program" data-ouc-template="landing, interior, program_listing_view_v2, program-listing">
+Academic Programs
+Find your passion.
+Whether you’re passionate about arts and sciences, business, education, or technology,
+ you’ll find a program that fits your aspirations.
+Find your Major
+My Texas Future
+Still exploring your college or career options? Visit
+My Texas Future
+to compare pathways, discover opportunities that align with your goals and make informed
+ decisions about your future.
+My Texas Future
+<table class="ou-" data-snippet="ou-snippet-wysiwyg"><caption class="mceNonEditable">WYSIWYG Section</caption>
+<tbody>
+<tr>
+<td data-name="background" data-select-list="background">green</td>
+</tr>
+<tr>
+<td data-name="content" data-type="wysiwyg">
+<h3 style="text-align: center;">My Future Texas</h3>
+<p style="text-align: center;">Still exploring your college or career options? Visit&nbsp;<a title="My Texas Future" href="https://www.mytexasfuture.org/" target="_blank" rel="noopener" aria-label="Link My Texas Future">My Texas Future</a>&nbsp;to compare pathways, discover opportunities that align with your goals and make informed decisions about your future.</p>
+<p style="text-align: center;"><a class="btn-unt mb-2 green" href="https://www.mytexasfuture.org/" target="_blank" rel="noopener">My Future Texas</a></p>
+</td>
+</tr>
+</tbody>
+</table>
+Ways to Connect
+<div>
+Visit our Campus
+Get a firsthand look at our beautiful campus grounds, state-of-the-art facilities
+ and bustling student life.
+Schedule a Tour
+</div>
+<div>
+Request Information
+Request personalized information about UNT that matches your interests and academic
+ goals.
+Request Info
+</div>
+<div>
+Contact Us
+Have questions or need assistance with your application? Our admissions team is here
+ to help.
+Contact Us
+</div>

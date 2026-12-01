@@ -1,0 +1,98 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript) change to bluffton GTM id feb 22 2021
+<?pcf-stylesheet path="/_resources/xsl/_widgets/header.xsl" title="Mobile" alternate="no" publish="yes" extension=".mobile.html"?>
+Jumpstart your Future
+At Bluffton University, you'll be known, supported and equipped to lead a life of
+ purpose. You’ll graduate with real-word experience, strong relationships and a clear
+ path forward in your career and beyond.
+Action Buttons
+Visit
+Connect with a counselor
+Apply
+How To Enroll
+We’ve made the process simple. And we’ll support you every step of the way.
+First year student application process
+In a world that changes rapidly, Bluffton promotes timeless values and in-demand skills
+ so you can lead in your community and in the world.
+Put book learning into action through internships and professional opportunities.
+Prepared for life: Nadia’s story
+Apply Now
+Visit campus
+Submit application
+Submit the FAFSA
+Pay your deposit
+Attend summer orientation
+Transfer student application process
+We welcome transfer students from around the country every year; some with a semester
+ of coursework, others having completed an associate’s degree.
+As a transfer student, Caleb Foltz is using classroom learnings and experiences as
+ a public relations student assistant to turn a hobby into a career.
+Content creator: Caleb’s story
+Transfer students
+Visit campus
+Submit application
+Submit the FAFSA
+Pay your deposit
+Register for classes
+International student application process
+As an international student, we are committed to working closely with you through
+ the process of joining and becoming a valued member of the Bluffton community.
+Hazem Sobhy, a men's soccer graduate assistant from Cairo, Egypt, puts learnings from
+ his Master's of Business Administration courses into practice on the pitch.
+Hazem's story >
+International students
+Submit application
+Verify financial support
+Pay your deposit
+Attend orientation
+Adult and graduate application process
+“At Bluffton, I learned a lot of knowledge through the coursework but now I am able
+ to apply the knowledge and skills I learned to my everyday work.”
+MSW studies complement criminal justice degree: Ethan’s story >
+Adult and graduate studies
+Schedule an information meeting
+Submit application
+Pay your deposit
+Academics
+We know that big challenges lead to even bigger payoffs. That’s why we pair rigorous
+ academics with supportive faculty invested in your success. Here, you’ll grow through
+ life-shaping courses, internships, and cross-cultural experiences.
+Undergrad
+Over 90 majors, minors, and interdisciplinary programs are designed to prepare recent
+ high school grads for the next step.
+Majors and minors
+Honors Program
+Arts and lecture credit
+General education
+Graduate
+Advanced degrees equip professionals to become compassionate and strategic leaders
+ in their field.
+Master of Arts in Education
+Master of Business Administration
+Master of Social Work
+Master of Dietetics
+Affordable
+Nothing should ever stand in the way of the person you were meant to become. That’s
+ why we’re committed to keeping education affordable through payment plans, financial
+ aid, and a variety of scholarships and grants.
+- 2022 US News and World Report
+- studentloans.net
+- Chronicle of Higher Education
+Tuition and fees
+Financial aid
+Scholarships and grants
+Be a Beaver for a Day
+Personal visits
+Design a visit specifically tailored to your interests. Attend a class, chat with
+ professors and coaches, and meet your admissions counselor.
+Schedule a personal visit
+Discover Bluffton
+Join a group visit day to enjoy student panel discussions, community meals, admissions
+ presentations with other college-bound teens.
+Register for an admissions event
+Elfsight AI Chatbot | Beaver Bot
+Top
+footcode include / Optional JavaScript
+jQuery first, then Popper.js, then Bootstrap JS
+Insert google analytics here
+Global Site Tag (gtag.js) - Google Analytics

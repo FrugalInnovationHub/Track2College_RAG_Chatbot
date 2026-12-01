@@ -1,0 +1,79 @@
+The <div class="page"> wrap needs a modifier applied to it
+ depending on the layout - "www" vs. "microsite". The PAGEBEGIN and PAGEEND regions allow the modifier
+ to be conditionally applied via Velocity, which is not possible here
+Academics
+You’ll find more than lectures at Rowan University. Here, award-winning academic programs, small class sizes and real-world learning experiences inspire you to pursue your passion and lead what’s next.
+Find Your Program
+Programs built for bold futures
+Explore over 80 undergraduate majors and 60 master’s degrees, plus five doctoral degrees and two professional programs. Rowan’s academics empower you to design your own path, challenge yourself and achieve even your biggest dreams—on campus or online.
+Undergraduate Programs
+Graduate Programs
+Online Programs
+Explore All Programs
+Rowan Online
+Learn your way. With Rowan Online, you can earn a respected degree from anywhere through flexible, fully online coursework. Choose from more than 50 online programs that offer the same faculty expertise, academic quality and sense of community that define Rowan, no matter where you log in.
+Colleges & Schools
+From engineering and medicine to the arts, education and business, Rowan’s 16 colleges and schools power innovation and student success. Each blends rigorous coursework with experiential learning so you graduate ready to apply your knowledge and turn ideas into action.
+Explore Rowan's Colleges and Schools
+Research at Rowan
+Discover Rowan Research
+Arts
+What Can You Do With an MA in Arts Administration? Career Paths and Jobs
+Arts
+My Favorite Class: Design Performance, Theatre [VIDEO]
+Arts
+Contemporary & Creative: Inside Student-Run Dance Company
+Study Abroad
+Your classroom can be anywhere. Study, intern or conduct research abroad through Rowan’s global education programs, whether a
+faculty-led trip
+or an
+international exchange opportunity
+. These experiences complement your major, expand your worldview and help you stand out in any career field.
+Study Abroad Programs
+Rowan’s International Center
+Study Abroad FAQs
+Apply to Study Abroad
+Student Success & Support
+Every Prof’s journey looks different, but no one does it alone. From academic advising and tutoring to mentorship programs and well-being initiatives like Thrive, we’re invested in your success at each stage of your Rowan experience.
+Explore Student Success Services
+Where You'll Learn
+Rowan’s academic facilities and resources bring learning to life. Discover spaces built for exploration, collaboration and community.
+Rowan University Libraries
+Rowan’s Libraries provide access to a vast network of academic resources with four physical locations and a digital library that houses 55,000+ journals and thousands of e-resources available 24/7.
+Ric and Jean Edelman Planetarium
+Explore the universe through immersive sky shows and live stargazing opportunities at the Edelman Planetarium. These experiences bring astronomy to life for students and the community.
+The Arts at Rowan
+From the stage to the studio, Rowan is a regional hub for music, dance, theatre and visual art. Learn about our main-stage performances, Art Gallery, Community Music School and more.
+Research Centers and Institutes
+Rowan’s eight research centers and institutes bring faculty, students and partners together to conduct hands-on research across science, engineering, medicine, education and the arts to create real solutions for today’s challenges.
+Rally House at Rowan University
+Rally House at Rowan University is the official destination for Rowan Profs apparel and merchandise. Whether you're outfitting your dorm, gearing up for game day or looking for the perfect gift, Rally House has everything you need to show your Profs pride.
+Student Centers and Campus Activities
+The Chamberlain Student Center and Campus Activities team make campus life come alive. Whether you’re enjoying a concert, joining Rowan After Hours or spending time in the game room, you’ll find countless ways to get involved and feel at home.
+Where Your Academic Goals Become Reality
+Every academic experience at Rowan University—in class, in the lab or abroad—helps you reach your full potential. Request info, visit or apply now to discover where a degree from Rowan can take you.
+Request Info
+Visit
+Apply Now
+Back to Top
+P: 856-256-4000
+201 Mullica Hill Road
+Glassboro, NJ 08028
+Contact Us
+Maps & Directions
+Our Campuses
+Quick Links
+Careers
+Library
+eCampus Bookstore
+Rally House at Rowan
+Resources For
+Current Students
+Military & Veterans
+Parents & Family
+Alumni
+Faculty & Staff
+Notice of Availability
+Consumer Disclosures
+Legal Notices
+©2026 Rowan University

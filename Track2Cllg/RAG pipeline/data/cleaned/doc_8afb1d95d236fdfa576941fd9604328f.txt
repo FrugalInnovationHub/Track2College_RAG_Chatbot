@@ -1,0 +1,253 @@
+Biochemistry
+Bachelor of Science
+Minor
+renderPageHero
+In This Section
+Undergraduate Programs
+Explore Undergraduate Degrees
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+Biochemistry: The Molecular Science of Life
+Biochemistry is a laboratory-based science that combines biology and chemistry. It focuses on the chemical processes that are at the heart of living systems. Biochemists study the structure and function of molecules in living systems with the goal of understanding how they function and how those functions are regulated at a molecular level. Biochemistry overlaps with the sciences of molecular biology, immunochemistry, and neurochemistry, as well as bioinorganic, bioorganic, and biophysical chemistry. It has numerous applications in areas such as medicine, dentistry, veterinary medicine, food science, agriculture, pharmacology (the study of how drugs work), toxicology, clinical chemistry, and forensics. At Saint Vincent College, biochemistry is studied through the lens of Benedictine values, emphasizing ethical responsibility and a commitment to using science to serve the common good. Students are encouraged to approach scientific inquiry with integrity, compassion, and a sense of purpose.
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_EmptyRow($rowMap $renderRowsLocation)
+row
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+Program Highlights
+section-intro
+container
+Collaborate on Faculty-Guided Research
+All students work directly with a faculty mentor over three semesters to design, conduct, report and defend an original research project. The results of these projects are presented each year at the College’s Academic Conference. Some students present their senior research work at professional conferences such as the American Chemical Society meeting or Pittcon.
+Build Your Chemistry Skills in Cutting-Edge Labs
+You’ll work side-by-side with faculty in advanced lab spaces that reflect real-world research and industry environments. As you gain hands-on experience, you’ll learn techniques like protein purification, enzyme kinetics, gel electrophoresis, and spectroscopy, while sharpening your ability to analyze data, communicate results, and collaborate with others. You’ll also have access to state-of-the-art equipment—tools typically reserved for graduate-level work—giving you the confidence and technical expertise to thrive in any chemistry career path.
+Join the Chemistry Club
+You can join the Saint Vincent College Chemistry Club, a student affiliate chapter of the American Chemical Society (ACS), which has received awards of commendation from ACS for its service to the community, educational outreach and social events for the past 11 years. Our Chemistrees competition is a big hit during the holidays.
+Prepare Confidently for your Future
+You will have opportunities to secure internships in chemistry labs, research universities, and other corporations. Our graduates routinely earn admission to PhD programs, MS programs, or are hired into an industry position directly upon graduation. SVC chemistry graduates have gone on to Stanford University, University of Notre Dame, Penn State, University of Pittsburgh, and University of Florida. Companies that have employed our chemistry students include PPG, Kennametal, Bettis Atomic Power Laboratory, and Mylan Pharmaceuticals.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Careers after Saint Vincent
+Biochemistry at Saint Vincent College prepares students for a wide range of career paths and advanced study. Whether you're interested in medicine, pharmaceuticals, research, or public service, our program equips you with the scientific knowledge and lab experience to succeed. Graduates pursue roles in healthcare, industry, government, and education—or continue their studies in medical, dental, or graduate school.
+section-intro
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Alumni will go on to successful careers in fields such as:
+Academic or government lab research
+Education and teaching
+Environmental science
+Forensic science
+Healthcare and health professions
+Intellectual property and patent law
+Marketing and technical support
+Nonprofit and humanitarian organizations
+Pharmaceutical industry
+Product development and manufacturing
+Public policy and regulatory affairs
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Our students have enrolled in prestigious graduate and medical schools such as:
+Graduate schools
+Ohio State University
+University of Florida
+University of Kentucky
+University of Michigan
+University of Minnesota
+University of Rochester
+Vanderbilt University
+West Virginia University
+Medical Schools
+Duquesne University School of Osteopathic Medicine
+Edward Via School of Osteopathic Medicine (Blacksburg VA)
+Lake Erie College of Osteopathic Medicine
+Temple University School of Medicine
+West Virginia School of Osteopathic Medicine
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Student Spotlights
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Robert "Bo" Tokarski, C’15
+"Studying biochemistry at Saint Vincent College provided the tremendous opportunity to develop my scientific knowledge while surrounded by talented classmates who became great friends. The small class sizes, knowledgeable professors, and state-of-the-art laboratories inspired my love of research while fostering a strong scientific foundation. The success I have experienced in my career thus far – from earning my doctorate in medicinal chemistry to my roles across the pharmaceutical industry – all started with my decision to become a Bearcat."
+Senior Analytical Chemist, Research and Development
+Kaitlyn Thomas, DO, C’19
+"Saint Vincent College taught me the foundational science knowledge and critical thinking needed to be successful in medicine. Incorporating the Benedictine Values and liberal arts curriculum has helped me empathize with patients and have better conversations with them about more than just their course of treatment for the day. My experiences at Saint Vincent have also helped me value the importance of community, the importance of giving back and the importance of leadership that focuses on my team and not myself."
+Critical Care Fellow, Icahn School of Medicine at Mount Sinai Hospital, New York
+row
+contained
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Curriculum Requirements
+The  biochemistry major is part of
+The Herbert W. Boyer School of Natural Sciences, Mathematics, and Computing
+and supported by our core curriculum, where students delve into diverse academic subjects at both foundational and advanced levels to explore how different disciplines connect, fostering deeper self-understanding and proficiency in their chosen field of study.
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Major - Required Courses
+The biochemistry major requirements strongly emphasize laboratory experiences that draw from the important areas of chemistry such as biochemistry, analytical, organic, and physical chemistry. Biochemistry majors also take courses in cellular and molecular biology to complement their chemistry background. Courses in the biochemistry major build toward the senior research project, which serves as the “capstone experience” for students. In the three-semester Senior Research Program, students are fully engaged in all facets of developing and completing a research project.
+Biochemistry Major Requirements:
+BL 214 Molecular Genetics
+BL 215 Molecular Genetics Laboratory
+CH 101-102 General Chemistry I, II
+CH 103-104 General Chemistry Laboratory I, II
+CH 216 Quantitative Analysis
+CH 218 Quantitative Analysis Lab
+CH 221-222 Organic Chemistry I, II
+CH 223-224 Organic Chemistry Laboratory I, II
+CH 231-232 Physical Chemistry I, II
+CH 233 Physical Chemistry I Laboratory
+CH 251 Proteins and Metabolism
+CH 253 Proteins and Metabolism Laboratory
+CH 252 Nucleic Acids and Membranes
+CH 254 Nucleic Acids and Membranes Laboratory
+CH 282 Advanced Physical Methods
+CH 301 Research Laboratory
+CH 300, 302 Research Seminar I, II
+MA 111, 112 Analytical Calculus I, II
+PH 111-112 General Physics I, II
+PH 113-114 General Physics Laboratory I, II
+BL 150, 152 General Biology I and II
+BL 151, 153 General Biology I and II Laboratory
+Plus
+,
+four credits from the
+one
+of the following lecture/lab combinations:
+BL 212 Microbiology and BL 213 Microbiology Laboratory
+BL 222 Developmental Biology and BL 223 Developmental Biology Laboratory
+BL 226 Neuroscience and BL 227 Neuroscience Laboratory
+BL 208 Cell Biology 3 and BL 209 Cell Biology Laboratory
+Plus, 5 electives credits
+panel-inner
+Minor - Required Courses
+CH 101-102 General Chemistry I, II
+CH 103-104 General Chemistry Laboratory I, II
+CH 216 Quantitative Analysis
+CH 218 Quantitative Analysis Laboratory
+CH 221-224 Organic Chemistry I, II, with Laboratory
+CH 251, 253 Proteins and Metabolism with Laboratory
+CH 252, 254 Nucleic Acids and Membranes with Laboratory
+panel-inner
+Key Courses
+Proteins and Metabolism:
+In this course, you’ll discover how proteins work and why they matter—like how hemoglobin carries oxygen or how enzymes speed up reactions in your body. You’ll explore key metabolic pathways, including how your body breaks down sugars and fats for energy. Along the way, you’ll learn how these processes are regulated and why they’re essential to everything from health to biotech.
+Nucleic Acids and Membranes:
+In this course, you’ll explore how cells communicate and how genetic information is stored, copied, and used. You’ll dig into topics like how molecules move across membranes, how signals get passed between cells, and how DNA and RNA work behind the scenes to build proteins. You’ll have a better understanding of the molecular details that keep living systems running.
+Proteins and Metabolism Lab:
+In this laboratory course, you’ll work on multi-week projects that let you explore how proteins behave, how to purify them using techniques like chromatography and electrophoresis, and how enzymes function and respond to inhibitors. Students will build real lab skills while learning how biochemists study the molecules that power life.
+panel-inner
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Resources and Facilities
+section-intro
+Rendering #renderRow_ColumnBlocks($rowMap $renderRowsLocation)
+The Synthetic Chemistry Laboratory
+This lab was designed for both small-group teaching and independent student research and includes fume hoods equipped with vacuum/gas manifolds for use in inert atmosphere chemical synthesis and a glovebox that provides an oxygen and water free environment for chemical manipulations.
+Instrument Laboratories
+These laboratories are equipped with an impressive collection of scientific instrumentation for students to use when analyzing chemical compounds. All chemistry and biochemistry students are trained to operate, troubleshoot, and maintain all instrumentation housed in the instrument lab throughout upper-level coursework at Saint Vincent. Instruments currently available in the department include: Gas Chromatography Mass Spectrometer (GC/MS), High Performance Liquid Chromatography (HPLC), Inductively Coupled Plasma Atomic Emission Spectroscopy (ICP-AES), Microwave Plasma Atomic Emission Spectroscopy (MP-AES), Ion Chromatography (IC), Nuclear Magnetic Resonance (NMR), Fourier Transform Infrared Spectroscopy (FTIR), Scanning Electron Microscope (SEM), bomb calorimeter, laser bay, potentiostat, fluorimeter, and UV-Vis spectrophotometer.
+The Advanced Laboratory
+This is an all-purpose lab space that can accommodate a wide variety of analytical and synthetic labs that students complete in the project-based lab courses Advanced Physical Methods (APM) and Advanced Chemical Methods (ACM). APM is a project-based lab course that incorporates techniques and concepts taught in Physical Chemistry and Instrumental Analysis. ACM is also a project-based lab course, but it focuses on advanced chemical synthesis techniques.
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Program Distinctives
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+STEP Scholarship
+Students who are accepted as biochemistry majors at Saint Vincent College are eligible to apply for the
+STEP Scholarship Program
+. The Science, Technology, Engineering, and Math Talent Expansion Program (STEP) awards five 4-year $5,000 scholarships to incoming freshmen majoring in biochemistry, data science, or minoring in biotechnology.
+row
+contained
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Learning Outcomes
+Students graduating with a degree in biochemistry will have an understanding of chemical principles in organic, inorganic, physical, and analytical chemistry that allows them to apply those principles to advanced topics. Students in biochemistry and environmental chemistry will be able to apply principles specific to their disciplines to advanced topics.
+Students will be able to perform a variety of modern chemical laboratory techniques and run modern instrumentation. Students in biochemistry will be able to perform laboratory techniques specific to their discipline.
+Students will be able to communicate in both oral and written forms that are appropriate to the modern practice of chemistry. Students should be able to apply the Six Principles of Good Writing to their chemistry writing.
+Students in their junior and senior years in chemistry will be able to design, develop, conduct, and report on an independent research project.
+Students will develop higher order thinking skills of synthesis, analysis and applications
+row
+contained
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Accreditations
+Saint Vincent College Chemistry Department is approved by the
+American Chemical Society’s Committee on Professional Training.
+row
+contained
+Rendering #renderRow_EmptyRow($rowMap $renderRowsLocation)
+row
+Rendering #renderRow_HHProfilesByTag($rowMap $renderRowsLocation)
+Our Faculty
+Beth Bollinger
+Lab Manager
+Chemistry
+beth.bollinger@stvincent.edu
+724-805-2353
+|
+Dupré Science Pavilion S202
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Caryl Fish
+Professor Emeritus
+Chemistry
+caryl.fish@stvincent.edu
+📌
+Faculty Emeriti | The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Steven Gravelle
+Professor
+Chemistry
+steve.gravelle@stvincent.edu
+724-805-2463
+|
+Dupré Science Pavilion E209
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Romi Green
+Chemical Hygiene Coordinator
+Chemistry
+romi.green@stvincent.edu
+724-805-2410
+|
+Dupré Science Pavilion S126
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Sarah Hejnosz
+Assistant Professor
+Chemistry
+sarah.hejnosz@stvincent.edu
+724-805-2294
+|
+Dupré Science Pavilion E211
+📌
+Pre-Health | The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Olivia Long
+Professor
+Chemistry
+olivia.long@stvincent.edu
+Dupré
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Ian Mitchell Taylor
+Associate Professor | Department Chair
+Chemistry
+ian.taylor@stvincent.edu
+724-805-2742
+|
+Dupré Science Pavilion E205
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+Jason Vohs
+Professor
+Chemistry
+jason.vohs@stvincent.edu
+724-805-2354
+|
+Dupré Science Pavilion E207
+📌
+The Herbert W. Boyer School of Natural Sciences, Mathematics and Computing
+<<
+<
+1
+2
+>
+>>
+Viewing: 1-6 of 8 results
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission

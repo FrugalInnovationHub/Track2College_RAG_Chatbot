@@ -1,0 +1,110 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+Theatre
+Drury University
+>
+Theatre
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Scholarships
+Degrees
+Season of Shows
+Show Gallery
+Purchase Tickets
+Request More Info
+The Theatre Department supports the liberal arts mission of Drury University by providing basic courses designed to develop an appreciation and understanding of the contribution of theatre arts to cultural life. The department offers a major in theatre leading to a Bachelor of Arts degree. Theatre graduates are prepared to enter the profession, to pursue further study at the graduate level, or to pursue careers in other areas of endeavor.
+Theatre Auditions
+Auditions for theatre activity grants are open to all incoming Drury students, regardless of major.
+Please prepare two monologues or one monologue and a musical theatre song for your audition.
+Students on a theatre grant are required to audition for shows each semester and enroll in Theatre Practicum each semester.
+Sign Up for an Audition
+Contact Us:
+For Audition Information
+Tamra Thomas
+Administrative Assistant
+Performing Arts Department
+O'Bannon Hall 104
+417-873-7296
+tthomas011@drury.edu
+For General Music Inquiries
+Lori Hutton
+Chair, Performing Arts Department
+Director of Jazz Studies
+O'Bannon Hall 109
+(417) 873-4078
+lhutton@drury.edu
+For General Theatre Inquiries
+Dr. Mick Sokol
+Professor of Theatre
+Director of Theatre
+Lydy 210-B
+(417) 873-6821
+msokol@drury.edu
+Meet the Faculty
+Academics
+THEATRE MAJOR
+THEATRE MINOR
+CURRENT SEASON
+ONE-ACT PLAY COMPETITION
+Winning plays will be considered for production by Drury University.
+Learn More
+Facilities
+Wilhoit Theatre (located in the Breech Building) - a 250-seat proscenium theater.
+Sunderland Studio Theatre (located in O'Bannon Hall) - an intimate black box theatre with seating for 60 - 100 people.
+Scene Shop (located on Clay Street) - features a full collection of electrical and pneumatic shop tools and construction space
+Costume Shop (located in the basement of Wilhoit Theatre)
+Design Studio (located in O'Bannon Hall)
+Department offices and general classrooms (located in O'Bannon Hall)
+Resources
+Theatre Activity Grants
+Production History
+Special Programs
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

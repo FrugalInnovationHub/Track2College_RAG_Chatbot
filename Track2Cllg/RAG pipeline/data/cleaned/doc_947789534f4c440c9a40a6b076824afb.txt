@@ -1,0 +1,236 @@
+Google Tag Manager
+End Google Tag Manager
+start div #page
+start header
+end header
+start .mobile-menu
+start .mobile-top-nav
+Quick Links
+About
+FAQs
+Visit
+Apply
+Give
+end .mobile-top-nav
+start .mobile-quick-links-content
+BC Family
+Mental Health Services
+Email Login
+Directory
+Calendar
+My BC
+Canvas
+Timetables
+Academic Resources
+Bellin College Guide
+Typhon Group
+Password Reset
+Microsoft Office 365
+Web Print
+Bellin College Remote Desktop
+Library
+BC Express
+Pay Tuition and Fees
+Room Reservation Request – BC Employees
+BC Buzz
+Visitors
+Contact Us
+Directory
+Room Reservations - Public Request Form
+Getting Started
+High School
+Hands on Healthcare
+Jobs at Bellin College
+Online Donations
+Programs Offered
+Continuing Education
+end .mobile-quick-links-content
+start .mobile-search
+end .mobile-search
+start .mobile-menu-ct
+Academics
+Academics Overview
+Nursing - Undergraduate
+Nursing Assistant
+Nursing
+Allied Health
+Diagnostic Medical Sonography
+Diagnostic Cardiac Sonography Certificate
+Radiologic Sciences
+Radiation Therapy
+Surgical Assisting
+Graduate and Post-Graduate Programs
+Graduate Nursing Programs
+Doctor of Nursing Practice
+Master of Science in Nursing
+Post-graduate Nursing Certificate Programs
+Graduate Physical Therapy Programs
+Doctor of Physical Therapy
+Orthopaedic and Manual Physical Therapy Fellowship
+Doctor of Science in Physical Therapy
+Physical Therapy Continuing Education - Weekend Lab Courses
+Healthcare Academy
+Hands on Healthcare
+High School
+Summer Camps
+Patient Care Technician
+Additional Options
+General Education Courses
+Transfer Options
+Non-Degree Seeking Students
+Continuing Education
+Resources
+Academic Resources Overview Page
+Bookstore
+Institutional Effectiveness
+Beyond the Classroom
+Timetables
+Academic Plans
+CASTLE – Center for Academic Success, Teaching, and Learning Excellence
+Contact
+Contact Us
+Admissions
+Contact Admissions
+Undergraduate Viewbook
+Graduate Nursing Viewbook
+Graduate Physical Therapy Viewbook
+Applying to Bellin College
+Admissions Team
+How To Apply: Undergraduate Admissions
+How To Apply: Graduate Admissions
+Non-Degree Seeking Students
+Admissions Policy
+APPLY NOW
+Application Deadlines for all Programs
+Application Status
+Login to a previously started UNDERGRADUATE application
+Log into a previously started GRADUATE application
+Transfer Students
+Veterans Information
+Virtual Information Sessions
+Visit Our Campus
+Paying for College
+Financial Aid and Scholarships
+Tuition
+Tuition & Fees
+Pay Tuition and Fees
+More Resources
+Registrar’s Office
+Transcripts
+Campus Life
+Campus Life Overview
+Accommodation Services
+Calendar
+Commencement
+Current Students
+Forms (change name and/or contact info, reference request, etc.)
+Health Sciences Resource Center – Technology
+Information Technology
+Library
+Safety and Security
+Student Services
+Support Services
+Mental Health & Wellbeing
+Mental Health and Wellness Services Overview
+UWill - Student Mental Health & Wellness
+Student CARE Form
+Wellness
+Bellin College has the following Policies and Procedures:
+BC Guide: Catalog and Handbook
+Policies and Procedures
+Things To Do
+Student Organizations and Clubs
+Living in Green Bay
+Housing
+Area Events and Attractions
+Additional Resources
+BC Gear - Online Store
+BC Express - Food Service
+BC Buzz
+Bellin College News
+Bookstore
+Alumni
+Alumni Information Update
+Alumni Events
+Distinguished Alumni Award
+Make a Donation
+Share Your Story
+Update Your Contact Information
+Support
+Supporting Bellin College
+One-time Gift
+Scholarships
+Gifts of Stock
+Sponsorship Opportunities
+Legacy Society
+Update Your Contact Information
+Contact
+Connect with Bellin College
+Directory
+Room Reservation Request Form
+end .mobile-menu-ct
+end .mobile-menu
+start .page-banner
+Financial Aid FAQs
+start .breadcrumbs
+Home
+FAQs
+Financial Aid FAQs
+end .breadcrumbs
+end .page-banner
+start .site-main
+start .site-main-content
+start .entry
+Do I have to be admitted to Bellin College before I apply for financial aid?
+You do not have to be admitted to Bellin College in order to file a FAFSA, however, you must have your application accepted by admissions before the financial aid office can make a financial aid award offer to you.
+Should I bother to file a FAFSA even though I know my family makes too much money for me to qualify for aid?
+Yes.  Every student who meets the US Department of Education’s minimum eligibility criteria will qualify for a minimum of a federal unsubsidized student loan. It is often difficult to know based solely on income if you qualify or not without actually applying for aid.  If you file a FAFSA and learn that you are not eligible for aid other than an unsubsidized loan, you are not obligated to take that loan.  Should you decide at any time during the academic year that you want to borrow the loan, it will be available for you to take advantage of.  If you do not file a FAFSA, a federal student loan is not available.
+When will I receive my Financial Aid Money?
+Student accounts will be credited beginning on the first day of classes, as funds are available. To ensure availability of funds, please be sure to submit all required documents, accept aid awards in your student portal, and complete any additional steps as instructed by the Financial Aid office, in a timely manner. Refunds are distributed by the Bursar.
+Do I have to be a full-time student to receive financial aid?
+No. However, most aid programs do require at-least-half-time enrollment, such as federal student loans and state funded programs.
+Is it possible to receive aid in excess of my tuition and fees charges?
+Yes.  Students (or parents) may receive aid in excess of tuition and fees charges, usually in the form of federal or private education loans.  Excess aid is expected to be used to pay for other related educational expenses such as travel, living expenses, books, supplies, etc.  When a credit balance (or refund) is created on the student’s account, BC will issue a refund check to the student (or parent if the credit is due to a Federal PLUS Loan).
+If my financial aid is not sufficient to pay all of my charges, what are my options for payment?
+Other financing options include Federal PLUS Loans (federal loans for parents or graduate students) or private education loans; in addition, Bellin College does offer an installment plan to allow students and their families to divide the balance due into multiple payments. Information regarding our installment plan can be obtained by contacting the Bursar’s office at (920) 433-6640, or by
+bursar@bellincollege.edu
+How do I pay for my books?
+The College partners with
+MBS Bookstore
+for the provision of textbooks/resources for all programs, options/tracks. Payment is made by credit card. It is expected that students pay for their books with their own resources.
+end .entry
+end .site-main-content
+start .site-main-sidebar
+start .related-items
+Related Links
+Admissions FAQs
+Financial Aid FAQs
+MSN FAQs
+Student Services FAQs
+Surgical Assisting FAQs
+Tuition & Fees FAQs
+Program FAQs
+end .related-items
+start .mobile-related-items
+start .mobile-related-items-item
+Related Links
+Admissions FAQs
+Financial Aid FAQs
+MSN FAQs
+Student Services FAQs
+Surgical Assisting FAQs
+Tuition & Fees FAQs
+Program FAQs
+end .mobile-related-items-item
+end .mobile-related-items
+end .site-main-sidebar
+end .site-main
+start footer
+end footer
+start .back-to-top
+Back to
+top
+end .back-to-top
+end div #page
+ADDTHIS BUTTON BEGIN
+ADDTHIS BUTTON END

@@ -1,0 +1,428 @@
+Page Header OPTIONS
+Admissions
+Breadcrumb
+Home
+/
+Admissions
+End Breadcrumb
+End Page Header OPTIONS
+UT San Antonio puts a strong focus on student success, supporting your academic path to graduation and preparing you for professional and personal journeys. Our vast array of
+majors and programs
+ensures you have the opportunity to pursue your passion and achieve your goals. Ready to take your first step? Apply today!
+Page Sidebar OPTIONS
+Color Selection Section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Admission Requirements
+All our
+academic colleges
+use a streamlined application process, and our admissions counselors are ready to help!
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+Freshman
+Transfer
+Graduate
+International
+Returning
+UT San Antonio Online
+Non-Degree
+ENd Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Admissions to our Health Science Center Schools
+Each
+Health Science Center school
+has its own application and admission process. Reach out to each school for additional information.
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+Long School of Medicine
+School of Nursing
+School of Dentistry
+Graduate School of Biomedical Sciences
+School of Health Professions
+School of Public Health
+ENd Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+Image CTA
+Why UT San Antonio?
+At UT San Antonio,
+your ambition has a place—and it’s here
+. We’re Texas’s third-largest public research university, where you’ll tackle real-world challenges in everything from AI and health to cybersecurity and sustainability. We believe in maximizing both access and excellence, which means students from every background can thrive through hands-on learning, cutting-edge research, and career-focused programs that prepare you for the jobs of tomorrow.
+This is where your potential becomes your power, and where San Antonio’s vibrant community becomes your launchpad for making a difference. Your ambition belongs here—discover how we’ll help you build your future.
+Explore Majors & Programs
+Explore UT San Antonio
+END Image CTA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+Your
+ambition
+has a place.
+And it’s here.
+Apply to UT San Antonio
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+Frequently Asked Questions
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+START PAGE BUILDER CONTENT
+HTML
+End One Column
+One Column
+End One Column
+Two Column
+End Two Column
+Three Column
+End Three Column
+Adjustable Columns
+End Adjustable Column
+Accordion
+Does UT San Antonio have rolling admissions?
+The timeframe for reviewing a completed admission application at UT San Antonio varies by student type and academic program. For all programs, students must apply and submit all necessary documents by the published final deadlines. Deadlines vary based on application type. Please review the specific
+admission requirements
+page for specific deadlines. Additionally:
+Undergraduate programs –
+use rolling admissions, meaning applications are reviewed as they are received rather than on a fixed date. We encourage students to meet the priority deadline, which aligns with the financial aid priority deadline. UT San Antonio does not offer early decision or early action options; however, applying early maximizes scholarship and financial aid opportunities.
+Graduate programs
+– admission timelines vary by program. Some use rolling admissions, while others have fixed deadlines where applications are reviewed after a certain date. You can find this information under the “Application Deadlines” tab on the specific graduate program page.
+Health Science Center programs
+– please visit the appropriate
+Health Science Center school’s website
+for admissions information.
+When does admission applications open?
+Admission application open dates depend on your level (undergraduate or graduate) and the term or semester of entry. Visit our
+apply page
+to see a chart of upcoming admission application cycles and when applications open.
+End Accordion
+Tabs
+End Tabs
+Default CTA/Text Headline CALL TO ACTION BUTTONS
+End Default CTA/Text Headline
+CTA/Text Headline With Image CALL TO ACTION MEDIA
+End CTA/Text Headline With Image
+CTA/Text Headline With Video
+End CTA/Text Headline With Image
+Call to Action
+End Call to Action
+Quick Facts
+End Quick Facts
+Contact Callout
+End Contact Callout
+Blockquote
+End Blockquote
+Popup Cards
+End Popup Cards
+Action Cards
+End Action Cards
+Event Cards
+End Event Cards
+Programs
+End Programs
+Counselors
+End Counselors
+Spotlights
+END Spotlights
+Spotlights (Program List)
+END Spotlights (Program List)
+End Color Selection Section
+end hide_section
+End Color Selection Section

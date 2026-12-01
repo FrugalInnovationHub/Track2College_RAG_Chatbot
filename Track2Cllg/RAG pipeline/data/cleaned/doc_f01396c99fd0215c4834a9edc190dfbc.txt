@@ -1,0 +1,93 @@
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+[if lte IE 7]><div style="background-color: lightyellow;padding: 10px;"><a href="http://www.microsoft.com/windows/internet-explorer/default.aspx">Internet Explorer is missing updates required to properly view this site. Click here to update&#8230;</a></div><![endif]
+BEGIN: page-wrapper
+Skip to Content
+BEGIN: keeps the header at 1200px
+END: keeps the header at 1200px
+end of Wrapper
+Admissions
+=
+Admissions & Aid Home
+Undergraduate Admissions
+New Students
+Graduate Admissions
+Visit Wagner
+Campus Map
+Directions to Wagner College
+Get in Touch
+Apply to Wagner
+Veterans
+Financial Aid
+Contact Us
+Call:
+(800) 221-1010
+or
+(718) 390-3411
+Email:
+admissions@wagner.edu
+Hours
+: M-F 8:30 a.m. to 5:00 p.m.
+sections wrapper
+00:07
+00:00
+00:14
+Admissions & Aid
+Undergraduate
+Graduate
+Visit Wagner
+Financial Aid
+Be part of the city
+Come to Wagner and you'll step onto a beautiful, residential campus. Step off campus, and you'll be in the bustling metropolis of New York City, full of networking opportunities. It's the best of both worlds. Come see for yourself.
+Apply Now
+Student Organizations
+At Wagner, we're dedicated to ensuring each student has a place of support and interest. We offer diverse co-curricular opportunities that integrate classroom knowledge with real-world experiences, celebrating individuality while fostering a strong connection to the Wagner community.
+Browse our campus events
+Explore Our Programs
+Browse Wagner Majors
+Request Information
+Support your education
+Colleges That Create Futures
+Wagner College was one of only 50 colleges throughout the country that was included in a highly exclusive guide to best-value schools published by Princeton Review, “Colleges That Create Futures: 50 Schools That Launch Careers by Going Beyond the Classroom."
+More About the Guide
+Transfer to Wagner
+Transferring to Wagner College has never been easier. View our Transfer Student Application Checklist for more information.
+Transfer Checklist
+Student Organizations
+At Wagner, we're dedicated to ensuring each student has a place of support and interest. We offer diverse co-curricular opportunities that integrate classroom knowledge with real-world experiences, celebrating individuality while fostering a strong connection to the Wagner community.
+Browse our campus events
+Explore Our Programs
+Browse Wagner Majors
+Request Information
+Support your education
+Colleges That Create Futures
+Wagner College was one of only 50 colleges throughout the country that was included in a highly exclusive guide to best-value schools published by Princeton Review, “Colleges That Create Futures: 50 Schools That Launch Careers by Going Beyond the Classroom."
+More About the Guide
+Transfer to Wagner
+Transferring to Wagner College has never been easier. View our Transfer Student Application Checklist for more information.
+Transfer Checklist
+Student Organizations
+At Wagner, we're dedicated to ensuring each student has a place of support and interest. We offer diverse co-curricular opportunities that integrate classroom knowledge with real-world experiences, celebrating individuality while fostering a strong connection to the Wagner community.
+Browse our campus events
+Explore Our Programs
+Browse Wagner Majors
+Request Information
+Support your education
+Colleges That Create Futures
+Wagner College was one of only 50 colleges throughout the country that was included in a highly exclusive guide to best-value schools published by Princeton Review, “Colleges That Create Futures: 50 Schools That Launch Careers by Going Beyond the Classroom."
+More About the Guide
+Transfer to Wagner
+Transferring to Wagner College has never been easier. View our Transfer Student Application Checklist for more information.
+Transfer Checklist
+#discoverwagner
+#wagnercollege
+#wagnerbound
+END: main
+bottom of the page
+end bottom of the page
+Back to top
+end of Page Wrapper
+Global site tag (gtag.js) - Google Analytics
+[if IE 8]>
+<link rel="stylesheet" href="https://wagner.edu/admissions/wp-content/themes/wagner/fonts/MyFontsWebfontsKit.css" media="screen,print" />
+<![endif]

@@ -1,0 +1,41 @@
+START THE_CONTENT
+The nationally-ranked UA Little Rock Nursing program prepares students to be skilled and compassionate nurses.
+Online Options Available
+Whether you’re beginning your journey to become a registered nurse or advancing your nursing career, UA Little Rock has a program to fit your goals. Our associate degree prepares graduates to take the NCLEX, the Bachelor of Science in Nursing develops students across all nursing competencies, and the online RN-to-BSN completion program helps working nurses and recent associate or diploma graduates continue their nursing education online.
+Apply
+Visit
+Scholarships
+Curriculum
+In-Person
+Online
+Degrees
+Nursing RN to BSN Completion, B.S.N.
+Nursing, Traditional Option A.A.S.
+Nursing, B.S.N.
+Nursing, LPN/Paramedic to RN Option, A.A.S
+Undergraduate Certificates
+Minors
+Graduate Degrees
+Graduate Certificates
+Request Information
+Request more information about the Nursing program at UA Little Rock.
+Career Opportunities for Nursing Students
+Career Opportunities
+Registered Nurse
+Nurse Manager
+Potential Employers
+Arkansas Heart Hospital
+Baptist Hospital
+CHI St. Vincent
+Saline Memorial Hospital
+University of Arkansas for Medical Sciences
+<div class="module full-width fixed-width-padding academic-program-video-container bg-white">
+ <div class="fixed-width academic-program-video-intro">
+ <h2 class="text-center">Learn More About Art at UA Little Rock</h2>
+ </div>
+ <div class="fixed-width academic-program-video text-center">https://www.youtube.com/watch?v=DJwS7XbKtiQ</div>
+</div>
+Learn more about the Nursing program
+<div class="post-category">View more stories in </div>
+ <div class="fixed-width post-tags"><span class="tags-title"><strong>Tags:</strong></span></div>
+END THE_CONTENT

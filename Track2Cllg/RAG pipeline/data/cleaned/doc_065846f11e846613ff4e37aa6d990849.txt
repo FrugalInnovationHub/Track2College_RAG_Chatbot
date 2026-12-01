@@ -1,0 +1,41 @@
+Output current section Name
+Kinesiology Programs
+.main .section
+** End T4 Header **
+** Start T4 live content **
+navigation object : Campus notice getter
+With state-of-the-art lab technology, mentorship from professors and hands-on experience, TWU's Kinesiology programs will prepare you for a career in the growing fields of health and wellness.
+Kinesiology degrees
+Learn more about our five undergraduate degrees in kinesiology and teaching/coaching, and our kinesiology master's and doctoral programs that focus on adapted physical education, biomechanics, coaching, exercise physiology and sport management.
+BEGIN content type ID#339 Accordion (General)
+Undergraduate degrees
+Exercise Science
+Exercise Science/Pre-Occupational Therapy
+Exercise Science/Pre-Physical Therapy
+END ID div
+END content type ID#339 Accordion (General)
+BEGIN content type ID#339 Accordion (General)
+Graduate degrees
+Adapted Physical Activity
+Biomechanics and Motor Behavior
+Coaching
+Exercise Physiology
+Sport Management
+END ID div
+END content type ID#339 Accordion (General)
+** Text Only content type 2016-text/html **
+Why study Kinesiology at TWU?
+Internationally-known programs
+Valuable “learn by doing” experiences
+** Text Only content type 2016-text/html **
+** Alumnus quote text/first-instance **
+** Alumnus quote text/middle-instance **
+"...TWU's kinesiology faculty prepare future educators to make significant differences in the lives of young people. They instilled a desire in me to be just what they expected - an excellent physical educator.
+Nicole Arrington (B.S. 2010, M.S. 2013), 2017 Teacher of the Year, Texas Academy
+** End Alumnus quote text/middle-instance **
+end Alumni quotes .section
+navigation object : Date Modified
+Page last updated 2:00 PM, August 18, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

@@ -1,0 +1,500 @@
+We respect your right to privacy. You can choose not to allow some types of cookies. Your cookie preferences will apply across our website.
+Necessary
+These cookies are necessary for the website to function properly and cannot be switched off. They help with things like logging in and setting your privacy preferences.
+Off
+On
+Analytical
+These cookies help us improve the site by tracking which pages are most popular and how visitors move around the site.
+Off
+On
+Advertising
+These cookies provide extra features and personalization to improve your experience. They may be set by us or by partners whose services we use.
+Off
+On
+Our site uses essential cookies to enhance user experience, personalized content, and analyze traffic.
+Privacy Policy.
+Accept all
+Reject non-essential
+Preferences
+Skip Carousel
+hamburger top slide section
+TOP Menu Starts Here
+<button id="close" class="menu-close-icon" aria-label="close"><em class="fas fa-times"></em></button>
+TOP Menu Ends Here
+Primary Menu Starts Here id = 2
+Down Menu Starts Here 107
+<div class="clearfix"></div>
+Down Menu Ends Here
+hamburger top slide section end
+This website has been optimized for use with Google Chrome for increased accessibility and a better user experience.
+Skip to Main Content
+the code below was 2 times so i hide it -SALU on dt: 11 Nov
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+ var searchInput = document.getElementById('s');
+ var suggestionsBox = document.createElement('div');
+ suggestionsBox.setAttribute('id', 'suggestions-box');
+ suggestionsBox.style.position = 'absolute';
+ suggestionsBox.style.border = '1px solid #ccc';
+ suggestionsBox.style.backgroundColor = '#fff';
+ suggestionsBox.style.display = 'none';
+ 
+ searchInput.parentNode.appendChild(suggestionsBox);
+
+ searchInput.addEventListener('input', function() {
+ var searchTerm = searchInput.value.trim();
+ if (searchTerm.length > 2) {
+ // Send AJAX request to get search suggestions
+ fetch(`https://www.montevallo.edu/wp-admin/admin-ajax.php?action=search_suggestions&term=` + searchTerm)
+ .then(response => response.json())
+ .then(data => {
+ suggestionsBox.innerHTML = '';
+ if (data.length > 0) {
+ data.forEach(function(item) {
+ var suggestionItem = document.createElement('div');
+ suggestionItem.style.padding = '5px';
+ suggestionItem.innerHTML = `<a href="${item.link}">${item.label}</a>`;
+ suggestionsBox.appendChild(suggestionItem);
+ });
+ suggestionsBox.style.display = 'block';
+ } else {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+ } else {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+
+ document.addEventListener('click', function(event) {
+ if (!searchInput.contains(event.target) && !suggestionsBox.contains(event.target)) {
+ suggestionsBox.style.display = 'none';
+ }
+ });
+});
+</script>
+<script>
+document.getElementById('closeButton').addEventListener('click', function (event) {
+ event.preventDefault(); // Prevent the default form submission
+ const searchForm = document.getElementById('searchform');
+ searchForm.style.display = 'none'; // Hide the search form
+});
+</script>
+Custom Facebook Feed JS
+Instagram Feed JS
+You Belong Here
+At the University of Montevallo, you're more than a number - you are family. Here, students don't "fit in," they find a place to call home.
+Home
+/
+Admissions
+Admissions Requirements
+Undergraduate Freshmen
+The University of Montevallo has waived the ACT/SAT test score requirement for admission and some scholarships.
+In order to be admitted to the University of Montevallo for any term, incoming freshmen must meet:
+3.0 cumulative GPA requirement
+Students with less than a 3.0 GPA will be evaluated on a case by case basis
+Incoming Freshman Admission Requirements
+Request More Information
+Transfer Students
+A cumulative GPA of 2.0 or better based on a 4.0 scale.
+A transfer applicant must be a student in good standing.
+A maximum of 60 semester hours may be transferred for credit from a community college.
+Transfer Admission Requirements
+Request More Information
+Graduate Students
+All of our eligible graduate programs are accredited at the state and/or national levels, and all programs are supported by the University’s base of liberal arts and sciences.
+Each program is designed to offer our graduate students the opportunity to extend and apply old and new knowledge and skills and to develop greater intellectual maturity and creative independence.
+Scholarships and Assistantships
+Request More Information
+We're here to help
+Where am I going to live?
+We’ve got answers
+How am I going to pay for this?
+Let us help
+Let's talk scholarships.
+It’s important to remember that a college education is an investment in your future, and here at UM, we think it’s equally important to invest in our students.
+Check out scholarships
+What meals can I enjoy on campus?
+Find your dining spot
+Campus Visits
+Admitted Student Next Steps
+Out-of-State
+Transfer Students
+Student Aid
+Tuition & Payment Options
+International Admissions
+Request Information
+Student Aid
+Once you’ve been admitted to the University of Montevallo, the next step is figuring out what options you have for paying for your education.
+Whether you’re trying to discover if you’re eligible for grant money, searching for a work-study position, or interested in taking out student loans, you can fill out your Free Application for Federal Student Aid (FAFSA) and determine what your financial aid package will look like.
+About Student Aid
+------------------ end body ------------------
+footer section starts here
+<button id="go-top-btn">
+ <img src="/wp-content/uploads/2024/07/go-top-icon2.png" alt="go to top">
+</button>
+footer section starts here
+Custom Facebook Feed JS
+Instagram Feed JS
+----------------- end footer -----------------
+------------------- js -------------------------
+right accordion menu
+<script type='text/javascript'>
+ // CSS animation maps:
+const rotateH = {
+ transform: 'rotateZ(90deg)',
+ left: 0
+};
+
+const rotateH_Rev = {
+ transform: 'rotateZ(0deg)',
+ top: '50%'
+};
+
+// Helper function to toggle accordion
+function toggleAccordion(evt, keyPressed = false) {
+ const $glyphWrapper = keyPressed ? $(evt.target) : $(evt.currentTarget),
+ $currTarg = $glyphWrapper.closest('li').find('.inactive, .active'),
+ isInactive = $currTarg.hasClass('inactive'),
+ $lineH = $currTarg.find('.line-h');
+
+ if (isInactive) {
+ // Close any open item
+ $('li .active .glyph-wrapper').trigger('click');
+ // Open the clicked item
+ $lineH.css(rotateH);
+ setTimeout(() => {
+ $lineH.parent().css({ transform: 'rotateZ(90deg)' });
+ $currTarg.toggleClass('inactive active');
+ }, 250);
+ } else {
+ // Close the active item
+ $glyphWrapper.css({ transform: 'rotateZ(-90deg)' });
+ setTimeout(() => {
+ $lineH.css(rotateH_Rev);
+ $currTarg.toggleClass('inactive active');
+ }, 250);
+ }
+}
+
+// Wait for DOM content to be loaded:
+$(function () {
+ // Click handler for glyph-wrapper
+ $('li').on('click', '.glyph-wrapper', evt => {
+ toggleAccordion(evt);
+ });
+
+ // Keydown handler for glyph-wrapper (Enter key)
+ $('li').on('keydown', '.glyph-wrapper', evt => {
+ if (evt.key === 'Enter') {
+ evt.preventDefault(); // Prevent default action for Enter key
+ toggleAccordion(evt, true);
+ }
+ });
+
+ $('.default .glyph-wrapper').trigger('click'); // Trigger the default accordion open
+});
+</script>
+right side menu dropwown arrcodion start
+<script type="text/javascript">
+ $(document).ready(function () {
+ if ($(window).width() < 991) {
+ $(".right-section .side-bar-list-item").hide(); // Hide all list items initially
+
+ // Click event for each .right-links-click
+ $(".right-links-click").click(function () {
+ $(this).toggleClass("arrow-up-down"); // Toggle the arrow for the clicked item only
+
+ // Find the corresponding side-bar-list-item within the same right-section
+ $(this).closest(".right-section").find(".side-bar-list-item").slideToggle();
+ });
+ }
+}); 
+</script>
+right side menu dropwown arrcodion end
+menu dropwown arrcodion start
+<script type="text/javascript">
+$(document).ready(function () {
+ if ($(window).width() < 768) {
+ $(".menu-content .mega-menu-columns-3 ul").hide(); // Hide all list items initially
+
+ // Click event for each .right-links-click
+ $(".mega-menu-columns-3 .h3").click(function () {
+ // Remove arrow-up-down class from all other h3 elements and hide their ul
+ $(".mega-menu-columns-3 .h3").not(this).removeClass("arrow-up-down").next("ul").slideUp();
+
+ // Toggle the arrow for the clicked h3 and slide toggle for only the adjacent ul
+ $(this).toggleClass("arrow-up-down").next("ul").slideToggle();
+ });
+ }
+}); 
+</script>
+menu dropwown arrcodion end
+<script>
+ document.addEventListener('keydown', function (e) {
+ if (e.key === 'Tab') {
+ const footer = document.getElementById('footer');
+ if (document.activeElement.closest('footer')) {
+ e.preventDefault(); // Prevent tabbing in footer
+ document.querySelector('.show-btn').focus(); // Move focus elsewhere
+ }
+ }
+ });
+</script>
+<script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ var links = document.querySelectorAll('a');
+ links.forEach(function(link) {
+ var url = link.href;
+ // Check if the link is external (does not contain the same domain)
+ if (url && url.indexOf(window.location.hostname) === -1) {
+ link.setAttribute('target', '_blank');
+ link.setAttribute('rel', 'noopener noreferrer');
+ }
+ });
+ });
+</script>
+<script type="text/javascript">
+ document.addEventListener('DOMContentLoaded', function() {
+ var links = document.querySelectorAll('a');
+
+ links.forEach(function(link) {
+ var url = link.href;
+
+ // Check if the link is external and not a phone number (tel: link)
+ if (url && url.indexOf(window.location.hostname) === -1 && url.indexOf('tel:') !== 0) {
+ 
+ // Add target="_blank" to open the link in a new tab
+ link.setAttribute('target', '_blank');
+ 
+ // Add rel="noopener noreferrer" for security
+ link.setAttribute('rel', 'noopener noreferrer');
+ }
+ });
+ });
+</script>
+*****JS for Gallery with link ************************
+Photo Gallery without Link second one JS
+photo gallery wihtout link as per photo-gallery-section-without-link class
+const images = container.querySelectorAll('.gallery-content .col-12');
+***************************** March 12th
+wihtout link new js here as of 3rd function
+<script> 
+ document.addEventListener('DOMContentLoaded', () => {
+ const galleryContainer = document.querySelector('#unique-photo-gallery'); // targeting as per id
+// const galleryContainers = document.querySelectorAll('.photo-gallery-section'); // need to target as per class, class is not working
+ 
+ 
+ if (!galleryContainer) return; 
+ 
+ // Loop through each gallery container
+ galleryContainer.forEach((container) => {
+ const showMoreBtn = container.querySelector('.more-btn');
+ const images = container.querySelectorAll('.gallery-content2 .col-12');
+ const icon = showMoreBtn.querySelector('em'); // Get the icon inside the button
+
+ let currentIndex = 4; // Start by showing the first 4 images
+ let isADAUser = false; // Flag to check if ADA functionality is active
+
+ // Initially hide all images after the first 4
+ images.forEach((img, index) => {
+ if (index >= 4) {
+ img.style.display = 'none';
+ }
+ });
+
+ // Listen for keyboard interaction to enable ADA-specific behavior
+ showMoreBtn.addEventListener('keydown', (event) => {
+ if (event.key === 'Enter' || event.key === ' ' || event.key === 'Tab') {
+ isADAUser = true;
+ }
+ });
+
+ // Add click event to the "Show More" button
+ showMoreBtn.addEventListener('click', (event) => {
+ if (showMoreBtn.textContent.includes('Show More')) {
+ // Show 4 more images
+ for (let i = currentIndex; i < Math.min(currentIndex + 4, images.length); i++) {
+ if (images[i]) {
+ images[i].style.display = 'block';
+ }
+ }
+
+ // ADA-specific functionality: Move focus to the first newly revealed image
+ if (isADAUser && images[currentIndex]) {
+ const firstRevealedLink = images[currentIndex].querySelector('img');
+ if (firstRevealedLink) {
+ firstRevealedLink.focus();
+ }
+ }
+
+ currentIndex += 4;
+
+ // If all images are shown, change button text and icon to "Show Less"
+ if (currentIndex >= images.length) {
+ showMoreBtn.innerHTML = 'Show Less <em class="fas fa-minus"></em>';
+ showMoreBtn.setAttribute('aria-expanded', 'true');
+ }
+ } else {
+ // Hide images after the first 4
+ for (let i = currentIndex - 1; i >= currentIndex - 4; i--) {
+ if (images[i]) {
+ images[i].style.display = 'none';
+ }
+ }
+ currentIndex -= 4;
+
+ // If we're back to the first 4 images, revert button text and icon to "Show More"
+ if (currentIndex <= 4) {
+ showMoreBtn.innerHTML = 'Show More <em class="fas fa-plus"></em>';
+ showMoreBtn.setAttribute('aria-expanded', 'false');
+ }
+
+ // ADA-specific functionality: Move focus back to the "Show More" button
+ if (isADAUser) {
+ showMoreBtn.focus();
+ }
+ }
+
+ // Reset ADA flag after handling
+ isADAUser = false;
+ });
+ });
+});
+
+</script>
+Carousal js
+<script>
+//document.addEventListener("DOMContentLoaded", function () {
+// const slides = document.querySelectorAll(".cascade-slider_item");
+// const indicators = document.querySelectorAll(".cascade-slider_indicator");
+ const prevButton = document.querySelector(".cascade-slider_arrow-left");
+ const nextButton = document.querySelector(".cascade-slider_arrow-right");
+ let currentIndex = 0;
+
+ function updateCarousel() {
+ slides.forEach((slide, index) => {
+ const img = slide.querySelector("img");
+ const isActive = index === currentIndex;
+
+ slide.setAttribute("aria-hidden", isActive ? "false" : "true");
+ img.setAttribute("tabindex", isActive ? "0" : "-1");
+
+ if (isActive) {
+ img.focus();
+ }
+ });
+
+ prevButton.setAttribute("tabindex", "0");
+ nextButton.setAttribute("tabindex", "0");
+ }
+
+ function showSlide(index) {
+ currentIndex = index;
+ updateCarousel();
+ }
+
+ updateCarousel();
+}); 
+</script>
+Final Carousal JS here
+for second carousal
+<script>
+ const carousel = $('#myCarousel');
+ const announcement = document.getElementById('carouselAnnouncement');
+ let isCarouselActive = true; // Flag to track if the user is focused on the carousel
+
+ // Update the live region on slide change
+ carousel.on('slide.bs.carousel', function (e) {
+ if (!isCarouselActive) return; // Skip announcements if carousel is inactive
+
+ // Get the active slide
+ const activeItem = $(e.relatedTarget);
+
+ // Retrieve the content
+ const imageAlt = activeItem.find('img').attr('alt') || '';
+ const heading = activeItem.find('.testimonial-heading').text() || '';
+ const description = activeItem.find('p').text() || '';
+
+ // Create the announcement message
+ const announcementText = (imageAlt ? imageAlt + '. ' : '') + 
+ (heading ? heading + '. ' : '') + 
+ (description ? description : '');
+
+ // Update the live region with the content
+ announcement.textContent = announcementText;
+ });
+
+ // Detect when the user exits the carousel
+ carousel.on('focusout', function (e) {
+ if (!carousel[0].contains(e.relatedTarget)) {
+ isCarouselActive = false; // Mark the carousel as inactive
+ announcement.textContent = ''; // Clear the live region
+ }
+ });
+
+ // Detect when the user enters the carousel
+ carousel.on('focusin', function () {
+ isCarouselActive = true; // Mark the carousel as active
+ });
+</script>
+<script>
+const carousel = $('#myCarousel');
+const announcement = document.getElementById('carouselAnnouncement');
+let isCarouselActive = false; // Initially set to false
+
+// Function to announce current slide details
+function announceCurrentSlide() {
+ const activeItem = carousel.find('.carousel-item.active');
+
+ const imageAlt = activeItem.find('img').attr('alt') || '';
+ const heading = activeItem.find('.testimonial-heading').text() || '';
+ const description = activeItem.find('p.testimonial').text() || '';
+ const name = activeItem.find('p.overview').text() || '';
+
+ const announcementText = 
+ (imageAlt ? imageAlt + '. ' : '') +
+ (heading ? heading + '. ' : '') +
+ (description ? description + '. ' : '') +
+ (name ? name + '.' : '');
+
+ announcement.textContent = announcementText;
+}
+
+// Pause carousel immediately on first keyboard focus
+carousel.on('focusin', function () {
+ if (!isCarouselActive) {
+ isCarouselActive = true; // Ensure this only triggers once initially
+ carousel.carousel('pause'); // Immediately pause carousel
+ announceCurrentSlide(); // Announce details immediately
+ }
+});
+
+// Resume live announcements on slide changes only if active
+carousel.on('slide.bs.carousel', function (e) {
+ if (!isCarouselActive) return; 
+
+ const nextItem = $(e.relatedTarget);
+ const imageAlt = nextItem.find('img').attr('alt') || '';
+ const heading = nextItem.find('.testimonial-heading').text() || '';
+ const description = nextItem.find('p.testimonial').text() || '';
+ const name = nextItem.find('p.overview').text() || '';
+
+ const announcementText = 
+ (imageAlt ? imageAlt + '. ' : '') +
+ (heading ? heading + '. ' : '') +
+ (description ? description + '. ' : '') +
+ (name ? name + '.' : '');
+
+ announcement.textContent = announcementText;
+});
+
+// Clear announcements when carousel loses keyboard focus
+carousel.on('focusout', function (e) {
+ if (!carousel[0].contains(e.relatedTarget)) {
+ isCarouselActive = false;
+ announcement.textContent = ''; 
+ carousel.carousel('cycle'); // Optionally resume carousel rotation
+ }
+});
+</script>

@@ -1,0 +1,140 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Sociology
+The goal of the Sociology Department is to introduce students to classic and contemporary theoretical approaches in sociology as they pursue data collection and analysis methods with opportunities to apply theory to explain empirical phenomena.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+Sociology explores patterns of social life and examines how social structures and cultures influence our personalities, families, attitudes, behavior, work, leisure — our very identities. Sociology at Hamilton is a rigorous but creative program in which accomplished professors and engaged students work closely together on a range of topics. Students learn to conduct and assess many types of social research and find ample opportunities for hands-on work, carried out in small classes or over the summer alongside a professor.
+Students Will Learn To:
+Apply core sociological concepts to explain/interrogate social phenomena
+Employ one or more sociological methods in hands-on independent research
+Describe an array of diverse human experiences
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Seminar on the Social Production of Food
+Examines the production and consumption of food in contemporary societies from a sociological perspective. We will study how food shapes personal identity and communal life; the organizational and institutional contexts food production from farm to table; the role food plays in popular culture and the rise of alternative food movements. Covers such topics as food, communal identity and family; the culture and practices of "Foodies"; the world of the restaurant kitchen; globalization and changes in farming and food consumption.
+Explore these select courses:
+American Society
+An introduction to sociological concepts and methods of analysis through the study of selected aspects of American society. Topics include social class, gender, sexuality, race and ethnicity, sports, medicine, crime and deviance, and popular culture.
+The Sociology of Health and Illness
+This course will give students an introduction to the sociological study of health and illness. While sociologists have taken the study of medicine seriously since at least the 1950s, health and illness are phenomena whose relationship to human society and experience are long and complex. In order to explore this reality, this class will draw on the empirical work of historians, anthropologists, sociologists, and even fiction writers to explore the personal and social elements of sickness and health.
+Self in Society
+An intermediate-level course in phenomenological social psychology. Emphasis on the nature of the self, the life world as experienced, the taken-for-granted nature of social life, roles and bad faith, and the routinization of everyday life.
+Race and Racism in the United States
+This course is designed for students to examine the myriad ways that race structures American society and influences the experiences and life chances of all of its members. In order to make sense of historical and contemporary racial oppression, we will draw on contemporary theories and empirical research to understand how race, racialization and racism manifest and transform over time.
+Prison Nation: Gender, Race, and Abolition Politics
+In this course, students will read sociological texts that examine how race and gender affect people’s experiences with state-based violence and social control. This course examines the racist and sexist externally imposed state policies and practices that disenfranchise marginalized communities through drawing from what sociologist Beth Ritchie refers to as a prison nation. Topics include mass incarceration, sexual violence, deportation and detention centers, and surveillance technology. Along with examining the impact of this state-based violence, we will explore resistance and efforts to transform our penal system through anti-violence movements, prison abolition, reproductive justice, and grassroots organizing particularly within LGBTQ circles and communities of color.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Matthew Grace
+﻿
+Chair, Associate Professor of Sociology
+mgrace@hamilton.edu
+Areas of Expertise
+Medical sociology; the sociology of mental health and illness; social networks; aging and the life course
+Stephanie Dhuman
+﻿
+Assistant Professor of Sociology
+sdhuman@hamilton.edu
+Areas of Expertise
+Race, racism, and racialization; Latinx (im)migration; Puerto Rican diaspora; sexuality; child welfare
+Stephen Ellingson
+﻿
+Professor of Sociology
+sellings@hamilton.edu
+Areas of Expertise
+sociology of religion, culture, and collective behavior; and social movements
+Harun Ercan
+﻿
+Visiting Assistant Professor of Sociology
+hercan@hamilton.edu
+Areas of Expertise
+Sociology of elites, counterrevolution, critical criminology, race and ethnicity, social movements, authoritarianism
+Jaime Kucinskas
+﻿
+Associate Professor of Sociology, Chair of Religious Studies
+jkucinsk@hamilton.edu
+Areas of Expertise
+Spirituality, social movements, inequality, sociology of religion, and social change
+Timothy Sacco
+﻿
+Visiting Assistant Professor of Sociology
+tsacco@hamilton.edu
+Areas of Expertise
+Science, knowledge, and technology, higher education, organizations, occupations, and work, culture, social inequalities in science, qualitative research methods
+Janina Selzer
+﻿
+Visiting Assistant Professor of Sociology
+jselzer@hamilton.edu
+Areas of Expertise
+International migration and forced displacement; urban sociology; race & ethnicity; nationalism; gender and intersectionality; research methods
+Mahala Stewart
+﻿
+Associate Professor of Sociology
+mdstewar@hamilton.edu
+Areas of Expertise
+Gender, race, class inequalities; family; education; feminist theory; qualitative methods
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+The Kirner-Johnson Building, also known as KJ, houses the offices for faculty members in sociology. The building features an atrium, team rooms for working on group projects, and five case-method classrooms with the latest technology to support teaching and learning.
+Virtual Tour
+﻿
+Open Doors: KJ. Video by Dave Yi and music by Nick Ng '23
+Watch
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in sociology are pursuing careers in a variety of fields, including:
+Professor/Sociologist, Florida Atlantic University
+Attorney, Legal Aid Society of Albuquerque
+Director, Digital Media & Advertising, L'Oréal Paris
+Chief of Staff, U.S. Fund for UNICEF
+Special Education Bilingual Teacher, Bronx Preparatory Charter School
+Co-Founder/Treasurer, Planting Seeds in Africa
+Men’s Basketball Coach, Rhode Island College
+First Assistant Attorney, U.S. Department of Justice
+Dentist, Kids First Pediatric Dentistry
+END: WYSIWYG
+Explore Hamilton Stories
+Watson Fellow Karki ’24 to Trace Journeys of ‘the Hidden Help’
+﻿
+Sociology major Anusha Karki ’24 was awarded a Thomas J. Watson Fellowship, and will spend the coming year researching what she has referred to as “the hidden help.” Specifically, she plans to explore migrant domestic labor, community-building, and humanitarianism in the Philippines, the United Arab Emirates (UAE), Cyprus, and Australia.
+N.Y.S. Division of Human Rights Internship Inspires McDade-Clay ’25
+﻿
+Niamh McDade-Clay ’25 spent the summer as an intern at the New York State Division of Human Rights in its Rochester regional office. She was supported by Summer Internship Funding Committee and the Diversity and Social Justice Project Fund. Here she tells what drew her to this opportunity and how it fits with her future plans.
+Kudos! Recent Student Accomplishments
+﻿
+The 2023-24 academic year wrapped up with the awarding of national fellowships and scholarships, conference presentations, and a Phi Beta Kappa election of 22 seniors.
+2022 Contact Info
+Contact
+Department Name
+Sociology Department
+Contact Name
+Matt Grace, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4404
+Email
+sociology@hamilton.edu
+END: 2022 Contact Info

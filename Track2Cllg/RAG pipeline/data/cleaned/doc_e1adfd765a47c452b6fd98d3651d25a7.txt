@@ -1,0 +1,226 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BSN
+Major
+Nursing (BSN)
+Join a profession of healing, caring, and loving God’s people
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Nursing (BSN)
+<div id="contentFullscreen">
+Intro Content
+Professional nursing is a ministry of compassionate care in response to God’s grace. Students in Geneva’s BSN nursing program are engaged in the values of altruism, autonomy, dignity, integrity, and social justice, as well as nursing leadership and professional concepts. Graduates are prepared to practice nursing as a calling and commitment to lifelong learning in a variety of healthcare contexts.
+Geneva’s RN-BSN program prepares you to make a meaningful impact in your career, community, and life.
+Program Facts
+Dual Degree Program
+Students in the RN-BSN program graduate with an Associate Degree in Nursing from the Community College of Beaver County and a Bachelor of Science in Nursing from Geneva College
+Accredited Nursing Program
+Geneva College Bachelor’s Degree in Nursing (RN-BSN) program is accredited by the National League for Nursing Commission for Nursing Education Accreditation (NLN CNEA), located at 2600 Virginia Avenue, NW, Washington, DC 20037, 202-909-2526
+Hands-on Clinical Education
+All students enrolled in the RN to BSN program experience hands-on nursing training within a hospital setting, where they go on rounds checking vital signs and performing patient care under the mentorship of practicing nurses
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Nursing Seminar
+Learn the basics of nursing, from patient safety to communicating within multidisciplinary teams—all while focusing on relevant issues within the field of healthcare
+Called to Care - Worldview of Nursing
+What does it mean to be a Christian nurse? This key nursing course looks at healthcare from a Christian worldview, finding the root of the “nurse's call” through an analysis of nursing ethics, advocacy, and social justice
+Contemporary Nursing Leadership & Management
+From care delivery models, communication, nursing theory, staffing, and leadership skills, you examine the multi-faceted aspects of being a nurse in today’s evolving healthcare systems
+Nursing Clinical Capstone
+Apply your newfound nursing skills to find the solution to a current healthcare problem. Our Nursing Clinical Capstone allows you to collaborate with a local community or study abroad in your research
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Robin Young
+Part Time Instructor
+Kendra Detwiler
+Associate Professor, Nursing
+Lynette Fair
+Associate Professor and Chair, Department of Nursing
+Robin Young
+Part Time Instructor
+Kendra Detwiler
+Associate Professor, Nursing
+Lynette Fair
+Associate Professor and Chair, Department of Nursing
+Robin Young
+Part Time Instructor
+Kendra Detwiler
+Associate Professor, Nursing
+Lynette Fair
+Associate Professor and Chair, Department of Nursing
+Robin Young
+Part Time Instructor
+Kendra Detwiler
+Associate Professor, Nursing
+‹
+›
+end carousel
+Tabbed Region
+Nursing RN-BSN Program
+Compassionate Care with RN-BSN
+At Geneva College, our Registered Nurse to Bachelor of Science in Nursing (RN-BSN) dual degree program is offered in collaboration with the Community College of Beaver County (CCBC). Through this collaboration, you earn your Associate Degree in Nursing (ADN) at CCBC, gain eligibility to sit for the NCLEX-RN exam, and earn your BSN at Geneva College. This format ensures that you become a qualified nurse who meets the mounting needs of employers in the in-demand field of healthcare.
+With engaging courses, labs, and hands-on learning experiences led by practicing nurses, our nursing program provides you with the skills needed to administer excellent care to each patient.
+Answer your calling in the field of nursing by applying for our accredited RN-BSN Nursing program at Geneva College today.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+94%
+of CCBC Nursing students in 2023 passed the national licensure exam (NCLEX-RN)
+100%
+of Geneva Nursing graduates are working in the field of nursing or pursuing a higher degree in nursing.
+“Throughout my time as a Geneva student, I have been encouraged to look at my future career not only as a job but as a calling that God himself has created me to fulfill.”
+Rebecca, graduate
+Be Prepared for a Variety of Healthcare Careers:
+School Nurse
+Nurse Care Manager
+Emergency Room Nurse
+Home Care/Travel Nurse
+Registered Nurse Specialties:
+Mental Health
+Intensive Care
+Medical/Surgical
+Maternal/Child Health & Pediatrics
+Further Your RN-BSN Impact...
+Prepare for advanced degrees and certifications:
+Nurse Educator
+Clinical Researcher
+Nurse Administrator
+Faith Community Nurse
+Certified Nurse Practitioner
+Continue leading Christ-led care by joining medical missions across the globe
+ADN vs. BSN
+Registered nurses who hold a BSN earn more and gain more opportunities for positions within the healthcare field, according to the American Association of Colleges of Nursing (AACN). This might mean working as an operating room nurse, nurse case manager, or public health nurse—the choice is yours.
+The Geneva College Bachelor’s Degree in Nursing Program holds continuing accreditation
+from the National League for Nursing Commission for Nursing Education Accreditation (NLN
+CNEA), located at 2600 Virginia Avenue, NW, Washington, DC 20037. 202-909-2487.
+Nursing Pre-Licensure Disclosure
+2026-27 Nursing Student Handbook
+Mission and Program Outcomes
+Tell Me More
+Discover more about our
+Nursing (BSN)
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Biology
+BS
+Major
+Chemistry
+BS
+Major • Minor
+Psychology
+BS
+Major • Minor
+end Related Programs
+Featured Stories
+Nursing
+Featured Stories
+Is Public Health Right For You?
+Geneva's public health program blends quantitative studies with social sciences, strong research skills, and a faith based approach to train students for a life dedicated to civic service.
+Geneva Nursing Students in Huaycán, Peru
+Over spring break 2025, two current Geneva nursing students and a recent graduate from the program traveled on a mission trip to Huaycán, Peru.
+Geneva’s Nursing Program Introduces UbiSim Virtual Reality Technology
+Geneva College's nursing program is making significant strides in healthcare education by integrating virtual reality technology from UbiSim in the classroom.
+Geneva College Nursing Program Graduates Receive Fully Accredited Degrees
+All graduates of the Geneva College Bachelor of Science in Nursing (RN-BSN) program will receive degrees fully accredited by the National League for Nursing Commission for Nursing Education Accreditation (NLN CNEA).
+Nursing vs Allied Health: Which Field Is Right for You?
+The health care field is bursting with opportunity. If you're eager to make your mark, you'll first need to determine how you'll enter this diverse industry.
+Geneva's Nursing Program: Preparing for a Rewarding Career as a Registered Nurse
+If you are interested in living out your passion as a registered nurse Geneva's unique 1-2-1 may be the perfect program for you.
+CCBC and Geneva College Announce Associate/Bachelor Degree Nursing Partnership
+This fall, the Geneva College Board of Trustees approved a new program for nursing in cooperation with the Community College of Beaver County (CCBC). On Wednesday, the two institutions made their partnership official with a signing ceremony at CCBC’s Center Township campus.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

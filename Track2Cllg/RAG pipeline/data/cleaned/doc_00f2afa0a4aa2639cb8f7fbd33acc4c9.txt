@@ -1,0 +1,312 @@
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--breadcrumb.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-breadcrumbs.html.twig
+ ▪️ block--system-breadcrumb-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'breadcrumb'
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/navigation/breadcrumb.html.twig'
+How to Apply
+Application Dates & Deadlines
+Rutgers–Camden
+c--component c--breadcrumbs
+cc--component-container cc--breadcrumbs
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/navigation/breadcrumb.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'region'
+FILE NAME SUGGESTIONS:
+ ▪️ region--content.html.twig
+ ✅ region.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'
+THEME DEBUG
+THEME HOOK: 'block'
+FILE NAME SUGGESTIONS:
+ ▪️ block--rutgers-standard-rutgers-content.html.twig
+ ▪️ block--system-main-block.html.twig
+ ▪️ block--system.html.twig
+ ✅ block.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+THEME DEBUG
+THEME HOOK: 'node'
+FILE NAME SUGGESTIONS:
+ ▪️ node--1613--full.html.twig
+ ▪️ node--1613.html.twig
+ ✅ node--landing-secondary--full.html.twig
+ ▪️ node--landing-secondary.html.twig
+ ▪️ node--full.html.twig
+ ▪️ node.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--landing-secondary--full.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-singleton--landing-secondary.html.twig
+ ✅ field--node--field-singleton.html.twig
+ ▪️ field--node--landing-secondary.html.twig
+ ▪️ field--field-singleton.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--hero-basic--default.html.twig
+ ▪️ paragraph--landing-secondary--hero-basic.html.twig
+ ▪️ paragraph--hero-basic--default.html.twig
+ ✅ paragraph--hero-basic.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+Application Dates & Deadlines
+f--field f--page-title
+Mark your calendar with these important application due dates. Find out when to apply to Rutgers and which schools are still open for admission.
+f--field f--text
+c--component c--hero-basic
+cc--component-container cc--hero-basic
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--hero-basic.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-singleton.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-secondary-navigation--landing-secondary.html.twig
+ ✅ field--node--field-secondary-navigation.html.twig
+ ▪️ field--node--landing-secondary.html.twig
+ ▪️ field--field-secondary-navigation.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-secondary-navigation.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--secondary-navigation--default.html.twig
+ ▪️ paragraph--landing-secondary--secondary-navigation.html.twig
+ ▪️ paragraph--secondary-navigation--default.html.twig
+ ✅ paragraph--secondary-navigation.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--secondary-navigation.html.twig'
+c--component c--secondary-menu
+cc--component-container cc--secondary-menu
+Navigate to
+c--component c--secondary-menu
+cc--component-container cc--secondary-menu
+c--component c--secondary-header
+cc--component-container cc--secondary-header
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--secondary-navigation.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-secondary-navigation.html.twig'
+THEME DEBUG
+THEME HOOK: 'field'
+FILE NAME SUGGESTIONS:
+ ▪️ field--node--field-components--landing-secondary.html.twig
+ ✅ field--node--field-components.html.twig
+ ▪️ field--node--landing-secondary.html.twig
+ ▪️ field--field-components.html.twig
+ ▪️ field--entity-reference-revisions.html.twig
+ ▪️ field.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-components.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--rich-text--default.html.twig
+ ▪️ paragraph--landing-secondary--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Rutgers University–Camden
+Spring/January 2027: Application Dates & Deadlines
+Applicant Type
+Application Due Date*+
+Online Decision Date**
+Candidate's Reply Date
+All (first-year and transfer)
+October 1, 2026
+December 1, 2026
+December 7, 2026
+*
+Required credentials for
+first-year applicants
+and
+transfer applicants
+are due two weeks later than the application due date. Your
+Rutgers Application Portal
+displays updates after required credentials are received.
++
+These are not deadlines. You may apply after due dates have passed. However, if you apply after the due dates or if your file remains incomplete after due dates for credentials submission have passed, you will be withdrawn from admissions consideration if your school(s) of application meet enrollment goals before the Admissions Office reviews your application.
+**
+Admissions decisions will be posted online via your
+Rutgers Application Portal
+no later than this date.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--rich-text--default.html.twig
+ ▪️ paragraph--landing-secondary--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+January 2027: Available Enrollment (Full/Part-Time)
+View the school availability charts below to find out which schools are currently accepting applications.
+First-Year Applicants for Spring 2027
+School/College
+U.S. Citizens and Non-F-1 Visa Holders
+‡
+International F-1 Visa Holders
+Camden College of Arts & Sciences
+Full-Time
+Part-Time
+Full-Time
+School of Business–Camden
+Full-Time
+Part-Time
+Full-Time
+Transfer Applicants for Spring 2027
+School/College
+U.S. Citizens and Non-F-1 Visa Holders
+‡
+International F-1 Visa Holders
+Camden College of Arts & Sciences
+Full-Time
+Part-Time
+Full-Time
+School of Business–Camden
+Full-Time
+Part-Time
+Full-Time
+School of Nursing–Camden
+Full-Time
+Part-Time
+*
+Full-Time
+‡
+U.S. Citizens and Non-F-1 Visa Holders include: U.S. citizens; permanent residents with an Alien Registration Receipt Card (green card, I-551,I-551C); Deferred Action for Childhood Arrival (DACA) grantees; I-94 holders with refugee, parole, or asylum status granted; those who have applied for and are awaiting approval regarding permanent resident (green card) status; or those that hold any visa type other than F-1. International students planning to study in the U.S. on an F-1 (student) visa should refer to the "International F-1 Visa Holders" column on the school availability chart.
+*
+Not available for the Accelerated Bachelor of Science (ABS) in Nursing program.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--rich-text--default.html.twig
+ ▪️ paragraph--landing-secondary--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+Fall/September 2027: Application Dates & Deadlines
+Applicant Type
+Application Due Date*+
+Online Decision Date**
+Candidate's Reply Date
+First-Year, Early Action^
+November 1, 2026
+January 31, 2027
+May 1, 2027
+First-Year, Regular Decision
+December 1, 2026
+February 28, 2027
+May 1, 2027
+All Transfer
+February 1, 2027
+April 15, 2027
+May 1, 2027
+*
+Required credentials for
+first-year applicants
+and
+transfer applicants
+are due two weeks later than the application due date. Your
+Rutgers Application
+screen displays updates after required credentials are received.
++
+These are not deadlines. You may apply after due dates have passed. However, if you apply after the due dates or if your file remains incomplete after due dates for credentials submission have passed, you will be withdrawn from admissions consideration if your school(s) of application meet enrollment goals before the Admissions Office reviews your application.
+**
+Admissions decisions will be posted online via your
+Rutgers Application Portal
+no later than this date.
+^
+Applying by our fall early action date does not restrict students from applying to other colleges or universities, and Rutgers early action decisions are not binding.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+THEME DEBUG
+THEME HOOK: 'paragraph'
+FILE NAME SUGGESTIONS:
+ ▪️ paragraph--landing-secondary--rich-text--default.html.twig
+ ▪️ paragraph--landing-secondary--rich-text.html.twig
+ ▪️ paragraph--rich-text--default.html.twig
+ ✅ paragraph--rich-text.html.twig
+ ▪️ paragraph--default.html.twig
+ ▪️ paragraph.html.twig
+BEGIN OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+September 2027: Available Enrollment (Full/Part-Time)
+View the school availability charts below to find out which schools are currently accepting applications.
+First-Year Applicants for Fall 2027
+School/College
+U.S. Citizens and Non-F-1 Visa Holders
+‡
+International F-1 Visa Holders
+Camden College of Arts & Sciences
+Full-Time
+Part-Time
+Full-Time
+School of Business–Camden
+Full-Time
+Part-Time
+Full-Time
+School of Nursing–Camden
+Full-Time
+Part-Time
+*
+Full-Time
+Transfer Applicants for Fall 2027
+School/College
+U.S. Citizens and Non-F-1 Visa Holders
+‡
+International F-1 Visa Holders
+Camden College of Arts & Sciences
+Full-Time
+Part-Time
+Full-Time
+School of Business–Camden
+Full-Time
+Part-Time
+Full-Time
+School of Nursing–Camden
+Full-Time
+Part-Time
+*
+Full-Time
+‡
+U.S. Citizens and Non-F-1 Visa Holders include: U.S. citizens; permanent residents with an Alien Registration Receipt Card (green card, I-551,I-551C); Deferred Action for Childhood Arrival (DACA) grantees; I-94 holders with refugee, parole, or asylum status granted; those who have applied for and are awaiting approval regarding permanent resident (green card) status; or those that hold any visa type other than F-1. International students planning to study in the U.S. on an F-1 (student) visa should refer to the "International F-1 Visa Holders" column on the school availability chart.
+*
+Not available for the Accelerated Bachelor of Science (ABS) in Nursing program.
+f--field f--rich-text
+c--component c--rich-text
+cc--component-container cc--rich-text
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/paragraph/paragraph--rich-text.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/field/field--node--field-components.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/content/node--landing-secondary--full.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/block/block.html.twig'
+END OUTPUT from 'profiles/contrib/rutgers/themes/rutgers_main/templates/layout/region.html.twig'

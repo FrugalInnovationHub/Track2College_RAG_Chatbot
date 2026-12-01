@@ -1,0 +1,114 @@
+*********************************************************************************
+jdoc:include - component
+******* CSS *******
+******* END CSS *******
+******* BEGIN IN-PAGE NAVIGATION *******
+******** AUTOSCROLL NAVBAR ********
+******** END AUTOSCROLL NAVBAR ********
+******* END IN-PAGE NAVIGATION *******
+Discover Your Future
+With 94 degrees and more than 100 areas of study, we provide a challenging curriculum that meets the demands of today's fastest-growing industries.
+If you're the type of student who values academic excellence, a personalized and intimate campus experience, unparalleled research opportunities, and celebrations of community and diversity, then we think you'll fit right in here. Your future is full of promise at UAH.
+******** BEGIN 4 EASY STEPS: GRAPHIC UI MODULE *******
+4 Easy Steps to Become a Charger
+1
+Discover UAH
+2
+Apply for Admission
+3
+Apply for Aid
+4
+Prepare & Enroll
+******** END 4 EASY STEPS: GRAPHIC UI MODULE *******
+******** 4 EASY STEPS: DETAIL SECTIONS *******
+Step 1
+Explore UAH
+We want you to feel thrilled about coming to UAH, so take time to explore what we have to offer. Included among our points of pride are our top-tier academics, vibrant campus life, exciting athletics programs, and the Rocket City we call home.
+Discover UAH
+Explore Programs
+Explore Campus
+Unique Opportunities at UAH
+The brightest minds at UAH embrace opportunity. Chargers are curious, driven, and hardworking, which means they are challenging their intellects, diving into research, and taking that extra step to stand out from the crowd. See how our students pursue their passions.
+Honors College for Accelerated Learners
+Take your courses to the next level in small classroom settings so that you can tap into exceptional career networking opportunities.
+Lead Your Own Undergrad Research
+As a premier research institution, we encourage our undergrads to engage in hands-on research to gain a competitive edge on their career path.
+Get a JUMP! on Your Grad Degree Dreams
+Save money and earn your degree early by applying to JUMP!, our specialized program that allows undergrads to study at the graduate level.
+Step 2
+Apply for Admission
+Applying to UAH is easy. We’ll walk you through the undergraduate admission process, outline the application requirements, check for any high school credit that could help you graduate earlier, and make sure you don’t forget any important documents along the way.
+Admission Requirements
+Charger Status Account
+******** BEGIN CAROUSEL and CONTENT WELL *******
+BEGIN Main Tile Slide 0
+// END Main Tile Slide 0
+BEGIN Main Tile Slide 1
+// END Main Tile Slide 1
+BEGIN Main Tile Slide 2
+// END Main Tile Slide 2
+BEGIN Main Tile Slide 3
+// END Main Tile Slide 3
+BEGIN Main Tile Slide 4
+// END Main Tile Slide 4
+Become a Charger
+Access your admissions information by clicking over to your student type. You can also find information for
+Non-Degree
+,
+Second Bachelor
+, and
+Readmit
+students. Once you're there, you can view the UAH admissions requirements, how to set up your account, instructions for sending transcripts and test scores, and more.
+Learn More:
+Apply
+Freshman
+International Students
+Transfer Students
+Dual Enrollment
+******* END FLIPBOX SECTION *******
+******** BEGIN FACTBOXES *******
+100+
+Areas of Study
+200+
+Study Abroad Programs
+17:1
+Student-to-Faculty Ratio
+******** END FACTBOXES *******
+Step 3
+Apply for Financial Aid
+Want to know what types of financial aid exist and what you may be eligible for? Curious about UAH’s cost of attendance? We can help answer your questions and ease you into the financial aid application process.
+Financial Aid
+Cost of Attendance
+FAQ
+EXPLORE SCHOLARSHIPS
+FAFSA INFO
+CONTACT US
+Straightforward Financial Aid
+Your focus should be on getting the best education at UAH—not on how you’re going to pay for it. UAH offers a wide range of scholarships, grants, loans, and work-study opportunities. Our Office of Financial Aid aims to take the guesswork out of what aid you’re eligible to receive and help you find a financial aid package that works for you and your family.
+Step 4
+Prepare & Enroll
+Once you’re admitted, the next step is to officially enroll. Our Charger Checklist will guide you through the final requirements so you’re prepped for your first semester at UAH, starting with New Student Orientation.
+Admitted Students
+Orientation
+Receive Your Admission Decision and Join UAH
+Congratulations on choosing UAH! We look forward to honing your passion for learning through our robust academic programs, giving you all the experiential career advantages of a world-class research institution in one of the top college towns in the South and making exciting connections within our inclusive community. Your future starts now!
+The career opportunities and success rates of UAH graduates have allowed me to see that UAH invests in their students just as much as the students invest in it.
+******* END 4 EASY STEPS: DETAIL SECTIONS *******
+******** MORE INFO SECTION ********
+More Info for:
+Admitted Students
+Parents & Families
+School Counselors
+******* PREFOOTER CONTACT INFO *******
+Contact Our Office
+UAH Office of Admissions
+301 Sparkman Drive
+Student Services Building, Suite 106
+Huntsville, AL 35899
+Campus Map
+256.824.2773
+admissions@uah.edu
+******* CAMPUS TOUR JAVASCRIPT *******
+******* EVEN HEIGHT JAVASCRIPT *******
+/jdoc:include - component
+*********************************************************************************

@@ -1,0 +1,102 @@
+Fullwidth text feature II(293) 2016-text/html
+School of Education
+At TWU, we offer programs in elementary and middle grades education and early childhood education with further certifications in bilingual, English as a Second Language (ESL), special education, deaf and hard of hearing and more.
+At the graduate level, enhance your learning with degrees and professional certifications in education leadership, special education, literacy, multicultural and multilingual studies, and even a Master of Arts in Teaching that leads to initial certification for those with an undergraduate degree looking to become a first-time teacher.
+Find the program that is right for
+YOU!
+Find the right program for you at TWU:
+Early Childhood Education
+Educational Leadership
+Literacy and Language
+Special Education
+Teacher Education
+Fullwidth text feature II(293) 2016-text/html
+Feature tabs(277) 2016-text/html
+Undergraduate Programs
+Master's Programs
+Doctoral Programs
+Certificate Programs
+Professional Certifications
+Micro-Credentials
+Bachelor of Science in Education
+Bachelor of Science in Early Childhood Education
+Accelerated Bachelor's-to-Master's in Special Education
+Early Childhood Education
+Educational Leadership
+Literacy Education
+Master of Arts in Teaching (MAT)
+Special Education
+Teaching, Leadership, and Collaboration
+Education, Leadership, and Organization
+Literacy, Language and Culture
+Special Education
+Biliteracy
+Curriculum Development in Early Childhood Education
+Leadership and Advocacy in Early Childhood Education
+Post-Master's Certificate - Educational Diagnostician
+Post-Master's Certificate - Principal as Instructional Leader
+Post-Master's Certificate - Superintendent
+Initial Teacher Certification
+Post-Baccalaureate Initial Teacher Certification-Only
+Professional Certifications
+Educational Diagnostician
+Texas All-Level (K-12) Reading Specialist
+Principal as Instructional Leader
+Superintendent
+K-12 STEM Education Micro-Credential
+Urban Education Micro-Credential
+Feature tabs(277) 2016-text/html
+4-Up Tiles with Text Below (Fullwidth) #373
+Faculty & Staff
+Meet our excellent faculty with varied experience in teaching different age groups, wide-ranging literacy practices, educational leadership and multiple languages.
+Educator Preparation Program
+The Educator Preparation Program supports TWU students seeking either initial teacher certification or professional certification at either undergraduate or graduate levels.
+Clinical Teaching, Residencies and Internships
+Learn everything you need to know to complete clinical practice on your way to certification.
+TExES PREP
+TExES PREP assists educator candidates in successfully passing the Texas Examinations of Educator Standards.
+END row
+4-Up Tiles with Text Below (Fullwidth) #373
+** Pull Quote with Image (Fullwidth) #446
+the new test
+<div class="section">
+** Alumnus quote text **
+At TWU’s School of Education, our students, faculty and staff are among the best prepared educators in the state of Texas and across the country. We are honored to know that our graduates make a difference in public and private sectors for our children, communities and stakeholders. 
+
+I look forward to getting to know you as you embark or continue to build your trajectory as an educator.
+Juan Araujo, PhD
+School of Education Director and Professor
+END pull quote text
+Learn from leaders in the field:
+Our faculty are leaders in early childhood education, educational leadership, literacy and language, special education, and teacher education.
+END pull quote paragraphs
+END pull quote
+** End Alumnus quote text (pull quote container) **
+</div>
+end section
+end Wrap
+END the new test
+Feature Department News (310) 2016-text/listing-page
+Featured news
+See All News
+^^ Department featured news listing #312 ^^
+News Teaser(308) 2016-text/featured-news
+Education doctoral student builds project with purpose
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Initial teacher certification garners national accreditation
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Professor, graduates make global impact with book
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Faculty pair land best seller
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Language, learning are lifelong pursuits for PhD candidate
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Spencer Foundation awards literacy professor $60,000 grant
+/ News Teaser(308) 2016-text/featured-news
+^^ End Department featured news listing #312 ^^
+/ Featured Department News (310) 2016-text/listing-page

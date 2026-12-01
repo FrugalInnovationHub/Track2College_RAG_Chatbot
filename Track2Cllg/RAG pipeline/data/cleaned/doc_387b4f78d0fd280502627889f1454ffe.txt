@@ -1,0 +1,170 @@
+Theatre
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_10072157645b3650aee72ca (end)
+#section_15674386735b3650aee72c5 (end)
+.widget-area (end)
+#element_2302190715b3650aee72cd (end)
+Theatre at Adams State University
+<i class="fas fa-film"></i>
+The College Tour
+With a State-of-the-Art theatre building, award-winning productions, and innovative community outreach, Adams State University Theatre is redefining the role of live theatre on a university campus.
+From classics to new works, comedy improv to social change, our goal is to prepare our students for a lifetime of opportunity while providing exciting and relevant entertainment for the San Luis Valley.
+Bachelor of Arts in Theatre
+with areas of emphasis in
+Design and Technology
+Collaborative Creation
+Performance
+History / Literature
+Bachelor of Arts in Theatre
+Secondary English Licensure
+This one-of-a kind degree features a hybrid program in which you will take courses in both Theatre and English.  Upon completion, you will be fully qualified and licensed to teach secondary English and Theatre. Graduates with this degree have a high rate of success in gaining employment as teachers.
+Theatre Minor
+The minor in theatre arts is offered for those who wish to be more effective in communicating the knowledge of their major. The minor is highly relevant and practical in combination with other majors such as business, government, sociology, English, guidance and counseling, music, journalism, education, speech correction, health, physical education and recreation, and all pre-professional studies. Courses are to be selected in consultation with the program chair.
+#block_20998845615b3650aeebaee (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_13414399475b3650aeed2a8 (end)
+Theatre Department
+Purchase Tickets
+Events
+Degree Maps
+Degree Requirements
+Learning Outcomes
+#block_627802505b3650aeed2ab (end)
+.col-sm-3 (end)
+.row (end)
+#element_14789365215b3650aee72ce (end)
+.item (end)
+.carousel-inner (end)
+Previous
+Next
+.carousel-control-wrap (end)
+.carousel (end)
+#element_197142190062d1a038e3073 (end)
+#section_20482130535b3650aee72cc (end)
+Theatre Program Outcomes
+.tb-headline (end)
+#element_3560675415b3650aee72d3 (end)
+.col-sm-1 (end)
+98
+%
+Graduates are employed in either theatre, arts or education fields after graduation
+.tb-milestone (end)
+#block_10649946395b3650af018e4 (end)
+.col-sm-5 (end)
+39
+%
+Graduates have pursued or obtained an advanced degree
+.tb-milestone (end)
+#block_16177446755b3650af02728 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_1144151045b3650aee72d4 (end)
+Adams State University Theatre offers an intensive generalist program with a growing national reputation designed for the student who wants to experience everything college theatre has to offer. One of the greatest points of the program is its small class size and personal attention that each student receives.
+#element_471358225b3650aee72d5 (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 100px"></i>
+Graduate Schools
+We can help you get into top graduate schools across the county. Below is a list of some of the graduate school our alumni have attended.
+University of California, Davis
+University of Kansas City, Missouri
+Penn State University
+Emerson College
+Central Washington University
+The Ohio State University
+University of Louisville
+University of Hawaii
+.content (end)
+.tb-icon-box (end)
+#block_16516539575b3650af0653a (end)
+.col-sm-5 (end)
+<i class="fab fa-black-tie" style="width: 100px"></i>
+Careers
+Actors
+Writers
+Set Designers
+Theatre
+Teaching
+Entertainment business
+Film
+TV technicians
+Arts Administrators
+Directors
+State Management
+.content (end)
+.tb-icon-box (end)
+#block_18611460735b3650af074ed (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_16535367845b3650aee72d6 (end)
+#section_13112002495b3650aee72d2 (end)
+Scholarships and Auditions
+We award annually more than $30,000 in scholarships!
+#block_15696518085b3650af0a516 (end)
+.col-sm-4 (end)
+Past Productions
+Photos of past productions
+#block_17513387945b3650af0b6f9 (end)
+.col-sm-4 (end)
+In the Spotlight
+#block_5911914745b3650af0c887 (end)
+.col-sm-4 (end)
+.row (end)
+#element_8539559195b3650aee72d8 (end)
+#section_15867976745b3650aee72d7 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Theatre Program Faculty
+.tb-headline (end)
+#element_877379915b3650aee72da (end)
+Dr. John Taylor
+Professor of Theatre
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+I believe art matters and theatre can have a real and lasting impact. The classroom and the stage should be at the forefront of efforts to examine our personal beliefs and the major societal issues of the day. Most importantly, each can be a site where a multiplicity of voices can be heard in discourse.
+.member-text (end)
+.tb-team-member (end)
+#block_6113466975b3650af0fce7 (end)
+.col-md-3 (end)
+Ms. Jenna Neilsen, MFA
+Director, School of Visual and Performing Arts, Chair, Theatre Department
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+I received my BA from Ohio Northern University and my MFA in theatre pedagogy from Virginia Commonwealth University. Every year that I spend working with actors and theatre creators I become more acutely aware of the reason why I was drawn to theatre in the first place.
+.member-text (end)
+.tb-team-member (end)
+#block_19109043615b3650af10f2e (end)
+.col-md-3 (end)
+Nicholas Hoguin, MFA
+Coordinator of Theatre
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+I enjoy taking on all sorts of creative endeavors with the hopes of expanding my horizons as an artist, educator, and as a person.
+.member-text (end)
+.tb-team-member (end)
+#block_60910440564dd2bd2ebf84 (end)
+.col-md-3 (end)
+Tim Gross, MFA
+Assistant Professor
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+As a theatre artist, I love designing and building scenery as well as lighting primarily, but I deeply appreciate all aspects of what it takes to make theatre happen.
+.member-text (end)
+.tb-team-member (end)
+#block_12615405445b3650af1349e (end)
+.col-md-3 (end)
+.row (end)
+#element_4833294475b3650aee72db (end)
+#section_6850216425b3650aee72d9 (end)

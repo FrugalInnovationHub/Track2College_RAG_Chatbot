@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/02/Jorge-Dioses-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/02/Jorge-Dioses-scaled.jpg", local=false
+Dr. Jorge Dioses
+Associate Professor of Mathematics

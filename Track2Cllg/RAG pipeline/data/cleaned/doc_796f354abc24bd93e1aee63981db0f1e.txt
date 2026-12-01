@@ -1,0 +1,334 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Community Mental Health, BA Online
+Careers in community mental health allow you to make a lasting difference in the lives of individuals, families, and neighborhoods.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Psychology and Community Mental Health Department
+End Title
+List
+Title
+Interim Dean of the Science, Health, and Exercise Division
+End Title
+Text
+Dr. James Newcomb
+jnewcomb@nec.edu
+603.428.2374
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Community Mental Health Bachelor’s Degree?
+What Can You Do with a Bachelor’s Degree in Community Mental Health?
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Community Mental Health Bachelor’s Degree Overview
+NEC’s online Bachelor of Arts (BA) in Community Mental Health prepares you for a career in the mental health field by developing your interpersonal and communication skills. With a Community Mental Health bachelor’s degree, you can also understand how to use community resources and work in support of nonprofit, private, and government agencies.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+BA in Community Mental Health Program Highlights
+100% Online
+Holistic
+Expertise
+Build your pursuit of a degree around your busy schedule.
+A liberal arts foundation can help you approach mental health with a complete perspective.
+Study under subject matter experts in the field.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Community Mental Health Bachelor’s Degree?
+When you earn a Community Mental Health bachelor’s degree, you’ll gain a solid liberal arts foundation and explore how local, state, and federal resources and assistance programs can help various client populations. You’ll learn how to effectively administer counseling and support to different communities. You can also help create more opportunities for people to seek out mental health professionals, as Mental Health America reports that there are 340 people for every mental health counselor.
+BA in Community Mental Health Learning Outcomes
+Students enrolled in NEC’s BA in Community Mental Health can build knowledge and skills in the following:
+Exploration of social justice issues
+Examination theories pertaining to racial discrimination and unconscious bias
+Familiarity with the human services field
+Examination of the dynamic of social psychology
+Exposure to scientific writing and research
+Gain familiarity with child psychology and development
+Develop an understanding of the complexities of mental health disorder
+Exploration of psychology and its surrounding culture
+Examination of the fundamentals of counseling and therapy
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor’s Degree in Community Mental Health?
+Earning a bachelor’s degree in community mental health can help professionals enter positions that involve supporting individual and community well-being. They can apply the skills they learned to various environments and population groups. This broad skill set means that there can be several unique career paths to consider.
+Social Worker
+$50,000*
+Community Health Educator
+$45,000**
+Mental Health Case Manager
+$55,000***
+Salary data from the *U.S. Bureau of Labor Statistics, **Payscale and ***Glassdoor as of May 2023
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top Online College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best Online Colleges in New Hampshire, as acknowledged by
+Forbes Advisor,
+a credible source for evaluating higher education programs.
+NEC Ranked Top Online Bachelor Program
+New England College in New Hampshire has earned recognition as a top online bachelor program in NH, as acknowledged by
+U.S. News and World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top Online Healthcare Administration Program
+New England College in New Hampshire has earned recognition as a top online Healthcare Administration program in NH, as acknowledged by
+Edumed.org
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Community Mental Health, BA
+Location(s):
+Online
+Major Requirements
+(58 credits)
+PS 1000 - Exploring the Mechanisms of Prejudice, Discrimination, and Social Justice
+Close
+PS 1120 - Introduction to Community Mental Health
+Close
+PS 2050 - Social Psychology
+(Meets LAS Elective requirement)
+PS 2050 - Social Psychology
+Close
+PS 2100 - Careers in Psychology and Community Mental Health
+Close
+PS 2110 - Writing and Research in Psychology
+Close
+PS 2160 - Life-Span Development
+(Meets LAS 4 requirement)
+PS 2160 - Life-Span Development
+Close
+PS 2310 - Statistics for the Social Sciences
+Close
+PS 2340 - Fundamentals of Case Management
+Close
+PS 2420 - Systems of Care
+Close
+PS 3160 - Child and Adolescent Psychology
+Close
+PS 3210 - Mental Illness Assessment and Diagnosis
+Close
+PS 3310 - Culture and Practice of Human Services
+Close
+PS 4200 - Issues in Professional Practice: Human Services
+Close
+PS 4220 - Research Methods
+Close
+PS 4320 - Fundamentals of Counseling and Therapy
+Close
+Credits: 4
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Kathy Simon, LICSW
+End Title
+Content
+Associate Professor of the Practice, Psychology and Community Mental Health
+Office: Austin and Betty Ann Kovacs Science Center 123
+Phone: 603.428.2233
+Email:
+ksimon@nec.edu
+Expertise
+Licensed Independent Clinical Social Worker (LICSW) in New Hampshire, Massachusetts, and Vermont
+More than 24 years of experience in community mental health, juvenile justice, corrections, schools, and private practice
+Presenter and trainer on mental health, community-based practice, clinical education, cultural narratives, and social justice
+Educational Background
+MSW, Simmons University
+BS, Psychology and Sociology, Sacred Heart University
+Clinical and Academic Interests
+Adolescent mental health
+Burnout and well-being among mental health professionals
+Anti-racist and culturally responsive mental health practice
+Narrative Media Therapy
+Social justice and mental health
+Community mental health education and practice
+Experiential and cooperative learning in social work and mental health education
+Bio
+Kathy Simon has been a member of the Psychology and Community Mental Health faculty at New England College since 2024. She serves as Associate Professor of the Practice and Program Coordinator for the Community Mental Health program. Before joining NEC, she worked in a variety of mental health and social service settings, including community mental health, juvenile justice, corrections, schools, and private practice. Her professional interests include adolescent mental health, community-based practice, clinical education and supervision, culturally responsive practice, and mental health workforce well-being. Professor Simon is particularly interested in connecting classroom learning with real-world clinical practice and preparing students for careers in community mental health. She is also the creator and instructor of Screams and Social Justice: Analyzing the Politics of Horror, an interdisciplinary course that examines horror through the lenses of psychology, culture, and social justice.
+End Content
+Title
+Dr. Alexander Walsh
+End Title
+Content
+Assistant Professor, Psychology
+Office: Austin and Betty Ann Kovacs Science Center 116A
+Phone:
+603.428.2231
+Email:
+awalsh1@nec.edu
+Expertise
+Lead presenter on assessing student learning and sole presenter on resilience in the classroom for the 2021 NEC Assessment Conference.
+Educational Background
+EdD in Counseling Psychology with specialization In Sport Psychology, Boston University
+MA in Clinical Psychology, American International College
+BA in Elementary Education, American International College
+Research Interests
+Resilience In higher education
+Assessment of student learning
+Bio
+Alex Walsh came to NEC in 2018 after serving as an Assistant Professor of Psychology at Mount Ida College from 2014–2018. Alex teaches a range of classes, from lower-level classes such as Introduction to Psychology and Writing and Research in Psychology, to higher-level classes such as Cognitive Psychology and Neuropsychology.
+Alex focuses his work outside of teaching on the importance of assessment of student learning and resilience in higher education. Alex’s assessment work centers on the importance of clear course learning outcomes driving the process of assessment, which has implications at the course and program level. Alex has also begun to run intervention and non-intervention research on psychological factors that influence healthy academic and psychological functioning. Alex’s goal is to uncover trends across multiple years of research that can help Inform optimal practices that promote students’ healthy academic and psychological functioning. Alex has presented his work in both topic areas and looks forward to sharing more of his work in academic settings in the future.
+End Content
+Title
+Dr. Sarah Gunnery
+End Title
+Content
+Associate Professor, Psychology
+Office: Austin and Betty Ann Kovacs Science Center 118A
+Phone:
+603.428.2270
+Email:
+sgunnery@nec.edu
+Expertise and Awards
+Principal investigator, The Effects of Facial Masking on Health-Related Quality of Life in Care Partners of People with Parkinson’s Disease
+NH-INBRE Seed Grant (P20GM103506): $20,000 (July 1, 2020–June 20, 2021); Facial Action Coding System Certified
+Educational Background
+PhD in Psychology, Northeastern University
+MA in Psychology, Northeastern University
+BA in Psychology, Stonehill College
+Research interests
+Nonverbal behavior
+Facial expression in people with chronic health conditions
+Smiling
+Expressive control
+Aging
+Gender
+Accuracy in person perception
+Bio
+Sarah Gunnery has been a member of the psychology department faculty since 2018. Before coming to NEC, she was a postdoctoral fellow in the department of Occupational Therapy at Tufts University, where she completed a federally funded project to map the social and emotional function of the Parkinsonian face. Her research focuses on stigma and quality life in people with chronic health conditions that affect nonverbal communication. She specifically studies facial masking in people with Parkinson’s disease and compensatory strategies to help people with Parkinson’s disease communicate emotion in their face more accurately. Dr. Gunnery serves on the editorial board of the Journal of Nonverbal Behavior and is a member of the American Psychological Association and the Society for Personality and Social Psychology.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the online BA in Community Mental Health program?
+Full-time students typically complete NEC’s community mental health bachelor’s degree program in four years.
+How is the Community Mental Health program structured?
+NEC’s Community Mental Health BA Online program requires completion of credits, as follows:
+Human Services Major Requirement courses (60 credits)
+Liberal Arts & Science Core Curriculum courses (40 credits)
+Electives (20 credits)
+What are the benefits of a Community Mental Health bachelor’s degree program?
+Individuals who have a community mental health BA can pursue career paths that benefit both individuals and communities. Depending on the position, graduates can also work to support specific communities or demographics.
+How do I enroll in the online BA in Community Mental Health program?
+You can enroll in NEC’s online BA in Community Mental Health program by applying directly on the university website. NEC doesn’t charge an application fee, and it doesn’t require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Earning a community mental health bachelor’s degree can allow you to make a positive impact. Learn how NEC can help get you ready to be an agent for positive change.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

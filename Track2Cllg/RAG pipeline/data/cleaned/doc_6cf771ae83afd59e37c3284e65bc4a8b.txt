@@ -1,0 +1,197 @@
+Music Studies
+Bachelor of Arts
+Minor
+renderPageHero
+In This Section
+Undergraduate Programs
+Explore Undergraduate Degrees
+Rendering #renderRow_Intro($rowMap $renderRowsLocation)
+Combine your passion for music with broader career goals.
+The Bachelor of Arts in Music Studies at Saint Vincent College is designed for students who are passionate about music but also eager to explore other academic interests. This flexible program offers enriching music performance experiences—such as ensemble participation and private instruction—while allowing room to pursue a second major or minor in another field.
+Students audition on piano, organ, or voice for admission to the program and remain active in Saint Vincent’s ensemble community. In their senior year, music studies majors choose between presenting a recital or completing a capstone project in a related area, tailoring their final experience to their unique goals. Students pursuing a degree in music studies prepare for a variety of careers in music or related fields including private instruction, arts administration/management, and other branches of the music industry.
+Rendering #renderRow_BottomSeparator($rowMap $renderRowsLocation)
+SIDEBAR
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission
+Rendering news article hero from advanced-default
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+Program Highlights
+section-intro
+container
+Flexibility and Marketability
+The music studies major at Saint Vincent College is designed with flexibility in mind, making it an ideal choice for students who want to pair their passion for music with another area of interest. Many students choose to double major or add a minor in fields like marketing, communications, theology, or business management. This interdisciplinary approach not only broadens their skill set but also prepares them to thrive in the music industry with a deeper understanding of the people, cultures, and systems that shape it.
+Academic and Musical Foundations
+Music studies majors at Saint Vincent College build a strong foundation in music theory, history, and solfeggio, ensuring they graduate with a comprehensive understanding of the discipline. All music majors also study piano and must pass a proficiency exam prior to graduation, reinforcing their versatility and musicianship.
+Professional Preparation and Artistic Development
+In addition to academic study, students develop advanced technical and artistic ability on their primary instrument. They engage in professional-level practices such as performance preparation, effective practice techniques, and career planning—skills essential for success in the competitive world of music performance.
+Collaborative Ensemble Opportunities
+Music majors actively participate in a variety of ensembles through the Department of Music and Performing Arts. These groups offer valuable performance experience and foster a strong sense of musical community. Learn more about
+current ensemble offerings
+.
+Expanded Performance Opportunities
+Music performance students can broaden their experience by participating in
+band ensembles
+like the SVC Marching Band, Concert Band, Jazz Ensemble, and Pep Band. They can also
+explore theater
+through the Saint Vincent College Players, The Company (student-run musical theater), and The Troupe, which stages classic works by English playwrights.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Careers after Saint Vincent
+section-intro
+Rendering #renderRow_CalloutInbodyOffset($rowMap $renderRowsLocation)
+Alumni will go on to successful careers as
+Arts administrators and managers
+Church musicians and music directors
+Collaborative pianists/accompanists
+Music journalists
+Music technicians and producers
+Private lesson instructors
+Solo and ensemble performers
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Required Curriculum
+The music studies major is part of the
+School of Arts, Humanities, and Social Sciences
+and supported by our
+core curriculum
+, where students delve into diverse academic subjects at both foundational and advanced levels to explore how different disciplines connect, fostering deeper self-understanding and proficiency in their chosen field of study.
+section-intro
+Rendering #renderRow_Accordion($rowMap $renderRowsLocation)
+Required Courses
+Music Studies Major Requirements (48 credits)
+:
+Required each semester (16 credits):
+MU 090, Recital Attendance, 0
+MU 525, Applied Lessons, 2
+(2 credits for 8 semesters or a total of 16 credits)
+Required courses (26 credits):
+MU 108, Music History I, 3
+MU 109, Music History II, 3
+MU 205, Aural Skills I, 3
+MU 206, Aural Skills II, 3
+MU 208, Harmony I and Keyboard, 3
+MU 209, Harmony II and Keyboard, 3
+MU 220, Form and Analysis and Keyboard, 3
+OR
+MU 115, Fundamentals of Music, 3
+MU 410, Senior Capstone, 2
+MU 00X, Piano Proficiency, 0
+Any combination of ensembles selected from (8 credits):
+MU172, Concert Band, 1
+MU175, Jazz Ensemble, 1
+MU180, Saint Vincent College Singers, 1
+MU182, Opera Workshop, 1
+AR 158, Music Theater Production, 1
+Take two elective courses (6 credits):
+MU 243, Music Technology, 3
+AR 125, Acting I, 3
+AR 215, Acting II, 3
+MU 106, World Music, 3
+MU 112, Music Theater History, 3
+MU 101, Music Appreciation, 3
+Additional requirements for voice majors (2 credits):
+MU 317, Diction I: Italian and English, 1
+MU 318, Diction II: German and French, 1
+panel-inner
+Required Courses for a Minor
+Music Minor (18 Credits)
+Required each semester:
+MU 090 Recital Attendance 0
+MU 525 Applied Lessons (6 to 12)
+Required Music History courses (6 credits):
+MU 101 Music Appreciation 3
+MU 106 World Music 3
+MU 108 Music History I
+MU 112 Musical Theater History 3
+Take one Music Theory course:
+MU 115 Fundamentals of Music 3
+6 Semesters of Ensembles:
+Any combination of ensembles or private instruction selected from: (6 credits):
+Two semesters of piano study are recommended if the minor’s primary instrument is non keyboard.
+MU 172 Concert Band 1
+MU 175 Jazz Ensemble 1
+MU 180 Saint Vincent College Singers 1
+AR 158 Musical Theater Production 1
+panel-inner
+Key Courses
+Music History
+Students explore the foundations of Western music history through focused listening and analysis, gaining insight into the music and culture of both the past and present.
+Music Appreciation
+Students will discover the rich world of music from Western Europe and global traditions—often called "Classical" and "World" music. You'll learn how to listen closely, talk about music’s meaning, and understand its role in different cultures and historical periods, from Medieval to Modern.
+Harmony I and Keyboard
+Students are introduced to fundamental music theory concepts such as tonality, voice leading, and analysis to develop a deeper understanding that supports both practice and performance.
+panel-inner
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Facilities and Resources
+section-intro
+Rendering #renderRow_SectionColoredBackground($rowMap $renderRowsLocation)
+container
+Performing Arts Center
+The theater in the Robert S. Carey Student Center is a historic proscenium theater with an extended apron for intimate seating and modern practices. It offers continental seating and accommodates around 450 people, with 329 seats on the lower level and the rest in the mezzanine.
+Saint Vincent Basilica
+The Saint Vincent Basilica, completed in 1905, is renowned for its acoustic perfection, featuring a natural six-second sound delay. It serves as a daily gathering place for the Saint Vincent community for prayer, special masses, and baccalaureate celebrations. The basilica also hosts musical recitals, particularly during the holidays, and frequently features concerts as part of the Saint Vincent College Concert Series, showcasing world-class musicians and a variety of musical genres.
+Practice Rooms
+Students of music have access to seven music practice rooms located in the music department in the Robert S. Carey Student Center.
+Saint Vincent Basilica Organ
+Located in the Saint Vincent Basilica, our custom-built Buzard organ features 72 ranks and 51 stops, offering music majors a rich, hands-on experience in both performance and sacred music.
+section
+Rendering #renderRow_SectionTitle($rowMap $renderRowsLocation)
+Program Distinctives
+section-intro
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Audition Information
+Interested in studying music at Saint Vincent College? Send a message to
+music@stvincent.edu
+to get started.
+Schedule an audition, either in person or via video
+Arrange a campus visit to attend music classes or take a sample lesson
+Request information about music scholarships
+row
+contained
+Rendering #renderRow_WYSIWYG($rowMap $renderRowsLocation)
+Scholarships:
+Gabriel Burda Memorial Music Scholarship
+Students auditioning for admission to the music major will automatically be considered for the Gabriel Burda Memorial Music Scholarship. This scholarship is worth $4,000 per year for up to four years as long as the recipient makes sufficient progress towards their degree and remains in good academic standing. Students can express interest in applying for this scholarship when scheduling their audition for admittance to the major. The announcement of the scholarship recipient is made separately from notification of acceptance to the major.
+row
+contained
+Rendering #renderRow_HHProfilesByTag($rowMap $renderRowsLocation)
+Our Faculty
+Greggory Brandt
+Department Chair | Professor of Theater | Director of Theater Operations
+Music & Performing Arts
+greggory.brandt@stvincent.edu
+724-805-2229
+|
+Carey Center 3803
+📌
+Music Studies | School of Arts, Humanities, and Social Sciences | Music, Theater, and Visual Arts
+Sean Durkin
+Assistant Professor | Director of Bands
+Music & Performing Arts
+sean.durkin@stvincent.edu
+Carey Center 3816A
+📌
+Music Studies | School of Arts, Humanities, and Social Sciences | Music, Theater, and Visual Arts
+Sarah Esslinger
+Director of Choir
+Music & Performing Arts
+sarah.esslinger@stvicent.edu
+Carey Center
+📌
+Music Studies | School of Arts, Humanities, and Social Sciences | Music, Theater, and Visual Arts
+J. Christopher Pardini
+Instructor
+Music & Performing Arts
+christopher.pardini@stvincent.edu
+Carey Center 3804
+📌
+Music Studies | School of Arts, Humanities, and Social Sciences | Music, Theater, and Visual Arts
+<<
+<
+1
+>
+>>
+Viewing: 1-4 of 4 results
+Rendering #renderRow_Navigation($rowMap $renderRowsLocation)
+Undergraduate Programs
+callout_right_admission

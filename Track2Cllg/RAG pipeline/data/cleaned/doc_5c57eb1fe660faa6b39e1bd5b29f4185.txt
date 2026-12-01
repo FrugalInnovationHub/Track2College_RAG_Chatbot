@@ -1,0 +1,5 @@
+f--field f--image
+Nigel Yarlett
+f--field f--cta-title
+Professor Yarlett’s research interests include biochemistry and molecular biology of parasitic protozoa, particularly Cryptosporidia sp., and Trypanosomes.
+f--field f--description

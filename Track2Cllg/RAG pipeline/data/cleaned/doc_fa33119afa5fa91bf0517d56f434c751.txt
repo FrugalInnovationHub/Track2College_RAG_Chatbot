@@ -1,0 +1,246 @@
+hedaer-widget
+Menu
+Home
+People
+Faculty
+Faculty by Area
+Research Staff
+Administrators
+Graduate Students
+Graduate
+Overview
+Programs of Study
+Student Life
+Apply
+Contact Us
+For Current Students
+Undergraduate
+Overview
+Chemistry Center
+Declaring a Major or Minor
+Undergraduate Research
+For Chemistry Majors
+Course FAQ
+Research & Facilities
+Overview
+Instruments and Software
+NMR
+Health and Safety
+Alumni
+Overview
+FoC Get Involved
+FoC Alumni News
+FoC Alumni Awards
+About Friends of Chemistry
+News and Events
+Department News
+Seminar and Special Events
+Giving
+nav
+header-inner
+header
+Studying outside of Salem Hall
+Wake Forest first year students Smruti Patel (’24), left, and Murren Kelly (’24) study together at a table outside Salem Hall.
+In the lab
+Wake Forest students create plexiglas in a test tube, in their organic chemistry lab.
+Campus Life
+Wake Forest students walk through a tunnel of bright yellow gingko trees on their way to Salem Hall,
+Patricia Dos Santos: Walk with Wente
+Faculty focus piece featuring Patricia Dos Santos
+Learn More
+slider
+Welcome
+Welcome to the Department of Chemistry at Wake Forest University
+As chair, I am excited to introduce our community of scholars and researchers who are passionate about understanding the molecular details of the world we live in. With teaching and research spaces spanning both Salem Hall on the Reynolda campus and Wake Downtown in the Innovation Quarter, our faculty and staff are dedicated to advancing knowledge, fostering innovation, and providing students with a rigorous education that prepares them for successful careers in chemistry and beyond.
+The Department of Chemistry accomplishes this mission by:
+Offering opportunities for achievement in undergraduate and graduate research through collaboration in state-of-the-art facilities,
+Integrating emerging interdisciplinary curricular and research areas into our existing programs,
+Enhancing student-faculty engagement by providing high-quality instruction and opportunities for technology-enhanced learning, and
+Expanding international study and research exchange opportunities to prepare students for entry into the global scientific community.
+I invite you to investigate and explore the opportunities we offer in Chemistry at Wake
+Forest University. Please feel free to reach out to us (
+chemistry@wfu.edu
+) to schedule a
+visit or inquire about the programs we offer.
+— Lindsay R. Comstock, Associate Professor of Chemistry
+middle-align
+container
+Latest News
+November 7, 2026
+0 Comments
+2026 Distinguished Alumni Award – Dr. Dorothy (Talley) Holley
+By Jeff Muday
+Dr. Dorothy (Talley) Holley (B.A. ’88)
+Throughout a transformative career spanning nearly four decades in secondary science education,
+Dr. Dorothy (Talley) Holley (B.A. ’88)
+has shown how deep scientific knowledge, pedagogical innovation, and heartfelt mentorship can ignite a lifelong…
+Read More
+November 7, 2026
+0 Comments
+2026 Young Alumni Award – Dr. Willis B. Jones
+By Jeff Muday
+Dr. Willis B. Jones
+The Department of Chemistry and the Wake Forest Friends of Chemistry are delighted to announce that the recipient of the 2026 Young Alumni Award is
+Dr. Willis B. Jones (’14)
+. Congratulations to Dr. Jones!
+/wp:paragraph...
+
+ <a href="https://chemistry.wfu.edu/announcements/2026-young-alumni-award-willis-b-jones/" class="blog-more">Read More</a> 
+
+ </div>
+
+ <div class="blogposts lastcols"> 
+
+ <a class="blogthumbs" href="https://chemistry.wfu.edu/department-research/homecoming-2026/"><img decoding="async" src="https://chemistry.wfu.edu/wp-content/uploads/2026-homecoming-banner.png" alt=" " /></a>
+
+ <div class="cat_comments">
+
+ <div class="cat">November 6, 2026</div> 
+
+ <div class="comnt"><a href="https://chemistry.wfu.edu/department-research/homecoming-2026/#respond">0 Comments</a></div> 
+
+ <div class="clear"></div>
+
+ </div>
+
+ <h2><a href="https://chemistry.wfu.edu/department-research/homecoming-2026/">Homecoming 2026</a></h2>
+
+ <div class="author-name"><em>By Jeff Muday</em></div>
+
+ 
+<p class="wp-block-paragraph">Department of Chemistry Events: We heartily welcome our Chemistry alumni and friends back to Salem Hall &amp; Wake<br>Downtown for Homecoming 2026.</p>
+
+<p class="wp-block-paragraph"></p>
+
+ <a href="https://chemistry.wfu.edu/department-research/homecoming-2026/" class="blog-more">Read More</a> 
+
+ </div>
+
+ <div class="blogposts "> 
+
+ <a class="blogthumbs" href="https://chemistry.wfu.edu/department-research/wake-forest-chemistry-faculty-explore-the-importance-of-molecular-handedness/"><img decoding="async" src="https://chemistry.wfu.edu/wp-content/uploads/chem-post-20261015-1024x768.png" alt=" " /></a>
+
+ <div class="cat_comments">
+
+ <div class="cat">October 15, 2026</div> 
+
+ <div class="comnt"><a href="https://chemistry.wfu.edu/department-research/wake-forest-chemistry-faculty-explore-the-importance-of-molecular-handedness/#respond">0 Comments</a></div> 
+
+ <div class="clear"></div>
+
+ </div>
+
+ <h2><a href="https://chemistry.wfu.edu/department-research/wake-forest-chemistry-faculty-explore-the-importance-of-molecular-handedness/">Wake Forest Chemistry Faculty Explore the Importance of Molecular Handedness</a></h2>
+
+ <div class="author-name"><em>By Jeff Muday</em></div>
+
+ 
+<h3 class="wp-block-heading">Wake Forest Chemistry Faculty Explore the Importance of Molecular Handedness in Medicine</h3>
+
+<p class="wp-block-paragraph">Wake Forest University chemistry professors <strong>Cédric Schaack and Mallory Green</strong> recently contributed an article to <em>The Conversation</em> exploring how a molecule’s “handedness,” or chirality, can&#8230;
+
+ <a href="https://chemistry.wfu.edu/department-research/wake-forest-chemistry-faculty-explore-the-importance-of-molecular-handedness/" class="blog-more">Read More</a> 
+
+ </div>
+
+ <div class="blogposts "> 
+
+ <a class="blogthumbs" href="https://chemistry.wfu.edu/department-research/congratulations-to-our-graduate-student-award-winners/"><img decoding="async" src="https://chemistry.wfu.edu/wp-content/uploads/1000018767-769x1024.jpg" alt=" " /></a>
+
+ <div class="cat_comments">
+
+ <div class="cat">October 6, 2026</div> 
+
+ <div class="comnt"><a href="https://chemistry.wfu.edu/department-research/congratulations-to-our-graduate-student-award-winners/#respond">0 Comments</a></div> 
+
+ <div class="clear"></div>
+
+ </div>
+
+ <h2><a href="https://chemistry.wfu.edu/department-research/congratulations-to-our-graduate-student-award-winners/">Congratulations to Our Graduate Student Award Winners!</a></h2>
+
+ <div class="author-name"><em>By Courtney Jenkins</em></div>
+
+ 
+<p class="wp-block-paragraph">We had a wonderful time gathering together and celebrating our community at the recent department picnic. Alongside the great food and festivities, we were thrilled to take a moment to recognize the hard work, leadership, and outstanding contributions of our graduate students.</p>
+<!--...
+
+ <a href="https://chemistry.wfu.edu/department-research/congratulations-to-our-graduate-student-award-winners/" class="blog-more">Read More</a> 
+
+ </div>
+
+ <div class="blogposts lastcols"> 
+
+ <a class="blogthumbs" href="https://chemistry.wfu.edu/department-research/redesigned-chemistry-lab-expands-undergraduate-research-opportunities/"><img decoding="async" src="https://chemistry.wfu.edu/wp-content/uploads/lukesh_weaver_27_orgo_lab_2026-1024x669.png" alt=" " /></a>
+
+ <div class="cat_comments">
+
+ <div class="cat">August 27, 2026</div> 
+
+ <div class="comnt"><a href="https://chemistry.wfu.edu/department-research/redesigned-chemistry-lab-expands-undergraduate-research-opportunities/#respond">0 Comments</a></div> 
+
+ <div class="clear"></div>
+
+ </div>
+
+ <h2><a href="https://chemistry.wfu.edu/department-research/redesigned-chemistry-lab-expands-undergraduate-research-opportunities/">Redesigned Chemistry Lab Expands Undergraduate Research Opportunities</a></h2>
+
+ <div class="author-name"><em>By Jeff Muday</em></div>
+
+ 
+<p class="wp-block-paragraph"></p>
+
+<p class="wp-block-paragraph">Wake Forest Chemistry students are gaining more opportunities to experience the uncertainty, problem-solving, and discovery of authentic scientific research through a redesigned laboratory course developed by <strong>John Lukesh, associate professor and director of Graduate Studies, and graduate assistant&#8230;
+
+ <a href="https://chemistry.wfu.edu/department-research/redesigned-chemistry-lab-expands-undergraduate-research-opportunities/" class="blog-more">Read More</a> 
+
+ </div>
+
+ <div class="clear"></div>
+ </div><!-- middle-align
+container
+middle-align
+container
+middle-align
+container
+#main-footer
+Home
+People
+Faculty
+Faculty by Area
+Research Staff
+Administrators
+Graduate Students
+Graduate
+Overview
+Programs of Study
+Student Life
+Apply
+Contact Us
+For Current Students
+Undergraduate
+Overview
+Chemistry Center
+Declaring a Major or Minor
+Undergraduate Research
+For Chemistry Majors
+Course FAQ
+Research & Facilities
+Overview
+Instruments and Software
+NMR
+Health and Safety
+Alumni
+Overview
+FoC Get Involved
+FoC Alumni News
+FoC Alumni Awards
+About Friends of Chemistry
+News and Events
+Department News
+Seminar and Special Events
+Giving
+footer-menu
+© 2026 Wake Forest University All Rights Reserved.
+copyright
+inner

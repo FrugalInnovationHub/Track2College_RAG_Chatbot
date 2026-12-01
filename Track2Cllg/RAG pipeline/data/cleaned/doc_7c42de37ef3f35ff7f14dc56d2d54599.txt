@@ -1,0 +1,132 @@
+com.omniupdate.div label="Content1" group="Everyone" button="707"
+ouc:editor csspath="/_resources/ou/editor/utoledo_main.css" cssmenu="/_resources/ou/editor/utoledo_style.txt" width="1024"/
+financial aid
+how
+to
+pay
+for
+college
+Figuring out how to finance your college education can be overwhelming. We're here
+ to help.
+The best place to begin is with our start-to-finish guides that help you navigate
+ the financial aid process.
+The majority of UToledo students receive some type of financial aid ― scholarships,
+ grants, loans or work-study employment.
+intentionally non-empty iframe; for xsl
+2026-27 academic year update
+Significant changes have been made to several federal student aid programs for the
+ 2026-27 academic year. Visit
+2026-27 Changes to Federal Financial Aid webpage
+to learn if you may be impacted.
+where do i start?
+new
+or
+transfer undergraduate student
+Wrapper needed to protect text from display: flex;
+current undergraduate student
+Wrapper needed to protect text from display: flex;
+graduate
+or
+professional student
+Wrapper needed to protect text from display: flex;
+international student
+Wrapper needed to protect text from display: flex;
+parent
+or
+family member
+Wrapper needed to protect text from display: flex;
+a
+guide
+to
+the
+FAFSA
+The first step in applying for financial aid is
+filling out the FAFSA
+. The FAFSA is required if you want to apply for federal or state financial aid and
+ need-based scholarships.
+step-by-step
+FAFSA
+guide
+Your scholarship search
+Scholarships are a great way to lower the cost of college. Learn the difference between
+ merit and need-based scholarships, how to search and apply for scholarships and how
+ to maintain your scholarships.
+scholarship guide
+my financial circumstances changed. can my financial aid be adjusted?
+Students may be eligible for additional financial aid if family financial circumstances
+ have changed and the information on your FAFSA is no longer accurate.
+For enrollment periods including summer 2025, fall 2025 and spring 2026,
+request a review of your financial aid eligibility
+by
+complet
+i
+ng
+the
+2025-26 Special Circumstances Application
+.
+Important Dates
+2027-28
+Academic Year (summer
+2027
+, fall
+2027
+, spring
+2028
+)
+October:
+2027-28
+Free Application for Federal Student Aid (
+FAFSA
+).
+Donor scholarship applications open in the
+University of Toledo Scholarship Portal
+.
+Application deadlines vary,
+the deadline for
+most undergradu
+a
+te applications is March 1.
+January 19:
+Priority admission application date
+to receive consideration for
+new
+undergraduate student
+merit scholarships
+Priority
+date for new
+undergraduate student
+donor scholarship application
+s
+February 2:
+Priority date
+to submit the
+FAFSA
+February:
+Begin sending financial aid offers to new undergraduate students
+March 1
+: Final deadline for most donor scholarship applications.
+Mid-March:
+Summer Aid Application becomes available
+on
+myUT portal.
+Mid-April:
+Begin sending financial aid offers to graduate/professional and continuing undergraduate
+ students
+May  1
+:  Most donor scholarships are awarded
+Please note: Priority deadlines are not final deadlines. Applications received on
+ or before the priority deadline will receive priority consideration.  Applications
+ received after the priority deadline will receive consideration on a funds-available
+ basis.
+/com.omniupdate.div
+contact us
+main campus
+rocket hall 1200
+com.omniupdate.div label="Address" button="hide" group="Everyone"
+2801 W. Bancroft St.
+Mail Stop 314
+Phone:
+419.530.8700
+Fax: 419.530.5835
+/com.omniupdate.div
+utfinaid@utoledo.edu

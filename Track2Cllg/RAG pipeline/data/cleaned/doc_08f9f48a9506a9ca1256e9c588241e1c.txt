@@ -1,0 +1,74 @@
+OU Search Ignore Start Here
+<p>This is the header include.</p>
+Start Header Wrapper
+End Top Header
+Start search_row
+OU Search Ignore End Here
+Admissions
+Madonna University Admissions
+Madonna University offers a transformative liberal arts education that supports your
+ intellectual, spiritual, and personal growth. Our academic programs aim to meet your
+ thirst for knowledge while instilling a deep respect for diversity, human welfare,
+ and a commitment to serving others. Small classes,
+on-campus
+, hybrid, or
+100% online programs
+, personal attention from experienced professors, unique learning opportunities inside
+ and outside the classroom – it's all part of what makes Madonna University a rich
+ and stimulating environment.
+Explore Degrees
+Meet the Admissions Team
+Schedule a Tour
+Undergraduate Admissions
+Information for students applying to college for their first time.
+Graduate Admissions
+Information for students with a bachelor's degree looking to continue their education.
+Transfer Admissions
+Information for students looking to transfer to Madonna from another institution.
+International Admissions
+Information for students who reside outside of the US looking to attend Madonna.
+How to Apply
+Ready to take the first step to becoming a Crusader?
+Fill out the application.
+Submit official transcripts from all previous institutions.
+Submit any remaining required documentation - this can differ by program and degree
+ type.
+Complete the Free Application for Federal Student Aid (FAFSA).
+APPLY NOW »
+ADDITIONAL
+RESOURCES
+TUITION & FINANCIAL AID
+Tuition & Fees
+Scholarships & Grants
+Student Loans
+CAMPUS INFORMATION
+Campus Map
+Satelite Campuses
+Campus Safety
+STUDENT LIFE
+Orientation
+Residence Life
+Event Calendar
+OTHER OFFERINGS
+Homeschool Admissions
+Dual Enrollment
+Degree Completion
+Contact
+Us
+ADMISSIONS
+(734) 432-5339
+admissions@madonna.edu
+REQUEST INFO
+APPLY NOW
+GIVE NOW
+36600 Schoolcraft
+Livonia MI 48150
+734-432-5300
+OU Search Ignore Start Here
+bootstrap.min.js 3.4.1
+Meta Pixel Code
+End Meta Pixel Code
+begin CBE code
+end CBE code
+Insert google analytics here
+OU Search Ignore End Here

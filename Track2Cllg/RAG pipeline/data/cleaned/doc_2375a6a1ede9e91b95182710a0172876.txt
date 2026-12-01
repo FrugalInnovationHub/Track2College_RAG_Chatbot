@@ -1,0 +1,5 @@
+f--field f--image
+Martin Marafioti, PhD
+f--field f--cta-title
+Professor Marafioti’s research interests include Italian medieval and early modern literature and the intersections between literature and medicine.
+f--field f--description

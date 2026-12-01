@@ -1,0 +1,99 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Apply Now
+Visit
+Scholarships
+International Students
+Transfer Students
+Contact Us:
+Office of Admission
+Bay Hall
+Office: (417) 873-7205
+Text: (417) 308-5873
+Fax: (417) 873-7990
+druryad@drury.edu
+Admission Counselors
+Drury University, a private university located in Springfield, Missouri, offers students a bold, new academic experience — one that defies the conventions of single majors and rigid frameworks most often associated with traditional education. Students receive a blend of life and career credentials, empowering them to explore their intellectual passions while providing them with the essential resources to excel in their chosen fields and embark on prosperous careers.
+Helpful Links
+SCHOLARSHIP CALCULATOR
+PAY YOUR DEPOSIT
+REQUEST MORE INFORMATION
+Experience Drury Fusion
+Drury Fusion sets students apart by giving them a powerful advantage in acquiring exceptional outcomes by fusing together professional credentials and life aspirations. Every Drury student will:
+Majors, Minors & Certificates
+Profession + Life Credentials
+Create your ultimate fusion with our 80+ majors, minors, and certificates.
+Real-World Skills
+Hands-On Experience
+You’ll complete at least three projects (service learning, an internship, studying abroad) that will prepare you for employment.
+Mentorship
+Compass Center
+Student achievement is at the Compass Center’s crux. You’ll be empowered to seek and find your own true north.
+Fusion Student Profiles
+Frequently Asked Questions
+What are your admission requirements?
+We’ve gone entirely test optional. Your overall academic record is the best predictor of your success and your passions and interests outside of the classroom say a lot about who you are and how you can make an impact on the Drury community.
+What makes Drury different from other universities?
+Your Drury Fusion makes the Drury experience more unique and distinguished from any other institution you are considering. Fusion is a shared aspect of every Drury student’s journey. Yet it is also adaptable and tailored to your individual preferences: it is the most intentional way to blend all your diverse interests.
+Every student will fuse their professional and personal passions while earning three or more credentials in the time most students gain one at other schools.
+What scholarships do you offer?
+We provide merit-based scholarships upon admission along with several activity-based grants, not to mention the possibility of receiving financial aid awards.
+When is the deadline to apply?
+We offer rolling admission: Apply any time and expect to hear from us within a timeline of four weeks once we have your transcript.
+More Information For:
+DUAL CREDIT STUDENTS
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back
+Start your college journey.
+Request Info
+Apply
+Visit

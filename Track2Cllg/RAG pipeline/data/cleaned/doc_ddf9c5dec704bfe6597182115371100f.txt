@@ -1,0 +1,155 @@
+Undergraduate Admissions
+end widget-span
+end row
+end row-wrapper
+Apply today
+Schedule your visit
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Welcome to Trevecca!
+If you’re looking for a path to academic, intellectual, spiritual and social growth, you’ve come to the right place.
+For more than 100 years, we’ve been helping students like you write their stories of faith, success and servant leadership. But our real focus is on your future. At Trevecca, you’ll discover a supportive community where your gifts and talents will be fostered, new opportunities will help you grow and your faith will flourish.
+We look forward to helping you discover who you’re meant to be and what you’re called to do!
+Are you an international student?
+end widget-span
+end row
+end row-wrapper
+Learn more about international admissions
+end widget-span
+end row
+end row-wrapper
+Start your application!
+Our application process is quick and easy. Use the apply button below to get started! If you're unsure of the process or have questions,
+we've got answers for you
+.
+HubSpot Call-to-Action Code
+Apply
+end HubSpot Call-to-Action Code
+HubSpot Call-to-Action Code
+Questions about the application process?
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Financial Aid
+Find all the information you need to get started on your financial aid journey here.
+HubSpot Call-to-Action Code
+Learn More
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Admissions
+Have questions about getting admitted to Trevecca? Ready to take the next step? Everything you need can be found here.
+HubSpot Call-to-Action Code
+Learn more
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Admitted Students
+Already nailed that application and gotten your acceptance letter? Check out this page to find information on what happens next.
+HubSpot Call-to-Action Code
+Learn more
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Meet Your Counselors
+At Trevecca, you're never in it alone - and that starts with your first introduction to our admissions team. Get a glimpse of our encouraging, supportive community by connecting with an admissions counselor. They're ready to answer your questions and walk you through every step as you apply and enroll.
+end HubSpot Call-to-Action Code
+end widget-span
+end row
+end row-wrapper
+Meet your counselors
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Request more information
+Want to learn more about the undergraduate admissions process? Fill out the form here and we will be in contact soon!
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Start Here
+Find Your Degree
+Whatever your talents and interests, we offer a field of study where they can be used and developed. Let's find the program that can lead you to your calling!
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Advanced Search
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span

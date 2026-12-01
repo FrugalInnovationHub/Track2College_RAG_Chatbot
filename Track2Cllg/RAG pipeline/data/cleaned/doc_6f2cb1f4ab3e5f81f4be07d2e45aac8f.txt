@@ -1,0 +1,110 @@
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+About Drury
+Academic Calendar
+Additional Departments
+Alumni
+Athletics
+Bookstore
+Directory
+Dual Credit
+Giving to Drury
+Library
+Military
+Office of Student Support Services
+Recreation Facility Hours
+Safety & Security
+Student Services & Resources
+Venues at Drury
+Working at Drury
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+MyDrury
+Email
+Canvas
+OneLogin
+Drury Today
+header
+php if (is_page('search')): ?
+Custom Search
+Sort by
+Relevance
+Date
+php endif; ?
+Ensembles
+Scholarships
+Degrees
+Request More Info
+Drury’s music department is an integral part of the university’s liberal arts tradition. More than 400 Drury students take music classes, perform in music ensembles or take individual music lessons every year. Graduates have a 93% placement rate immediately upon graduation – either in a job that requires a bachelor’s degree or being accepted into graduate school.
+Learn More About Music at Drury
+Drury University is an accredited institutional member of the
+National Association of Schools of Music (NASM)
+. Additionally, the music therapy program is accredited by the
+American Music Therapy Association (AMTA)
+, and the music education program is accredited by the
+Missouri Department of Elementary and Secondary Education (DESE)
+.
+Music Auditions
+Auditions for music activity grants are open to all incoming Drury students, regardless of major.  Additional financial aid is available to music majors. We offer both live auditions and video auditions. Please click in the link to find out more.
+Learn More
+Young Artists Competition
+Drury University invites young musicians (through grade 12) to apply to the Charles R. Hall Young Artists Competition. This competition is meant to encourage student musicians and to give them the opportunity to perform a concerto with the Drury University Orchestra.
+Learn More
+Western Missouri All-Region Orchestra at Drury 2026
+Saturday, November 7, 2026 at Spangler Stage in Clara Thompson Hall.
+Learn More and Register
+Singers & Pulse A Cappella Auditions
+Learn More
+Contact Us:
+For General Music Inquiries & Audition Information
+Dr. Allin Sorenson
+Professor of Music
+Interim Chair, Performing Arts Department
+Burnham Hall, 203
+(417) 873-7291
+asorenson@drury.edu
+For General Theatre Inquiries
+Dr. Mick Sokol
+Professor of Theatre
+Director of Theatre
+Lydy 210-B
+(417) 873-6821
+msokol@drury.edu
+Meet the Faculty
+Events Calendar
+30
+Mar
+Peter and The Wolf
+10:00 am - 12:00 pm
+O’Reilly Family Event Center
+OUR PROGRAMS
+Music & Music Education
+Music Therapy
+Music Minor
+CENTER FOR MUSIC THERAPY & WELLNESS
+ENSEMBLES
+JAZZ FESTIVAL
+Student Resources
+Music Event Calendar
+Private Instruction
+Music Auditions & Activity Grants
+LinkedIn Tracking
+Adding Google Custom Search Functionality Back

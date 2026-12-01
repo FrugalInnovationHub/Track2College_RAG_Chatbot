@@ -1,0 +1,214 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BSBA
+Major • Minor
+Accounting
+Help business and organizations thrive by keeping excellent financial data.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Accounting
+<div id="contentFullscreen">
+Intro Content
+Accuracy and attention to detail matter. The financial health of any organization is essential to its ability to complete its mission. Geneva's accounting program equips you with the analytical expertise to be a key leader in any organization.
+Geneva prepares you to make a meaningful impact in your career, community, and life.
+Program Facts
+Certified Public Accountant
+Education to prepare you for licensure as a CPA
+Intern Opportunities
+with local firms to gain hands-on experience give you a career advantage
+Study Under CPAs
+Accounting professors are Certified Public Accountants with years of experience
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Biblical Management & Business Ethics
+Take a biblical approach towards management and examine the ethical challenges facing managers today.
+Taxation
+Study the underlying concepts of income taxes and how taxes affect corporations, individuals, and non-profits.
+Auditing
+Examine the audit process in entirety from a professional point of view.
+Business Law
+Examine the principles of contracts, employments, and the rules businesses must abide by.
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Bryan G. Eagle, DBA
+Associate Professor of Business
+Julie Hines
+Associate Professor of Accounting
+Brian Merritt
+Associate Professor of Business and Accounting
+Daniel Raver
+Associate Professor Emeritus of Business
+Christen Adels
+Professor of Business and Chair, Tannehill Department of Business, Accounting, and Sport Management; MBA Program Director
+Bryan G. Eagle, DBA
+Associate Professor of Business
+Julie Hines
+Associate Professor of Accounting
+Brian Merritt
+Associate Professor of Business and Accounting
+Daniel Raver
+Associate Professor Emeritus of Business
+Christen Adels
+Professor of Business and Chair, Tannehill Department of Business, Accounting, and Sport Management; MBA Program Director
+Bryan G. Eagle, DBA
+Associate Professor of Business
+Julie Hines
+Associate Professor of Accounting
+Brian Merritt
+Associate Professor of Business and Accounting
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The accounting major prepares students for careers in managerial, governmental, or certified public accounting positions.
+Geneva’s program offers students the opportunity to define their accounting track towards:
+public (150 total credit hours)
+private accounting (120 credit hours)
+Both tracks offer students instruction from CPA faculty and the potential for internships in their related areas of interest. The public track is designed to meet the requirements of the State Board of Accountancy to sit for the CPA examination.
+Accounting graduates are more than equipped to meet today’s demand for well-prepared and ethical accountants who are able to function in the business world.
+The Accounting program at Geneva College is nationally accredited by the Accreditation Council for Business Schools and Programs (ACBSP).
+ACBSP Outcomes Information (.pdf)
+The learning objectives for accounting majors are:
+Students should be able to demonstrate conceptual knowledge of the various functional areas of business.
+Students should be able to carry out problem analysis, synthesis, and evaluation utilizing the appropriate techniques, technical applications, and principles to develop business plans and solutions.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+135K
+accountant and auditor openings are expected each year from 2020 to 2030 (U.S. BLS).
+$77,200
+is the average salary for an accountant (U.S. Bureau of Labor Statistics).
+100%
+of job-seeking Accounting graduates in the last 4 years are employed.
+“We learned about how Christian principles apply to business, and we are being trained how to handle real-world situations with a Christian worldview. People in business often get a bad reputation regarding their character, but learning about business in this way allows for us to be a light in this field. We are learning that business is good, and there is a biblical way to approach it.”
+- Daniela, Accounting graduate
+Be prepared for careers such as...
+Financial Analyst
+Accountant
+Investment Advisor
+Auditor
+Forensic Accountant
+Further your impact...
+Work with esteemed firms like Ernst & Young, PwC, Baker Tilly, Grossman Yanak & Ford, and Holsinger
+Earn your CPA and work in either public or private accounting
+Tell Me More
+Discover more about our
+Accounting
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Business Administration
+BSBA
+Major • Minor
+Finance
+BS
+Major • Minor
+Business Scholars 3+1
+BSBA
+MBA
+Major
+end Related Programs
+Featured Stories
+Accounting
+Featured Stories
+Noah Asche: Strengthening the Trades Through Education
+Noah Asche ‘28 balances full-time undergraduate studies with his home improvement business. Though he didn't initially plan to attend college, an impromptu visit to Geneva changed his mind.
+The Sky’s the Limit for a Career in Finance
+Are you interested in Finance, but unsure what career possibilities are available? Here are some career paths you may or may not have considered.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

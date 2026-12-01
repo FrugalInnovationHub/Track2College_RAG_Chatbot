@@ -1,0 +1,346 @@
+Online Bachelor's Degree:
+Cybersecurity Technology
+Bachelor of Science
+DEGREE AT A GLANCE
+120 credits
+Transfer up to 90 credits
+All courses available online
+Select hybrid courses available
+TUITION RATES
+$337 per credit (in-state)
+$499 per credit (out-of-state)
+$250 per credit (military)
+Other fees
+may apply
+Apply Now
+Next Session Starts
+January 6
+Build career-focused computing skills and ensure the digital safety of your organization with an online bachelor’s degree in cybersecurity technology from University of Maryland Global Campus. Connect and network with similar-minded peers and learn from highly regarded
+faculty members
+who are experts in the field. Save time and money on your cybersecurity degree thanks to our variety of
+scholarship opportunities
+and our
+generous transfer credit policy
+. Why wait? Take the first step and apply today!
+Build Knowledge in Information Technology, Information Security, Network Security, & More
+This program is a great fit for students looking to advance in their careers and earn a market-tested credential in the cybersecurity field. This innovative and dynamic online program is designed to help you take a well-rounded approach and learn the principles, procedures, and technologies needed to secure an organization. You will familiarize yourself with the basics of IT and computer networks while also learning the latest troubleshooting, ethical hacking, and monitoring strategies. Our cybersecurity technology courses are taught by full-time cybersecurity professionals who bring their practical knowledge and skillsets to the classroom with them.
+Here are a few benefits of this online cybersecurity degree program:
+Take courses that may help prepare you for several important cybersecurity certifications, including CompTIA A+, (ISC)2 Certified Information Systems Security Professional (CISSP), and Microsoft 365 Certified: Enterprise Administrator Expert.
+Join one of our cyber- or IT-focused
+student organizations
+like the computing club or Upsilon Pi Epsilon (the international
+honor society
+for computing and IT).
+Try out for the award-winning
+Cybersecurity Competition Team
+to gain hands-on experience and hone your skills in the Virtual Security Lab and nationwide competitions.
+See Courses & Program Info
+View a complete list of courses, relevant certifications, program-specific requirements, technology-related recommendations, and more.
+View Cyber Tech Program Courses
+This program requires a total of
+120 credits
+.
+42 Required Major Credits
+: Review the required major courses outlined below or
+view the recommended course sequence
+to progress through this program.
+41 General Education Credits
+: Review the options available to fulfill the 41 credits of
+general education coursework
+requirements for bachelor's degrees.
+37 Elective Credits
+: Review the
+course catalog
+or
+Schedule of Classes
+to help you select elective courses.
+Required Major Courses
+Introduction to Programming in Python
+(3 Credits, CMSC 105)
+Fundamentals of Networking
+(3 Credits, CMIT 265)
+Introduction to Linux
+(3 Credits, CMIT 291)
+Network Security
+(3 Credits, CMIT 320)
+Ethical Hacking
+(3 Credits, CMIT 321)
+Cloud Technologies
+(3 Credits, CMIT 326)
+Artificial Intelligence Security
+(3 Credits, CMIT 360)
+Microsoft 365 Endpoint Administration
+(3 Credits, CMIT 380)
+Cybersecurity for Leaders and Managers
+(3 Credits, CSIA 300)
+Required Major Electives
+Any four upper-level courses (12 credits) from ARIN, CMIT, CMSC, CSIA, or CYOP disciplines, provided prerequisites are met.
+Capstone Course
+Cybersecurity Technology Capstone
+(3 Credits, CMIT 495)
+Prepare for Industry Certification Exams
+Courses in this program are designed to provide you with the knowledge you need to take the valuable industry certification exams, which can help you increase your marketability. See how the courses below align to specific industry exams.
+If you pass one of the listed certification exams while completing the corresponding course, you may be eligible to use your certification in place of a final exam. Contact your instructor before pursuing the certification to discuss if this option is worth considering.
+Industry Certification
+Course(s)
+Industry Certification
+AWS Certified Cloud Practitioner—Foundational
+Course(s)
+Cloud Technologies
+(3 Credits, CMIT 326)
+Industry Certification
+AWS Certified Solutions Architect—Associate
+Course(s)
+Mastering the AWS Cloud
+(3 Credits, CMIT 426)
+Industry Certification
+CERT Computer Security Incident Handler (CSIH)
+Course(s)
+Network Forensics
+(3 Credits, CMIT 460)
+Industry Certification
+Cisco Certified Network Associate (CCNAv70)
+Course(s)
+Switching, Routing, and Wireless Essentials
+(3 Credits, CMIT 351),
+Enterprise Networking, Security, and Automation
+(3 Credits, CMIT 352)
+Industry Certification
+Cisco Certified Network Professional (CCNP-ENARSI)
+Course(s)
+Implementing Cisco Enterprise Advance Routing and Services
+(3 Credits, CMIT 456)
+Industry Certification
+Cisco Certified Network Professional (CCNP-ENCOR)
+Course(s)
+Implementing and Operating Cisco Enterprise Network Core Technologies
+(3 Credits, CMIT 455)
+Industry Certification
+CompTIA A+
+Course(s)
+Fundamentals of Computer Troubleshooting
+(3 Credits, CMIT 202)
+Industry Certification
+CompTIA Cloud+
+Course(s)
+Cloud Technologies
+(3 Credits, CMIT 326)
+Industry Certification
+CompTIA Cybersecurity Analyst (CySA+)
+Course(s)
+Threat Management and Vulnerability Assessment
+(3 Credits, CMIT 421)
+Industry Certification
+CompTIA Linux+ and LPIC-1
+Course(s)
+Introduction to Linux
+(3 Credits, CMIT 291)
+Industry Certification
+CompTIA Network+
+Course(s)
+Fundamentals of Networking
+(3 Credits, CMIT 265)
+Industry Certification
+CompTIA PenTest+
+Course(s)
+Penetration Testing and Cyber Red Teaming
+(3 Credits, CMIT 386)
+Industry Certification
+CompTIA Security+
+Course(s)
+Network Security
+(3 Credits, CMIT 320)
+Industry Certification
+CompTIA SecurityX
+Course(s)
+Industry Certification
+EC-Council Certified Ethical Hacker (CEH)
+Course(s)
+Ethical Hacking
+(3 Credits, CMIT 321)
+Industry Certification
+(ISC)2 Certified Cloud Security Professional (CCSP)
+Course(s)
+Security in the Cloud
+(3 Credits, CMIT 436)
+Industry Certification
+ISFCE Certified Computer Examiner (CCE)
+Course(s)
+Digital Forensics Analysis and Application
+(3 Credits, CMIT 424)
+Industry Certification
+Microsoft 365 Certified: Enterprise Administrator Expert
+Course(s)
+Microsoft 365 Enterprise Administration
+(3 Credits, CMIT 382), CMIT 422
+Industry Certification
+Microsoft 365 Certified: Endpoint Administrator Associate
+Course(s)
+Microsoft 365 Endpoint Administration
+(3 Credits, CMIT 380),
+Managing Security on Modern Microsoft Desktops
+(3 Credits, CMIT 420)
+Industry Certification
+Microsoft Certified: Azure Fundamentals
+Course(s)
+Review Technology Requirements
+For some of the upper-level cybersecurity and IT courses in this program, you will need equipment that meets the following specifications. Courses in
+graphics- or computing-intensive disciplines
+may require a higher processing speed, more RAM, and/or better screen resolution.
+Hardware Requirements
+CPU: Intel core i-5, AMD Ryzen 5, or Apple M1 or higher
+Cores: 4 cores or higher
+Storage: 512 GB or higher
+RAM: 16 GB or higher
+Display/monitor: 13" or higher
+Graphics: 1280×720 (HD) or higher
+Accessories: Keyboard, mouse/trackpad, camera, microphone and speakers
+Ports: USB-C, HDMI
+High-speed Internet connection: Ethernet or Wi-Fi
+Operating System
+Choose one of the following:
+Windows 11
+MacOS 15 or higher
+Software Requirements
+Microsoft 365 or equivalent
+Current web browser (Chrome, Firefox, Edge, Safari)
+Antivirus software
+Adobe Acrobat PDF Reader
+Get a Head Start on a Cybersecurity Certificate or Master’s
+Accelerated Pathway
+Through an
+accelerated pathway
+, students who complete this program may be eligible to reduce their total coursework for a master's degree or graduate certificate in cybersecurity management and policy; cybersecurity technology; or digital forensics and cyber investigation.
+Search Course Catalog
+These requirements are for students who enroll in the
+2026–2027 academic year
+. For prior year requirements, visit our catalog archive.
+Read the Catalog
+Bachelor’s Degree Requirements
+In addition to the specific course requirements outlined on each bachelor’s degree webpage, UMGC maintains certain requirements for all bachelor’s degrees.
+See Degree Requirements
+Develop Career-Ready Skills in Cybersecurity Technology
+Graduates of this cybersecurity program may be able to develop crucial, in-demand skills that are important in cybersecurity jobs. In our hands-on courses, you may gain experience in penetration testing, ethical hacking, systems engineering, cloud computing, packet analysis, system administration, information security, network security, and more.  Our program directors refresh and update the curriculum regularly, with a focus on helping students achieve the following:
+Secure Systems
+Design, implement, and secure cyber systems and environments.
+Apply Principles
+Apply core cybersecurity principles to networking and secure systems.
+Assess Risk
+Assess, manage, and mitigate organizational cyber risk.
+Leverage AI
+Leverage AI and emerging technologies in cyber practice.
+Build Expertise
+Demonstrate competencies aligned with cybersecurity industry certifications.
+Apply Strategy
+Apply business, strategic, and operational analysis in cybersecurity contexts.
+Demonstrate Ethics
+Demonstrate ethical, legal, and professional responsibility in cyber practice.
+Identify threats
+Identify vulnerabilities through controlled exploitation and troubleshooting.
+Unlock Your Career Potential
+This degree program is designed for mid-level professionals hoping to advance their careers in a high demand industry. A cybersecurity degree may help you qualify for cybersecurity jobs such as security engineer, systems administrator, solutions architect, Linux systems administrator, information security analyst, information systems manager, cybersecurity analyst, cybersecurity engineer, and more.
+Arteen I., Gaithersburg, MD
+500K+
+Job Openings
+Total job openings for cybersecurity-related positions is currently about 514,000.
+Source: CyberSeek | “Cybersecurity Supply/Demand Heat Map” | Last Reviewed: April 1, 2026
+50%+
+Intend to Hire
+More than 50 percent of companies are considering new hires in cybersecurity, according to a recent CompTIA research report.
+Source: CompTIA | "State of Cybersecurity 2025" | October 18, 2024
+$1T
+Cybercrime Cost
+The cost of damages resulting from cybercrime is set to reach $1 trillion per month by 2031.
+Source: Cybersecurity Ventures | “Cybercrime Will Cost The World $1 Trillion USD Per Month By 2031” | January 31, 2025
+Practice Real-World Skills in Your Cybersecurity Technology Courses
+Throughout your curriculum, your instructors will assign hands-on coursework that will help you prioritize real-world skills and experience. In past courses, students have been able to complete the following course projects:
+Design a “subnet” to protect an organization from network attacks.
+Simulate an SQL injection on a website for an organization.
+Simulate a penetration test on a corporate network.
+Explore UMGC Cybersecurity Insights
+Gain insight from our faculty and staff and delve deeper into a range of topics, including hands-on projects; information security, cyber attacks, and incident response; cybersecurity salaries and career paths; cloud-based learning; and more.
+In the Media: Cyber Roundup
+UMGC presents a roundup of cyber-related articles.
+Thinking Like a Hacker
+Explore how thinking like a hacker improves security.
+What to Consider When Choosing a Cybersecurity Degree Program
+Read tips on how to choose a cybersecurity degree program.
+Mission to MARS
+UMGC launches the Multi-Dimensional Applied Relevant System (MARS) virtual learning environment.
+Previous
+Next
+You might be interested in similar programs
+Compare All Programs
+Current Program
+Cybersecurity Technology
+Bachelor of Science
+Computer Science
+Bachelor of Science
+Cybersecurity Management & Policy
+Master of Science
+Compare All Programs
+The degree that I have from UMGC has opened up several doors to potentially do a lateral move and change within my organization with computer networks and with cybersecurity.
+Brian O., BS in Computer Networks and Cybersecurity (left), and
+Karla O., BS in Investigative Forensics (right), Collinsville, IL
+With my UMGC cybersecurity degree, I will be able to move forward in my career and get a promotion.
+Marc S., Fairborn, OH
+BS in Cybersecurity Technology
+Previous
+Next
+FAQs
+Get answers to questions that current and prospective students are asking about program admission, credibility, student organizations, and more.
+What is an online bachelor’s degree in cybersecurity technology?
+This 120-credit online cybersecurity bachelor's can teach you the operational procedures and technologies to design, implement, administer, secure, and troubleshoot corporate networks while applying cybersecurity principles operationally. This cybersecurity degree may be worth the commitment for additional reasons, as it may help prepare you for several cybersecurity certification exams and boost your marketability on your cyber career path. Potential cybersecurity job titles include security engineer, systems administrator, solutions architect, Linux systems administrator, information security analyst, information systems manager, cybersecurity analyst, cybersecurity engineer, and more.
+How long does it take to get an online bachelor's degree in cybersecurity technology?
+In this 120-credit degree program, courses are offered year-round.
+Your program completion time
+will depend on several factors, including your goals, how many
+transfer credits
+you have, your course load each semester, and whether you are able to benefit from one or more of our
+fast paths to credit
+, including
+credit for prior learning
+and
+credit for military education and training
+.
+How much does an online bachelor’s degree in cybersecurity technology cost?
+At UMGC, we're proud to offer competitive, affordable tuition to students who want to earn a cybersecurity bachelor’s that is worth their time. We offer
+scholarships for those who qualify
+, an
+interest-free monthly payment plan
+, and
+no-cost digital materials
+instead of most textbooks to help make your program even more affordable. You can see our affordable tuition, including a low in-state rate for Maryland residents and a reduced tuition rate for military servicemembers and their spouses and dependent children, at the top of this page.
+What background do I need to get an online bachelor’s in cybersecurity technology?
+You do not need any security-related or computing-based background or experience in cybersecurity to apply for and graduate from this program. As long as you meet our
+undergraduate admission requirements
+, you can enroll in this program.
+What student organizations are available to cybersecurity technology students?
+IEEE Student Chapter at UMGC (Technology & Computing)
+The Institute of Electrical and Electronics Engineers (IEEE)-UMGC student chapter provides members with experience and growth opportunities in the field of technology and computer science through various events such as seminars and competitions. In addition, this chapter also provides networking assistance to students by connecting them with professionals in various fields.
+Current students can
+obtain an IEEE membership
+if they are enrolled at least half-time at UMGC in a program of study in an IEEE-designated field. The designated fields (as defined by IEEE) are engineering; computer sciences and information technology; physical sciences; biological and medical sciences; mathematics; technical communications; education; management; and law and policy.
+The group also has an
+IEEE Student Branch at UMGC CareerQuest group
+that is open to any student, alumnus, staff member, or faculty member who is interested in supporting the chapter or attending chapter events.
+Please email
+ieee@umgc.edu
+for more information.
+Cyber Competition Team
+The Cyber Competition Team represents UMGC at various cybersecurity events and tournaments nationwide. Being a member of the team gives students an opportunity to develop their cybersecurity skills and network with other students. The team is open to undergraduate and graduate students and alumni through a tryout process. Email
+jesse.varsalone@umgc.edu
+or visit the
+team webpage
+to learn more.
+Upsilon Pi Epsilon (Computing & Technology Disciplines)
+Upsilon Pi Epsilon, the international honor society for the computing and IT disciplines, is designed to promote the computing and information sciences and to encourage the enhancement of knowledge in the field. Upsilon Pi Epsilon is open to both undergraduate and graduate students who are pursuing a degree in the computing and information science disciplines. Membership is by invitation only.
+Undergraduate membership is open to students majoring in one of the computing disciplines. Students must have completed at least 45 credit hours towards their degree, including 30 or more credits at UMGC in courses assessed using the standard letter grading system (A–F), and at least 15 credits from information technology and computer science courses. Students need to have a cumulative GPA of a 3.5 or higher and a GPA of 3.5 or higher in all coursework taken from the information technology and computer science courses.
+Graduate student membership is open to students pursuing one of the following degrees: MS in cloud computing systems, cyber operations, cybersecurity management & policy, cybersecurity technology, data analytics, digital forensics & cyber investigation, or information technology (with a concentration in software engineering or systems engineering). To qualify for graduate-level membership, you must have completed at least 50% of credits at UMGC toward your degree, with a cumulative GPA of 3.5 or higher.
+For more information, please email
+upe@umgc.edu
+.
+Women in Cybersecurity (WiCyS)
+The Women in Cybersecurity (WiCyS) Student Chapter at University of Maryland Global Campus aims to build a community within UMGC that promotes women’s education, participation, and leadership in the field of cybersecurity. It is available to graduate or undergraduate students, alumni, faculty, and staff members. Interested students and alumni are invited to join the
+Women in Cybersecurity (WiCyS) group on CareerQuest
+.

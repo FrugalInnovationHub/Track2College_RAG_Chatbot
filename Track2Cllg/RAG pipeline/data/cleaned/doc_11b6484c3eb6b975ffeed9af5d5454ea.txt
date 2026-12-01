@@ -1,0 +1,249 @@
+Visit
+Virtual Tour
+Apply
+Accepted Students
+Orientation
+Directory
+Resources
+A-Z Index
+Blackboard
+Hawkmail
+Library
+Information Technology Services
+my.newpaltz.edu
+People Finder
+Office 365
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Skip To Main Content
+MAIN NAV
+OFFICE TITLE
+Office of
+Admission
+☰
+<li><a class="dropdown-toggle" data-toggle="dropdown" id="admission-dropdown" href="">Admission Info <span class="caret"></span></a>
+ <ul class="dropdown-menu main-nav-dropdown" aria-labelledby="admission-dropdown">
+ <li><a href="index.html">Home</a>
+ </li>
+ 
+ <li><a href="freshmen.html">Freshmen</a>
+ </li>
+ <li><a href="transfer.html">Transfer</a></li>
+ <li><a href="international/">International</a>
+ </li>
+ <li><a href="http://www.newpaltz.edu/graduate">Graduate</a>
+ </li>
+ <li><a href="readmission.html">Readmission</a>
+ </li>
+ <li><a href="https://www.newpaltz.edu/veterans/">Veterans &amp; Military</a>
+ </li>
+ <li><a href="https://lookbook.newpaltz.edu/suny-new-paltz-lookbook.html">Viewbook</a></li>
+ </ul>
+ </li>
+Undergraduate Admission
+Freshmen
+Transfer
+Readmission
+Merit-Based Scholarships
+Graduate
+International
+Financial Aid
+Tuition & Fees
+Majors & Minors
+Visit
+<li><a class="dropdown-toggle" data-toggle="dropdown" id="campuslife-dropdown" href="">Visit <span class="caret"></span></a>
+ <ul class="dropdown-menu main-nav-dropdown" aria-labelledby="admission-dropdown">
+ <li><a href="https://www.newpaltz.edu/admissions/visit.html">Campus Tours</a>
+ </li>
+ <li><a href="https://www.newpaltz.edu/map">Campus Map</a>
+ </li>
+ <li><a href="https://www.youvisit.com/#/vte/?data-platform=v&data-inst=59932&">Virtual Tour</a></li>
+ </ul>
+ </li>
+Contact Us
+NP ALERT
+<div class="notification-alert alert-message" style="border-top: 1px solid #efefef;">
+ <div class="notification-alert-content">
+ 
+ <p><a href="https://newpaltz.edu/admissions/message-from-dean-of-undergraduate-admission/">A Letter from our Associate Dean of Undergraduate Admission</a></p>
+ </div>
+ </div>
+TOP IMAGE
+Open House Image 2022
+<a href="https://admissions.newpaltz.edu/register/openhouse2022"><img src="/media/home-page/Open House Fall 22homepage.png" alt="Fall Open House - Oct. 29, 2022" style="width : 1650px; height : 642px; " /></a>
+BUTTONS
+Visit
+Apply
+Request Info
+BUTTONS
+TIME TO APPLY
+<p>&nbsp;</p>
+ <p>&nbsp;</p>
+ <div class="container">
+ <div class="full-image">
+ <img src="https://www.newpaltz.edu/images/time-to-apply.png" style="width:100%; height:auto;"><br>
+ <p>&nbsp;</p>
+ <p>&nbsp;</p>
+ <div class="container-content-header">
+ <div align=center>
+ <h2>Two Options to Choose From:</h2> 
+ </div>
+ </div>
+ <div align=center>
+ <div class="group" style="width:40%;">
+ <a href="https://www.suny.edu/applysuny/" target="_blank">SUNY Application</a>
+ </div>
+ <div class="group" style="width:40%;">
+ <a href="https://www.commonapp.org/" target="_blank">Common Application</a>
+ </div>
+ </div>
+ </div>
+ </div>
+TIME TO APPLY
+COME AS YOU ARE
+Come As You Are
+New Paltz embraces its culture as a community where talented and independent-minded people foster openness, diversity, artistry, and creativity. You have a place here.
+<a href="come-as-you-are">Learn more about our community</a>
+Anadi
+Sarkar
+Business Management
+My Story
+Gabriel
+Blanco
+Sociology
+My Story
+Jasmine
+Guerrero
+Pena
+Psychology
+My Story
+Madisson
+Yauchler
+Digital Media Management
+My Story
+Taheemuddin
+Ahmed
+Electrical Engineering
+My Story
+SECONDARY NAV
+Request Information
+Questions about applying or checking the status of your application
+Course Equivalencies
+View the College, AP, IB, CLEP Course Equivalency Database
+Visit Our Campus
+The best way to see what we're really all about is to come for a visit
+Financial Aid
+See what financing opportunities may be available to you
+Tuition & Fees
+Learn more about tuition, fees, room, board and other tuition-related charges
+Programs of Study
+Learn about Majors & Minors and more
+Meet Our Ambassadors
+Meet the official tour guides of the Office of Undergraduate Admission
+Guidance Counselors
+Learn more about our admissions requirements and academics
+GROUP NAV
+Take a Deep Breath...
+and Begin
+Let's face it: The college search process can be overwhelming. We are here to help you! By navigating our website, coming to campus for a walking
+tour
+, or simply contacting us to ask a question, we will provide you with the tools to succeed here at New Paltz.
+Select an option for more information
+Freshmen
+Transfers
+International
+Graduate
+Veterans & Military
+Readmission
+High School Students
+MAP
+In the heart of the Hudson River Valley...
+New Paltz is a dynamic community in a stunning natural setting, surrounded by history and culture. The Hudson Valley, from New York City to Albany, affords students a vibrant and dynamic laboratory to use for research, investigation, appreciation, and enjoyment.
+Explore the interactive map
+?xml version="1.0" encoding="utf-8"?
+SVG
+Learn More About the Alumna Who Designed This Map
+DID YOU KNOW
+Did You Know?
+New Paltz always strives for greatness. Our award-winning faculty, staff and students create an inclusive and challenging environment for learning. Having options to try different things is important in the College you choose... and we have those options here.
+View all of our latest rankings
+14
+residence halls
+#1
+in SUNY applications
+200+
+student organizations
+15:1
+student to faculty ratio
+95%
+classes with less than 30 students
+100
+undergraduate programs
+POINTS OF PRIDE
+WRAPPER FOR SLIDES
+The SUNY New Paltz department of digital media and journalism annually hosts Pulitzer Prize-winning journalists and best-selling authors to teach classes through the James A. Ottaway Sr. Visiting Professorship.
+The Hudson Valley Advanced Manufacturing Center at SUNY New Paltz draws on unique collaborations between art and engineering experts to provide digital design and fabrication expertise to over 50 regional businesses and entrepreneurs.
+The SUNY New Paltz Political Science and International Relations department is home to the SUNY Global Engagement Program, which provides students with the opportunity to immerse themselves in the extensive global affairs conducted in New York City.
+Notable alumni of the SUNY New Paltz Department of Theatre Arts include noted actors John Turturro, Michael Badalucco and Joan Chen.
+The Samuel Dorsky Museum of Art at SUNY New Paltz is the only museum in the region with a special focus on the art and artists of the Hudson Valley; each December and May it showcases the work of BFA and MFA student artists.
+20 percent of SUNY New Paltz students graduated with credit-bearing study abroad experience in 2014, exceeding the national average of 9.5 percent.
+The School of Business at SUNY New Paltz is an accredited member of the Association to Advance Collegiate Schools of Business (AACSB), a distinction reserved for just the top 5 percent of business schools worldwide.
+For every year since 2011, The Princeton Review’s “Guide to 311 Green Colleges” has applauded SUNY New Paltz’s commitment to sustainability and green issues.
+Left and right controls
+Previous
+Next
+SUNY New Paltz again named one of nation’s greenest colleges
+Beyond rankings: SUNY New Paltz named a College of Distinction
+New Paltz earns spot on Kiplinger’s “Best College Values” list
+U.S. News & World Report ranks SUNY New Paltz among Northeast’s best
+SUNY New Paltz in top three percent of all U.S. colleges in Social Mobility Index
+NPSOCIAL
+Follow our Instagram Account
+#NPSocial
+- CTA BUTTON ROW -
+Visit
+Request Info
+Apply
+FOOTER
+SUNY New Paltz
+1 Hawk Drive
+New Paltz, NY 12561
+845-257-SUNY (7869)
+877-MY-NP-411 (toll free)
+College of Liberal Arts & Sciences
+School of Business
+School of Education
+School of Fine & Performing Arts
+School of Science & Engineering
+Graduate, Professional & Interdisciplinary Studies
+International Programs
+A-Z Listing
+Academic Calendar
+Alumni Relations
+Apply
+Bias Reporting Form
+Construction Update
+Diversity, Equity and Inclusion
+Directory
+Events
+Emergency Cancellations and Delays Policy
+Emergency Response Plan
+Employment
+Financial Aid
+Foundation & Support
+Free Speech: Your Rights and Responsibilities
+Information Technology Services
+Maps, Directions & Parking
+Office Hours & Availability
+Privacy Policy
+Site Map
+Report an Accessibility Issue
+TerminalFour Login
+University Police
+Visit Us
+ADMISSIONS JS
+ANIMATIONS
+YOUVISIT
+TAGBOARD
+Ping Data
+Chatbot

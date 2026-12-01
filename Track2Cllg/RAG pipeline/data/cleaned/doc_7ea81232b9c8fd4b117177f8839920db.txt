@@ -1,0 +1,5 @@
+From the nation’s power grid to the microchips inside our cell phones, design, develop, test, and innovate electrical systems that keep the world running.
+The unique curriculum of our programs put an emphasis on computer science while allowing room for elective courses in UTulsa’s reputable humanities-based programs. You will have access to cutting-edge research facilities and join a thriving community of faculty and peers in groundbreaking research.
+Our department is home to a number of distinguished faculty members with specialties in groundbreaking fields, including intelligent systems, renewable energy, robotics, embedded systems, VLSI design, power engineering, optical sensors and processing, numerical methods in electromagnetics, and autonomous vehicle and navigation.
+.entry-content
+.entry-footer

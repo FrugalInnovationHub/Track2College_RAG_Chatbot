@@ -1,0 +1,74 @@
+MAIN CONTENT
+LEFT COLUMN OR FULL WIDTH CONTENT
+DEPARTMENTAL SLIDER
+INDIVIDUAL PAGE TITLE
+Admissions
+PAGE BLURB
+ABOVE DEFAULT SYSTEM REGIONS
+DEFAULT SYSTEM REGION
+Email:
+admissions@mga.edu
+Phone:
+478.471.2725
+MGA APPLICATION
+Ready to apply for admission to MGA?
+Select the category that best describes you on the right-side navigation menu and
+review
+all required admission criteria and documents. If you have questions, contact any of our knowledgeable
+recruiters
+or Admission staff members who will be happy to answer your questions.
+As an applicant, you are encouraged to apply as early as possible for the term in which you plan to enroll. To be considered for admission, an application should be submitted at least thirty days prior to the beginning of the semester for which admission is sought.
+Need Assistance Paying for College?
+You do not have to wait to be accepted to the college to start the
+financial aid
+process. Learn more about Financial Aid and apply for federal financial aid as soon as possible as it can take four to six weeks for processing.
+Already Applied?
+Have you already applied? If so, you are well on your way to becoming a Knight! The Admissions office may need additional items to complete your file. You can
+review your status
+and find other important information here.
+MGA Viewbook
+Undergraduate Viewbook
+Graduate School Viewbook
+Visit
+Middle Georgia State University hosts a variety of opportunities to visit our campuses.
+VISIT
+Middle Georgia State University employees shall comply with program integrity requirements issued by the Department of Defense, including but not limited to those contained in 34 CFR 668.71 - 668.75 & 668.14. Specifically, university employees shall comply with restrictions on fraudulent and aggressive recruitment of
+military students
+including, but not limited to, providing compensation to individuals for securing military enrollments or engaging in high-pressure recruitment tactics.
+BELOW DEFAULT SYSTEM REGIONS
+Version: 1.61.7663
+https://mga.studentadvisor.ai/virtualadvisor
+This file gets pushed up to blob storage. Making changes here will cause blob storage to be updated with the each deploy.
+RIGHT SIDE NAVIGATION AND DEPARTMENT CONTACT
+RIGHT SIDE NAVIGATION
+Admissions
+Campus Tour
+Meet Your Recruiter & Information Sessions
+New Students
+Traditional Freshmen
+Transfer Students
+High School Students/Dual Enrollment
+Transient Students
+Adult Learners
+International Students
+Lawful Presence Verification
+English Proficiency
+Former Students
+Application Steps
+After Applying
+Tuition
+Out-of-State Tuition Waivers
+Tuition Waivers for Students 62 or Older
+Resources
+Documents & Forms
+DEPARTMENT CONTACT
+Office of Admissions
+Peyton T. Anderson Enrollment Center
+100 University Parkway
+Macon, GA 31206
+admissions@mga.edu
+Phone: 478.471.2725
+UNDER MENU REGIONS
+BOTTOM FULL WIDTH REGIONS
+END MAIN CONTENT
+FOOTER

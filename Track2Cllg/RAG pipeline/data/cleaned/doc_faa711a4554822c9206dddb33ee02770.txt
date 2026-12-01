@@ -1,0 +1,49 @@
+Apply to Southern Nazarene University
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+Traditional Students & High School Concurrent Students
+If you are a high school student, a recent high school graduate, a concurrent student, or considering transferring to SNU's daytime, on-campus classes, this is the application for you!
+Apply Now
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Accelerated Associate and Bachelor's Degrees for Adults
+If you're looking for an accelerated Associate's or Bachelor's program that accepts transfer credits, gives credit for life experience, and is available online or in the evenings, this is the application for you!
+Apply Now
+end widget-span
+end row
+end row-wrapper
+end widget-span
+Master's and Doctorate Degrees
+If you're ready to earn your Master's or Doctorate with flexible online or in-person options, expert faculty, and career-focused coursework, this is the application for you!
+Apply Now
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span
+end row
+end row-wrapper
+end widget-span

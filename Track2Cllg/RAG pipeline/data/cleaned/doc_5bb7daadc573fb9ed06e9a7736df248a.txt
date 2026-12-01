@@ -1,0 +1,176 @@
+OU Search Ignore Start Here
+×
+Apply
+//
+Careers at Cobleskill
+//
+Report a Concern
+OU Search Ignore End Here
+Primary Content Begins
+1. HERO ─────────────────────────────────────────────
+Admission & Aid · SUNY Cobleskill Ag & Tech
+Applied Learning
+Career Ready.
+902 acres. 50+ programs. Affordable SUNY tuition. We'll help you find your path from
+ first inquiry to first day of class.
+Apply Now
+Visit Campus
+Request Info
+26
+States Represented
+16:1
+Student to Faculty
+50+
+Programs
+$7K
+Avg. In-State Tuition
+902
+Acre Campus
+2. STUDENT PATHWAYS ────────────────────────────────
+Find Your Path
+Where Do You Start?
+Every student's journey is different. Choose your path below for information tailored
+ to you.
+First-Year Students
+High School Senior
+Transfer Students
+Coming from Another College
+International Students
+Studying from Abroad
+Returning Students
+Coming Back to Cobleskill
+Returning Students
+Been away and ready to finish what you started? Find out what readmission requires
+ and how to pick your degree back up.
+Readmission Info
+More Ways to Enroll
+Military & Veterans
+EOP Students
+College in High School
+Part-Time Students
+Also See
+AmeriCorps Service Members
+Credit for Prior Learning
+Non-Matriculated Students
+Just Looking to Take a Course? (IRV)
+3. WHY COBLESKILL ──────────────────────────────────
+By the Numbers
+Why Cobleskill?
+The outcomes speak for themselves. Here's what students get when they choose Cobleskill.
+#1
+Ag & Tech in SUNY
+The only SUNY campus built from the ground up around agricultural and technology education,
+ a unique identity, not an afterthought.
+26
+States Represented
+Students come to Cobleskill from 26 states and abroad, a campus community that's small
+ but not local.
+16:1
+Student-to-Faculty Ratio
+Small classes mean faculty know your name. You'll get hands-on mentorship, not lecture-hall
+ anonymity.
+50+
+Career-Ready Programs
+From associate to bachelor's degrees across agriculture, technology, business, and
+ the natural sciences: real programs for real careers.
+902
+Acre Working Campus
+Your classroom is a 200-cow dairy, a fish hatchery, a student bistro, and 14 greenhouses.
+ This is where learning becomes doing.
+19
+NCAA Division III Teams
+Compete as a student-athlete without sacrificing academics. D-III means you play because
+ you love the game.
+4. HOW TO APPLY ────────────────────────────────────
+Simple Process
+How to Apply
+Four straightforward steps to becoming a Fighting Tiger.
+Explore Programs
+Browse our 50+ career-ready programs spanning agriculture, technology, natural resources,
+ business, culinary, and more.
+Browse All Programs →
+Submit Your Application
+We accept the
+SUNY Application
+and the
+Common Application
+. Rolling admissions. Apply any time.
+Start Your Application →
+Review Financial Aid
+Complete your FAFSA, explore scholarships, and connect with our Financial Aid office
+ to build your award package.
+Financial Aid Info →
+Confirm & Register
+Accept your offer, pay your enrollment deposit, register for orientation, and secure
+ your housing. Your seat is saved.
+Accepted Student Checklist →
+5. PAYING FOR COLLEGE ──────────────────────────────
+Tuition & Financial Aid
+A SUNY Education Is Within Reach.
+As a SUNY institution, Cobleskill offers some of the most affordable tuition in New
+ York State. And with scholarships, grants, work-study, and institutional aid, most
+ students pay far less than the sticker price.
+Financial Aid Overview
+Scholarships & Grants
+Loans & Work-Study
+GI Bill & Military Benefits
+Tuition & Fees
+Talk to Financial Aid
+2026–2027 Costs
+Tuition at a Glance
+These are published rates. Your actual cost after aid is typically much lower. Contact
+ our Financial Aid office for a personalized estimate.
+Student Type
+Tuition + Fees
+New York State Resident
+$8,768/yr
+Out-of-State
+$19,098/yr
+Room & Board (on-campus)
+$17,962/yr
+Figures are estimates and subject to change. Visit the Financial Aid office for current
+ rates.
+6. MEET YOUR TEAM ──────────────────────────────────
+Real People, Real Answers
+Talk to Someone Who Gets It
+Your admissions counselor is ready to answer questions, big or small, whether you're
+ still deciding or already enrolled.
+Meet Our Counselors
+7. VISIT & CONNECT CTA ─────────────────────────────
+See It for Yourself
+Come Visit. You'll Feel the Difference.
+Nothing beats walking the 902-acre campus, sitting in on a class, and meeting the
+ students and faculty who make Cobleskill unique. Join us for an open house or schedule
+ a personal visit.
+Schedule a Visit
+Request Info
+Apply Now
+Can't make it to campus?
+Our admissions counselors travel to your area →
+Follow Admissions
+Admissions on Facebook
+Admissions on Instagram
+SUNY Cobleskill on YouTube
+SUNY Cobleskill on TikTok
+8. AWARDS & ACCREDITATION ──────────────────────────
+OU Search Ignore Start Here
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+pamel
+Bootstrap core JavaScript
+ ==================================================
+Placed at the end of the document so the pages load faster
+jQuery (necessary for Bootstrap's JavaScript plugins)
+Include all compiled plugins (below), or include individual files as needed
+Global site tag (gtag.js) - Google Analytics
+OU Search Ignore End Here
+ousearch-students="admissions"
+ousearch-trees="avocado"
+ouc:info uuid="50b1d41a-9417-4950-b30f-8f3c268c6b15"/
+Need help planning for school?
+✕
+Chat with a SUNY Cobleskill Admissions Counselor
+The team is currently away.
+Chat with SUNY Cobleskill
+Search
+v-if

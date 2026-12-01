@@ -1,0 +1,5 @@
+f--field f--image
+Sarah Blackwood
+f--field f--cta-title
+Professor Blackwood’s research interests include US literature, culture, and art, with a focus on the nineteenth-century, visual and popular cultures, and the history of inner life.
+f--field f--description

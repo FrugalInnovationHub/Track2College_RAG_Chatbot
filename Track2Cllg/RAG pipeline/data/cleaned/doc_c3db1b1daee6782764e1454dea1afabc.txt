@@ -1,0 +1,85 @@
+Component: Intro Banner
+Container
+Inner
+Inner > Box
+Inner > Sub Titile
+Your Future Starts at NEC
+End Inner > Sub Titile
+Inner > Titile
+Admissions
+End Inner > Titile
+Inner > Text
+Whether you attend on campus or online, whether you are an undergraduate or graduate student, and no matter which major you choose—there is a place for you at New England College.
+Applications are accepted throughout the year on a “rolling admission” basis. Your application will move into the review process as soon as it is received. There is no application fee, and standardized test scores are not required.
+End Inner > Text
+Footer
+Apply Now
+Visit NEC
+End Footer
+End Inner > Box
+End Inner
+End Container
+Background
+End Background
+END Component: Intro Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+At NEC, you will find more than a college. You will find a community.
+At the heart of this community are civic engagement, diversity, inclusivity, and commitment to student success. Our students come from every background and from all over the world, and they all share the same goal: to create a better life and career through education.
+Reach for your goals with a degree from a trusted college with a reputation for building leaders.
+What kind of student are you?
+Undergraduate On Campus
+Undergraduate Online
+Graduate
+International
+Military
+End Content
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section
+Component: Grid Section
+Container
+Inner
+Inner > Container
+Title
+Explore Admissions
+End Title
+List
+Title Box
+Undergraduate On-Campus
+Learn More
+End Title Box
+Title Box
+Undergraduate Online
+Learn More
+End Title Box
+Title Box
+Graduate
+Learn More
+End Title Box
+Title Box
+International
+Learn More
+End Title Box
+Title Box
+Military
+Learn More
+End Title Box
+End List
+End Inner > Container
+End Inner
+End Container
+END Component: Grid Section

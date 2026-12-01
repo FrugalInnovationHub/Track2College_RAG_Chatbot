@@ -1,0 +1,199 @@
+Online Bachelor's Degree:
+Data Science
+Bachelor of Science
+DEGREE AT A GLANCE
+120 credits
+Transfer up to 90 credits
+All courses available online
+Select hybrid courses available
+TUITION RATES
+$337 per credit (in-state)
+$499 per credit (out-of-state)
+$250 per credit (military)
+Other fees
+may apply
+Apply Now
+Next Session Starts
+January 6
+Acquire key skills in research, analysis, and technology with an online bachelor’s degree in data science from University of Maryland Global Campus. Expand your knowledge base as you take courses in data modeling, machine learning, and artificial intelligence. Study a truly modern curriculum by enrolling in convenient online classes taught by our
+experienced faculty members
+, who bring real-world experience to the classroom. Plus, you’ll save time and money while earning your degree, thanks to UMGC’s
+generous transfer credit policy
+. Ready to move your career forward? Apply today!
+Develop Crucial Skills in Predictive Modeling, Machine Learning, & Data Analysis
+This 120-credit degree program is designed to fill the growing need for highly skilled professionals who can transform raw data into actionable insights and data-driven recommendations for their organizations. As you work through our modern and career-relevant curriculum, you’ll gain hands-on experience with data visualization, predictive modeling, machine learning, natural language processing, and artificial intelligence (AI) integration. You’ll also build predictive models and consider some of the modern ethical issues within data science. In addition to learning data science skills, students who enroll in this program will also acquire crucial skills in mathematics and statistics.
+Here are a few benefits of this online degree program:
+Our modern and career-focused curriculum will allow you to use predictive modeling and machine learning techniques to gain in-depth experience and help solve real problems that today’s (and tomorrow’s) organizations face.
+UMGC students have access to
+lifetime career services
+, so we can help you advance in your profession.
+We offer
+competitive tuition rates
+for Maryland residents, as well as
+discounts for military servicemembers
+and their dependents.
+In your capstone course, you’ll create a peer-reviewed report and presentation focusing on a topic selected from student-affiliated organizations or employers, special government/private agency requests, or other faculty-approved sources in a wide range of domains, such as healthcare, financial services, marketing, sciences, and government.
+See Courses & Program Info
+View a complete list of courses, program-specific requirements, and more.
+View Data Science Courses
+This program requires a total of
+120 credits
+.
+39 Required Major Credits:
+Review the required major courses outlined below or view the
+recommended course sequence
+to progress through this program.
+41 General Education Credits:
+Review the options available to fulfill the 41 credits of
+general education coursework
+requirements for bachelor's degrees.
+40 Elective Credits:
+Review the
+course catalog
+or
+Schedule of Classes
+to help you select elective courses.
+Required Major Courses
+Introduction to Statistics
+(3 Credits, STAT 200)
+Mathematics for Data Science
+(3 Credits, DATA 230)
+Foundations of Data Science
+(3 Credits, DATA 300)
+Cybersecurity for Leaders and Managers
+(3 Credits, CSIA 300)
+Introduction to Data Analytics
+(3 Credits, DATA 320)
+Business Intelligence and Data Management
+(3 Credits, DATA 330)
+Data Visualization
+(3 Credits, DATA 335)
+Foundations of Machine Learning
+(3 Credits, DATA 430)
+Advanced Machine Learning
+(3 Credits, ARIN 440)
+Advanced Data Science
+(3 Credits, DATA 445)
+Data Ethics
+(3 Credits, ARIN 450)
+Artificial Intelligence Solutions
+(3 Credits, ARIN 460)
+Data Science Capstone
+(3 Credits, DATA 495)
+Related Required Courses
+The following required courses may be applied to general education requirements:
+Data Literacy Foundations
+(3 Credits, DATA 200)
+Pre-Calculus
+(3 Credits, MATH 115) or a more advanced MATH course
+Get a Head Start on a Master's Degree
+Accelerated Pathway
+Through an
+accelerated pathway
+, students who complete this program may be eligible to reduce their total coursework for a master's degree in data analytics or graduate certificate in business analytics.
+Prepare for Industry Certification Exams
+This program is designed to help prepare you for the following certification exams:
+AWS Certified Machine Learning
+Microsoft Certified: Power BI Data Analyst Associate
+Tableau Desktop Certified Associate
+Tableau Desktop Specialist
+Search Course Catalog
+These requirements are for students who enroll in the
+2026–2027 academic year
+. For prior year requirements, visit our catalog archive.
+Read the Catalog
+Bachelor’s Degree Requirements
+In addition to the specific course requirements outlined on each bachelor’s degree webpage, UMGC maintains certain requirements for all bachelor’s degrees.
+See Degree Requirements
+Acquire Career-Relevant Skills in Data Science
+As cloud technology, artificial intelligence, and other areas of data collection and retention continue to expand, today's employers are realizing that they’ll need to employ entire teams of data science professionals if they hope to compete in the modern marketplace. The knowledge and skills that you cultivate in UMGC’s data science program are highly valued by employers and translatable to almost any modern industry. This program is designed to help graduates develop key skills in analytics, data science, machine learning, artificial intelligence, business intelligence, data ethics, reinforcement learning, and cybersecurity and data security leadership and decision-making.
+Our program directors refresh and update the curriculum regularly, with a focus on helping students achieve the following:
+Communicate Effectively
+Communicate effectively, orally and in writing, meeting expectations for content, purpose, organization, audience, and format.
+Implement Data Stages
+Implement all stages of data science methodology, including data extraction, data cleaning, data load, and transformation.
+Use Technology
+Execute best practices, using diverse technologies, in data science, business intelligence, machine learning, and artificial intelligence.
+Analyze Issues
+Analyze social, global, and ethical issues and their implications as they relate to the use of existing and emerging data science, machine learning, and AI technologies.
+Evaluate Problems
+Evaluate a business problem or opportunity to determine the extent to which data science can provide a viable solution and translate the business problem into a viable project to meet organizational strategic and operational needs.
+Incorporate Best Practices
+Incorporate data security, data privacy, and risk management best practices in the planning, development, and implementation of data science solutions.
+Deploy Models
+Build and deploy the machine learning process throughout its life cycle in full compliance with best practices for tool evaluation, model selection, and model validation.
+Leverage Analytics
+Leverage big data analytics and AI technology to create solutions for stream analytics, text processing, natural language understanding, AI, and cognitive applications.
+Unlock Your Career Potential
+This online degree program is the perfect fit for mid-career professionals who are looking to advance their careers and play their part in a modern and future-facing industry. The skills you learn in this program are universal and can help you apply for jobs in the public sector, the private sector, or the non-profit sector. Potential job titles include data scientist, data architect, AI application developer, business intelligence manager, and AI engineer.
+34%
+Job Growth
+Employment of data scientists is projected to grow 34 percent from 2024 to 2034, much faster than the average for all occupations.
+Source: U.S. Bureau of Labor Statistics | “Occupational Outlook Handbook” | Last Reviewed: April 1, 2026
+$15T+
+Economic Boost
+AI can boost the world economy by up to $15.7 trillion by 2030, according to Bank of America.
+Source: Business Insider | "Artificial Intelligence is on the Brink of an iPhone Moment" | March 1, 2023
+70%+
+Non-Tech Interest
+More than 70 percent of job seekers' interest in data science roles on Glassdoor has been in fields other than tech.
+Source: Glassdoor | “Data Scientists Are Still the Talk of the Town” | May 16, 2023
+Practice Real-World Skills in Your Data Science Courses
+Throughout your curriculum, your instructors will assign coursework that will help you prioritize real-world skills and experience. In past courses, students have been able to complete the following course projects:
+Build a dashboard for a pharmaceutical management team to understand employee attrition and turnover trends.
+Analyze the ethical and copyright issues involved in image generation by General Adversarial Networks (GANs).
+Build a “data lake” for home credit and lending data, and then create an accurate, explainable classification machine learning model for a financial institution focused on equitable lending.
+Conduct facial analysis and recognition using a deep learning-based visual analysis service.
+Explore UMGC Data Insights
+Gain insight from our faculty and staff and delve deeper into a range of topics, including a general overview of key data terminology, as well as an explanation of how to use data science insights for your fantasy sports teams.
+Using Data Analytics to Make March Basketball Tournaments Less Maddening
+Learn how your tournament bracket can turn your basketball season into a practice in predictive analytics.
+What Are Data Science and Machine Learning?
+Learn more about data science and machine learning.
+A Career in Data Analytics: It’s a Home Run
+Learn about data analytics through a look at Major League Baseball’s Home Run Derby.
+What  Is Data Science and How Do You Get Started?
+Learn what data science is and how to kickstart a career in the field.
+Elena Gortcheva
+Previous
+Next
+You might be interested in similar programs
+Compare All Programs
+Current Program
+Data Science
+Bachelor of Science
+Computer Science
+Bachelor of Science
+Computer Networking & Cybersecurity
+Undergraduate Certificate
+Compare All Programs
+FAQs
+Get answers to questions that current and prospective students are asking about program admission, credibility, cost, and more.
+What is an online bachelor’s degree in data science?
+An online bachelor's degree in data science is a college degree that students can earn online that can help them prepare for a career in data. The online bachelor's in data science at University of Maryland Global Campus is designed to meet the growing need for highly skilled professionals who can transform data into actionable insights. The student taking this 120-credit undergrad program can gain hands-on experience with frequently used analytical tools and methods, manage and manipulate data, create data visualizations, build predictive models using different machine learning techniques, apply artificial intelligence (AI) and natural language processing techniques to gain insights from free text, images, and videos, and make strategic data-driven recommendations that directly impact business outcomes.
+How long does it take to get an online bachelor's degree in data science?
+UMGC's online bachelor's degree in data science is a 120-credit program with courses offered year-round. The
+time it will take you to complete your degree
+will depend on several factors, including your goals, how many
+transfer credits
+you have, your course load each semester, and whether you are able to benefit from one or more of our
+fast paths to credit
+, including
+credit for prior learning
+and
+credit for military education and training
+.
+How much does an online bachelor's degree in data science cost?
+Tuition rates for the online bachelor’s degree in data science from UMGC are very competitive and appear at the top of this page. We offer a low in-state rate for Maryland residents and a reduced tuition rate for military service members and their spouses and dependent children. We also offer
+scholarships for those who qualify
+, an
+interest-free monthly payment plan
+, and
+no-cost digital materials
+in place of most textbooks to help make online bachelor's degrees even more affordable.
+What background do I need to get an online bachelor’s degree in data science?
+You do not need any background or experience in data science to apply for and graduate with an online bachelor’s degree in data science. As long as you meet our
+undergraduate admission requirements
+, you can enroll in this program.
+Are there any certifications needed with the online bachelor’s degree in data science?
+You do not need any prior certifications to enroll in or complete this program.

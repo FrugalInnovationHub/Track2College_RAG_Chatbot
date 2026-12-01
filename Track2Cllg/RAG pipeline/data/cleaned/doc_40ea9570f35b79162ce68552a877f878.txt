@@ -1,0 +1,128 @@
+start: cta component
+content
+Fall 2026 application is open
+To join the freshman class starting August 2026, complete your application today.
+Start an application
+image
+end: cta component
+component description area
+APPLY NOW
+ADMISSIONS ACCOUNT
+FINANCIAL AID
+TUITION & FEES
+VISIT CAMPUS
+start: Panel component
+component description area
+start: content-block component
+College application process by student type
+We're looking forward to welcoming you to our dynamic campus filled with opportunities for all students.
+Freshman
+Enrolling in college for the first time? Schedule a campus visit, review admission requirements and learn how to apply for financial aid.
+Freshman admissions
+Transfer
+Learn how to apply when you're coming to the University of Nevada, Reno from another university or community college.
+Transfer admissions
+International
+Review visa and English language requirements to live and study in Reno-Tahoe at the University of Nevada, Reno.
+International admissions
+Graduate
+Interested in a graduate education at a top Carnegie® research institution? Admissions requirements and deadlines can vary by program.
+Graduate admissions
+Grad Special
+Curious about graduate school but not ready to apply? Enrolling as a graduate special will allow you to take classes before committing to a program.
+Graduate special admissions
+Collegiate Academy
+Complete college classes at your high school through the
+Collegiate Academy
+.
+Collegiate Academy
+School of Medicine
+Starting the journey to becoming a doctor? Learn about the admissions process for the University of Nevada, Reno School of Medicine.
+School of Medicine admissions
+Returning Student
+If you're a student who previously attended the University and are looking to return, we're excited you're considering finishing your academic program with us.
+Returning students admissions
+Military and veterans
+Veteran Services can answer your VA educational benefit and entitlement questions.
+Veteran and Military Admissions
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+start: content-block component
+Common App
+The University is a member of Common App and also accepts applications from first-year students via the
+Common App application
+.
+end: content-block component
+end: Panel component
+start: Panel component
+component description area
+start: content-block component
+Welcome to Nevada
+Join a diverse community from the world and pursue your academic passions to prepare for career success.
+academic majors
+graduate Programs
+Colleges and schools
+end: content-block component
+end: Panel component
+List of links for scholarships, campus tours and admissions counselors
+Find a Scholarship
+Book a Campus Tour
+Speak to a recruiter
+start: Panel component
+component description area
+start: content-block component
+Admissions questions? Contact us.
+end: content-block component
+end: Panel component
+start: people listing component
+"No items found" message container
+Your search returned no results.
+Begin profile summary
+Undergraduate Admissions
+(775) 784-4700
+admissions@unr.edu
+7009
+Graduate Admissions
+(775) 784-6869
+gradadmissions@unr.edu
+7009
+International Admissions
+(775) 784-6874
+oiss@unr.edu
+7009
+Transfer Admissions
+(775) 784-4700
+admissions@unr.edu
+7009
+High School Dual Enrollment
+(775) 784-4700
+admissions@unr.edu
+7009
+UNR Med PA Studies
+(775) 784-4843
+paprogram@med.unr.edu
+7009
+UNR Med
+(775) 784-6063
+OfficeofAdmissions@med.unr.edu
+7009
+Returning Students
+(775) 784-4700
+admissions@unr.edu
+7009
+Military and Veterans
+(775) 682-5935
+veteranservices@unr.edu
+7009
+End profile summary
+Placeholder Start
+component description area
+component title
+Ready to enroll?
+component description
+Apply
+Schedule a visit
+Request information
+Placeholder End

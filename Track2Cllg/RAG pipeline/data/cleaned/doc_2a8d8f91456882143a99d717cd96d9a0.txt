@@ -1,0 +1,994 @@
+Show all breadcrumbs
+Home
+Economics
+The Economics department offers two majors: Economics (ECO) and the STEM-designated Quantitative Economics (QEC). Our students gain the skills and insights that enable them to tackle pressing economic, social, and political issues including Inflation and unemployment, high prices of health care service and limited access to health care, racial and gender disparities, inequality, environment and climate change, economic development, economic growth and finance, and the complexities of the global economy.
+Students develop economic intuition and learn about the suite of tools utilized by economists, including econometric models, data analytics, and experimental designs. Numerous opportunities exist for students to further their economic knowledge on campus by participating in various faculty-run research labs and off campus by taking advantage of a Junior Year Study Abroad program that offers both English-language and foreign-languages options.
+Many of our students pursue economics with career aspirations in diverse fields like banking, finance, business, technology, consulting, and law. Others leverage the intellectual rigor and societal relevance of the field as a springboard for varied careers in nonprofit organizations, policy institutions, government agencies, Federal Reserve Banks, and academia. Moreover, the study of economics extends considerable benefits to non-majors as it serves as an essential aspect of a well-rounded liberal arts education, cultivating informed citizenship, and facilitating enriched decision making.
+Requirements & Courses
+Expand all
+Collapse all
+Economics Learning Goals
+Goals for Majors in Economics
+Understand and synthesize the basic concepts of economics
+Use those economic concepts to solve problems, particularly in the realm of public policy
+Consider different perspectives in the approach to solving problems
+Develop critical thinking
+Conduct independent research
+Develop an ability for abstract reasoning based on tight, clear logic
+Develop quantitative skills for data management and systematic empirical analysis
+Develop a precise writing style
+Develop a facility for effective oral presentation
+The Major
+On This Page
+Economics Major
+Quantitative Economics Major
+Major Requirement Details
+Economics Major
+Requirements
+Ten courses (minimum)
+ECO 150
+and
+ECO 153
+or equivalent
+ECO 220
+or approved equivalent. See Major Requirement Details below.
+​
+ECO 250
+and
+ECO 253
+Four electives in economics
+One seminar in economics
+Quantitative Economics Major
+Requirements
+Eleven courses (minimum)
+ECO 150
+and
+ECO 153
+or equivalent
+ECO 220
+or approved equivalent. See Major Requirement Details below.
+ECO 240
+ECO 250
+and
+ECO 253
+Two upper-level courses in economics (
+ECO 254
+or above)
+Two additional electives in economics (any level)
+One seminar in economics
+Major Requirement Details
+The S/U grading option is not allowed for courses counting toward either majors or the minor. Occasionally, an exception may be made in the case of
+ECO 150
+and
+ECO 153
+, but we discourage this, and students must receive department approval for these cases.
+MTH 111
+or its equivalent is a prerequisite for
+ECO 250
+and
+ECO 253
+. AP Calculus with a score of 4 or 5, International Baccalaureate (IB) Mathematics with a score of 5, 6, or 7 on the Higher Level exams, and A-Level Mathematics with a grade of A or B on Advanced Level exams are considered equivalent to
+MTH 111
+for this prerequisite. Other pre-matriculation coursework is reviewed on a case-by-case basis.
+The department strongly recommends that students take
+ECO 220
+. However,
+ECO 220
+may be replaced in the core with either
+SDS 210
+when taken at Smith, or
+SDS 291
+. Students substituting
+SDS 210
+must take an additional economics elective to fulfill major requirements. Students who have taken
+GOV 203
+,
+SOC 204
+,
+PSY 201
+, or
+SDS 210
+prior to
+ECO 220
+may not receive college or major credit for
+ECO 220
+. Note that AP Statistics does not substitute for
+ECO 220
+.
+ECO 240
+counts as an elective for only the ECO major and the minor.
+ECO 250
+and
+ECO 253
+count as electives for only the minor.
+A maximum of four four-credit courses taken outside the Five Colleges—no more than two in any one semester—may count toward the requirements for the majors. This includes courses completed during study abroad or study away programs, as well as those taken in summer sessions or while on a leave of absence from the College.
+Any course taken for economics credit outside the Five Colleges should receive prior approval from either the student’s major adviser or the department’s designated adviser for study abroad and study away.
+Economics courses taken by transfer students before matriculating at Smith, and approved by both the department and the College, will be counted toward the major as if they were taken at Smith.
+Students who pass the department’s placement exam in introductory microeconomics or macroeconomics—or who earn a score of 4 or 5 on the AP exams in microeconomics or macroeconomics; scores of 5, 6, or 7 on IB higher-level (HL) economics exam, or an A or B in A-Level economics—may count this as equivalent to
+ECO 150
+or
+ECO 153
+or both.
+Students with AP, A-Level, or IB credit are strongly encouraged to take the department’s placement exams for accurate course placement.
+Course credit toward the major will be granted as long as the total number of economics credits (excluding one- and two-credit special studies) recorded on the transcript is at least 36, and course credit toward the minor will be granted as long as the total number of economics credits recorded on the transcript is at least 20.
+GFX 223
+does not count towards the ECO or QEC major.
+The Minor
+Economics Minor
+Requirements
+Six courses (minimum)
+ECO 150
+and
+ECO 153
+or equivalent.
+ECO 220
+, or approved equivalent. See
+Major Requirement Details
+.
+Three additional courses in economics
+See
+Major Requirement Details
+for additional information.
+Courses
+ECO 125 Game Theory (4 Credits)
+An examination of how rational people cooperate and compete. Game theory explores situations in which everyone’s actions affect everyone else, and everyone knows this and takes it into account when determining their own actions. Business, military and dating strategies are examined. No economics prerequisite. Prerequisite: One semester of high school or college calculus. {S}
+Fall, Spring, Variable
+ECO 150 Introductory Microeconomics (4 Credits)
+How and how well do markets work? What should government do in a market economy? How do markets set prices, determine what is produced and decide who gets the goods? This course considers important economic issues including preserving the environment, free trade, taxation, (de)regulation and poverty. Enrollment limited to 40. {S}
+Fall, Spring
+ECO 153 Introductory Macroeconomics (4 Credits)
+An introduction to fundamental macroeconomic concepts and principles necessary to understand the economy at an aggregate level. Key topics include the measurement of economic activity and growth, the labor market and unemployment, and the causes and consequences of inflation. The role of government and the central bank in the macroeconomy is discussed, including policies relating to government deficits and debt (fiscal policy) and interest rates (monetary policy). Enrollment limited to 40. {S}
+Fall, Spring
+ECO 201 Gender and Economics (4 Credits)
+This course uses economic analysis to explore how gender differences can lead to differences in economic outcomes in households and the labor market. Questions to be covered include: How does the family function as an economic unit? How do individuals allocate time between the labor market and the household? How have changes in family structure affected women's employment, and vice-versa? What are possible explanations for gender differences in labor force participation, occupational choice, and earnings? What is the role of government in addressing gender issues in the home and the workplace? How successful are government policies that primarily affect women? Prerequisites:
+ECO 150
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 203 Economics of Education (4 Credits)
+This course introduces the theoretical and empirical tools that economists use to understand education and evaluate education policy. It provides an overview of how economists evaluate a wide range of issues in K-12 and higher education in the United States and in other countries. Discussions include the theory of human capital, gender and race gaps in education; accountability measures and incentive effects in education; college financial aid; and education and economic growth. The course highlights relevant theories, methodologies and findings in economics of education research and their implications for education policy. Prerequisite:
+ECO 150
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 207 18th Century Economic History: Colonial Development, Revolution and Institutions (4 Credits)
+This course examines how economic forces influenced the economic, political and institutional development of the United States and other British colonies in North America and the Caribbean from 1600 to 1810. The class begins with an overview of the colonial economy, including the influences of mercantilism and slavery. Students then examine the role of economics in the American Revolution, the failure of the Articles of Confederation, the framing of the US Constitution and institutional development in the early republic. Readings draw from historical documents and contemporary scholarship from both economists and historians. Prerequisites:
+ECO 150
+or
+ECO 153
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 211 Economic Development (4 Credits)
+Why are so many people so poor, and what constrains them from catching up?  Why are health status, educational attainment, government quality, and many other indicators substantially lower in low- and middle-income countries than in high-income countries?  What strategies can be effective for poverty alleviation, economic growth, and development?  This course uses the tools of microeconomics to explore the issues of economic development in low- and middle-income countries.  Topics covered include poverty, inequality, health, education, credit and insurance markets, growth, institutions, agriculture, structural transformation, international trade, and globalization. Prerequisites:
+ECO 150
+and
+ECO 153
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 220 Introduction to Statistics and Econometrics (5 Credits)
+Summarizing, interpreting and analyzing empirical data. Attention to descriptive statistics and statistical inference. Topics include elementary sampling, probability, sampling distributions, estimation, hypothesis testing and regression. Assignments include use of statistical software to analyze labor market and other economic data. Prerequisite:
+ECO 150
+or
+ECO 153
+. Restrictions: Students do not normally earn credit for more than one course on this list:
+ECO 220
+,
+GOV 203
+, MTH 220,
+PSY 201
+, SDS 201,
+SDS 210
+, SDS 220 or
+SOC 204
+. Enrollment limited to 55. {M}{S}
+Fall, Spring, Annually
+ECO 222 Economics of Race, Policy, and Mass Incarceration (4 Credits)
+The United States has the world’s highest incarceration rate at more than five times the global median. This country is regrettably distinguished by significant racial-ethnic and gender disparities in its carceral population. This course uses the tools of economic analysis to address three main questions: First, how did the United States become the world’s leader in incarceration? Second, what are the economic implications and collateral consequences of racialized mass incarceration? Finally, can economic tools be used to examine the efficacy of criminal justice reform? Prerequisite:
+ECO 150
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 224 Environmental Economics (4 Credits)
+The economic causes of environmental degradation and the role that markets can play in both causing and solving pollution and resource allocation problems. Topics include resource allocation and sustainability, cost-benefit analysis, pollution standards, taxes, permits, public goods and common property resources. Enrollment limited to 40. Prerequisite:
+ECO 150
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 225 Money and Banking (4 Credits)
+An investigation of the role of financial instruments and institutions in the economy. Major topics include the determination of interest rates, the characteristics of bonds and stocks, the structure and regulation of the banking industry, the functions of a modern central bank, and the formulation and implementation of monetary policy. Prerequisites:
+ECO 150
+and
+ECO 153
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 235 Economics of East Asia (4 Credits)
+East Asia has become a center for trade, economic growth, and crucial part of international financial system. East Asian nations provide rich historical material, having recovered from the devastation of war and colonization to achieve rapid growth - three of them ranking as the world’s second, fourth, and twelfth largest economies by the Gross Domestic Product (GDP) as of 2024. This course introduces the key characteristics of East Asian nations, which have been widely praised for their impressive growth. Discussions include growth accounting, growth theory, physical and human capital accumulation, structural change model, and case studies on land policy, industrial policy, and financial systems of the East Asian countries such as China, Japan, and Korea. This course also covers more recent developments, including financial crises, regional integration, and trade wars. Prerequisite:
+ECO 153
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 238 Inequality and Economic Growth (4 Credits)
+An examination of the global dynamics and determinants of inequality in income and wealth and its interplay with economic growth, from antiquity to the present. Beginning with an overview of growth at the country level, the course moves to examine the division of income between labor and capital, inequality in capital ownership, and inequality in labor earnings, ending with a discussion of policy proposals to address increasing inequality. Topics covered include the labor share, the concentration of wealth at the top, the skill premium, intergenerational mobility, managerial compensation, the racial and gender wage gaps, and offshore tax evasion. Prerequisite:
+ECO 150
+or
+ECO 153
+, or equivalent. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 240 Econometrics (4 Credits)
+This course offers an introduction to the basic principles of econometrics and the methods used to present and analyze economic data. Knowledge of statistical methods is essential for understanding and evaluating critically much of what is written about economics and social policy. The main goal of the course is for you to leave it as an informed and critical consumer of empirical studies and with the foundational skills to conduct your own original empirical research. Prerequisites:
+ECO 150
+,
+ECO 153
+,
+MTH 111
+and either
+ECO 220
+, SDS 201,
+SDS 210
+, SDS 220 or
+SDS 291
+. Enrollment limited to 40. {M}{S}
+Fall, Spring, Annually
+ECO 250 Intermediate Microeconomics (4 Credits)
+Focuses on the economic analysis of resource allocation in a market economy and on the economic impact of various government interventions, such as minimum wage laws, national health insurance and environmental regulations. Covers the theories of consumer choice and decision making by the firm. Examines the welfare implications of a market economy and of federal and state policies which influence market choices. Prerequisites:
+ECO 150
+and
+MTH 111
+or equivalent. Enrollment limited to 55. {S}
+Fall, Spring, Annually
+ECO 253 Intermediate Macroeconomics (4 Credits)
+Builds a cohesive theoretical framework within which to analyze the workings of the macroeconomy. Current issues relating to key macroeconomic variables such as output, inflation and unemployment are examined within this framework. The role of government policy, both in the short run and the long run, is also assessed. Prerequisites:
+ECO 153
+and
+MTH 111
+or equivalent. Enrollment limited to 55. {S}
+Fall, Spring
+ECO 254 Behavioral Economics (4 Credits)
+An examination of the combination of economists’ models and psychologists’ understanding of human behavior. This combination fosters new understanding of consumers’ and firms’ decision-making. Topics include decisions motivated by issues of fairness or revenge (rather than self-interest); decisions based on the discounting of future happiness; decisions based on individuals’ incorrect beliefs about themselves (such as underestimating the power of bad habits or cravings). This new understanding has implications for economic, political, legal and ethical issues. Prerequisites:
+ECO 220
+and
+ECO 250
+. Enrollment limited to 40.
+Fall, Spring, Variable
+ECO 255 Mathematical Economics (4 Credits)
+Review of mathematical techniques required for a rigorous study of economics. Extensive instruction on applications of these techniques to economic problems are provided. Emphasis is on static and dynamic optimization and comparative statics. Applications to microeconomics, macroeconomics and financial economics discussed. Prerequisites:
+ECO 220
+,
+ECO 250
+and
+MTH 112
+. Enrollment limited to 40. {M}{S}
+Fall, Spring, Variable
+ECO 257 Economics, Policy and Data Analytics (4 Credits)
+A great deal of empirical analysis is carried out with the aim of understanding the causal effects of interventions – both in policy and economic environments. This course covers the main empirical methods used in economics to evaluate causal effects of policies related to anti-discrimination, education, criminal justice, the labor market and healthcare. Students design and execute studies that can credibly evaluate public policies and economic theories. Students apply these methods by replicating and extending economic and public policy research with the goal of developing the skills needed to fully understand empirical research design. Enrollment limited to 40. Prerequisites:
+ECO 220
+or SDS 220 or
+SDS 291
+, and
+ECO 250
+or
+ECO 253
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 258 Applied Market Design (4 Credits)
+In 2012, the Nobel Memorial Prize in Economics Sciences was awarded to Alvin Roth and Lloyd Shapley for their theoretical and practical work on the design of markets. This course provides an introduction to the field of market design, focusing on the functioning of specific markets and market mechanisms. Applications include but are not limited to: auctions, kidney exchange, medical match, school choice, course allocation and trading on the stock market. In addition, the class studies the market design aspects of new technologies that facilitate new types of marketplaces, such as cryptocurrencies and taxi-ride platforms. Prerequisite:
+ECO 250
+, or equivalent. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 260 Public Economics and Finance (4 Credits)
+Why does the government intervene in the economy? What are the responses of private agents to government’s actions? What are optimal government policies? This course focuses on the role of the government in the economy and uses tools of microeconomic analysis to study the taxing and the spending activities of the government. The course covers tax policy, inequality, social insurance programs, public goods, environmental protection, and education. Special emphasis is on current policy issues in the U.S., such as income inequality, poverty, healthcare reform, income tax reform, and crime. Prerequisite:
+ECO 250
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 261 Economics of Healthcare (4 Credits)
+An examination of current economic and public policy issues in health care. Topics include health care reform and the Affordable Care Act, regulation and competition policies in markets for health insurance, physician services and hospital services; public policies to enhance access (Medicare and Medicaid) and health care quality; and the economics of the pharmaceutical industry. Prerequisites:
+ECO 250
+and
+ECO 220
+, or equivalent. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 263 Labor Economics (4 Credits)
+This course applies economic principles and elementary statistics to the study of labor markets. Topics include labor force participation, unemployment, immigration, wage determination, income distribution and labor market discrimination. Students examine the rationale for and consequences of many economic policies such as a statutory minimum wage, unemployment compensation, child care policies and public pension programs. The class investigates these issues through readings of recent economic research and by analyzing labor market data. Prerequisites:
+ECO 220
+and
+ECO 250
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 265 Economics of Corporate Finance (4 Credits)
+An investigation of the economic foundations for investment, financing and related decisions in the business corporation. Basic concerns and responsibilities of the financial manager and the methods of analysis employed by them are emphasized. This course offers a balanced discussion of practical as well as theoretical developments in the field of financial economics. Prerequisites:
+ECO 220
+,
+ECO 250
+and
+MTH 111
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 271 The Economics of Climate Change (4 Credits)
+Climate change has been recognized as "the major, overriding environmental issue of our time, and the single greatest challenge facing environmental regulators” by the United Nations Secretary General. This course uses the tools of economics to analyze and understand the many challenges of climate change. Discussions include climate damages, market failure and externalities, emissions standards and taxes, cap and trade, discounting, risk and uncertainty, mitigation and integrated assessment models, adaptation, development, and gender. Prerequisites:
+ECO 220
+and
+ECO 250
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 272 Law and Economics (4 Credits)
+An economic analysis of legal rules and cases. Topics include property law, contract law, accident law, criminal law, the Coase theorem and the economics of litigation. Prerequisite:
+ECO 250
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 295 International Trade and Commercial Policy (4 Credits)
+An examination of the trading relationships among countries and of the flows of factors of production throughout the world economy. Beginning with the theories of international trade, this course moves on to examine various policy issues in the international economy, including commercial policy, protectionism and the distribution of the gains from trade, multilateral trade negotiations, preferential trade agreements, the impact of transnational firms and globalization, immigration, and trade and economic development. Prerequisite:
+ECO 250
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 296 International Finance (4 Credits)
+An examination of international monetary theory and institutions and their relevance to national and international economic policy. Topics include mechanisms of adjustment in the balance of payments, macroeconomic and exchange-rate policy for internal and external balance, international movements of capital and the history of the international monetary system: its past crises and current prospects, issues of currency union and optimal currency area, and emerging markets. Prerequisite:
+ECO 253
+. Enrollment limited to 40. {S}
+Fall, Spring, Variable
+ECO 311in Seminar: Topics in Economic Development-India (4 Credits)
+This seminar applies and extends microeconomic theory to analyze selected topics related to India’s economic development. Throughout the course an emphasis is placed on empirically testing economic hypotheses using data from India. In particular, the following topics are explored, with reference to India’s growth and development: education, health, demographics, caste and gender, institutions, credit, insurance, infrastructure, water and climate change. Prerequisites:
+ECO 220
+and
+ECO 250
+.
+ECO 211
+or ECO 213 recommended. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 314 Seminar: Industrial Organization and Antitrust Policy (4 Credits)
+An examination of the latest theories and empirical evidence about the organization of firms and industries. Topics include mergers, advertising, strategic behaviors such as predatory pricing, vertical restrictions such as resale price maintenance or exclusive dealing, and antitrust laws and policies. Prerequisite:
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 315 Seminar: Markets and Economic Models (4 Credits)
+This course uses microeconomic theory tools to survey the literature on the various ways that markets determine the allocation of scarce resources: via a single market-clearing price, queueing, rationing, a centralized matching or assignment algorithm, or an auction. Students examine a specific marketplace and analyze it using either an economic model, data or both. The economic analysis should propose ways of improving the studied allocation and discuss their economic rationale. Students are welcomed to use data to quantify the potential gains associated with the recommended improvement. Alternatively, students could use computer simulations, or conduct a full theoretical analysis. Prerequisites:
+ECO 220
+and
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {M}{S}
+Fall, Spring, Variable
+ECO 316 Seminar: Poverty and Public Policy in the United States (4 Credits)
+Since 1965, the annual poverty rate in the United States has hovered between 10% and 15%, though far more than 15% of Americans experience poverty at some point in their lives. This course studies public policies intended to improve the well-being of the poor in this country. These policies include social insurance programs like Unemployment Insurance; safety net programs like Temporary Assistance to Needy Families, Supplemental Nutrition Assistance Program, Medicaid, and housing assistance; education programs like Head Start; and parts of the tax code including the Earned Income Tax Credit and Child Tax Credit. Prerequisites:
+ECO 250
+; and
+ECO 220
+, SDS 201, SDS 220 or
+SDS 291
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 318 Seminar on Macroeconomic Policy from the Great Depression to the Present (4 Credits)
+What does history teach about macroeconomic policy? This course uses macroeconomic history from 1913 to the present to explore key issues in macroeconomic policy that remain relevant today, with special focus on the Great Depression and Great Recession. Students examine the evidence behind the theoretical frameworks presented in
+ECO 253
+and delve into the empirical literature on both historical and contemporary monetary and fiscal policy. Prerequisites:
+ECO 253
+; and
+ECO 220
+or SDS 220. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 324nr Seminar: Topics in the Economics of the Environment-Natural Resources (4 Credits)
+How do competitive markets allocate natural resources? Do market systems result in excess pollution? Can market outcomes be improved in relation to the environment and natural resources? If so, what are the relative strengths and weaknesses of different approaches? This course examines these issues through discussion of the economic theories of externalities, common property and public goods, and their implications for the allocation of resources. The course explores these questions by analyzing specific policy issues and debates related to the environment and resource use including: climate change, pollution, biodiversity, energy, sustainability, land use and fishing rights. Through this exploration, the course touches upon a number of other theories and techniques including dynamic optimization and intertemporal choice, price vs. quantity regulation, nonmarket valuation, cost-benefit analysis and the use of incentive-based regulation. Prerequisites:
+ECO 250
+and (
+ECO 220
+, SDS 201,
+SDS 210
+, SDS 220 or
+SDS 291
+). Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 338 Seminar: Household Finance and Inequality (4 Credits)
+How do individual economic decisions shape wealth inequality and economic mobility? This course examines topics at the intersection of household finance, the field of economics studying the financial decisions of households, and the economics of inequality. Beginning with an overview of the historical dynamics and theories of wealth inequality, we study recent empirical and theoretical findings on how household preferences and beliefs, financial portfolio investment mistakes, financing frictions, entrepreneurship, and taxes affect the distribution of wealth. Prerequisites:
+ECO 220
+and
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 360 Seminar: Economics of Crime (4 Credits)
+This seminar explores the relationship between economic theory, public policy, and the wider criminal justice system through the lens of empirical law and economics. Students explore cutting-edge research on the economics of crime, employing analytical tools such as regression analysis and quasi-experimental methods to assess causal relationships and evaluate policy interventions. Students engage with real-world datasets, learning to interpret statistical results and develop evidence-based insights. Through critical discussions, hands-on analysis, and collaborative presentations, students gain the skills necessary to navigate and contribute to the growing field of empirical research in law and economics. Discussions include the effectiveness of incarceration in deterring crime, racial disparities in the criminal justice system, the relationship between welfare systems and crime rates, recidivism and its economic impact, interventions targeting youth offenders, and the societal implications of gun violence. Prerequisites:
+ECO 220
+, SDS 220 or
+SDS 291
+; and
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 361 Seminar: Economics of Discrimination (4 Credits)
+It is hotly debated whether and to what extent observable outcome differentials in various markets can be attributed to the effects of discrimination. This course critically explores various discrimination topics, paying special attention to the evidence in the economics literature that potentially proves or disproves the presence of discrimination. A critical skill essential to the economic analysis of discrimination is the use of econometrics in analyzing discriminatory practices. The course explores the main econometric methods used to measure discrimination, debate their strengths and limitations, as well as discuss the economic implications for anti-discriminatory policies. Prerequisites:
+ECO 220
+and
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 364 Seminar: The Economics of Future Technology (4 Credits)
+Brain implants, embryo selection, self-driving cars, nanotechnology, robot nurses, virtual teachers, cognitive enhancing drugs and artificial general intelligences are among the technologies that might have a large impact on the economy over the next few decades. This course uses the tools of microeconomics to explore the potential effects of these and other possible technologies and to explain how economic incentives shape the types of technologies businesses develop. Prerequisite:
+ECO 250
+. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 375 Seminar: The Theory and Practice of Central Banking (4 Credits)
+What role do central banks play in the management of short-run economic fluctuations? What has driven the recent global trend towards more powerful and independent central-banking institutions? This course explores the theoretical foundations that link central bank policy to real economic activity. Building on this theoretical background, the monetary policy frameworks and operating procedures of key central banks are then examined. Much of the analysis focuses on the current practices of the U.S. Federal Reserve and the European Central Bank, with a view to identifying the relative strengths and weaknesses of the two institutions. Prerequisite:
+ECO 220
+and
+ECO 253
+. A course in either international finance or money and banking such as ECO 275 or
+ECO 296
+is recommended. Restrictions: Juniors and seniors only. Enrollment limited to 12. Instructor permission required. {S}
+Fall, Spring, Variable
+ECO 400 Special Studies (1 Credit)
+S/U only. Instructor permission required.
+Fall, Spring
+ECO 401 Special Studies (1-2 Credits)
+A scholarly project conducted under the supervision of a member of the department. S/U only. Instructor permission required.
+Fall, Spring
+ECO 404 Special Studies (4 Credits)
+Normally for majors who have had four semester courses in economics above the introductory level. Instructor permission required.
+Fall, Spring
+ECO 430 Honors Project (4 Credits)
+Department permission required.
+Fall, Spring
+ECO 430D Honors Project (4 Credits)
+Department permission required.
+Fall, Spring
+Additional Programmatic Information
+Expand all
+Collapse all
+Honors
+Honors Director: Mariyana Zapryanova
+An honors information session for economics majors is held annually in the spring.
+The honors program offers qualified and highly motivated students an opportunity to work independently and on a more intensive basis with a faculty member. Students may pursue one of three paths when writing an honors thesis over the course of the senior year: i) complete a two-semester honors thesis, ii) extend a one-semester 4-credit special studies with one semester of honors thesis work in the following semester or iii) build on a research paper written for an economics seminar course with one semester of honors thesis work in the following semester. For paths ii) and iii), the special studies or seminar must be taken in the first semester of the senior year
+and at Smith.
+Applying for Honors
+The GPA requirement for admission to the honors program is 3.50 or higher in the declared economics major (ECO or QEC) at the time of application to the honors program.
+For the year-long honors thesis option, students are strongly encouraged to talk to faculty members about potential thesis topics throughout their junior year and to submit a proposal to the Department through the Director of Honors during the second semester of their junior year. However, the Department will also consider proposals submitted through the Director of Honors on or before the first day of classes of the applicant’s senior year.
+Applications to extend a special studies project or seminar paper with one semester of thesis work are strongly encouraged to be submitted by December 1 to ensure that departmental approval is obtained before the end of the semester. However, the department will also consider proposals submitted through the Director of Honors on or before the first day of classes in the applicant’s final semester.
+Application for admission to the honors program
+as well as deadlines and
+related instructions are available
+at the
+Class Deans’ website.
+Requirements
+Basis:
+ECO 150 and 153, ECO 220, 250 and 253 (plus ECO 240 for QEC majors)
+3 elective courses in economics for path i), or 4 (inclusive of the special studies or seminar) for paths ii) and iii)
+ECO 430D in both semesters of the senior year for path i), or ECO 430 in the second semester for paths ii) and iii)
+It is highly recommended that honors students take ECO 220, 250 and 253 before the fall semester of their junior year. Students planning to undertake statistical analyses in their thesis should also take econometrics (ECO 240) before their senior year.
+Honors Thesis Course Credit
+The honors thesis is credited as a two-semester course (ECO 430D) receiving a total of 8 credits or as a one-semester course (ECO 430) receiving 4 credits combined with either a 4-credit special studies or a 4-credit economics seminar course. The normal course load is six additional 4-credit courses taken during the senior year. The honors student is encouraged not to take more than these 8 equivalent courses during her senior year so that she will have ample time for her thesis research. Financial support for student research is available.
+Evaluation
+Honors students must take an oral examination focused on the content of their thesis, with particular emphasis on the economic concepts, methods, and findings developed in the thesis. For May graduates, the oral exam must be administered by the last day of classes of the spring semester, in line with the schedule outlined on the Class Dean’s website. For January graduates, departmental deadlines require a final draft of the written thesis be submitted to the thesis advisor by the last day of classes and the oral exam be administered by the last day of the exam period in the fall semester.
+Successful honors candidates will be graduated with honors in economics, high honors in economics or highest honors in economics. The level of honors is determined by the student's average grade in courses of her major, by the grade received on her oral honors examination and by the grade received on her written thesis. Most honors students receive honors in economics. Should the honors candidate’s performance in the honors program be deemed unworthy of honors but still worthy of course credit, the student will receive a grade determined by her thesis adviser and will simply receive her degree without an honors designation.
+Honors projects from past students are posted here.
+Advisers
+Students may choose any of the following faculty as their major or minor adviser.  Normally, this should happen during the fourth semester or at the time of major declaration, whichever comes first.
+Gillian Brunet
+Terry-Ann Craigie
+Sean Kim
+Sang Hoon Kong
+Mahnaz Mahdavi
+James Miller
+Roisin O’Sullivan
+Susan Stratton Sayre
+Lucie Schmidt
+Vis Taraz
+Jorge Vasquez
+Pun Winichakul
+Mariyana Zapryanova
+For First-Year Students
+For first semester, first-year students, we recommend starting with
+either
+Introductory Microeconomics (ECO 150) or Introductory Macroeconomics (ECO 153).  Students should consider taking Introduction to Statistics and Econometrics (ECO 220) after taking either ECO 150 or ECO 153, and MTH 111 as it is a requirement for  Economics major and Quantitative Economics major. Students who have completed one semester of calculus can take Game Theory (ECO 125) as it has no economics prerequisites. Should a student test out of the introductory sequence, they have the option to directly enroll in intermediate courses, ECO 250 or 253, (provided they meet the calculus prerequisite), ECO 220, and choose from a range of applied economics courses numbered below 250.  We encourage students with prior economics experience from high school to take, by August 20, one or both of our economics placement exams.
+Study Abroad and Study Away
+Study Abroad and Study Away Adviser:
+Mahnaz Mahdavi
+A junior year abroad information session for economics majors is held annually in October.
+Our majors may spend a year or a semester
+in their junior year abroad or away in the United States
+if
+they meet the college’s requirements. Many of our majors have participated in junior Year study Abroad programs in either Smith sponsored programs (Geneva, Paris, Florence) or in any of the approved independent study abroad programs such as those in the U.K. (LSE, UCL, Edinburgh), Australia, New Zealand and Latin America. Contact the
+Office for International Studies
+for all current available programs.
+Students can also take advantage of study away opportunities and may spend a semester or year away in another college or university in the United States.  Some of our students have spent their junior year in study away programs in universities, such as Columbia, Harvard and New York.
+A maximum of 4 semester course credits (and no more than 2 in any one semester) taken by a Smith student outside the Five Colleges may be counted towards the courses required for the majors (ECO, QEC) or the minor. This includes courses taken during study abroad or study away, and courses taken in summer schools or during a leave of absence from the college.  Any course taken for economics credits outside the Five Colleges should normally have prior approval by the major advisor
+or the department’s advisor for study abroad.
+We strongly recommend that students planning to study abroad or away complete at a minimum,
+t
+he following five courses, ECO 150, ECO 153, ECO 220, ECO 250, ECO 253,  during the first 4 semesters to have more options in course selections in their study abroad/away programs.
+Only courses taught by an economist will be considered for economics credit. The major adviser and the study abroad adviser must both sign the final plans of study before the student submits an application to the Office for International Study.
+Students who plan to study away from Smith College during either semester of their senior year, whether in the United States or abroad please contact your class deans and/or the economics study abroad and study away adviser.
+Placement Examinations
+Complete online exam before Thursday, August 20, 2026.
+The Department of Economics offers two online Placement Examinations to determine whether it is appropriate for entering students who have taken one or more economics courses before entering college to place out of Introductory Microeconomics, Introductory Macroeconomics, or both. In order to be prepared for fall registration, the exam(s) should be completed before Aug. 20.
+Students who have been given AP, IB or A-level credit for microeconomics and/or macroeconomics on their transcripts do not need to take the Placement Examinations in order to place out of the introductory course(s). However, we strongly recommend that those students still take the appropriate placement examinations to ensure that their pre-college courses have adequately prepared them to move immediately beyond the introductory level. Click on the link below for detailed instructions.
+Economics Placement Exam Instructions
+Additional Course Information
+Expand all
+Collapse all
+Courses Explained
+Core Courses
+ECO 150 Introductory Microeconomics
+ECO 153 Introductory Macroeconomics
+ECO 220 Introduction to Statistics and Econometrics
+Prerequisites: ECO 150 or ECO 153
+ECO 240 Econometrics
+[QEC major only]
+Prerequisites: MTH 111, ECO 150 or ECO 153, ECO 220 or its equivalent
+ECO 250 Intermediate Microeconomics
+Prerequisites: MTH 111 or its equivalent, ECO 150
+ECO 253 Intermediate Macroeconomics
+Prerequisites: MTH 111 or its equivalent, ECO 153
+Electives
+ECO 240 Econometrics:
+[ECO majors only]
+Prerequisites: MTH 111, ECO 150 or ECO 153, Eco 220 or its equivalent
+Lower-Level Electives
+ECO 125 Game Theory
+Prerequisites: MTH 111 or its equivalent
+ECO 127 The Magic of the Marketplace
+Prerequisites: ECO 150 only
+ECO 201 Gender and Economics
+ECO 203 Economics of Education
+ECO 222 Economics of Race, Policy, and Mass Incarceration
+ECO 224 Environmental Economics
+ECO 230 Urban Economics
+Prerequisites: ECO 153 only
+ECO 207: 18
+th
+Century Economics History: Colonial Development, Revolution, and Institutions
+Prerequisites: ECO 150 and Eco 153
+ECO 211 Economic Development
+ECO 219 The Chinese Economy
+ECO 223 Introduction to Political Economy
+ECO 226 Economics of European Integration
+ECO 238 Inequality and Economic Growth
+Upper-Level Electives
+Prerequisites: ECO 250 only
+ECO 258 Applied Market Design
+ECO 260 Public Economics and Finance
+ECO 272 Law and Economics
+ECO 295 International Trade and Commercial Policy
+Prerequisites: ECO 253 only
+ECO 275 Money and Banking
+ECO 296 International Finance
+Prerequisites: ECO 250 and ECO 220 or its equivalent
+ECO 254 Behavioral Economics
+ECO 257 Economics, Policy, and Data Analytics
+ECO 261 Economics of Healthcare
+ECO 263 Labor Economics
+ECO 265 Economics of Corporate Finance
+ECO 271 The Economics of Climate Change
+Prerequisites: ECO 250 or ECO 253, ECO 220 or its equivalent, and ECO 240
+ECO 280 Economic Research Methods
+ECO 285 Applied Financial Economics
+Prerequisites: ECO 250, Eco 253, MTH 211 and MTH 212 or permission of the instructor
+ECO 255 Mathematical Economics
+Prerequisites: ECO 250, MTH 111, MTH 112, MTH 211 and MTH 212 or permission of the instructor
+ECO 256 Topics in Applied Microeconomic Theory
+Seminars
+Prerequisites: ECO 250 only
+ECO 314 Industrial Organization and Antitrust Policy
+ECO 364 The Economics of Future Technology
+ECO 395 Topics in International Trade
+Prerequisites: ECO 250 and ECO 220 or its equivalent
+ECO 311 Topics in Economic Development
+Recommended 211
+ECO 316 Poverty and Public Policy in the United States
+ECO 324 Economics of the Environment and Natural Resources
+ECO 331 The Economics of Sports
+ECO 338 Household Finance and Inequality
+ECO 341 Economics of Health Care
+ECO 351 The Economics of Higher Education
+ECO 360 Economics of Crime
+ECO 361 Economics of Discrimination
+Prerequisites: ECO 250, ECO 253, and ECO 220 or its equivalent
+ECO 319 Economics of Migration
+Prerequisites: ECO 253 and ECO 220 or its equivalent
+ECO 318 Macroeconomic Policy from the Great Depression to the Present
+ECO 375 The Theory and Practice of Central Banking
+ECO 396 International Financial Markets
+Current Offerings
+For current course information, including days, times, and locations, check out the
+course schedule search
+.
+Preliminary Course Schedules
+Spring 2027
+Core Courses
+Course Number & Name
+Instructor(s)
+ECO 150: Introduction to Microeconomics (2 sections)
+James Miller, Jorge Vasquez
+ECO 153: Introduction to Macroeconomics (2 sections)
+Mahnaz Mahdavi, Edward Gamber
+ECO 220: Introduction to Statistics & Econometrics
+Mariyana Zapryanova
+ECO 240: Econometrics
+Dong Woo Hahm
+ECO 250: Intermediate Microeconomics
+Sang Hoon Kong
+ECO 253: Intermediate Macroeconomics
+Gillian Brunet
+Lower-level Electives (Prereqs: 150 and/or 153)
+Course Number & Name
+Instructor
+ECO 125: Game Theory
+James Miller
+ECO 203: Economics of Education
+Pun Winichakul
+ECO 224: Environmental Economics
+Susan Sayre
+Upper-level Electives (Prereqs: 250 or 253)
+Course Number & Name
+Instructor
+ECO 255: Mathematical Economics
+Jorge Vasquez
+ECO 262: Industrial Organization
+Dong Woo Hahm
+ECO 296: International Finance
+Mahnaz Mahdavi
+Seminars
+Course Number & Name
+Instructor
+ECO 311: Topics in Economic Development-India
+Vis Taraz
+ECO 328: Experimental Economics
+Pun Winichakul
+Fall 2027 (Preliminary)
+Core Courses
+Course Number & Name
+Instructor(s)
+ECO 150: Introduction to Microeconomics (3 sections)
+James Miller, Lucie Schmidt, Mariyana Zapryanova
+ECO 153: Introduction to Macroeconomics (3 sections)
+Gillian Brunet, Mahnaz Mahdavi, Roisin O'Sullivan
+ECO 220: Introduction to Statistics & Econometrics
+Vis Taraz
+ECO 240: Econometrics
+Sang Hoon Kong
+ECO 250: Intermediate Microeconomics
+Jorge Vasquez
+ECO 253: Intermediate Macroeconomics
+Sean Kim
+Lower-level Electives (Prereqs: 150 and/or 153)
+Course Number & Name
+Instructor
+ECO 125: Game Theory
+James Miller
+ECO 201: Gender and Economics
+Lucie Schmidt
+ECO 207: 18th-Century Economic History
+Gillian Brunet
+Upper-level Electives (Prereqs: 250 or 253)
+Course Number & Name
+Instructor
+ECO 254: Behavioral Economics
+Pun Winichakul
+ECO 265: Corporate Finance
+Mahnaz Mahdavi
+ECO 295: International Trade
+Sang Hoon Kong
+Seminars
+Course Number & Name
+Instructor
+ECO: 324 Environmental Economics: Natural Resources
+Susan Sayre
+ECO 3xx: Experimental Economics
+Pun Winichakul
+ECO 360: Empirical Law and Economics
+Mariyana Zapryanova
+Spring 2028 (Preliminary)
+Core Courses
+Course Number & Name
+Instructor(s)
+ECO 150: Introduction to Microeconomics (3 sections)
+James Miller, Lucie Schmidt, Jorge Vasquez
+ECO 153: Introduction to Macroeconomics (3 sections)
+Sean Kim, Mahnaz Mahdavi
+ECO 220: Introduction to Statistics & Econometrics
+Pun Winichakul
+ECO 240: Econometrics
+Mariyana Zapryanova
+ECO 250: Intermediate Microeconomics
+Dong Woo Hahm
+ECO 253: Intermediate Macroeconomics
+Roisin O'Sullivan
+Lower-level Electives (Prereqs: 150 and/or 153)
+Course Number & Name
+Instructor
+ECO 222: Economics of Race, Policy & Incarceration
+Terry-Ann Craigie
+ECO 224: Environmental Economics
+Susan Sayre
+ECO 2xx: Economics of Culture (new)
+Sang Hoon Kong
+Upper-level Electives (Prereqs: 250 or 253)
+Course Number & Name
+Instructor
+ECO 258: Applied Market Design
+Jorge Vasquez
+ECO 296: International Finance
+Mahnaz Mahdavi
+ECO 2xx: Global Macroeconomics (new)
+Sean Kim
+Seminars
+Course Number & Name
+Instructor
+ECO 311: Topics in Economic Development
+Vis Taraz
+ECO 364: Economics of Future Technology
+James Miller
+ECO 361: Economics of Discrimination
+Terry-Ann Craigie
+Faculty
+Gillian Brunet
+Economics
+Assistant Professor of Economics
+Terry-Ann Craigie
+Economics
+Associate Professor of Economics
+Dong Woo Hahm
+Economics
+Assistant Professor of Economics
+Seok (Sean) Kim
+Economics
+Assistant Professor of Economics
+Sang Hoon Kong
+Economics
+Assistant Professor of Economics
+Mahnaz Mahdavi
+Economics
+Professor of Economics; Faculty Director of the Global Finance Concentration
+James Miller
+Economics
+Professor of Economics
+Róisín O’Sullivan
+Economics
+Professor of Economics
+Susan Stratton Sayre
+Economics
+Associate Professor of Economics
+Lucie Schmidt
+Economics
+Robert A. Woods Professor of Economics; Department of Economics Chair
+Vis Taraz
+Economics
+Associate Professor of Economics
+Jorge Vásquez
+Economics
+Associate Professor of Economics
+Pun Winichakul
+Economics
+Assistant Professor of Economics
+Mariyana Zapryanova
+Economics
+Associate Professor of Economics
+Emeriti
+Mark Aldrich
+Marilyn Carlson Nelson Professor Emeritus of Economics
+Robert Buchele
+Professor Emeritus of Economics
+Deborah Haas-Wilson
+Marilyn Carlson Nelson Professor Emerita of Economics
+Roger Kaufman
+Professor Emeritus of Economics
+Karen Pfeifer
+Professor Emerita of Economics
+Thomas A. Riddell
+Professor Emeritus of Economics
+Charles P. Staelin
+Professor Emeritus of Economics
+Andrew Zimbalist
+Robert A. Woods Professor Emeritus of Economics
+Research Affiliate
+Mohammed Al Shagawi
+Research Affiliate
+2026 World Cup: High Costs for Host Cities
+Smith College Professor Emeritus Andrew Zimbalist examines the economic impacts—positive and negative—of the 2026 World Cup.
+“There are very, very significant costs to host cities,” he says. As for potential upsides? “Having a sports team that you root for creates community—a bunch of people all rooting for the same thing.”
+Read the Full Story
+Opportunities & Resources
+Scroll Left
+Prizes
+For Economics Majors
+Scroll Right
+Samuel Bowles Prize
+Samuel Bowles Prize, awarded to majors in the graduating class for the most distinguished paper in economics. Submissions are due by 4:30pm on the last day of classes and should be submitted via
+Google Form
+. Questions should be directed to the chair of the department,
+Lucie Schmidt
+.
+Sidney S. Cohen Prize
+This prize is awarded for outstanding work in the field of economics.
+Larry C. Selgelid Memorial Prize
+This award is given to a Smith senior for the greatest contribution to the Department of Economics.
+To learn more about academic prize competitions, see the
+Dean of the College website
+.
+What can I do with a major in economics?
+Individuals with training in economics are well prepared for a variety of careers. In most cases, the rigor and precision of technical training in economics will give the graduate a competitive advantage. In virtually all fields, the ability to write clearly and convincingly is a major asset. Majors are strongly urged to take courses that will develop their writing skills both within and outside the economics department.
+Perhaps the most important aspect of planning an economics major involves keeping a number of options open. Specifically, flexibility depends on your having taken the basic courses early in the major. Economics 220 (formerly 190), 250 and 253 should all be taken as early as possible. In addition, we recommend Math 111 (Calc. I), taken early for economics majors. For certain career paths, additional math is a necessity, typically through Linear Algebra, and taking it would certainly add to your options in this respect.
+To learn more about careers in economics, watch a
+video from the American Economic Association
+.
+Career Paths Related to Economics
+Professional Economist (M.B.A. or Ph.D.)
+To be considered a professional economist, students must go on to graduate training leading to the M.A. or (more likely) the Ph.D. Economists are employed in academia, business and government, but their basic training almost always involves graduate school in economics. Students contemplating graduate school in economics should see their adviser and check the catalogs of a variety of schools to determine their entrance requirements. Your adviser will nearly always recommend more math. You are advised to master the material in ECO 255 and 240 as well as MTH 111, 112, 211, 212, 280 and 281. Aside from these suggestions, no other courses specifically must be taken, although you might take a number of more advanced, somewhat technical, courses to see if you enjoy doing what economists do.
+Graduate Business School (M.B.A.)
+Individuals contemplating administrative or business careers should seriously consider obtaining advanced training in business. In virtually all instances your employment opportunities will be enhanced if you do this.
+Preparation for business school includes attention to economic theory, as well as to mathematics and statistics. You should plan to take calculus early in your career, and while it is somewhat less essential than for those pursuing a doctorate, taking math through linear algebra and econometrics is helpful. Taking "business type" courses, such as accounting and finance, may certainly help inform you about some of the subjects you will take in business school and the things you might be dealing with in a business career. Although an accounting course is offered at Smith (ACC 223), it does not count toward the course requirement for the major.
+Business schools vary. Some are quite quantitative or theory oriented, others less so. Note, however, that if you choose a course of study that avoids quantitative studies and math, you tend to reduce your options, while if you do stress these areas, you can still go to a nontechnical business school if you wish.
+Finally, note that an M.B.A. is useful training for many nonbusiness jobs, such as administrative positions in nonprofit institutions (e.g., health, the arts, government). It will therefore often be a prelude to many of the careers noted as follows.
+Public Policy (Master of Public Policy)
+Public policy programs are generally similar to business school programs, but with a greater emphasis on roles of government, the economy and on the tools of public policy analysis. As with master's programs, there is a range of emphasis on quantitative content.
+Law (J.D. or L.L.B.)
+Especially useful for law school are courses developing analytical skills (theory). There is less emphasis on specific quantitative skills, although law training is becoming increasingly quantitative at the best schools. Courses in government regulation, law and labor law might be of special interest, but are in no sense an absolute requirement. Some accounting could be useful to you. Courses dealing with government or the sociology of crime might be useful adjuncts.
+Labor Relations (M.A.)
+A general major with attention to the labor and industrial relations courses—both in the economics department and in other departments (e.g., sociology and history)—is the best preparation for these programs.
+Governmental (Federal)
+In Washington, you will find opportunities for employment with both the legislative and executive branches of the government. Openings in the offices of senators and congressmen are not frequent, but they do exist. The greater number of possibilities occur within the various congressional committees. Those committees from the House of Representatives that hire a good number of economists include: Ways and Means, Education and Labor, Banking and Currency, Interstate and Foreign Commerce, Appropriations and Agriculture; and these from the Senate: Finance, Labor and Public Welfare, Banking and Currency, Interstate and Foreign Commerce, Appropriations and Agriculture and Forestry. Executive departments that hire economists, some of them in fairly large numbers, include (but are not limited to): the departments of State, Treasury, Labor, Health, Education, and Welfare, Commerce, Agriculture and Defense.
+Other agencies and arms of the executive branch of government that hire economists are: the Federal Reserve System, the Federal Trade Commission, and the other regulatory commissions such as the C.A.B., L.C.C., F.C.C., F.P.C., the Federal Deposit Insurance Corporation, Central Intelligence Agency, Council of Economic Advisers, International Cooperation Administration. Field courses depend on the agency or office you are concerned with (e.g., money and macro for the Federal Reserve System), but in every case you should have a strong grounding in quantitative and writing skills. Much of your work is likely to involve research and report preparation, in which these skills will be essential.
+Governmental (State and Local)
+Many of the comments described in the federal government fields hold here as well. State and local governments have many different offices and agencies.
+Quantitative and writing skills are again of primary importance. In addition, courses in the regional or urban economics area, and in public finance, would be a plus.
+Secondary Education
+An economics major can be certified to teach social science at the high school level with a few additional courses, including a practicum in education. Check the education department section in the Smith College catalog for courses.
+International Organizations
+These include the U.N., O.E.C.D., L.L.O., World Bank, L.M.F., and many, many others. Important courses include international trade and finance and economic development, as well as a good preparation in quantitative skills. Other courses in specific areas of interest (labor, agriculture, comparative systems, area studies) can also be helpful.
+Private Business
+Here the possibilities are so widespread that enumeration is impossible. Preparation would be similar to that for those going on to graduate business school, except that somewhat more attention should be given to immediately marketable skills. Even so, most businesses are looking for bright, trainable people who have exhibited the capacity for hard work, regardless of the particular courses they have taken.
+Private Research and Consulting
+A number of firms employ people to undertake economic research. They include Data Resources, Charles River Associates, RAND, and many others.
+Courses in regional and urban, public finance, land use, and econometrics are useful since many of these firms' contracts fall in these areas.
+Other Fields
+There are many fields in which some undergraduate economics training is useful, including medicine and public health, environmental studies, social work and international relations.
+Seminar Series
+Fall 2026 Seminars
+Thursday, October 1, 4:15-5:45 p.m.
+Trevon Logan
+,
+The Ohio State University
+Friday, October 16, 12:15–1:10 p.m.
+Sarah Quincy
+,
+Vanderbilt University
+Friday, November 20, 12:15–1:10 p.m.
+Mariana Laverde
+,
+Boston College
+Friday, December 4, 12:15–1:10 p.m.
+Stefania Garetto
+,
+Boston University
+Five College Economics Seminar Tracker
+Past Seminars
+Expand all
+Collapse all
+2025–26
+September 19, 2025
+David Kuenzel
+,
+Wesleyan University
+October 1, 2025
+Danila Serra
+,
+Texas A&M University
+October 31, 2025
+Sayahnika Basu
+,
+James Madison University
+November 14, 2025
+Maya Mikdash
+,
+Louisiana State University
+December 5, 2025
+Claudia Olivetti
+,
+Dartmouth College
+March 6, 2026
+Isla Globus-Harris
+,
+Colgate University
+April 3, 2026
+Sheridan Fuller
+,
+Federal Reserve Board
+April 14, 2026
+Christina Romer
+,
+UC Berkley
+2024–25
+September 20, 2024
+Nidhiya Menon
+,
+Brandeis University
+October 18, 2024
+Hani Mansour
+,
+University of Colorado Denver
+November 7, 2024
+Casey Rothschild
+,
+Wellesley College
+November 22, 2024
+Ronja Helénsdotter
+,
+MIT
+February 21, 2025
+Laura K.
+Gee
+,
+Tufts University
+March 27, 2025
+Lise
+Vesterlund
+,
+University of Pittsburgh
+April 4, 2025
+Marissa
+Lepper
+,
+Texas A&M University
+April 11, 2025
+Tim
+Hubbard
+,
+Colby College
+April 23, 2025
+Romaine
+Campbell
+,
+Cornell University
+2023–24
+October 27, 2023
+David Autor
+,
+MIT
+December 8, 2023
+Alex Chan
+,
+Harvard University
+February 16, 2024
+Jon Denton-Scheider
+,
+Clark University
+March 8, 2024
+Amanda Agan
+,
+Rutgers School of Arts and Sciences
+April 12, 2024
+Anne Piehl
+,
+Rutgers University
+April 19, 2024
+Hector Chade
+, Arizona State University
+April 26, 2024
+Daniela Vidart
+,
+UCONN
+2022–23
+April 14, 2023
+Jakina Debnam Guzman
+,
+Amherst College
+March 31, 2023
+Aurelie Ouss
+,
+University of Pennsylvania
+December 1, 2022
+Sandra Goff
+,
+Bates College
+November 8, 2022
+Brian Baisa
+,
+Amherst College
+October 28, 2022
+Laura Wherry
+,
+NYU Wagner Graduate School of Public Service
+Contact Economics
+Wright Hall 226
+Smith College
+Northampton, MA 01063
+Phone:
+413-585-3520
+Email:
+kdunphy@smith.edu
+X
+Administrative Coordinator: Kelley Dunphy
+Course and credit questions should be directed to the department chair
+Lucie Schmidt
+.
+Individual appointments may be arranged directly with the faculty.

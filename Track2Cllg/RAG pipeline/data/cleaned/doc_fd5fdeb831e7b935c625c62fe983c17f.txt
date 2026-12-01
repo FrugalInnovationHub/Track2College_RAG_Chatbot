@@ -1,0 +1,24 @@
+PAGE NAV BAR
+END PAGE NAV BAR
+Apply to WCSU
+Undergraduate Application
+First-Year
+&
+Transfer Admission Requirements.
+Apply now
+Check my application status
+Graduate Application
+For information about our graduate programs, please visit this
+page
+Apply now
+You may also apply using
+BusinessCAS
+or
+GradCAS
+application systems.
+For general questions about our graduate programs, please call (203) 837-8243 or email
+graduateadmissions@wcsu.edu
+If you need to send any application documents, please send them to:
+graduatedocuments@wcsu.edu
+//page
+//content

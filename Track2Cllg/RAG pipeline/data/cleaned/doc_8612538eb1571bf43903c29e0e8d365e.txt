@@ -1,0 +1,24 @@
+.entry-header
+GENERAL INQUIRIES
+Criswell College                                       800.899.0012
+4010 Gaston Avenue                               214.821.5433
+Dallas, TX  75246-1537                            fax | 214.370.0497
+ADMISSIONS
+admissions@criswell.edu
+214.818.1350
+ALUMNI
+alumni@criswell.edu
+214.818.1366
+Advancement
+advancement@criswell.edu
+214.818.1386
+HOUSING
+housing@criswell.edu
+214.818.1330
+REGISTRAR
+registrar@criswell.edu
+214.818.1303
+STUDENT ACCOUNTS
+studentaccounts@criswell.edu
+214.818.1315
+.entry-content

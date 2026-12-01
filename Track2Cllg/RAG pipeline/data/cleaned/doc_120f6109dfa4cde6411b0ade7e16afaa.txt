@@ -1,0 +1,98 @@
+Messaging shapes everything, from social media to diplomacy
+Communication is the study of how people share meaning. It’s about how we use messages — spoken, written, digital, visual — to connect with others, influence the world around us, and understand ourselves. For students studying communication at Walla Walla University, our classrooms are more than just a place to learn about the art and science of communication. Our classes, labs, and studios are gathering spaces where ideas flow, conversations are sparked, and lifelong friendships are formed.
+With a team of highly skilled professors and adjunct faculty by your side, you’ll gain a competitive advantage. We don’t just teach theory and technical skills, we make sure students have the expert guidance, hands-on practice, and support to master the craft.
+Discover our programs
+Meet our Faculty
+Student Spotlight
+Stevan is a film, TV, and media major who attended the Los Angeles Film Studies Center. For students who are interested in studying in LA, this program, hosted through the Council of Christian Colleges and Universities, provides a unique opportunity to complete elective credits with on-the-ground experience in the field of filmmaking. Walla Walla University is the only Seventh-day Adventist university that participates in this program and also provides on-set opportunities through the Center for Media Ministry on campus.
+Meet Stevan
+College Experience
+What will your college experience look like as a communication major?
+Communication Skills:
+Gain real-world experience through hands-on projects, like writing news stories, creating films, or managing social media accounts. Collaborate with peers and faculty to build a portfolio that showcases your skills across multiple media platforms. You’ll also land an internship that connects you with industry professionals and offers valuable networking opportunities to jumpstart your career.
+Conferences & Film Festivals:
+Take your learning beyond the classroom with trips to top-tier events like the Society of Adventist Communicators conference, and film festivals including Sundance, SonScreen, and the International Christian Film Festival. Showcase your work to industry pros and peers, receive constructive feedback, and expand your media network.
+Competitive Advantage:
+Your communication journey doesn’t stop at the classroom. By maintaining strong academic standing, you’ll be inducted into Nu Zeta—WWU’s chapter of Lambda Pi Eta, the National Communication Association honors society. This exclusive recognition provides a platform to build connections and enhance your professional growth as you prepare to enter the field with confidence.
+Adventist Colleges Abroad:
+Step out of your comfort zone and study abroad with ACA! Travel the world, immerse yourself in a new culture, and master a new language—plus, earn an academic minor while you're at it. It’s a life-changing adventure.
+Purposeful Writing:
+Become the writer you’ve always wanted to be. With support from professors who bring real-world experience to the classroom, you’ll learn how to use words to craft powerful, meaningful stories that make an impact. Whether you’re crafting compelling articles, persuasive marketing copy, or unforgettable social media stories, you’ll gain the skills and confidence to excel.
+Career Path
+What can your career path as a communication major look like?
+The range of jobs available to communication majors ensures you can find a good match for your strengths and skills. Communication graduates enter a wide range of careers, typically working for organizations (both profit and nonprofit) including the Seventh-day Adventist church, educational institutions, healthcare, journalism and publishing, and government and politics.
+Many of our graduates go into careers as public relations professionals, marketing and communication specialists, journalists for major magazines, social media marketing strategists, and teachers and professors. Plus, every industry now has a digital component. Whether it’s social media, content creation, email marketing, or influencer campaigns—that’s all communication work. So, even in industries you might not expect (like manufacturing or agriculture), there are communication jobs up for grabs.
+See where our graduates are placed.
+News & Updates
+TYPO3SEARCH_end
+=====================
+ Partials/List/Feature.html
+September 28, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Lights, camera, drama!
+teaser
+wwudrama announces 66th season featuring modern and classic favorites
+=====================
+ Partials/List/Feature.html
+May 14, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+"The Ground We Lost"
+teaser
+wwudrama concludes 65th season with a double feature
+=====================
+ Partials/List/Feature.html
+April 20, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Beyond the classroom
+teaser
+Lynelle Ellis shares media lessons in Bellevue
+=====================
+ Partials/List/Feature.html
+April 20, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+Community in comedy
+teaser
+wwudrama's "Once Upon a Walla" spreads the love of theater across campus and community
+=====================
+ Partials/List/Feature.html
+February 13, 2026
+=====================
+ Partials/Category/Items.html
+
+ On list cards and the article page the topic names sit behind the Topics
+ control. Each name opens that topic alone; adding and removing topics
+ belongs to the topic menu.
+Topics
+header
+“Once Upon a Walla”
+teaser
+wwudrama announces their latest performance
+TYPO3SEARCH_begin

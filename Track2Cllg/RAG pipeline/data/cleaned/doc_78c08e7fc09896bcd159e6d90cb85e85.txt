@@ -1,0 +1,105 @@
+Computer Science (B.S.)
+Launch a career in technology with this software engineering-focused degree program and explore the spectrum of AI and emerging technologies.
+Home
+Academics
+Academic Programs
+Computer Science (B.S.)
+Program Type
+Bachelor's
+School
+School of Computing
+Program
+Computing and Technology
+Science
+Program Location
+On Campus
+Contact Us
+computerscience@illinoistech.edu
+STEM Designated
+Yes
+Learn more about STEM designated programs and their advantage for international students.
+Meets F-1 Visa Requirements
+Yes
+Request Info
+Visit
+Apply
+Customize Your Academic Journey and Gain Essential Software Engineering Foundations with Illinois Tech’s B.S. in Computer Science
+Build a strong foundation in software engineering and explore cutting-edge areas of artificial intelligence and other emerging technologies. Become equipped with industry-aligned experience and the hard and soft skills needed thrive in the quick-shifting world of computing through internships and research opportunities in the heart of Chicago’s tech hub, just minutes from campus, with a B.S. in computer science from Illinois Tech.
+Program Overview
+Gain a strong foundation of the key principles and practices in design, development, and deployment of high-quality software solutions in this software engineering-focused degree program. Stay ahead of the curve with courses in cutting-edge, in-demand topics dominating the computer science field such as data science, distributed and cloud computing, information security, or information and knowledge management systems. Learn how tools in artificial intelligence and machine learning have accelerated the field.
+Career Opportunities
+Prepared for a variety of high-tech careers:
+Software engineer
+Web developer
+Data scientist
+Computer Science
+# Program Widget AI Summary
+Program: Computer Science, B.S.
+Location: National
+Featured career: Computer and Information Systems Managers
+Earnings Potential:
+- Median Hourly Wage: $87/hr
+- Median Hourly Wage Range: $54/hr to $134/hr
+Employment data:
+- Projected outlook: +16%
+- Job Openings: 62,082
+- Currently Employed: 692,219
+Top related careers: Computer and Information Systems Managers, Computer and Information Research Scientists, Software Developers
+Top skills:
+- Hard skills: Governance, Artificial Intelligence, Scalability, Automation, Computer Science
+- Soft skills: Leadership, Communication, Operations, Management, Influencing Skills
+Disclaimer for prospective students, please read.
+The information provided is sourced from a third party, Lightcast, and is provided here for informational and educational purposes only. Please be advised that the inclusion of the Lightcast resource on this website does not imply endorsement by Illinois Institute of Technology (Illinois Tech), nor is it a guarantee of the accuracy of this information. Illinois Tech makes no representation, warranty or guarantee, express or implied, that the information presented herein is reflective of the outcomes you can expect if you enroll in or graduate from an Illinois Tech program. Illinois Tech expressly disclaims any liability regarding Lightcast, or in connection with any actual or potential employment opportunity stemming from information on this site and you hereby irrevocably waive any claim(s) against the Illinois Tech for the same. Your use of this web page is an acknowledgement of your understanding and acceptance of the terms and conditions set forth herein. You are encouraged to conduct your own thorough research into job opportunities and outcomes in your field of study.
+Click to Open
+Curriculum
+CS 495-02 Introduction to Human-Computer Interaction:
+This course explores the dynamic field of human-computer interaction. Students learn the complete design process, from user research to prototyping, and apply it to cutting-edge interfaces such as augmented reality/virtual reality and artificial intelligence. Students will develop essential skills in user-centered design and explore the ethical considerations of technology.
+CS 495-01 Ethical Hacking and Penetration Testing
+: Students will gain a comprehensive understanding of cybersecurity with this course in ethical hacking. They will learn to identify vulnerabilities and defend systems using real-world tools and techniques. Topics covered include penetration testing, incident response, and the latest defensive strategies in the ever-evolving landscape of cybersecurity.
+CS 495-02/595-02 Augmented and Virtual Reality
+: Delve into the world of augmented reality/virtual reality technologies. This course covers both the technical foundations of headset design (tracking, rendering, and displays) and the psychological impact of immersive experiences. Students develop their own AR/VR projects and explore the future of this exciting field.
+View Details
+Click to Open
+Admission Requirements
+Admission to all undergraduate programs at Illinois Tech is evaluated via a holistic approach that takes various factors under consideration, including your high school performance and essays. Your choice of major will impact this process as well, because each major has its own criteria for admission.
+To learn more about our admission selection process, recommended high school coursework, and our admitted student profile,
+please visit our admission website
+.
+SPARC Scholarships are available for this program
+Learn more
+The Bachelor of Science in Computer Science degree on Mies Campus is accredited by the Computing Accreditation Commission of ABET.
+Learn More
+Student Accomplishments
+Read more
+Ryan Manthy (CS 3rd year) earned a Voyager Scholarship, created by former United States President Barack Obama, Michelle Obama, and Airbnb CEO Brian Chesky. The scholarship grants up to $50,000 toward tuition costs, a $10,000 stipend, free Airbnb housing, and assistance finding an internship or mentorship for a summer work-travel experience.
+Read more
+Three teams of students from Illinois Tech's CyberHawks student organization took part in the CyberForce competition, challenging their knowledge and abilities in five critical cybersecurity categories.
+Read more
+A team of Illinois Tech students expanded their skills and gained a greater understanding of the computing profession by traveling to the campus of the University of Central Florida in Orlando, Florida, to compete in the International Collegiate Programming Contest North America Championship and Programming Camp.
+Specializations
+Tailor your program by choosing from one of five specializations to help achieve your career goals:
+Data Science
+Information Security
+Distributed and Cloud Computing
+Information and Knowledge Management Systems
+Honors Research
+Learn more
+Tuition and Fees
+Learn more about the university’s general tuition and fees, visit the
+Student Accounting website
+.
+To get a more in-depth idea of the tuition and fees for the B.S. in Computer Science, you can utilize the net price calculator tool.
+Explore The Net Price Calculator
+Get in Touch
+To learn more about the program, please reach out to Department of Computer Science at
+computerscience@illinoistech.edu
+.
+Frequently Asked Questions (FAQs)
+Do I need prior programming experience to apply to the B.S. in Computer Science program?
+No prior programming experience is required. The program is designed to help students build a strong foundation from the ground up, beginning with core principles in software engineering and progressing into more advanced computing topics. Introductory coursework supports students who are new to programming while still challenging those with experience.
+What programming languages will I learn in the B.S. in Computer Science program?
+While specific course lists vary, students gain experience with the programming languages most commonly used in software engineering and emerging technologies. Coursework typically includes languages such as Python, Java, and C/C++, as well as tools and frameworks used in data science, artificial intelligence, distributed systems, information security, and cloud computing.
+How long does it take to complete the B.S. in Computer Science degree?
+The B.S. in Computer Science is structured as a four-year undergraduate degree for full-time students.
+Do I need to have a background in math to be successful in the computer science program?
+Comfort with mathematics is helpful, but students develop the math foundations they need as part of the program. Computer science relies on logical thinking, problem-solving, and analytical skills—abilities that are strengthened through coursework in the curriculum.

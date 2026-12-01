@@ -1,0 +1,219 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BA
+Major • Minor
+History
+Research, listen, and seek to learn how our world is shaped by leaders, stories, and cultures
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+History
+<div id="contentFullscreen">
+Intro Content
+The world is not neutral. Understanding how major narratives have shaped our society is foundational to our ability to live. Geneva's history degree provides a biblically rooted and comprehensive approach to understanding the history of the places and stories we inhabit.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Study Abroad
+Take advantage of Geneva’s semester-long study abroad programs
+Multifaceted Approach
+Geneva’s history track emphasizes reading, writing, and critical thinking
+Internship Opportunities
+Students intern at local historical societies and museums in the Pittsburgh area
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Introduction to Historical Studies
+Learn the basics of history, from researching and writing to theories and philosophies
+U.S. History I, II, III
+Investigate the flow of U.S. history from pre-colonial times to the present
+History and Theory
+Study the relationship between philosophies of history and the Christian faith.
+European History I, II, III
+These three courses cover a swath of European history, from ancient times to the present
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Jay Cost
+Assistant Professor of Political Science
+Sean Doyle
+Professor of History
+Eric Miller
+Professor of History & Humanities, Director of the Honors Program
+Jean Bingle
+Associate Professor of History & Humanities
+John J. Fry
+Professor of History & Humanities and Chair of the Department
+Jay Cost
+Assistant Professor of Political Science
+Sean Doyle
+Professor of History
+Eric Miller
+Professor of History & Humanities, Director of the Honors Program
+Jean Bingle
+Associate Professor of History & Humanities
+John J. Fry
+Professor of History & Humanities and Chair of the Department
+Jay Cost
+Assistant Professor of Political Science
+Sean Doyle
+Professor of History
+Eric Miller
+Professor of History & Humanities, Director of the Honors Program
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The history major seeks to help students understand and evaluate the past through:
+the collection, organization, and interpretation of evidence (historical research and writing)
+taking into consideration the dynamics of historical events
+cause-and-effect relationships
+the interpretation of historical periods and civilizations
+It particularly seeks to help students approach the past through a distinctly Christian worldview: an attempt to responsibly and honestly address and interpret the complexities of history in the spirit of biblical faithfulness.
+Students in the history program at Geneva College will develop:
+An understanding of major events and trends in American, European, and global history
+The capacity to gather evidence in a variety of forms and to critically read, analyze, interpret, and discuss such evidence
+The ability to understand the past through the study of historiographical literature, the philosophy of history, and the subsequent application of this material in class assignments and activities
+The ability to understand the contemporary world, from the narrowly personal to the broadly global, in view of past historical development
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+19%
+U.S. Bureau of Labor Statistics projects employment for archivists, curators, and museum workers to grow 19% in the next ten years, much faster than most careers.
+$72,000
+is the average base salary for a historian according to Indeed.com
+"The history professors work together like pieces of a puzzle. Class to class, they add to each other's teachings. And at the same time, they provide an excellent Christian foundation that you wouldn't find at a secular school, or even some other Christian institutions.”
+Kyle, history graduate
+Be prepared for careers such as...
+Museum Curator
+Lawyer
+Teacher
+Archivist
+Further your impact...
+Work as a facilitator or administrator for the National Parks
+Complete graduate programs at esteemed institutions such as Duquesne University, Villanova University, University of Louisville, and St. Andrews University
+Research and publish your own findings
+Tell Me More
+Discover more about our
+History
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Political Science
+BA
+Major • Minor
+Philosophy
+BA
+Major • Minor
+Middle Level Education (4-8)
+BS
+Major
+end Related Programs
+Featured Stories
+History
+Featured Stories
+Josh Ng: The Fruit of a Geneva Education
+In his pastoral ministry in Malaysia, Josh Ng carries the enduring impact of Geneva with him.
+Alexa Wilsey: Exploring Justice and Memory through Songwriting
+Alexa Wilsey ‘27, a junior majoring in history, English literature, and music, has looked to understand justice more clearly through the process of songwriting.
+Anna Wargo: Sharing the Beauty & Resilience of Nature
+Whether through flower cultivation, middle level Spanish or history education, running, and beyond, Anna Wargo ‘15 has a continuing curiosity for life and a desire to share its riches with others.
+Angela Lin: Discovering Friendship & Calling at Geneva
+Angela Lin '21 graduated with a double major in political science and history after coming to Geneva from China. It was through the support of staff and faculty that she found a home in the U.S. and discovered her passion for political philosophy.
+Broaden Your Summer Horizons by Studying Abroad
+Are you looking for a way to combine your love of travel with the passion of pursuing your degree? Maybe studying abroad this summer is just what you need!
+Did You Know? Five Fun Facts about Geneva’s History
+Here are five fun facts about Geneva’s history that will make you a Geneva trivia expert - and you may even stump your professor.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

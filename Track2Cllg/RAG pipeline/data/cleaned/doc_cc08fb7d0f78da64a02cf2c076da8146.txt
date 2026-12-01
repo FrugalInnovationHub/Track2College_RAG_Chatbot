@@ -1,0 +1,144 @@
+Electrical Engineering Major
+About our program
+Get directly admitted to our College of Engineering and start engineering from your first day of classes. You’ll get lots of hands-on experience here — in class, state-of-the-art labs, internships and co-ops, research, design competitions, club activities and more.
+Immerse yourself in the complexities of electrical systems. Then, learn to design and build them to make products like laptops and cell phones work — from the electrical components within the devices to the power plants and communication networks that feed them. You’ll also have the opportunity to explore focus areas in electronic devices and systems, signal processing and control systems, electromagnetic fields and communications, power and energy systems, and computer hardware.
+The College of Engineering also offers two concentrations to
+all engineering majors
+: aerospace engineering and, in collaboration with the College of Business Administration, applied supply chain, engineering and technology (ASCEnT), if you want to expand your skill set in either of those areas. And because everything we do is grounded in ethics and values, you’ll be empowered to make a significant positive change in both the world of electronics — and the world as a whole.
+Engineering Hall, College of Engineering
+You might like electrical engineering if you:
+Are strong in math and science
+Are interested in renewable energy, robotics, electrical vehicles and grid security
+Enjoy tinkering with circuit boards, electronics and computer hardware
+See what classes you'll take
+Benefits you’ll find at Marquette's College of Engineering
+In the College of Engineering, you’ll feel connected — to your classmates, your accessible professors, our alumni mentors and 500+ companies across 30+ states that engage with our college, many of which are involved with our century-old co-op program that provides you opportunities to engineer before you graduate.
+Image on the right
+What can you do with a major in electrical engineering from Marquette?
+Our graduates typically work in circuit design, product design and development, software and hardware engineering, systems engineering, technical writing, and research and development.
+Here’s
+where some of our recent graduates landed.
+ABB
+American Transmission Co.
+Astronautics Corp. of America
+Bosch
+Collins Aerospace
+GE HealthCare
+Generac
+Lutron Electronics Co.
+Magneteck
+Milwaukee Tool
+Motorola Solutions
+NASA
+Northrop Grumman
+Rexnord
+Rockwell Automation
+Staff Electric
+WEC Energy Group
+Yaskawa
+Hands-on learning for career success
+While you’re here at Marquette, preparing you for what’s next will be one of our top priorities. So, expect lots of learning by doing, connecting with others who share your passions, and reflecting on how you can Be The Difference.
+Nav tabs
+Spaces to learn
+Co-ops and internships
+Undergraduate research
+Leadership learning
+Study abroad
+Tab panels
+Spaces to learn
+Where
+better
+to learn engineering than a masterpiece of engineering?
+Designed entirely around the needs of the student, Engineering Hall is designated as one of the most innovative places on campus.
+Its five floors are each dedicated to solving complex problems and answering questions that we are faced with today and tomorrow. And with over 30 labs,
+you’ll
+have plenty of inviting spaces waiting for your exploration,
+creativity
+and innovation.
+Co-ops and internships
+For more than 100 years, the College of Engineering has been offering co-ops and internships to offer you employment experience while you are still in school. We work with over 500 leading industry partners to provide you with a head start on your career through real-world work. Here are just a few of our partners:
+Eaton
+GE HealthCare
+Harley-Davidson
+Kohler
+Milwaukee Tool
+Omron
+WEC Energy Group
+Explore our co-op and internship experiences.
+Undergraduate research
+As an undergrad, you can team up with a faculty member or research group to discover new information in areas of engineering that really fascinate you. Here are the areas our faculty and students are researching now:
+Power and energy systems
+Electromagnetic fields and waves
+Solid-state devices and sensor systems
+Electromagnetic fields and waves
+Embedded systems and internet-of-things
+Read about some of our summer researchers.
+Leadership learning
+Become a people-centered leader guided by our Jesuit tradition. Join our E-Lead program as early as your freshman year and you’ll complete a combination of leadership courses and experiences that prepare you to be the drivers of innovation for the common good. You’ll develop the skill set to generate innovative solutions and the mindset to reflect on the impact your work has on the world. Bonus: You’ll graduate with a concentration in leadership, too.
+Explore our E-Lead program.
+Study abroad
+Expand your engineering education with a semester abroad. Study program course work at prestigious universities from around the world. Other international opportunities are available for engineering students through core courses, summer study, language study, faculty-led
+programs
+or research.
+Check out our study abroad programs
+.
+<script>
+ 
+ $( document ).ready(function() {
+
+ /* increment unique ID variables for tab nav */
+ $("#myTab button").each(function(index) {
+ $(this).attr("id", "myTab-" + index);
+ $(this).attr("aria-controls", "myTab" + index);
+ $(this).attr("data-bs-target", "#myTab" + index);
+ $(this).attr("aria-selected", function(){
+ return $(this).is(".active") ? false : true;
+ });
+ });
+
+ /* increment unique ID variables for tab content */
+ $('#myTabContent div').attr('id', function() {
+ return 'myTab' + $(this).index();
+ });
+ $('#myTabContent div').attr('aria-labelledby', function() {
+ return 'myTab-' + $(this).index();
+ });
+
+ $("#myTabContent div").each(function(){
+ if($(this).hasClass("active")) {
+ $(this).addClass("show");
+ } 
+ });
+ 
+/*Trigger for tab toggle */ 
+ var triggerTabList = [].slice.call(document.querySelectorAll('#myTab button'))
+triggerTabList.forEach(function (triggerEl) {
+ var tabTrigger = new bootstrap.Tab(triggerEl)
+
+ triggerEl.addEventListener('click', function (event) {
+ event.preventDefault()
+ tabTrigger.show()
+ })
+})
+
+});
+
+</script>
+<div class="n-lg-margin_top">
+What to expect from a Marquette degree
+A Marquette education equips students to thrive professionally and personally through overall student support, career preparation and an extended family that can't wait to meet you. But don't just take our word for it.
+#6
+#6 Best College in Job Placement /#1 in Wisconsin
+Zippia.com
+#82
+#82 in Student Outcomes
+The Wall Street Journal
+#14
+#14 Best Colleges for Internships
+The Princeton Review (private universities)
+</div>
+card 2 col - start
+Take the next step.
+Choose your major quiz
+Come for a visit
+card 2 col - end

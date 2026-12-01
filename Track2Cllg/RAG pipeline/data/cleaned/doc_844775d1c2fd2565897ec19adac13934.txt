@@ -1,0 +1,80 @@
+.entry-header
+General Information
+Kingston Campus:
+401.874.1000
+Bay Campus:
+401.874.1000
+W. Alton Jones Campus:
+401.874.8000
+Providence Campus:
+401.277.5000
+Admission
+Undergraduate
+401.874.7000
+Admission and transfer questions, campus visits, programs of study, requests for brochures and catalog
+E-mail:
+admission@uri.edu
+Graduate
+401.874.2262
+General graduate school admission questions
+E-mail:
+urigrad@etal.uri.edu
+Athletics and Recreation
+Athletic Director:
+401.874.5245
+Tickets:
+401.874.7267
+Ryan Center (general information):
+401.788.3200
+Media Relations:
+401.874.2409
+Recreation Facilities Hours:
+401.874.4343
+Emergency
+Police
+Kingston Campus:
+401.874.2121
+Bay Campus:
+401.874.6262
+State Police (Wickford):
+401.294.3371
+Fire
+Kingston Campus:
+401.874.2121
+Bay Campus / Providence Campus:
+911
+Weather / Emergency Closing Information
+401.874.7669
+(401.874.SNOW)
+Safety at URI
+Enrollment Services
+401.874.9500
+Questions on transcripts, course schedules, and the academic calendar
+E-mail:
+enrollment-group@uri.edu
+Housing and Residential Life
+401.874.4151
+Questions on residence halls and campus living
+E-mail:
+housing@etal.uri.edu
+IT Service Desk
+Passwords, e-Campus, email, and general computing questions
+401.874.HELP
+(4357)
+E-mail:
+helpdesk@uri.edu
+Library
+401.874.2672
+Maintenance
+Building Repairs:
+401.874.4060
+Housing Repairs:
+401.874.5373
+News / Communications Office
+401.874.2116
+President
+401.874.2444
+URI Foundation & Alumni Engagement (Development)
+urifae.org
+401.874.7900
+.entry-content

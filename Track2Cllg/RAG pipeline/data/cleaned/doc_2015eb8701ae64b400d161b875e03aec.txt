@@ -1,0 +1,79 @@
+ENTRY CONTENT
+Your Journey Begins Here
+*********** TABS ACCORDION ***********
+UU ACCORDION MENU
+UU ACCORDION MENU ITEM
+International Freshman
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+International Transfer
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+International Graduate
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+International Returning
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+International Second Bachelor's
+END UU ACCORDION MENU ITEM
+UU ACCORDION MENU ITEM
+English Language Pathway
+END UU ACCORDION MENU ITEM
+END UU ACCORDION MENU
+UU ACCORDION CONTENT
+UU ACCORDION CONTENT ITEM
+International Freshman
+You have not previously enrolled in a regionally accredited college or university, or you have only enrolled in college courses prior to high school graduation.
+Learn about the application process.
+Get more information about the University of Utah.
+Students who graduated from a Utah high school can select either the Beehive Application or the Common Application button below. Students who graduated from high school outside of Utah must apply through the Common Application.
+Apply With Beehive Application
+Apply With Common App
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+International Transfer
+Transfer applicants who have already attended any post-secondary institution (college or university).
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+International Graduate
+Graduate applicants who are completing or have completed the equivalent of a four-year U.S. bachelor's degree and are interested in pursuing a master's or doctoral degree.
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+International Returning
+Returning students are those who were previously enrolled in courses at the University of Utah but discontinued enrollment without completing a bachelor's degree.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+International Second Bachelor's
+Second bachelor's students are those who have completed a bachelor's degree from any regionally accredited college or university, including the University of Utah, and wish to earn another bachelor's degree in a different field of study.
+APPLY
+LEARN MORE
+END UU ACCORDION CONTENT ITEM
+UU ACCORDION CONTENT ITEM
+English Language Pathway
+The University of Utah English Language Pathway combines English language courses and academic preparation to help international students join the University of Utah as degree-seeking students. Those accepted into the program earn university credit and automatic admission to the U by completing program requirements.
+Apply
+More Information
+END UU ACCORDION CONTENT ITEM
+END UU ACCORDION CONTENT
+*********** END TABS ACCORDION ***********
+3,467
+Total International Students and Scholars at the U
+106
+Number of Countries Represented by International Students at the U
+$67K
+ISSS Total Scholarships Awarded to International Students '22-'23
+International Scholarships
+Ready to enroll but not sure how to pay? The University of Utah offers a full range of international scholarships, grants, loans, and work study opportunities to make your education as affordable as possible.
+Explore International Scholarships
+Plan Your Visit
+Whether you prefer a virtual tour or an in-person visit, we can't wait to show you around.
+Visit & Engage
+Still Have Questions?
+Frequently Asked Questions
+END ENTRY CONTENT

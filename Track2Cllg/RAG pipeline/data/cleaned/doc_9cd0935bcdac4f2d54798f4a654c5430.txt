@@ -1,0 +1,408 @@
+Neuroscience
+Overview
+Summary of Requirements
+First year
+Faculty
+Roadmap
+Courses
+Directors of undergraduate studies:
+Damon Clark
+(MCDB), YSB C148;
+Steve Chang
+(Psychology), 100 College St.;
+neuroscience.yale.edu
+Neuroscience aims to understand how the brain produces the mind and behavior, with the goal of advancing human understanding, improving physical and mental health, and optimizing performance. This entails a broad, interdisciplinary effort that spans from molecules to minds. At one end, biology, chemistry, and physics are improving our understanding of the molecular and cellular mechanisms of neuronal signaling and development. At the other end, psychology, psychiatry, and computer science link neural processes and systems to the mind and behavior. At all levels, the rich array of methods and data analysis depends on a strong foundation in the basic sciences, mathematics, statistics, and computer science.
+Prerequisites
+Students are held to the prerequisite requirements in effect when they declared their major. However, with approval from the DUS and/or course instructors, these updated prerequisite requirements, effective for the 2026-2027 academic year and beyond, may be fulfilled by students who declared the major in a prior term. See
+Placement Procedures
+below or contact the
+director of undergraduate studies (DUS)
+for more information.
+BIOLOGY:
+Most MCDB courses require prior preparation in biological science. First-year students intending to major in NSCI are suggested to take
+BIOL 1010
+,
+1020
+,
+1030
+, and
+1040
+.
+Students with strong preparation in biology, for instance, a 5 on the Biology AP test or equivalent, may place out of individual BIOL modules by passing the BIOL placement exams offered in the summer before entering Yale. Alternatively, the DUS may give permission to place out. In the case that the DUS gives permission to place out of Biology modules, s
+tudents must substitute every two skipped BIOL modules with
+one
+MCDB core course or special elective advanced MCDB lecture or seminar course (MCDB 2000-level or above). The approval from the NSCI DUS to waive a portion of or the entire BIOL sequence applies to the NSCI major requirements only.
+STATISTICS & DATA SCIENCE
+: All majors must also complete one of the following:
+S&DS 1000
+,
+2200
+,
+2300
+,
+2380
+.
+Placement Procedures
+Placement in MCDB courses is determined by examinations administered at Yale or by permission of the DUS. The Biology, Chemistry, and Physics departments administer placement exams in July. For
+information on placement exams
+, visit the Yale College website.
+When declaring the major, students are encouraged to send a completed Neuroscience major worksheet to the
+department registrar
+to help with advising. We encourage all majors to take the Human Brain (
+NSCI 1600
+) and Neurobiology (
+NSCI 3200
+) as early as possible since these courses provide foundations for the NSCI curriculum and independent research.
+Requirements of the Major
+See Links
+to attributes indicating courses approved for Neuroscience major requirements.
+A minimum of 18.5 credits is required, including the prerequisites or substitute courses, 15 lecture or seminar courses (which include the senior requirement), and one laboratory, as follows:
+1. Two Neuroscience foundation courses,
+NSCI 1600
+and
+3200
+.
+2. One Neuroscience lab (
+YC NSCI Neuroscience Lab
+)
+chosen from
+NSCI 2280L
+,
+2290L
+,
+2400
+,
+2580
+,
+2600
+,
+2700
+,
+3210L
+;
+PSYC 2538
+.
+3. Eleven electives from the following core groupings. Students may search for approved courses using the attributes indicated in each core grouping. The complete list of approved courses can be found on the
+NSCI website
+.
+minimum of 2 courses from
+Systems/Circuits/Behavior Core (
+YC NSCI Systems/Circuit/Behav
+)
+minimum of 2 courses from
+Molecular/Cellular/Biological Core (
+YC NSCI Molecular/Cell/Biol
+)
+minimum of 1 course from
+Quantitative Core (
+YC NSCI Quantitative
+)
+minimum of 1 course from
+Computational Core (
+YC NSCI Computational
+)
+minimum of 1 course from
+Basic Allied Core (
+YC NSCI Basic Allied Core
+)
+no more than 2 courses from
+Other Allied Core (
+YC NSCI Other Allied
+)
+Credit/D/Fail
+No course taken Credit/D/Fail may be applied toward the requirements of the major, including prerequisites.
+Outside credit
+Courses taken at another institution or during an approved summer or term-time study abroad program may count toward the major requirements with DUS approval.
+Senior Requirement
+In addition to the course requirements described above, all students must satisfy a senior requirement undertaken during the senior year. All students must fill out a checklist of requirements and go over it with the undergraduate registrar by the spring term of the junior year.
+B.S. degree program
+The B.S. degree program requires two-course credits of empirical research,
+NSCI 4900
+and
+4910
+. These courses are only available to Neuroscience seniors and receive a letter grade. Students are expected to spend at least 10 hours per week in the laboratory, to complete written assignments, and to give a presentation. In addition to time in the lab, and as part of
+NSCI 4900
+and
+4910
+, students are expected to attend a semi-regular capstone seminar, hear guest speakers, and discuss senior work progress with their peers and the directors of undergraduate
+studies (DUSs). R
+esearch can be conducted over original, archival, or consortium data sets. Written assignments include a short research plan due at the beginning of the fall term, a grant proposal due at the end of the fall term, and a final report due at the end of the spring term. Students should pursue the same research project for two terms, with the grant proposal guiding and serving as the background for the research and final report. Seniors are also required to present their research in the spring term at a poster session. Students should find a research laboratory during the term preceding the research. Yale College does not grant academic credit for summer research unless the student is enrolled in an independent research course in Yale Summer Session. To register for
+NSCI 4900
+and
+4910
+, students must submit a form and the research plan with a bibliography, approved by the faculty research adviser and a DUS, by the end of the first week of classes.
+B.A. degree program
+The B.A. degree program requires two course credits in nonempirical research,
+NSCI 4800
+and
+4810
+; or one credit in nonempirical research,
+NSCI 4800
+or
+4810
+, and one credit in empirical research,
+NSCI 4900
+or
+4910
+. These courses are only open to Neuroscience seniors and receive a letter grade. Under faculty supervision, for
+NSCI 4800
+or
+4810
+, students are required to conduct original research for at least 10 hours per week that does not involve direct interaction with data, such as developing a theory or conducting a meta-analysis to synthesize existing findings. A literature review without novel intellectual contributions is not adequate. Written assignments include a short research plan due at the beginning of the fall term, a literature review or draft theoretical paper due at the end of the fall term, and a theoretical paper due at the end of the spring term. Seniors are also required to present their research in the spring term at a poster session. To register, students must submit a form and the research plan with a bibliography, approved by the faculty adviser and a DUS, by the end of the first week of classes.
+More detailed guidelines, forms, and deadline information are available on the
+program website
+.
+Additional information
+Independent research courses before senior year
+. The only independent research courses available to students prior to senior year are
+NSCI 4700
+,
+4710
+. These courses are graded Pass/Fail and count toward the thirty-six credits required for the bachelor's degree, but they do not substitute for any NSCI major requirement, including the senior requirement. Independent research courses do not satisfy the lab requirement for the NSCI major. These courses are for non-Senior Neuroscience students only.
+Advising
+Due to overlap in the major course requirements, the Neuroscience major should not be combined with a second major in Molecular, Cellular, and Developmental Biology or Psychology.
+Program advisers
+Each term, students should update their Neuroscience major worksheet and then meet with their assigned faculty adviser to discuss their schedule and review their worksheet. These documents should then be submitted to the Neuroscience registrar for DUS review and approval. For questions concerning credits for courses taken at other institutions, or courses not listed in Yale Course Search, students should contact the Neuroscience registrar.
+SUMMARY OF MAJOR REQUIREMENTS
+Prerequisites
+BIOL 1010
+,
+1020
+,
+1030
+, and
+1040
+; and one of
+S&DS 1000
+,
+2200
+,
+2300
+,
+2380
+Number of courses
+18.5 credits (including prereqs and senior req)
+Specific courses required
+2 neuroscience foundation courses,
+NSCI 1600
+and
+3200
+Distribution of courses
+B.S. or
+B.A
+.—1 lab course; 11 electives including at least: 2 Systems/Circuits/Behavior Core courses, 2 Molecular/Cellular/Biological Core courses, 1 Quantitative Core course, 1 Computational Core course, 1 Basic Allied Core course, and no more than 2 Other Allied Core courses
+Senior requirement
+B.S.
+—2 empirical research courses,
+NSCI 4900
+and
+4910
+;
+B.A.
+—2 nonempirical research courses,
+NSCI 4800
+and
+4810
+, or 1 empirical research course (
+NSCI 4900
+or
+4910
+) and 1 nonempirical research course (
+NSCI 4800
+or
+4810
+)
+end #textcontainer
+Prerequisites
+3 or 5 courses for 3 credits
+BIOL 1010
+BIOL 1020
+BIOL 1030
+BIOL 1040
+1 of
+S&DS 1000
+,
+2200
+,
+2300
+,
+2380
+* Students may place out of the 4 Biology modules (2 credits) and substitute with 2 upper-level MCDB courses (2 credits), See Placement Procedures on the Overview page
+​
+Requirements for the B.S. Degree
+19 or 21 courses* (18.5 credits), including the senior requirement and the prerequisites
+NSCI 1600
+NSCI 3200
+1 lab course (half-credit or full credit)
+11 electives (see Overview) to include
+2 Systems/Circuits/Behavior Core courses
+2 Molecular/Cellular/Biological Core courses
+1 Quantitative Core course
+1 Computational Core course
+1 Basic Allied Core course
+no more than 2 Other Allied Core courses
+NSCI 4900
+and
+NSCI 4910
+(empirical research courses)
+Requirements for the B.A. Degree
+19 or 21 courses* (18.5 credits), including the senior requirement and the prerequisites
+NSCI 1600
+NSCI 3200
+1 lab course (half-credit or full credit)
+11 electives (see Overview) to include
+2 Systems/Circuits/Behavior Core courses
+2 Molecular/Cellular/Biological Core courses
+1 Quantitative Core course
+1 Computational Core course
+1 Basic Allied Core course
+no more than 2 Other Allied Core courses
+NSCI 4800
+and
+NSCI 4810
+(non
+empirical research courses), or 1 empirical research course (
+NSCI 4900
+or
+NSCI 4910
+) and 1 nonempirical research course (
+NSCI 4800
+or
+NSCI 4810
+)
+​
+Neuroscience aims to understand how the brain produces the mind and behavior, with the goal of advancing human understanding, improving physical and mental health, and optimizing performance.
+This entails a broad, interdisciplinary effort that spans from molecules to minds.
+At one end, biology, chemistry, and physics are improving our understanding of the molecular and cellular mechanisms of neuronal signaling and development.
+At the other end, psychology, psychiatry, and computer science link neural processes and systems to the mind and behavior.
+At all levels, the rich array of methods and data analysis depends on a strong foundation in the basic sciences, mathematics, statistics, and computer science.
+Jointly hosted by the
+Molecular, Cellular, and Developmental Biology
+department and the
+Psychology
+department, the Neuroscience major provides excellent scientific preparation for graduate school, medical school and the health professions, and law school, as well as a wide range of professional careers in the biological sciences, technology, business, law, education, journalism, and public policy, to name a few.
+As prerequisites, prospective majors should take the foundational biology sequence
+BIOL 1010
+,
+1020
+,
+1030
+, and
+1040
+in their first year and a course in statistics from
+S&DS 1000
+,
+2200
+,
+2300
+,
+2380
+in their first or second year. Students can join the major with two of these three credits, as long as they have also completed one of the two foundational courses. See Placement Procedures on the Overview page for more information about placement in the Biology sequence.
+Indeed, prospective majors are encouraged to take the foundational course
+NSCI 1600
+as early as possible, as it is a requirement for the major, does not have prerequisites, and provides a general sense of the field of neuroscience. This course is also appropriate for
+nonmajors interested in neuroscience.
+For additional information, visit the
+program website
+.
+FACULTY OF THE NEUROSCIENCE MAJOR
+Professors
+†Amy Arnsten (
+School of Medicine, Psychology
+), Arielle Baskin-Sommers (
+Psychology),
+Dani Bassett
+(Psychology),
+Abhishek Bhattacharjee (
+Computer Science
+), Ty Cannon (
+Psychology
+), John Carlson (
+Molecular, Cellular, and Developmental Biology
+), †Sreeganga Chandra (
+School of Medicine, Molecular, Cellular, and Developmental Biology),
+Steve Chang (
+Psychology),
+Marvin Chun (
+Psychology
+), Damon Clark (
+Molecular, Cellular, and Developmental Biology
+), Lila Davachi
+(Psychology),
+Thierry Emonet (
+Molecular, Cellular, and Developmental Biology
+)
+,
+Dylan Gee (
+Psychology),
+Jutta Joormann (
+Psychology
+), Douglas Kankel (
+Molecular, Cellular, and Developmental Biology
+), Haig Keshishian (
+Molecular, Cellular, and Developmental Biology
+), †John Krystal (
+School of Medicine, Psychology
+), †Ifat Levy
+(School of Medicine, Psychology),
+Rajit Manohar (
+Electrical Engineering
+), †Linda Mayes (
+School of Medicine, Psychology
+), Greg McCarthy (
+Psychology
+), †James McPartland (
+School of Medicine, Psychology
+), Wendy Mendes (
+Psychology
+), Kia Nobre (
+Psychology
+), Laurie Santos (
+Psychology
+), †Dana Small (
+School of Medicine, Psychology
+), †Jane Taylor (
+School of Medicine, Psychology
+), Nick Turk-Browne (
+Psychology)
+Associate Professors
+†Philip Corlett (
+School of Medicine, Psychology
+)
+,
+Smita Krishnaswamy (
+Genetics
+), Weimin Zhong (
+Molecular, Cellular, and Developmental Biology)
+Assistant Professors
+Maria Gendron (
+Psychology
+), Randolf Helfrich (
+Psychology
+), Julia Leonard (
+Psychology
+), Samuel McDougle (
+Psychology
+), Harry McNamara (
+Molecular, Cellular, and Developmental Biology),
+Michael O'Donnell (
+Molecular, Cellular, and Developmental Biology
+), Priya Panda (
+Electrical Engineering
+), Robb Rutledge (
+Psychology
+), Shreya Saxena (
+Biomedical Engineering
+), Lauren Whitehurst
+(Psychology),
+Ilker Yildirim (
+Psychology)
+Lecturer
+Stephanie Lazzaro (
+Psychology
+)
+†A joint appointment with a primary affiliation in another department or school.
+See the major roadmap for a visual representation of the
+Neuroscience
+major.
+View Courses

@@ -1,0 +1,43 @@
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+First-Year Students
+I am a current high school student or graduate who has never attended a university before.
+APPLY NOW!
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Transfer Students
+I have previously enrolled at another college or university.
+APPLY NOW!
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Graduate Students
+I have earned a bachelor’s degree and am pursuing additional education in a specific field.
+APPLY NOW!
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+International Students
+I am not a U.S. citizen or permanent resident.
+Undergraduate Students
+Graduate Students
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Non-Degree Students
+I’d like to enroll on a course-by-course basis or audit a course.
+Non-Degree Application
+Course Audit Application
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Readmit Students
+I took a break from studying at Buffalo State and am ready to return.
+Readmission Application
+Veterans and Military Services
+We serve all military-aligned students and their dependents, supporting their transition into the academic environment from pre-admission enrollment to post-graduation employment.
+Veterans and Military Services
+Continuing Professional Studies
+Continuing Professional Studies offers opportunities such as microcredentials, customized training programs, work-based learning certification, and leadership development workshops.
+Continuing Professional Studies
+Teacher Certification
+The Teacher Certification Office serves teacher candidates, faculty, administration, and the community as a resource for all topics relating to NYS teacher certification.
+Teacher Certification Office
+Explore Our Academic Majors & Programs
+Search all academic programs.

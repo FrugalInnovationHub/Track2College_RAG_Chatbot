@@ -1,0 +1,229 @@
+Note: Suggested order of precedence for counting non-need money as need-based:
+1. Non-need institutional grants 6. Non-need outside grants
+2. Non-need tuition waivers 7. Non-need student loans 
+3. Non-need athletic awards 8. Non-need parent loans
+4. Non-need federal grants 9. Non-need work
+5. Non-need state grants 
+ 
+Non-need-based self-help aid: Loans and jobs from institutional, state, or other sources for which a student need not demonstrate financial need to qualify.
+Private student loans: A nonfederal loan made by a lender such as a bank, credit union or private lender used to pay for up to the annual cost of education, less any financial aid received.
+External scholarships and grants: Scholarships and grants received from outside (private) sources that students bring with them (e.g., Kiwanis, National Merit scholarships). The institution may process paperwork to receive the 
+dollars, but it has no role in determining the recipient or the dollar amount awarded.
+Work study and employment: Federal and state work study aid, and any employment packaged by your institution in financial aid awards.
+H. FINANCIAL AID
+Please refer to the following financial aid definitions when completing Section H.
+Awarded aid: The dollar amounts offered to financial aid applicants.
+Financial aid applicant: Any applicant who submits any one of the institutionally required financial aid applications/forms, such as the FAFSA. 
+Indebtedness: Aggregate dollar amount borrowed through any loan program (federal, state, subsidized, unsubsidized, private, etc.; excluding parent loans) while the student was enrolled at an institution. Student loans co-signed 
+by a parent are assumed to be the responsibility of the student and should be included.
+Institutional scholarships and grants: Endowed scholarships, annual gifts and tuition funded grants for which the institution determines the recipient.
+Financial need: As determined by your institution using the federal methodology and/or your institution's own standards. 
+Need-based aid: College-funded or college-administered award from institutional, state, federal, or other sources for which a student must have financial need to qualify. This includes both institutional and non-institutional 
+student aid (grants, jobs, and loans).
+Need-based scholarship or grant aid: Scholarships and grants from institutional, state, federal, or other sources for which a student must have financial need to qualify.
+Need-based self-help aid: Loans and jobs from institutional, state, federal, or other sources for which a student must demonstrate financial need to qualify.
+Non-need-based scholarship or grant aid: Scholarships and grants, gifts, or merit-based aid from institutional, state, federal, or other sources (including unrestricted funds or gifts and endowment income) awarded solely on the 
+basis of academic achievement, merit, or any other non-need-based reason. When reporting questions H1 and H2, non-need-based aid that is used to meet need should be counted as need-based aid.
+
+H1. Aid Awarded to Enrolled Undergraduates
+Indicate the academic year for which data are reported for items H1, H2, H2A, and H6 below:
+2022-2023 Final
+Which needs-analysis methodology does your institituion use in awarding institutional aid? (formerly CDS - H3)
+Need-Based
+ (Include non-need based aid use to 
+meet need). 
+Non-Need-Based (Exclude non-need-based aid use 
+to meet need). 
+Federal $4,601,978 $0
+State - all states, not only the state in which your institution is located $3,093,097 $25,619
+Instititutional - Endowed scholarships, annual gifts and tuition funded grants, 
+awarded by the college, excluding athletic aid and tuition waivers (which are reported 
+below) 
+$37,178,063 $8,282,451
+Scholarships/grants from external sources (e.g. Kiwanis, National Merit) not awarded 
+by the college $1,520,398 $430,074
+Total Scholarships/Grants $46,393,536 $8,738,143
+Student loans from all sources 
+(excluding parent loans) $14,831,878 $1,554,873
+Federal Work-Study $719,769 $0
+State and other (e.g., institutional) work-study/employment (Note: excludes Federal 
+Work/Study captured above) $0 $0
+Total Self-Help $15,551,647 $1,554,873
+Parent Loans $3,753,178 $175,257
+Tuition Waivers $1,831,686 $598,934
+Athletic Awards $1,934,751 $1,414,924
+H2. Number of Enrolled Students Awarded Aid
+
+Full-Time, First-Time, First-Year Full-Time Undergrad. (Include Freshman) Less Than Full- Time Undergrad.
+A. Number of degree-seeking undergraduate students (CDS Item B1 if reporting on Fall 2023 
+cohort) 601 2183 276
+B. Number of students in line (A) who applied for need-based financial aid 566 1944 159
+C. Number of students in line (B) who were determined to have financial need 505 1726 142
+D. Number of students in line (C) who were awarded any financial aid 505 1724 67
+E. Number of students in line (D) who were awarded any need-based scholarship or grant aid 500 1696 45
+F. Number of students in line (D) who were awarded any need-based self-help aid 343 1,197 27
+G. Number of students in line (D) who were awarded any non-need-based scholarship or grant 
+aid 107 333 3
+H. Number of students in line (D) who need was fully met (exclude PLUS loans, unsubsidized 
+loans, and private alternative loans) 125 419 3
+I. On average, the percentage of need that was met of students who were awarded any need-
+based aid. Exclude any aid that was awarded in excess of need as well as any resources that 
+were awarded to replace EFC (PLUS loans, unsubsidized loans, and private alternative loans). 
+74.0% 72.0% 10.0%
+J. The average financial aid package of those in line (D). Exclude any resources that were 
+awarded to replace EFC (PLUS loans, unsubsidized loans, and private alternative loans). $28,358.00 $27,230.00 $3,478.00
+K. Average need-based scholarship or grant award of those in line (E) $26,264.00 $24,445.00 $6,016.00
+L. Average need-based self-help award (excluding PLUS loans, unsubsidized loans, and private 
+alternative loans) of those in line (F) $1,873.00 $2,199.00
+
+M. Average need-based loan (excluding PLUS loans, unsubsidized loans, and private 
+alternative loans) of those in line (F) who were awarded a need-based loan $2,881.00 $3,837.00
+H2A. Number of Enrolled Students Awarded Non-Need-Based Scholarships and Grants
+Full-Time, First-Time, First-Year Full-Time Undergrad. (Include Freshman) Less Than Full- Time Undergrad.
+N. Number of students in line (A) who had no financial need and who were awarded 
+institutional non-need-based scholarship or grant aid (exclude those who were awarded 
+athletic awards and tuition benefits)
+57 205 15
+O. Average dollar amount of institutional non-need-based scholarship and grant aid awarded 
+to students in line (N) $21,747.00 $19,046.00 $2,683.00
+P. Number of students in line (A) who were awarded an instutional non-need-based athletic 
+scholarship or grant 3 8 0
+Q. Average dollar amount of institutional non-need-based athletic scholarships and grants 
+awarded to students in line (P) $28,333.00 $26,031.00
+The graduates and loan types to include and exclude in order to fill out CDS H4 and CDS H5 are listed below: 
+INCLUDE: 
+EXCLUDE: 
+List the number of degree-seeking full-time and less-than-full-time undergraduates who had no financial need and who were awarded institutional non-need-based scholarship or grant aid.
+
+H4. 2023 Undergraduate Class
+458
+H5. Number/Percent Borrowers and Average Borrowed Amount
+Source/Type of Loan
+Number in the class (defined in H4 
+above) who borrowed from the types 
+of loans specific in the first column
+Percent of the class (defined above) who 
+borrowed from the types of loans specified in the 
+first column (nearest 1%) 
+Average per-
+undergraduate-
+borrower 
+cumulative 
+principal 
+borrowed from 
+the types of loans 
+specific in the first 
+column (nearest 
+$1)
+A. Any loan program: Federal Perkins, Federal Stafford Subsidized and Unsubsidized, 
+institutional, state, private loans that your institution is aware of, etc. Include both Federal 
+Direct Student Loans and Federal Family Education Loans. 
+394 86% $29,919
+B. Federal loan programs: Federal Perkins, Federal Stafford Subsidized and Unsubsidized. 
+Include both Federal Direct Student Loans and Federal Family Education Loans. 392 86% $21,763
+C. Institutional loan program
+D. State loan programs
+E. Private student loans made by a bank or lender 108 24% $30,160
+H6. Aid to Undergraduate Degree-Seeking Nonresidents
+Provide the number of students in the 2023 undergraduate class who started at your institution as first-time students and received a bachelor's degree 
+between July 1, 2022 and June 30, 2023. Exclude students who transferred into your institution. 
+Provide the number and percent of students in class (defined in H4 above) borrowing from federal, non-federal, and any loan sources, and the average (or mean) amount borrowed in the table below. 
+The "average per-undergraduate-borrower cumulative principal borrowed" is designed to provide better information about student borrowing from federal and nonfederal (institutional, state, commercial) sources. 
+The numbers, percentages, and averages for each row should be based only on the loan source specific for the particular row. For example, the federal loans average (Row B) should only be the cumulative average of 
+federal loans and the private loans average (Row E) should only the cumulative average of private loans.
+
+Report numbers and dollar amounts for the same academic year as checked in item H1.
+H1 Response: 2022-2023 Final
+Indicate your instititution's policy regarding institutional scholarship and grant aid for undergraduate degree-seeking nonresidents: 
+24
+$35,825.00
+$859,807.00
+H7. Process for Nonresident First-Year Students
+Select all financial aid forms that nonresident first-year financial aid applicants must submit: 
+Other: 
+H8. Process for First-Year Students
+Select all financial aid forms domestic first-year financial aid applicants must submit: 
+Other: 
+H9. Filing Dates for First-Year Students
+Does institution have a deadline for filing required financial aid forms for first-year students? Yes
+Select "no" if there is no deadline and applications are processed on a rolling basis. 
+Priority date for filing required financial aid forms: (MM/DD) 1/15
+Deadline for filing required financial aid forms: (MM/DD) 
+Total dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresidents: 
+If institutional financial aid is available for undergraduate degree-seeking nonresidents, provide the number of undergraduate degree-seeking nonresidents 
+who were awarded need-based or non-need-based aid: 
+Average dollar amount of institutional financial aid awarded to undergraduate degree-seeking nonresidents: 
+Institutional need-based scholarship or grant aid is available
+Institutional non-need-based scholarship or grant aid is available
+Institutional scholarship and grant aid is not available
+Institution's own financial aid form
+CSS Profile
+Other; please specify. 
+FAFSA
+Institution's own financial aid form
+CSS Profile
+State aid form
+Other; please enter below.
+Business/Farm Supplement
+
+H10. Notification Dates for First-Year Students
+Please enter the date for only one response below based on whether students are notified on a certain date or notified on a rolling basis. 
+Students are notificed on or about (date): (MM/DD) 2/15
+Students are notified on a rolling basis starting (date): (MM/DD) 
+H11. Reply Dates for First-Year Students
+Students must reply by (date): (MM/DD) 5/1
+or within (number) of weeks of notification: 2 weeks
+H12. Types of Aid Available - Loans 
+Please select all types of aid available to undergraduates at your institution: 
+Please specify:
+H13. Types of Aid Available - Need-Based Scholarships and Grants
+Please select all types of aid available to undergraduates at your institution: 
+Please specify:
+H14. Criteria Used in Awarding Institutional Aid
+Please select all criteria used in awarding non-need based institutional aid: 
+H14. Criteria Used in Awarding Institutional Aid
+Please select all criteria used in awarding need-based institutional aid: 
+Direct Subsidized Stafford Loans
+Direct Unsubsidized Stafford Loans
+Direct PLUS Loans
+Federal Perkins Loans
+Federal Nursing Loans
+State Loans
+College/University loans from institutional funds
+Other
+Federal Pell
+SEOG
+State scholarship/grants
+Private scholarships
+College/University scholarship or grant aid from institutional funds
+United Negro College Fund
+Federal Nursing Scholarship
+Other
+Academics
+Alumni affiliation
+Art
+Athletics
+Job skills
+ROTC
+Leadership
+Minority status
+Music/drama
+Religious affiliation
+State/district residency
+Academics
+Alumni affiliation
+Job skills
+ROTC
+ Religious affiliation
+/ 
+Music/drama
+
+H15. Affordable Policies
+END OF SECTION H
+If your institution has recently implemented any major financial aid policy, program, or iniative to make your institution more affordable to incoming students such as replacing loans with grants, or waiving costs for families below 
+a certain income level, please provide the details below: 
+Art
+Athletics
+Leadership
+ State/district residency
+Minority status

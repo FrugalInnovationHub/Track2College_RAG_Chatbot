@@ -1,0 +1,9 @@
+++++++++++++++++++++++++Description | Required++++++++++++++++++++++++++++
+Link | Optional
+FINDING YOUR PLACE
+“I am a first-generation college student so when coming to college, I was scared, confused and lost. But during my time at UA, I have only found my way around college and built lifelong connections, I found who I was as a person.”
+++++++++++++++++++++++++Title | Required++++++++++++++++++++++++++++
+AJ Stewart
+++++++++++++++++++++++++Title | Optional++++++++++++++++++++++++++++
+Criminal Intelligence Analysis
+++++++++++++++++++++++++Image | Required++++++++++++++++++++++++++++

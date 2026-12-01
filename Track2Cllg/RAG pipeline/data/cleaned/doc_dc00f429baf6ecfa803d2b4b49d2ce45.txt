@@ -1,0 +1,122 @@
+Graphic Header
+Intro Column
+col end
+Visit
+Experience campus through on-campus and virtual events.
+Link Arrow
+col end
+Request Info
+Learn about our academic programs, co-curricular opportunities, and more.
+Link Arrow
+col end
+Apply
+Begin your Muhlenberg College application and learn more about the process.
+Link Arrow
+col end
+Media Column
+Media Column End
+Text Content Column
+BE A MULE
+Apply For Fall 2027
+The Common Application is officially open. If you’re ready to apply to Muhlenberg, we’d love to learn more about you. Apply before Dec. 1 to qualify for our $2,000 early application grant.
+start your application
+Text Content Column End
+.row
+.container
+card end
+bg-block__content end
+bg block end
+Application and Aid Deadlines
+Application & FAFSA Deadlines
+Admissions Plan
+Application & FAFSA Priority Deadline
+Receive Your Decision
+Early Decision
+November 16
+By December 1
+Early Action
+December 1
+By January
+Regular Decision
+February 1
+Rolling, beginning in mid-January
+table-responsive end
+col end
+Media Column (Left)
+Text Column
+Begin Your Journey
+How to Apply
+Apply to Muhlenberg and take the first steps in a journey that will transform you.
+First-Year Students
+Transfer Students
+Graduate Students
+School of Continuing Education
+.row
+.container
+$38-50
+K
+Merit-based scholarship range
+$1-2
+K
+Talent-based scholarship range for art, dance, film, music, and theatre
+$2
+K
+the amount of our FAFSA and Early Application grants, renewable annually
+Mobile Stats Slider
+$1-2
+K
+Talent-based scholarship range for art, dance, film, music, and theatre
+$2
+K
+the amount of our FAFSA and Early Application grants, renewable annually
+$38-50
+K
+Merit-based scholarship range
+$1-2
+K
+Talent-based scholarship range for art, dance, film, music, and theatre
+$2
+K
+the amount of our FAFSA and Early Application grants, renewable annually
+$38-50
+K
+Merit-based scholarship range
+$1-2
+K
+Talent-based scholarship range for art, dance, film, music, and theatre
+Mobile Stats Slider
+Text Column
+Paying for College
+Scholarships and Financial Aid
+At Muhlenberg, we strive to make the financial aid process as clear as possible. Discover how affordable a private, liberal arts experience at Muhlenberg could be for you.
+Explore Scholarships and Aid
+Media Column (Right)
+.row
+.container
+Column 1
+The Real Deal on Financial Aid
+We’re committed to transparency. Get the details on how financial aid works, at Muhlenberg and beyond.
+Read more about how to pay for college
+Column 2
+Early Scholarship Review
+We’re proud to offer a unique opportunity for students to receive an estimate of the scholarships they may be offered if they choose to apply and are admitted.
+Read more about this distinctive review process
+Media Column (Left)
+Text Column
+Come See Us
+Visit Our Campus
+The best way to know if Muhlenberg is right for you is to spend time exploring campus and getting to know members of our community. We look forward to seeing you!
+Explore Visit Options
+.row
+.container
+Take a Virtual Tour
+LAUNCH EXPERIENCE
+The Muhlenberg Team
+Media Column (Left)
+Text Column
+Get to Know Our Team
+Meet Our Admissions Counselors
+Our admissions team is dedicated to supporting you in your college search and making sure you have the information you need to decide whether Muhlenberg is your future home.
+Find Your Counselor
+.row
+.container

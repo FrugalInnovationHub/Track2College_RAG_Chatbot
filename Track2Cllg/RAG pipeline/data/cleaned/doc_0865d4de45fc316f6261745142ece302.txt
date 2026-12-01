@@ -1,0 +1,41 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Office of Financial Aid
+In This Section
+Home
+Financial Aid
+ANNOUNCEMENTS
+New Location
+The Office of Financial Aid has relocated to Ikenberry Hall.
+We are looking forward to the increased accessibility for students and families. Please stop by to see us in our convenient location on the second floor, across from the Business Office.
+FAFSA Required
+Shepherd University requires the Free Application for Federal Student Aid (FAFSA) to be on file for all institutional aid (Admissions, Academic, Honors, Athletic, etc.). Complete the 2026-2027 FAFSA now on
+StudentAid.gov
+using our school code 003822.
+International students are the only exception to this policy.
+Checking On Your Upcoming Financial Aid Package
+Have you accepted your financial aid and completed all of the necessary steps to ensure that your financial aid will disburse on time? The
+Financial Aid Checklist
+provides step-by-step instructions to ensure that you have completed all of the necessary requirements so that there will be no delay in receiving your payment.
+Office of Financial Aid
+Ikenberry Hall | P.O. Box 5000 | Shepherdstown, WV 25443-5000
+304-876-5470 | 800-344-5231 | Fax: 304-876-5238
+faoweb@shepherd.edu
+(Include student ID and name) Federal School Code:
+003822
+Office Hours:
+Monday, Tuesday, Thursday, Friday 8-4:30; Wednesday 9:30-4:30
+START Lightbox Javascript
+END Lightbox Javascript
+START Lightbox Javascript
+END Lightbox Javascript

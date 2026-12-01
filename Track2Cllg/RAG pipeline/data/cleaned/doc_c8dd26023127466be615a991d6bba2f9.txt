@@ -1,0 +1,79 @@
+The <div class="page"> wrap needs a modifier applied to it
+ depending on the layout - "www" vs. "microsite". The PAGEBEGIN and PAGEEND regions allow the modifier
+ to be conditionally applied via Velocity, which is not possible here
+Plan a visit
+The best way to understand what makes Rowan special is to experience it for yourself. Plan your visit today!
+Visit Rowan
+Request Info
+Visit Rowan University
+Rowan University’s campus is full of energy, creativity and connection—where each corner has something new to uncover.
+From lively Rowan Boulevard and hands-on research labs to Fossil Park and exciting weekend events, the spirit of Rowan is alive everywhere you go. Visiting campus gives you a real sense of what it means to be part of that community.
+Find everything you need to plan your visit to Rowan University. Learn more about tour details, the Welcome Center and why Rowan’s Glassboro, New Jersey, location is the perfect place for your college journey.
+Three ways to visit Rowan
+There’s more than one way to visit Rowan University. Join us for a campus tour, attend an open house or explore our five campuses from anywhere through our virtual visit options.
+Campus tours
+Take a 1.5-hour, student-led walking tour of Rowan. Meet with an admissions counselor, explore our state-of-the-art facilities and immerse yourself in our campus community.
+Virtual tours
+Can’t make it to Glassboro just yet? Take an interactive virtual tour of Rowan’s five campuses. You can also join virtual information sessions to learn more about life as a Prof.
+Open Houses
+Get all of your questions about Rowan answered by signing up for an Open House event, which features sessions on academics, student life, financial aid and more.
+Virtual Events
+Where is Rowan University?
+Rowan’s main campus is located in Glassboro, New Jersey, a welcoming, walkable town that perfectly blends small-community charm with big-city access. Just 20 minutes from Philadelphia and two hours from New York City, Glassboro puts you close to endless opportunities for internships, arts, culture and entertainment.
+Explore Our Location
+Life at Rowan from their PROFspective
+Meet current students who found their place, their people and their purpose at Rowan University.
+Read More Student Stories
+I think Rowan just made me feel extremely comfortable and provided me with so many different resources in order to be successful here.
+Abigail Muccilli, 2023
+Translational Biomedical Sciences
+Read Abigail’s Story
+I think Rowan is a good, well-balanced school, and it really allows you to explore what you want to do and turn it into something. They gave me a lot of opportunities here, and I feel like I have been connecting more.
+Rafael Alvarez, 2021
+Jazz Bass Performance and Classical Cello
+Read Rafael’s Story
+I would not change deciding to come to Rowan for the world, and it has overall helped me grow as a person.
+Brianna G., 2025
+Public Relations
+Read Brianna’s Story
+The Welcome Center
+When visiting Rowan, your experience begins at the Welcome Center, located on Rowan Boulevard—our vibrant downtown district that connects campus life with the surrounding community. It’s your first stop for discovering what makes Rowan University feel like home.
+Our doors are always open. Knowledgeable staff are here to answer your questions about academic programs, honors opportunities, athletics, financial aid, scholarships and more. Whether you’re exploring majors or picturing your future as a Prof, the Welcome Center is your go-to resource for everything Rowan during your visit.
+Ready to learn more about Rowan?
+From helping you find the right program to understanding how to apply, we’re here to make sure you get the information you need. Fill out the form to get started!
+Loading...
+Contact the Welcome Center
+Have questions about an admissions event? Want to schedule a group tour? Reach out to our Welcome Center—we’re happy to help you plan your visit to Rowan University.
+Phone
+856.256.5414
+Primary Email
+admissions@rowan.edu
+Location
+131 Rowan Boulevard Glassboro, NJ 08028
+Imagine yourself here—and make it happen
+From your first visit to your first class, you’ll find a place where you belong. Request information, apply now or explore our programs to discover what’s waiting for you at Rowan University.
+Explore Programs
+Request Info
+Apply Now
+Back to Top
+P: 856-256-4000
+201 Mullica Hill Road
+Glassboro, NJ 08028
+Contact Us
+Maps & Directions
+Our Campuses
+Quick Links
+Careers
+Library
+eCampus Bookstore
+Rally House at Rowan
+Resources For
+Current Students
+Military & Veterans
+Parents & Family
+Alumni
+Faculty & Staff
+Notice of Availability
+Consumer Disclosures
+Legal Notices
+©2026 Rowan University

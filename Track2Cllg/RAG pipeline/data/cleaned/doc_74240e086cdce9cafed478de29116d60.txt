@@ -1,0 +1,81 @@
+Output current section Name
+Communication Sciences and Oral Health
+.main .section
+** End T4 Header **
+** Start T4 live content **
+The Department of Communication Sciences and Oral Health is made up of two main program areas:
+Communication Sciences
+, with Speech-Language Pathology and Education of the Deaf programs, and
+Dental Hygiene
+.
+Communication Sciences
+Education of the Deaf
+Texas Woman’s University has trained leading educators of the deaf for over 75 years. Our flexible online graduate
+program
+is centered on accessibility and evidence-based practices.
+Speech-Language Pathology (SLP)
+SLPs work with patients with communication, hearing and swallowing disorders. Texas Woman's
+provides everything you need for a successful career. Learn from
+experienced and supportive faculty
+who are
+ASHA-certified and Texas-licensed speech-language pathologists and audiologists
+as you train
+in our
+onsite clinics
+and join an active
+student organization
+.
+** Alumnus quote text/first-instance **
+** Alumnus quote text/middle-instance **
+The campus itself is beautiful, but it’s the people who make the difference. TWU has such a welcoming and kind community that makes it easy to call home.
+Rachel Iacobucci, communication sciences, former student regent; Class of '18
+** End Alumnus quote text/middle-instance **
+Learn about Communication Sciences at TWU
+Dental Hygiene
+A dental hygiene degree from Texas Woman’s opens up career opportunities to you beyond the dentist office. Our programs teach you critical thinking and evidence-based decision making with a global context you won’t find at other universities.
+TWU dental hygiene students train
+in our on-campus
+Dental Hygiene Clinic
+to receive hands-on experience with patients.
+Learn about Dental Hygiene at TWU
+** Alumnus quote text/middle-instance **
+The TWU dental hygiene program offers affordability, high-quality instruction and clinical experiences, and provides oral healthcare services to local communities.
+Alyssa Martinez, BSDH, '20
+** End Alumnus quote text/middle-instance **
+end Alumni quotes .section
+Featured Events (General) Content Type #260
+Featured Events
+See All Events
+No events found
+/.section
+BEGIN script to remove Featured Events section when it contains no events
+END script to remove Featured Events section when it contains no events
+Feature Department News (310) 2016-text/listing-page
+Featured News
+More news & events
+^^ Department featured news listing #267 ^^
+News Teaser(308) 2016-text/featured-news
+SLP Distance Education Program ranked among country’s best
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Grant to provide pediatric screenings to underserved areas
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Myers Stroke Center recognized for excellence
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Dental Hygiene event focuses on improving smiles
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+New anesthesia rule gives boost to dental hygienists
+/ News Teaser(308) 2016-text/featured-news
+News Teaser(308) 2016-text/featured-news
+Two faculty leaders inducted into National Academies of Practice
+/ News Teaser(308) 2016-text/featured-news
+^^ End Department featured news listing #267 ^^
+/ Featured Department News (310) 2016-text/listing-page
+navigation object : Date Modified
+Page last updated 11:43 AM, October 2, 2026
+** End T4 live content **
+** Start T4 Footer **
+end .main .section

@@ -1,0 +1,102 @@
+Static navbar
+Undergraduate Admissions
+SECTION LIFE AT UCSD HERO
+Transfer Student
+Application Timeline
+August 1
+Application Opens
+The University of California Application
+opens for the academic term beginning next Fall.
+Attend an <a href="../visit/events/">on-campus or online application workshop</a>.
+October 1 - November 30
+Submit Your Application
+Submit the
+University of California Application
+by the November 30 deadline.
+October
+FAFSA and California Dream Act Open
+FAFSA
+and
+California Dream Act
+applications open. Only complete one.
+U.S. citizens and permanent residents: Complete FAFSA, use IRS data retrieval for tax information.
+Non-U.S. citizens: Complete California Dream Act Application if you are a California resident not eligible for FAFSA who attended a CA High School for 3 years or more and will or have already graduated (AB540 eligible).
+<div class="col-xs-12 col-md-3">
+<h3 class="timeline_date">November 1- December 4</h3>
+</div>
+<div class="col-xs-12 col-md-9">
+<h4 style="margin-top: 0px;">Submit Your Application</h4>
+<p>Submit the <a href="http://admission.universityofcalifornia.edu/how-to-apply/index.html" rel="noopener" target="_blank">University of California Application</a> by the December 4 deadline.</p>
+<p>Due to the technical difficulties that many were experiencing on Nov. 29, the deadline for the UC application has been extended to 11:59 pm PST, Friday, Dec. 4.</p>
+<p>However, we do encourage applications to be submitted as soon as possible! If you can, please don't wait to apply until the new deadline date.</p>
+</div>
+December
+Applicant Portal
+Upon receipt of their application, applicants will receive an email invitation to the
+Applicant Portal
+with login instructions. Make sure you check all email folders to ensure you are receiving emails from us and they are not being marked as spam.
+January 31
+Complete Your Transfer Academic Update
+You must log in to your application and complete the
+Transfer Academic Update
+.
+March 2
+File Your FAFSA or California Dream Act Application
+File your
+FAFSA
+or
+California Dream Act
+application. Forms are also available from your school counselor. Applications are reviewed on a first-come, first-served basis. See
+Financial Aid timeline
+for more details.
+List UC San Diego school code 001317 on your application.
+Meet the March 2 deadline to be considered for the best possible funding.
+Apply for a
+Cal Grant
+.
+By April 30
+Transfer Admission Decisions Posted
+Transfer admission decisions will be posted on the
+Applicant Portal
+.
+May 15
+Applicants invited to join the Waitlist
+Select applicants will be invited to opt in to our waitlist through their
+Applicant Portal
+.
+Transfer applicants must opt in to the waitlist by 11:59 p.m. (PT) on May 15.
+Being on the waitlist does not guarantee an offer of admission. We strongly urge students to accept another university’s admission offer before the appropriate deadline to ensure they have secured a spot at an institution.
+By July 31, final decisions will be released to applicants who opt in to the waitlist.
+June 1
+Deadline to Accept UC San Diego's Offer of Admission
+Accept your offer
+and submit your Statement of Legal Residence (SLR)
+through the
+Applicant Portal
+.
+July 1
+Deadline to Submit Your Final Transcripts
+Submit all official college and/or university transcripts. You do not need to submit a high school transcript if you satisfied the
+American History & Institution
+requirement with college-level coursework or by earning a 3 or higher on the AP U.S. History exam. If you attended high school outside of the U.S., an official transcript is not required.
+Refer to
+Required Documents from Schools Outside the United States
+if any of your coursework was taken outside the U.S.
+July 15
+AP and IB Exam Results Due
+AP and IB exam results are due no later than July 15.
+Please request results be sent to UC San Diego, school code: 004836.
+For more information, please refer to the
+Advanced Placement FAQs
+under Exams topic.
+Admissions Information
+We're looking for your insatiable curiosity and drive to build a better world. Many of our transfer students come from community colleges across California. Others arrive from colleges and universities across the country and around the world, ready to join a student body that thrives on challenging assumptions and overturning the status quo.
+Requirements
+Timeline
+Review
+Major Preparation
+Transfer Planning
+Pathway to Transfer Success Program
+FOOTER
+SCRIPTS
+Ask TritonGPT

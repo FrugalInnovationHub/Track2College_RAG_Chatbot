@@ -1,0 +1,296 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Bachelor’s Degree in Cybersecurity, BS
+The digital world offers ease of use and on-the-go convenience, but it also brings the threat of data breaches and cyberattacks. These threats show no sign of slowing down. Learn to anticipate and prevent cyber threats to keep digital assets safe.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Management Division
+End Title
+List
+Title
+Dean of Management
+End Title
+Text
+Dr. Erin Wilkinson Hartung
+ewilkinsonhartung@nec.edu
+603.428.2301
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn a BS in Cybersecurity?
+What Can You Do with a Bachelor’s Degree in Cybersecurity?
+Why Choose NEC?
+Recognition and Rankings
+A Program for the Future: New England College’s BS in Cybersecurity
+Degree Requirements
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Bachelor’s Degree in Cybersecurity Overview
+Our
+bachelor’s degree in cybersecurity
+prepares you for a career focused on identifying, preventing, and helping organizations recover from cyberattacks. This program follows the Centers of Academic Excellence in Information Assurance/Cyber Defense model, a model that establishes core program standards and that both the National Security Agency (NSA) and the U.S. Department of Homeland Security (DHS) sponsor.
+The degree prepares students to take a holistic approach to cybersecurity and gain expertise in key concepts, such as evaluating an organization’s security needs to develop effective strategies and policies.
+You can earn the following CompTIA certifications: Cloud, Linux, Network, and Security Analyst.
+Available Tracks
+Technical:
+Caters to programmers, database specialists, and networkers
+Business:
+Ideal for project managers and other leadership roles
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Bachelor’s Degree in Cybersecurity Highlights
+Esteemed Sponsorship
+Personalization
+Growth
+Program sponsored by both the National Security Agency and the U.S. Department of Homeland Security.
+Choose between two tracks: technical and business.
+Develop the skills and knowledge needed to succeed in an increasingly vital field.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your BS in Cybersecurity?
+Concepts such as smart devices and the cloud are increasingly part of everyday life. While these concepts offer efficiency and convenience, they also provide cybercriminals with new ways to break into and unlawfully gather personal data. These breaches can wreak havoc on a corporate level; according to IBM, data breaches cost an average of $4.45 million.
+Because of this, more companies are realizing the value of investing in cybersecurity. For those equipped with a BS in Cybersecurity, this can translate into ample job opportunities within a growing field. These cybersecurity programs, such as the one offered by New England College, prepare individuals to develop expertise in the many facets of cybersecurity, from network design maintenance to system efficiency.
+Bachelor of Cybersecurity Learning Outcomes
+In NEC’s Bachelor of Cybersecurity program, you can learn to:
+Explore industry case studies
+Join team projects focused on ethics and technology
+Receive hands-on training while resolving simulated cyber attacks
+Earn certifications in the cybersecurity field
+Evaluate cybersecurity risk management policies
+Measure the performance of security systems
+Troubleshoot, maintain, and update an enterprise-level information security system
+Implement continuous network monitoring
+Provide real-time security solutions to cybersecurity challenges
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor’s Degree in Cybersecurity?
+Having skills and expertise in cybersecurity can yield a wide range of career options. Because of this broad scope, individuals with a bachelor’s degree in cybersecurity can build a career path that best aligns with their own interests.
+Cybersecurity Analyst
+$95,000*
+Information Security Manager
+$120,000*
+Penetration Tester
+$100,000**
+Salary data from the U.S. Bureau of Labor Statistics* as of 2023 and Glassdoor**
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+A Program for the Future: New England College’s BS in Cybersecurity
+The headlines have become all too common. A sweeping data breach here. A costly account compromise there. Another addition to the growing list of cyber threats, scam tactics, and fraud alerts lurking around every corner of our digital lives.
+The world continues to become more digitized, and the devices we use continue to become smarter. This new digital frontier offers convenience and efficiency, for sure, but it also proves to be a playground for cyber criminals. The need to combat these criminals is great, making cybersecurity one of the fastest growing academic programs and career fields. New England College helps meet this need with its online Bachelor of Science in Cybersecurity.
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Learn More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Cybersecurity, BS
+Location(s):
+Henniker Campus
+(44 credits)
+Cybersecurity Core
+CS 1000 - Cybersecurity Foundations
+Close
+CS 2000 - Cybersecurity Principles
+Close
+CS 2001 - IT System Components
+Close
+CS 3101 - Policy, Legal, Ethics and Compliance
+Close
+CS 3301 - Basic Networking
+Close
+Professional Training
+Select 4 credits from the following:
+CS 2010 - CompTIA Fundamentals
+Close
+CS 2011 - CompTIA Security+
+Close
+CS 2012 - CompTIA Network+
+Close
+CS 2013 - CompTIA Cloud+
+Close
+CS 2014 - CompTIA CySA+
+Close
+CS 2015 - CompTIA Project+
+Close
+Cybersecurity Track
+Students must select the Management or Technical Track.
+Technical Track
+CS 3302 - Basic Scripting and Programming
+Close
+CS 3304 - Basic Cryptography
+Close
+CS 3305 - Operating Systems Concepts
+Close
+CS 3306 - Databases
+Close
+CS 4301 - Network Defense
+Close
+Management Track
+CS 3102 - Cybersecurity Planning and Management
+Close
+CS 3103 - Security Program Management
+Close
+CS 3104 - Security Risk Analysis
+Close
+CS 3105 - Data Administration
+Close
+CS 3106 - Fraud Prevention and Management
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the BS in Cybersecurity program?
+NEC’s
+BS in Cybersecurity
+degree can typically be completed in four years.
+How is the Bachelor of Cybersecurity program structured?
+NEC’s
+Bachelor of Cybersecurity
+program consists of 120 credits as follows:
+Cybersecurity Core (credits: 20)
+Professional Training (credits: 4)
+Technical or Management track (credits: 20)
+Liberal Arts & Sciences Core Curriculum, Bachelor’s Degree (credits: 42)
+Electives (credits: 34)
+What are the benefits of a bachelor’s degree in cybersecurity degree?
+Earning a
+bachelor’s degree in cybersecurity
+can equip individuals with the knowledge and skills needed to excel in an increasingly important field. It can also lead to a career with great earning potential. Payscale reports that the median annual salary for people with cybersecurity skills is approximately $96,000 as of August 2023.
+How do I enroll in the Cybersecurity BS program?
+Individuals can enroll in NEC’s
+Bachelor of Cybersecurity
+program by applying online. NEC doesn’t charge an application fee, and it doesn’t require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+By completing a
+BS in Cybersecurity
+, you can set yourself up for a successful career in a field that continues to grow. Learn how NEC can help prepare you to prepare you to achieve excellence at the professional level.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

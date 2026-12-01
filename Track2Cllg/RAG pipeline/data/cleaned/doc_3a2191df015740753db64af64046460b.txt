@@ -1,0 +1,5 @@
+f--field f--image
+Michael Finewood
+f--field f--cta-title
+Professor Finewood’s research interests include environmental governance, water, climate change, urban sustainability, equity, and justice.
+f--field f--description

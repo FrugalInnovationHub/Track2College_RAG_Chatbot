@@ -1,0 +1,5 @@
+f--field f--image
+Brian McKernan
+f--field f--cta-title
+With research interests in conspiracy theories and how political actors use digital platforms for persuasion, McKernan helps design and study applications to combat harmful misinformation, increase political transparency, and strengthen reasoning.
+f--field f--description

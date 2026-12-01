@@ -1,0 +1,217 @@
+/.hero-overlay
+Schedule Virtual Appointment
+/#hero-00dfc149-52d3-42bf-bc86-3dc5206e94e5.interior-hero normal
+Financial Aid
+Overview
+/.breadcrumbs
+Width: normal
+Financial Aid
+Apply for FAFSA
+At VSU we understand that many students require financial aid to achieve their dream of attending. For that reason, we have a system in place to make sure our students are aware of potential HBCU financial aid opportunities, as well as the procedures to apply for that aid.
+Please check your VSU email and
+Banner Self-Service Account
+frequently for financial aid updates.
+Accepting Awards Via Web
+Banner Self-Service Guide for Financial Aid
+Financial Aid Offers for New Students
+Important steps to complete prior to arriving to school:
+Complete Entrance Counseling & Master Promissory Note
+. (This step is only for new students at VSU.)
+Apply for Parent PLUS Loan
+.
+View and Accept your Financial Aid Offer
+.
+Students who need to submit a Satisfactory Academic Progress (SAP) Appeal should submit electronically to
+Satisfactory Academic Progress Appeals:
+sap@vsu.edu
+Please be sure to include the appeal form and academic plan. View more information about
+SAP Policy.
+Work-study positions will be very limited this semester. Students who qualify will be notified via VSU email account with instructions.
+The Financial Aid Office is open for in-person service, Monday- Friday, 8:30 am to 4:30 pm.  (Please note: hours may vary during summer and winter break.) Also, virtual appointments are
+available
+.
+Contact information- Email us at
+Email the financial aid department at:
+finaid@vsu.edu
+or call us at
+Call the financial aid department at:
+(800)823-7214
+/
+Call the financial aid department at:
+(804)524-5990
+.
+*For information about the CARES Act Grant, please read the
+Federal CARES Act Grant Reporting information.
+/.col
+/.row
+/.container
+/.page-content
+Tiled Callout Count : 9
+Types of Aid
+Page: Federal Grants : site://vsu.edu/financial-aid/types-of-aid/federal-grants
+Federal Grants
+Learn more about the Federal Pell Grant and the Federal Supplemental Educational Opportunity Grant (FSEOG).
+/.gallery-item-text
+/.item-top
+Federal Grants
+/.gallery-grid-item
+Page: State Grants : site://vsu.edu/financial-aid/types-of-aid/state-grants
+State Grants
+Learn more about state grants.
+/.gallery-item-text
+/.item-top
+State Grants
+/.gallery-grid-item
+Page: Scholarships : site://vsu.edu/financial-aid/types-of-aid/scholarships
+Scholarships
+Learn more about the variety of scholarships for African American students in Virginia
+/.gallery-item-text
+/.item-top
+Scholarships
+/.gallery-grid-item
+Page: Loans : site://vsu.edu/financial-aid/types-of-aid/loans
+Loans
+Learn more about the different Loan options.
+/.gallery-item-text
+/.item-top
+Loans
+/.gallery-grid-item
+Page: Work Study and Job Placement : site://vsu.edu/financial-aid/types-of-aid/work-study
+Work Study and Job Placement
+Learn more about Work Student Opportunties.
+/.gallery-item-text
+/.item-top
+Work Study and Job Placement
+/.gallery-grid-item
+Page: Employment : site://vsu.edu/financial-aid/types-of-aid/employment
+Employment
+Learn more about employment opportunities through the Federal Work-Study Program (FWS).
+/.gallery-item-text
+/.item-top
+Employment
+/.gallery-grid-item
+Page: Financial Assistance for Graduates : site://vsu.edu/financial-aid/types-of-aid/financial-assistance-for-graduate-students
+Financial Assistance for Graduates
+Learn more about Financial Assistance opportunities for Graduates.
+/.gallery-item-text
+/.item-top
+Financial Assistance for Graduates
+/.gallery-grid-item
+Page: Veterans : site://vsu.edu/financial-aid/types-of-aid/veterans
+Veterans
+Learn more about Veteran Benefits
+/.gallery-item-text
+/.item-top
+Veterans
+/.gallery-grid-item
+Page: Other Sources : site://vsu.edu/financial-aid/types-of-aid/other-sources
+Other Sources
+Learn more about Other Sources of Aid.
+/.gallery-item-text
+/.item-top
+Other Sources
+/.gallery-grid-item
+/.gallery-grid
+/.col
+/.crow
+/.container
+/.content-gallery
+Callout Img Name: /files/images/heroes/muslim_student_pointing_at_copy_space_hero.jpg
+Matches: true
+Complete FAFSA by March 31st
+Virginia State University's school code is 003764.
+Learn More
+about FAFSA
+/.photo-callout
+Financial Aid Tools
+Callout 1 Img Name: vsu_sign_2_campus_shot_hero.jpg
+ Matches: true
+Guide to financing your education
+Guide to Financing Your Education
+Help us help you obtain the necessary financial assistance for the "Education of Your Life" by following the steps in the Financial Aid Checklist.
+Learn More
+Guide to financing your education
+/.callout-item
+Callout 2 Img Name: student_walking_with_phone_hero.jpg
+ Matches: true
+Net Price Calculator
+The Net Price Calculator measures the financial strength of your family and uses other facts you provide to estimate the amount of...
+Continue Reading
+Net Price Calculator
+/.callout-item
+/.callout-items
+/.double-photo-container
+/.row
+/.container
+/.double-photo-callout
+Linksets : 6
+Items Per Row: 3
+Financial Aid Resources
+/.col
+/.row
+Linkset Financial Aid type: list
+Financial Aid Links: 7
+Financial Aid
+Guide to Financing Your Education
+Guide to financing your education
+Net Price Calculator
+Complete FAFSA Online
+about FAFSA
+Documents & Forms
+Financial Aid Offers for New Students
+Professional Judgment
+/.link-section
+Linkset Types of Aid type: list
+Types of Aid Links: 10
+Types of Aid
+Types of Financial Aid
+Federal Grants
+State Grants
+Scholarships
+Loans
+Work Study and Job Placement
+Employment
+Financial Assistance for Graduates
+Veterans
+Other Sources
+/.link-section
+Linkset Apply for Loans type: list
+Apply for Loans Links: 2
+Apply for Loans
+Federal Loans
+Private/Alternate Loans
+/.link-section
+Linkset SAP type: list
+SAP Links: 2
+SAP
+Satisfactory Academic Progress
+Re-Establishing SAP
+/.link-section
+Linkset Resources type: list
+Resources Links: 7
+Resources
+Coronavirus
+Electronic Award Letter
+Debt Management
+Loan Counseling
+Preparing for College
+Professional Judgment
+/.link-section
+Linkset Contact Us type: content
+Contact Us
+Office of Student Financial Aid
+P.O. Box 9031
+Gandy Hall – Room 112
+Main Phone No.
+call VSU at,
+(804) 524-5990
+Main Phone No.
+call VSU at,
+(800) 823-7214
+Fax Number (804) 524-6818
+Contact Us
+/.link-section
+/.resource-links-container
+/.row
+/.container
+/.resource-links

@@ -1,0 +1,196 @@
+Biology
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Arts and Bachelor of Science
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_1608986105b2026e4c5a53 (end)
+#section_14609015225b2026e4c5a4e (end)
+.widget-area (end)
+#element_10771091135b2026e4c5a56 (end)
+Biology at Adams State University
+<i class="fas fa-film"></i>
+Meet Coleton Haight in this video
+Biology is a science that examines the origin, diversity, structure, and internal processes of living organisms. Because of the breadth of this science, biologists tend to specialize in areas of specific interest or at a particular level of biological organization. This diversity is reflected in the training of the faculty and the course offerings in the Department of Biology, and provides students with a variety of study and career choices in biology.
+Bachelor of Science
+With areas of emphasis in
+Cellular and Molecular Biology
+Integrative Biology
+Wildlife Biology
+Bachelor of Arts
+With areas of emphasis in
+Liberal Arts
+Science Education
+Pre-Health Programs
+The
+Pre-Health Programs
+at Adams State University provide students the opportunity to explore their interests in a small college environment. These programs will prepare students for postgraduate health programs in medicine, dentistry, veterinary medicine, optometry, pharmacy, physician assistant or physical therapy.
+#block_13768774015b2026e4cc3f5 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_21069285055b2026e4cd390 (end)
+Biology Department
+Degree Maps
+Academic Catalog
+Learning Outcomes
+#block_8850489895b2026e4cd395 (end)
+.col-sm-3 (end)
+.row (end)
+#element_2256588635b2026e4c5a57 (end)
+#section_14217341305b2026e4c5a55 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Biology Department Highlight
+.tb-headline (end)
+#element_12010062815b2026e4c5a59 (end)
+Herbarium
+An herbarium is a collection of plant specimens that are carefully preserved and mounted on sheets of paper labeled with important information such as scientific nomenclature, description, date and location collected. Herbaria can be used to study plant taxonomy, geographic distributions and how they may change over time, and in some cases, genetic data can be generated from herbarium specimens. The Adams State Herbarium houses 8,000 specimens of mainly plants collected in Colorado and northern New Mexico. For more information or to request access to the collection, please contact
+Dr. Benita Brink
+.
+#block_12298686625b2026e4d60b4 (end)
+.col-sm-9 (end)
+.col-sm-3 (end)
+.row (end)
+#element_561311425b2026e4c5a5a (end)
+#section_6062253755b2026e4c5a58 (end)
+Biology Department Outcomes
+.tb-headline (end)
+#element_18210078215b2026e4c5a63 (end)
+.tb-milestone (end)
+#block_9390176145b688484f12d7 (end)
+.col-md-3 (end)
+93
+%
+Graduates who apply get accepted into Graduate school
+.tb-milestone (end)
+#block_5848687265b68847995518 (end)
+.col-md-3 (end)
+84
+%
+Graduates who apply get accepted into Medical school
+.tb-milestone (end)
+#block_9796903525b68847dd89dc (end)
+.col-md-3 (end)
+.tb-milestone (end)
+#block_7475365535b688488756af (end)
+.col-md-3 (end)
+.row (end)
+#element_11184023915b68845074ab6 (end)
+The Biology curriculum at Adams State is focused on the progressive development of students both as biologists and, more generally, as scholars. During the first two years, the curriculum is highly structured beginning with the establishment of a general foundation in biology and chemistry in the first year and continuing with more rigorous and sophisticated coverage in the Intermediate Block courses taken during the second year.
+#element_9100818155b2026e4c5a65 (end)
+.col-sm-1 (end)
+<i class="fas fa-heartbeat" style="width: 100px"></i>
+Health Professions Advisory Committee
+offers services to students preparing to apply to health-related programs.
+Pre-Medicine
+Pre-Dentistry
+Pre-Medicine
+Medical Technology
+Pre-Optometry
+Pre-Physician’s Assistant
+Pre-Physical Therapy
+Pre-Veterinary Medicine
+.content (end)
+.tb-icon-box (end)
+#block_13851639335b2026e4f2dec (end)
+.col-sm-5 (end)
+<i class="fas fa-flask" style="width: 100px"></i>
+Careers in Biology
+Prepare for careers in private industry, natural resource management, or prepare to continue your education in graduate programs or professional schools.
+Natural Resource Management
+Research
+Medicine
+Dentistry
+Physician’s assistant
+Genetic counseling
+Physical therapy
+Bio-technology
+Science education
+.content (end)
+.tb-icon-box (end)
+#block_14390578785b2026e501591 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_17181403905b2026e4c5a66 (end)
+#section_16883349075b2026e4c5a5b (end)
+SACNAS Society
+Advancement of Chicanos/Hispanics and Native Americans in Science.
+#block_20547050625b9928d6a49b2 (end)
+.col-sm-4 (end)
+Beta Beta Beta
+Biology Club and National Biological Honor Society
+#block_14591917395b2026e508bc4 (end)
+.col-sm-4 (end)
+Porter Scholars Program
+Competitive Scholarship Program
+#block_7850784385b2026e50df95 (end)
+.col-sm-4 (end)
+.row (end)
+#element_11712052845b2026e4c5a68 (end)
+Pre-Health Programs
+Prepare for your future in the health sciences
+#block_6151851485bbbdb381c1e4 (end)
+.col-md-6 (end)
+Genomics Education Partnership
+Opportunities for our undergraduates to participate in large-scale research.
+#block_16826905385bbbdb3b3b679 (end)
+.col-md-6 (end)
+.row (end)
+#element_20812716795bbbdb2bd1b4f (end)
+#section_4872334435b2026e4c5a67 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Biology Department Faculty
+.tb-headline (end)
+#element_12493299885b2026e4c5a6a (end)
+Benita Brink, Ph.D.
+Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_12817334525b2026e518946 (end)
+David Bertolatus, Ph.D.
+Department Chair/Assistant Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_284006441614a184f6fd7b (end)
+.col-md-4 (end)
+Judy St. John, Ph.D.
+Associate Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9532511915b2026e51f252 (end)
+Mai Awad, Ph.D.
+Visiting Assistant Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9376851266ccb8d4ad2a2 (end)
+.col-md-4 (end)
+Chris Schwinghamer, Ph.D.
+Assistant Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_17618396696512100c17fd3 (end)
+Chenchen Shen
+Visiting Assistant Professor of Biology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_165855761868a754fe61786 (end)
+.col-md-4 (end)
+.row (end)
+#element_21234815835b2026e4c5a6b (end)
+#section_19485173435b2026e4c5a69 (end)

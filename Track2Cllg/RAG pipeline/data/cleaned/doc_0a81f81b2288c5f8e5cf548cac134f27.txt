@@ -1,0 +1,112 @@
+<div class="hero hero-alt with-breadcrumbs hero-shorter bright-teal loaded">
+<div class="hero__content zero">
+<div class="inner">
+<h1 class="hero__heading" data-animate="true" data-animation="fade-in-up">Financial Aid</h1>
+<div class="breadcrumbs">
+ <div class="inner"><a href="/">Home</a><span class="breadcrumbs__separator">—</span><a href="/aboutccu/">About CCU</a><span class="breadcrumbs__separator">—</span><a href="/admissionsaid/">Admissions &amp; Aid</a><span class="breadcrumbs__separator">—</span>Financial Aid </div>
+</div>
+</div>
+</div>
+</div>
+<div class="hero with-breadcrumbs loaded">
+ <div class="hero__media">
+ <img src="/media/2024siteassets/siteassets/images/default-image.jpg" alt="Campus">
+ </div>
+ <div class="hero__content zero">
+ <div class="inner">
+ 
+ <h1 class="hero__heading" data-animate="true" data-animation="fade-in-up">Financial Aid</h1>
+ 
+ 
+ <div class="breadcrumbs">
+ <div class="inner"><a href="/">Home</a><span class="breadcrumbs__separator">—</span><a href="/aboutccu/">About CCU</a><span class="breadcrumbs__separator">—</span><a href="/admissionsaid/">Admissions &amp; Aid</a><span class="breadcrumbs__separator">—</span>Financial Aid </div>
+</div>
+ 
+ 
+
+ </div>
+ 
+ </div>
+</div>
+
+<style>
+ .bright-teal {display: none;}
+</style>
+Financial Aid
+Home
+—
+About CCU
+—
+Admissions & Aid
+—
+Financial Aid
+Alert:
+The 2027-2028 FAFSA is now available!
+Submit your application here!
+Close
+Home
+—
+About CCU
+—
+Admissions & Aid
+—
+Financial Aid
+Updated on 08/20/2026 for ticket 106834 by judah hudson
+ -the udpated ID prefix ("a") breaks the Content Link feature
+ *this breaks links on all pages using content links to a General Content content item
+ <span id="a409595"></span>
+ SOLUTIONS: A. Keep original ID prefix ("d.en.") B. Update the Content Link code to recognise new prefix ("a"). C. Other
+ Please work with Coastal Carolina University Marketing to make implementations for live website pages. Thanks!
+FINANCIAL AID AND SCHOLARSHIPS
+photo 1
+2027-2028 FAFSA
+Complete this application year if applying for aid in Fall 2027, Spring 2028, or Summer 2028.
+2027-2028 FAFSA
+CCU School Code: 003451
+photo 2
+2026-2027 FAFSA
+Complete this application year if applying for aid in Fall 2026, Spring 2027, or Summer 2027.
+2026-2027 FAFSA
+CCU School Code: 003451
+Updated on 08/20/2026 for ticket 106834 by judah hudson
+ -the udpated ID prefix ("a") breaks the Content Link feature
+ *this breaks links on all pages using content links to a General Content content item
+ <span id="a409591"></span>
+ SOLUTIONS: A. Keep original ID prefix ("d.en.") B. Update the Content Link code to recognise new prefix ("a"). C. Other
+ Please work with Coastal Carolina University Marketing to make implementations for live website pages. Thanks!
+Quick Links
+MyCCU Financial Aid
+Fall 2026 Registration Tips and Reminders
+2026-2027 Cost of Attendance
+Financial Aid Impacts of the One Big Beautiful Bill
+Scholarships
+Financial Aid Appeals
+CCU's Emergency Aid Program
+Net Price Calculators
+HEOA Consumer Information
+Financial Aid Important Dates
+Meet The Staff
+Office of Student Accounts
+Financial Aid and Scholarships
+219 Baxley Hall, Chanticleer Drive East
+P.O. Box 261954
+Conway, SC 29528-6054
+800-277-7000, extension 2313
+843-349-2313
+843-349-2347 (fax)
+finaid@coastal.edu
+www.coastal.edu/aidupload
+(secure document upload)
+Our Mission
+The mission of Financial Aid and Scholarships is to support the goals of the University by assisting students and parents in identifying possible sources of assistance that will encourage economic, social, cultural, and academic diversity in the student body. In fulfilling this mission, the office provides counseling and information on financial resources, educational financial planning, personal money management, and debt management. We also support the University's goal to provide access to higher education and to attract a talented and diverse student population.
+Our Vision
+To make the financial assistance process for students and their families as unobtrusive as possible.
+Updated on 08/20/2026 for ticket 106834 by judah hudson
+ -the udpated ID prefix ("a") breaks the Content Link feature
+ *this breaks links on all pages using content links to a General Content content item
+ <span id="a409590"></span>
+ SOLUTIONS: A. Keep original ID prefix ("d.en.") B. Update the Content Link code to recognise new prefix ("a"). C. Other
+ Please work with Coastal Carolina University Marketing to make implementations for live website pages. Thanks!
+Did you know? There is a 12-semester lifetime limit for a Federal Pell Grant. The duration of a student's federal Pell Grant eligibility is limited to 12 semesters (or equivalent) or until a bachelor's degree is earned, whichever comes first. This amendment to the Higher Education Act, section 401 (c)(5) is a federal mandate and not subject to appeal. For more information, click
+here
+.

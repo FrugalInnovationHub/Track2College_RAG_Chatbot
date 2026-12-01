@@ -1,0 +1,162 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Chemistry
+For all students, whether through coursework or research, the Chemistry Department fosters the development of creativity, rigor, and flexibility in problem solving along with the ability to communicate ideas and processes with clarity and precision in the context of chemistry.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At Hamilton, students don’t just study chemistry — they help break new ground as members of a scientific community while developing a strong background for a wide range of health-related professions or graduate work in specialized science fields. Small classes and labs foster mentoring relationships and one-on-one dialogue. Professors encourage students to pursue independent projects and collaborate with them on original research.
+Students Will Learn To:
+Apply scientific reasoning to explain chemical phenomena as evidenced by performance on a standardized exam (breadth of chemical reasoning)
+Demonstrate the ability to conduct a sustained research project (chemical research)
+Communicate chemistry’s impact on society with attention to ethics and inequities in science from which science policy decisions are made (impact of chemistry)
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Chemical Approaches to Solar Energy Conversion
+An introduction to the fundamental electro- and photochemical processes that enable harvesting of solar energy. Topics to be addressed will include the theory and application of semiconductor materials as solar cells to capture light energy, as well as the electrochemical processes that enable the storage of that energy as solar fuels (artificial photosynthesis) or in grid scale batteries. The course will revolve around readings from the primary chemical literature.
+Explore these select courses:
+Organic Chemistry I
+Structure and bonding of organic compounds and their acid-base properties, stereochemistry, introduction to reactions and reaction mechanisms of carbon compounds and the relationship of reactivity and structure. Three hours of class and three hours of laboratory.
+Inorganic Chemistry and Materials
+Topics in inorganic chemistry, including periodicity and descriptive chemistry of the elements, electrochemistry, transition metal coordination chemistry, and the structure and properties of solid state materials. Laboratories emphasize synthesis and characterization of inorganic coordination compounds, electrochemistry, and inorganic materials. This course satisfies the second semester of a one-year General Chemistry requirement for post-graduate Health Professions programs.
+Biological Chemistry
+A survey of the chemical and physical nature of biological macromolecules, including nucleic acids, proteins, lipids and carbohydrates; biochemistry of enzyme catalysis; bioenergetics and regulatory mechanisms. Principles and techniques of experimental biochemistry, focusing on isolation methods and techniques for analyzing structure and function. This course satisfies the second semester of a one-year General Chemistry requirement for post-graduate Health Professions programs, however, this course might not also satisfy a Health Profession program’s requirement for a course in Biochemistry.
+Physical Methods for Chemical Analysis
+An integrated lecture-laboratory course in which students learn to design, build, and use instrumentation to study the physicochemical properties of atoms and molecules. Topics include the theory and practice of optical spectroscopy, thermochemical measurements of gases and condensed phases, and the measurement of reaction kinetics. Evaluations stress mastery of laboratory technique and communication of results with an emphasis on oral communication. Speaking-Intensive. One hour of lecture, three hours of laboratory.
+Organic Synthesis Toward Improved Human Health
+An investigation into the concepts of organic synthesis as applied to small molecule drug and probe development for the treatment and understanding of human disease. Emphasis will be placed on modern organic synthesis, medicinal chemistry, and chemical biology research aimed toward the realization of personalized therapeutics. The process of developing an original research proposal will be a primary mechanism to reinforce the concepts of this course.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Ian Rosenstein
+﻿
+Chair, Associate Professor of Chemistry
+irosenst@hamilton.edu
+Areas of Expertise
+organic chemistry, free radical reactions, reaction stereochemistry, and development of new synthetic methodology
+Charles Borton
+Associate Professor of Instruction in Chemistry
+cborton@hamilton.edu
+Karen Brewer
+﻿
+Silas D. Childs Professor of Chemistry
+kbrewer@hamilton.edu
+Areas of Expertise
+synthesis and luminescence properties of rare earth (lanthanide) sol-gel derived materials
+Carolyn Hutchinson
+﻿
+Assistant Professor of Chemistry
+chutchin@hamilton.edu
+Areas of Expertise
+analytical chemistry; environmental chemistry; mass spectrometry
+Ronald Jerozal
+﻿
+Visiting Assistant Professor of Chemistry
+rjerozal@hamilton.edu
+Areas of Expertise
+Organic chemistry, inorganic chemistry, materials chemistry
+Wesley Kramer
+﻿
+Assistant Professor of Chemistry
+wkramer@hamilton.edu
+Max Majireck
+﻿
+Professor of Chemistry
+mmajirec@hamilton.edu
+Areas of Expertise
+Organic chemistry, natural products, medicinal chemistry and chemical biology
+Ryan Martinie
+﻿
+Assistant Professor of Chemistry
+rmartini@hamilton.edu
+Areas of Expertise
+Biochemistry, bioinorganic chemistry, enzymology, and natural product biosynthesis
+Sarah Rosenstein
+﻿
+Associate Professor of Instruction in Chemistry
+sprosens@hamilton.edu
+Areas of Expertise
+Structure-function biochemistry, RNA enzymes, biochemistry lecture and laboratory development and pedagogy, ocean microplastics, microplastics as microbiological habitats
+Adam Van Wynsberghe
+﻿
+Associate Professor of Chemistry
+avanwyns@hamilton.edu
+Areas of Expertise
+physical chemistry, biophysical chemistry, and theoretical chemistry
+Michael Welsh
+﻿
+Associate Professor of Chemistry, Director of Biochemistry/ Molecular Biology
+mwelsh@hamilton.edu
+Areas of Expertise
+Biochemistry and chemical biology
+Brandi Langsdorf
+﻿
+Director, Hamilton Analytical Laboratory and Lecturer in Chemistry
+blangsdo@hamilton.edu
+Areas of Expertise
+Analytical geochemistry
+Shawna O’Neil
+Director of Laboratories and Lecturer in Chemistry
+soneil@hamilton.edu
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Join sophomore Jade Joyce as she takes you through the largest academic building on Hamilton's campus, the Taylor Science Center.
+Watch
+﻿
+Taylor Science Center
+﻿
+Virtual Tour
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in chemistry are pursuing careers in a variety of fields, including:
+Professor of Neurology & Pediatrics, University of Pennsylvania
+Engineer, Lockheed Martin
+Global Skincare Development Coordinator, Estee Lauder
+Public Relations Director, AT&T
+Clinical Research Coordinator, Massachusetts General Hospital
+Oral & Maxillofacial Surgeon
+Senior Food Technologist, Rich Products
+Patent Attorney, The Eclipse Group
+Vice President, athenahealth
+END: WYSIWYG
+Explore Hamilton Stories
+Crespo ’25, Jaboldinov ’26 In Trudeau Institute Biomed. Pilot Program
+﻿
+Chrissy Crespo ’25 and Alinur Jaboldinov ’26 are the first Hamilton students to participate in the Trudeau Institute’s Biomedical Research Scholars Program in Saranac Lake, N.Y. The program includes five courses designed to develop students’ research skills and understanding of immunology, but its shining focus is the intensive immunological research experience.
+Transforming Through Tech: Aditya Bhasin ’94
+﻿
+Aditya Bhasin ’94 has spent his career transforming companies through technology. A chemistry and computer science major at Hamilton, he served on the College’s Board of Trustees and is now vice chair of Discovery Place, a children’s science and technology museum in Charlotte.
+2022 Contact Info
+Contact
+Department Name
+Chemistry Department
+Contact Name
+Ian Rosenstein, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4730
+Email
+chemistry@hamilton.edu
+URL
+Department-Maintained Website
+END: 2022 Contact Info

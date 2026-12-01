@@ -1,0 +1,412 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Communication Studies, BA
+The Bachelor of Arts (BA) in Communication Studies offers you critical and historical perspectives on media and communication, as well as practical, hands-on training in the use of media technologies and communication strategies.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Communication Department
+End Title
+List
+Title
+Interim Dean of Humanities and Education; Professor, Creative Writing
+End Title
+Text
+Maura MacNeil
+mmacneil@nec.edu
+603.428.2304
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Bachelor of Arts in Communication Studies?
+What Can You Do with a Bachelor of Arts in Communication Studies?
+Why Choose NEC?
+This Just In: New England College Launches NEC-TV
+The NewEnglander Wins in Two Categories at the 2026 NENPA Awards
+Student-Run Newspaper Part of Two Journalism Organizations in New Hampshire
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Bachelor of Arts in Communication Studies Program Overview
+The Bachelor of Arts in Communication Studies program at New England College can help you develop written and oral communication skills and interpersonal abilities.
+By studying communication, students learn to express themselves clearly and effectively, listen actively, interpret messages accurately, and respond appropriately. Communication studies also provide a comprehensive understanding of different communication channels and how to use them for success.
+Communication studies focus on improving your writing, speaking, and interpersonal skills—some of the most sought-after skills by employers—as well as self-knowledge, or intrapersonal communication. You’ll have a good understanding of who you are and what you want to do post-graduation.
+Program courses focus on:
+Media Criticism:
+Who produces media, what messages they’re sending, and how we should interpret them
+Media Professions:
+Journalism, public relations and advertising, video production, and radio programming and production
+Media Practices:
+Social media, writing for journalism and public relations, website design, video production, radio broadcasting, and audio production and podcasting
+To ensure that you receive a well-rounded education, NEC offers a range of core and elective courses, such as Freedom of Speech, Speaking with Purpose, and Media Literacy. This is consistent with NEC’s liberal arts foundation.
+Gain Relevant Experience at NEC
+Contribute to the student-run, award-winning college newspaper and website,
+The NewEnglander
+. Students practice and hone their design, editing, photo, public relations, social media, and writing skills. The newspaper is in digital format and has special print editions. The website is continually updated with articles shared via social media. Students can specialize as writers, photographers, and social media managers.
+The NewEnglander
+is a member of the Granite State News Collaborative, a collective of media, education, and community partners that shares news content and provides students with networking opportunities. As members of the New Hampshire Press Association, students are granted access to workshops and journalism competitions.
+Earn credit and practice various on-air and behind-the-scenes audio production and broadcasting skills at WNEC-FM, the college’s radio station. WNEC is run by students with internships and supported by faculty, staff, and passionate WNEC alumni. Students create studio-based shows and may broadcast remote events, including play-by-play announcing for NEC sports. WNEC broadcasters serve as DJs at campus events and bring music acts to campus. WNEC podcasts are distributed over the air and on major streaming platforms, including Spotify, Google, and Amazon.
+All students in the Communication Studies BA get internships in their areas of interest, often in nearby Concord or Manchester, in coordination with our Career and Life Planning office.
+If you’re interested in public relations and advertising, project opportunities include promotional work for campus organizations, such as NEC Athletics, as well as gathering spaces, such as the campus pub. Students also promote events and do public relations work for their own (hypothetical or real) small businesses or nonprofits. Many get internships for various nonprofit and for-profit organizations.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Communication Studies BA Program Highlights
+Effective Communication
+Applicable Experience
+Hybrid Learning
+Learn to be a communication professional through the program’s media focus.
+Gain relevant competencies through experiential opportunities at NEC.
+The
+BA in Communication Studies
+is offered online and in person for greater flexibility.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Bachelor of Arts in Communication Studies?
+A Communication Studies BA from NEC opens the door to several meaningful career paths. The courses offered in this degree program prepare graduates for work in various communication-based industries. Career paths include entry-level positions in journalism and broadcast media or more advanced positions in social media marketing and advertising.
+Communication Studies BA Learning Outcomes
+Students in NEC’s BA in Communication Studies program will learn to:
+Become more confident in your ability to communicate
+Identify barriers to effective communication
+Know when to use non-verbal cues to communicate
+Spark conversations using various methods of communication
+Use the correct communication channel to engage an audience
+Interpret research studies and evidence
+Use the right words to invoke change
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor of Arts in Communication Studies?
+Graduates of a Communication Studies BA program have a wide range of career options available to them, with various titles and salary levels. Some sectors that graduates can work in include marketing, journalism, social media, media production, management, and nonprofit advocacy.
+Market Research Analyst
+$74,680*
+Journalist
+$57,500*
+Public Relations Specialist
+$66,750*
+*Salary data from the U.S. Bureau of Labor Statistics as of May 2023
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and one doctoral degree program, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+This Just In: New England College Launches NEC-TV, A Student-Run TV Station Bringing Innovation to Campus
+New England College (NEC) has unveiled NEC-TV, a brand-new student-run television studio providing hands-on broadcasting experience and a dynamic platform for student storytelling. With live programming, original content production, and immersive learning opportunities, NEC-TV is set to become a launching pad for future careers in television, media, and digital communications.
+“With NEC-TV, students are not only building technical and storytelling skills, they’re also learning the core principles of journalism: accuracy, fairness, and integrity. By understanding news values and committing to unbiased reporting, they’re preparing to become trustworthy voices in a rapidly evolving media landscape,” said Colleen McElveen, Assistant Professor of
+Communications
+at NEC, who oversees the program. “This is an exciting time for NEC and for students who want to make their mark in broadcasting.”
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+The NewEnglander Wins in Two Categories at the 2026 NENPA Awards
+New England College’s student-run newspaper,
+The NewEnglander
+, has achieved significant recognition by securing first place in the Headline Writing category, awarded to student-journalist Soob Soobitsky, and second place in the Multimedia Reporting category, awarded to student-journalist Lauren Hall. These prestigious awards presented by the New England Newspaper & Press Association (NENPA) highlight the exceptional work and dedication of NEC’s student-journalists.
+The accolade was announced during NENPA’s annual awards banquet held on March 14, 2026, in Portsmouth, New Hampshire. The event celebrates excellence in journalism across the region, and
+The NewEnglander
+stood out among numerous collegiate publications for its insightful and impactful work.
+End Content
+Footer
+Read More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Student-Run Newspaper Part of Two Journalism Organizations in New Hampshire
+The NewEnglander
+, the student-run newspaper at New England College (NEC), is a member of two New Hampshire journalism organizations that provide opportunities for student-journalists to live what they learn: the New Hampshire Press Association and The Granite State News Collaborative.
+As an associate member of the New Hampshire Press Association,
+The NewEnglander
+’s student-journalists can attend workshops with professional journalists and submit their work for awards consideration. The newspaper’s membership in the Granite State News Collaborative, a news-sharing organization, allows
+The NewEnglander
+to run stories published by
+The Concord Monitor
+,
+The Keene Sentinel
+, and
+The Eagle Times
+while those publications run stories produced by
+The NewEnglander
+, giving student-journalists the opportunity to be published statewide.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Communication Studies, BA
+Location(s):
+Henniker Campus
+Requirements
+(49 credits)
+All courses in the Communication Studies major must earn a minimum grade of C-.
+Communication Core Courses
+CO 1010 - Introduction to Communication Studies
+Close
+CO 2010 - Speaking with Purpose
+Close
+Minimum 4 credits of
+CO 2250 - WNEC-FM
+Close
+CO 3250 - Media Literacy
+Close
+CO 3410 - Freedom of Speech
+Close
+CO 4430 - Senior Seminar
+Close
+Minimum 4 credits of
+CO 4750 - Practicum in The NewEnglander
+Close
+CO 4910 - Internship in Communication Studies
+Close
+Communication Electives
+A minimum of 20 elective credits with the CO designation.
+Note:
+Students wishing to incorporate relevant courses from other departments into their major should use the substitution waiver form.
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Andrew Morgan
+End Title
+Content
+Professor of Creative Writing
+Office: Spaulding 301, Henniker Campus
+Phone:
+603.428.2349
+Email
+amorgan@nec.edu
+Awards
+NEC Kilgore Faculty of the Year, 2019
+Educational Background
+MFA in Poetry, University of Massachusetts, Amherst
+BA in English/Writing, Plymouth State College
+Bio
+Andrew Morgan is a professor, writer, editor, and volunteer whose recent work can be found in magazines such as
+Conduit
+,
+Stride
+,
+Fairy Tale Review
+,
+Pleiades
+,
+Divine Magnet
+,
+Post Road
+, and
+New World Writing
+. He is the recipient of a Slovenian Writer’s Association Fellowship, which sponsored a month-long writing residency in the country’s capital city of Ljubljana and currently teaches in both the undergraduate and graduate Creative Writing programs at NEC. His first book,
+Month of Big Hands
+, was published by Natural History Press in 2013.
+End Content
+Title
+Bryan Partridge
+End Title
+Content
+Professor, Writing
+Phone:
+603.428.2388
+Email:
+bpartridge@nec.edu
+Educational Background
+PhD in Humanities from Union Institute and University
+MA in Creative Writing, Dartmouth College
+BA, The College of Wooster
+Research Interests
+Nature writing
+Travel writing
+School climate
+Choice theory
+Bio
+Bryan Partridge came to NEC in 2004 as the first professional mentor in NEC’s Mentoring program. After three years of developing the program, Bryan transitioned to an assistant professor in the Writing Department. Bryan has been a professor for 17 years and spent three academic years revamping and overseeing the Composition Program. He has also led students on Study Away trips to places like Cuba, India, Australia, the Galapagos Islands, Patagonia, the Dominican Republic, and Honduras.
+His professional career outside of academia includes doing extensive education consulting for the Center for School Climate and Learning—helping educators develop and implement data-driven action plans to improve school climate, prevent bullying and school violence, reduce dropouts, and re-engage disengaged learners. Bryan’s literary passions are travel and nature writing, but he also loves to write fiction and creative nonfiction.
+Outside of professional interests, he travels widely, spends weeks on New England’s lakes and hiking trails, writes, gardens, and enjoys living with his wife, Kt, and his family in Etna, New Hampshire.
+End Content
+Title
+James Johnson
+End Title
+Content
+Visiting Associate Professor of First-Year Writing
+Office: CEI 210B, Henniker Campus
+Phone:
+603.428.2232
+Email:
+jljohnson@nec.edu
+Achievements
+Dissertation
+Sympathy for the Devil: Thawing the Ego and Fostering Empathy through a Theory of Lacanian Reader-response
+, nominated for 2018 Marvin B. Sussman Award
+Educational Background
+PhD in Interdisciplinary Studies, Union Institute & University
+MA in English Literature, Rutgers University
+BA in English Literature, Temple University
+Research Interests
+Literature and empathy
+Literature and linguistics
+Comparative literature
+Modern literature
+Psychoanalytic and Lacanian Literary Criticism
+Bio
+Better known to family, friends, and students as JJ, James came to New England College after moving from Philadelphia, Pennsylvania, where he taught at the University of the Sciences of Philadelphia. Having attended NEC for a short while, he fell in love with Henniker years ago and always planned to return.
+JJ teaches in NEC’s first-year writing program where he’s passionate about cultivating students’ writing, researching, and critical-thinking skills. His teaching philosophy focuses on individualized attention and meeting writing students where they are in order to help them embrace their unique literary voice. While at NEC, he has taught various literature courses, worked in academic support as a tutor, and been involved in initiatives such as the first-year learning-living community, which through a focus on experiential learning, aimed to bridge the gap between academic concepts in the classroom and their pragmatic significance outside classroom walls.
+His 2018 dissertation uses a psychoanalytic lens in order to explore the connection between the literary aesthetic and empathy and how empathic identification for traditionally marginalized groups can mitigate societal ills. He has even developed a course at NEC around his doctoral research in which students read, research, discuss, and write about the critical role empathy plays in a civic environment based upon democratic values.
+Although not particularly good at any single one of them, JJ plays a dozen or so instruments. He lives in Henniker with his partner, Melody, and their nine-pound shih tzu, Olive, who never leaves his side.
+End Content
+Title
+Mark Rowland
+End Title
+Content
+Associate Professor/Distance Services and Instruction Librarian
+Phone:
+603.428.2352
+Email:
+mrowland@nec.edu
+Educational Background
+MLIS, McGill University
+BA in English, Penn State University
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the Communication Studies BA program?
+The Bachelor of Arts in Communication Studies program can usually be completed in four years.
+How is the Communication Studies BA program structured?
+The BA program in Communication Studies at NEC requires 120 credits, as follows:
+Communication Core Requirements (40 credits)
+Liberal Arts and Sciences Core Curriculum (38 credits)
+Communication Electives (20 credits)
+Electives (22 credits)
+What are the benefits of a Communication Studies BA program?
+Communication Studies BA graduates are prepared to work in communication-based jobs. Some graduates may also use their communication skills to open marketing agencies or work as motivational speakers.
+How do I enroll in the Bachelor of Arts in Communication Studies program?
+You can enroll in the BA in Communication Studies by applying directly on the university website. NEC doesn’t charge an application fee or require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Are you ready to start your career in communication? Apply to NEC’s Communication Studies BA program today.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

@@ -1,0 +1,214 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major • Minor
+Marketing
+Solve problems in the marketplace by connecting people
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Marketing
+<div id="contentFullscreen">
+Intro Content
+Connecting buyers and providers is vital. Knowing how to meet other’s needs is the core of God-honoring community. Geneva’s biblically rooted and contemporary marketing program teaches ethical approaches to making connections with people through advertising, promotion, sales management, consumer behavior, strategy, market research, and public relations.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Expand Your Knowledge
+Engage in your creative and analytical skills
+Local Internships
+Internship placements at local businesses and organizations in marketing
+Develop a Portfolio
+of practical, real-world projects by graduation
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Principles of Marketing
+Focus on market trends and design customer-driven strategies
+Consumer Behavior
+Examine human behavior, decision-making, and the factors affecting our shopping choices
+Introduction to Public Relations
+Learn the principles, theories, and practical applications of public relations and interpersonal communication
+Digital Marketing
+Analyze the affect digital marketing has on business and learn technology strategies
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Denise Murphy Gerber
+Professor of Business
+Curtis Songer
+Associate Professor of Business
+Denise Murphy Gerber
+Professor of Business
+Curtis Songer
+Associate Professor of Business
+Denise Murphy Gerber
+Professor of Business
+Curtis Songer
+Associate Professor of Business
+Denise Murphy Gerber
+Professor of Business
+Curtis Songer
+Associate Professor of Business
+Denise Murphy Gerber
+Professor of Business
+Curtis Songer
+Associate Professor of Business
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+Geneva’s marketing program blends business, marketing, and public relations.
+They develop a strong business background and expertise in core marketing skills.
+Students acquire skills in:
+advertising and promotion
+sales and sales management
+consumer behavior
+strategic marketing
+market research
+public relations
+With the core curriculum and additional communication coursework, marketing majors learn to think, write, and speak well, consistently adding value to their organizations in their life’s work.
+The learning objectives for marketing majors are:
+Students should be able to demonstrate conceptual knowledge of the various functional areas of business.
+Students should be able to carry out problem analysis, synthesis, and evaluation utilizing the appropriate techniques, technical applications, and principles to develop business plans and solutions.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+10%
+10% job growth projected for advertising, promotions, and marketing managers 2020-2030 (Bureau of Labor Statistics)
+$40K-100K
+Wide annual salary range from $40,000 (entry level) to well over $100,000 (with experience)
+“Geneva has really prepared me to be able to build both personal and business connections and has also taught me how to effectively communicate with people in various lines of work. Geneva incorporated both my desire to achieve my college education and passion to faithfully serve God in what I do.”
+-Camille Pelka ’20, marketing graduate
+Be prepared for careers such as...
+Social Media Coordinator
+Market Research Analyst
+Public Relations Specialist
+Communications Coordinator
+Marketing Manager
+Further your impact...
+Continue your education in organizations such as the Pittsburgh Fellows program
+Engage in research and behaviors studies within your field of interest
+Pursue new skills within your career, becoming a Certified Social Marketing Associate (CSMA), Accredited Business Communicator (ABC), or Professional Certified Marketer (PCM)
+Tell Me More
+Discover more about our
+Marketing
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Communication Media & Rhetoric
+BA
+Major • Minor
+Business Administration
+BSBA
+Major • Minor
+Communication Design
+BA
+Major • Minor
+end Related Programs
+Featured Stories
+Marketing
+Featured Stories
+Rick George Sheets: A Josie Music Award Nominee
+Rick George Sheets ‘12 celebrated a major milestone in his music career: two nominations at the Josie Music Awards, one of the largest platforms for independent musicians.
+Sydney Schmied: Stories of Redemption
+Sophomore Sydney Schmied shares the motivation beyond her writing as she secures her first book publishing deal.
+5 Majors That Can Help Launch a Fun, High-Paying Career
+As you consider your future career, you may be thinking that you want to find an option that not only pays well but is also fun. What jobs pay well but are fun? The answer depends on your major, but these are some excellent choices.
+Majoring in Marketing? 6 Minors to Shape Your Career Path
+If you’ve chosen to major in marketing in college (or you’re considering doing so), you’ve already made a great choice. The marketing industry is growing rapidly, fueled by continued above-average growth in digital marketing careers.
+Program Spotlight: Is Marketing for You?
+There are many avenues you can choose in the marketing field. Which one is best for you?
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

@@ -1,0 +1,80 @@
+START Section Navigation
+Financial Aid
+BEGIN SECTION NAVIGATION
+LEFT COLUMN (MAY USE THIS AS THE SINGLE COLUMN)
+Undergraduate Financial Aid
+/.col-lg-4
+END LEFT COLUMN
+MIDDLE COLUMN (ONLY USE WHEN YOU WANT THREE-COLUMN NAV
+Graduate Financial Aid
+/.col-lg-4
+END MIDDLE COLUMN
+RIGHT COLUMN (ONLY USE WHEN YOU WANT THREE-COLUMN NAV
+International Financial Aid
+/.col-lg-4
+END RIGHT COLUMN
+END NAVIGATION AREA
+LEFT COLUMN (MAY USE THIS AS THE SINGLE COLUMN)
+Tuition and Fees
+/.col-lg-4
+END LEFT COLUMN
+MIDDLE COLUMN (ONLY USE WHEN YOU WANT THREE-COLUMN NAV
+Financial Aid Staff
+/.col-lg-4
+END MIDDLE COLUMN
+END Section Navigation
+START Hero Banner without Image (with Circuit line)
+FINANCIAL AID
+FIND OUT HOW AFFORDABLE A DEGREE CAN BE
+Line background
+END Hero Banner without Image (with Circuit line)
+Many students who dream of going to college let the reality of tuition and fees discourage
+ them. But don’t immediately assume a college education isn’t do-able for you. First
+ look at the range of financial assistance available to you at the University of New
+ Haven. A college degree may be more within reach than you thought.
+Federal Student Aid Changes from the One Big Beautiful Bill Act
+Tuition and Fees
+Please visit the link below for information on tuition and fees for the academic year.
+Tuition and Fees
+UPDATING THE FAFSA
+For students enrolling in Fall 2026, Spring 2027 or Summer 2027 choose the
+2026-27 FAFSA
+For students enrolling in Fall 2027 Spring 2028 or Summer 2028 choose the
+2027-28 FAFSA
+Click Here to Complete the FAFSA
+Contact Financial Aid
+Bergami Hall
+financialaid@newhaven.edu
+(203) 932-7315
+Fax: (203) 931-6050
+Hours:
+Mon - Fri.: 8:30 a.m. - 4:30 p.m.
+Financial Aid
+Financial Aid Info for Undergraduate Students
+Your education is an investment in your future. Whether you are a recent high school
+ graduate or want to continue your studies, see how our comprehensive financial aid
+ program can help you achieve your bachelor’s degree.
+Learn More
+Financial Aid Info for Graduate Students
+We are committed to helping you continue your studies at the master’s or advanced
+ degree level. Find out how our graduate student financial aid programs make it possible
+ to advance in your academic discipline or career.
+Learn More
+Financial Aid Info for International Students
+Learn more about scholarships, assistantships, and other financial aid that may be
+ available to international students through the Office of Undergraduate Admissions
+ or the Office of Graduate Admissions.
+Learn More
+Financial Aid Tools
+My Financial Aid
+Link to our online Financial Aid system. The system gives you 24/7 access to your
+ information, including status of your application, financial aid awards, and student
+ loans. It also provides the convenience of downloading financial aid documents that
+ you may need to submit.
+Current Students
+Prospective Students
+Net Price Calculator
+The calculator will estimate your expected family contribution (EFC) and allow you
+ to determine your eligibility for need-based financial aid. Use this calculator to
+ examine "What-If" scenarios to make informed college planning decisions.
+Learn More

@@ -1,0 +1,176 @@
+Bachelor of Science in Electrical Engineering
+Electrical Engineering (B.S.E.E.)
+Batten College of Engineering & Technology
+Department of Electrical & Computer Engineering
+Request Info
+Apply
+Degree Level
+Undergraduate
+Degree Type
+Bachelor's
+Delivery Modes
+On-Campus
+About this Program
+Old Dominion University offers a Bachelor of Science degree in
+electrical engineering
+.
+The electrical engineering program provides a solid foundation in networks, linear systems, electronics, electromagnetics, digital systems, and physical electronics. Emphasis is placed on understanding principles through theoretical investigation and experimental verification. Learn device fabrication processes (photolithography, oxidation, diffusion, metallization) and fabricate your own circuits in the clean room.
+FORM: HEAD SECTION
+THIS SCRIPT NEEDS TO BE LOADED FIRST BEFORE wforms.js
+FORM: BODY SECTION
+Request for Information
+Program Highlights
+The ECE department has research laboratories focusing on Applied Plasma Technology; Cybersecurity, Communications and Networking Innovation; Microelectronics and Thin Film Devices; Medical Imaging, Diagnosis, and Analysis; Power Research; Systems Analysis of Metabolic Physiology; Systems Research; Virginia Institute for Photovoltaics; and Vision Lab.
+ECE faculty support University centers such as the Applied Research Center, the Frank Reidy Center of Bioelectrics, and the Virginia Modeling, Analysis, and Simulation Center.
+Additional research facilities in the Hampton Roads area with ECE faculty collaboration include the National Institute of Aerospace, NASA Langley Research Center and Jefferson Lab.
+Concentration Areas:
+Systems & Automation Engineering
+Physical Electronics
+Computer Hardware Systems
+Power & Renewable Energy
+Data Analytics Engineering
+Learn more about the concentration areas
+Featured Courses
+ECE 403
+View full course description for
+Power Electronics
+Power electronics provides the needed interface between an electrical source and an electrical load and facilitates the…
+ECE 403
+Power Electronics
+Power electronics provides the needed interface between an electrical source and an electrical load and facilitates the transfer of power from a source to a load by converting voltages and currents from one form to another. Topics include: alternating voltage rectification, Pulse Width Modulation (PWM), DC converters (Buck, Boost, Buck-Boost, Cuk and SEPIC converters), negative feedback control in power electronics, isolated switching mode power supply, flyback and forward power supply, solid state power switches, AC inverter. (Offered spring) Prerequisites: ECE 303, ECE 313 and a grade of C or better in ECE 202 and ECE 287.
+ECE 461
+View full course description for
+Automatic Control Systems
+This course introduces the fundamental principles and methodologies of feedback control of linear systems. Learn to…
+ECE 461
+Automatic Control Systems
+This course introduces the fundamental principles and methodologies of feedback control of linear systems. Learn to analyze and design current control systems found in automobiles, aircraft, autonomous vehicles, robots, and many other engineering systems. The course introduces time and frequency domain techniques including root locus, Bode, Nyquist and state space methods together with computer-aided analysis and design. These topics serve as a foundation for further studies in, for example, automation, electrical drives, power electronics, and robotics. (Offered Fall) Prerequisites: ECE 202.
+ECE 473
+View full course description for
+Solid State Electronics
+The objective of this course is to understand basic semiconductor devices by understanding semiconductor physics…
+ECE 473
+Solid State Electronics
+The objective of this course is to understand basic semiconductor devices by understanding semiconductor physics (energy bands, carrier statistics, recombination and carrier drift and diffusion) and to gain an advanced understanding of the physics and fundamental operation of advanced semiconductor devices. Following the initial introductory chapters on semiconductor physics, this course will focus on the theory of p-n junctions, metal-semiconductor Schottky diodes, MOS capacitors, MOS field effect transistors (MOSFET) and bipolar junction transistors (BJTs). (Offered fall) Prerequisites: ECE 313, ECE 323, ECE 332 and MATH 212.
+Full Course Catalog
+Requirements
+What are the requirements to apply for Bachelor of Science in Electrical Engineering at ODU?
+Students entering the Bachelor of Science in Electrical Engineering program in Bachelor of Science in Electrical Engineering should meet the minimum university requirements for
+Undergraduate Admission
+.
+The Office of Admissions evaluates and admits freshmen based on high school performance, references and SAT scores. All incoming freshman engineering students are admitted to the
+Engineering Fundamentals Division
+.
+The ECE Department will officially declare a student as an electrical engineering student once the following requirements are met:
+Completion of 30 credit hours applicable to your major
+Grade of "C" or above in MATH 211 & 212
+Completion of Engineering Fundamental courses (Calculus I & II, Calculus-based Physics, Chemistry, and introductory engineering course
+The ECE department works closely with local community colleges to develop transfer articulation agreements so that students who complete pre-engineering associate of science degrees can transfer seamlessly.
+More Program and Degree Requirements
+Transfer
+At ODU, we understand that as a transfer student you have unique needs that require a wide array of campus resources. The Center for Advising Administration and Academic Partnerships aims to create a transfer inclusive culture that supports the successful...
+Transfer Info
+Careers
+Check out these ideas from
+ODU's Center for Career & Leadership Development
+and the
+Occupational Information Network (O*NET)
+. A median salary is a midpoint of what people typically earn—half of those surveyed earned above the median salary, and half earned below.
+Computer Systems Analysts
+Analyze science, engineering, business, and other data processing problems to implement and improve computer systems. Analyze user requirements, procedures, and problems to automate or improve existing systems and review computer system capabilities, workflow, and scheduling limitations. May analyze or recommend commercially available software.
+$105,850
+Median Salary
+Software Developers, Systems Software
+Research, design, develop, and test operating systems-level software, compilers, and network distribution software for medical, industrial, military, communications, aerospace, business, scientific, and general computing applications. Set operational specifications and formulate and analyze software requirements. May design embedded systems software. Apply principles and techniques of computer science, engineering, and mathematical analysis.
+$111,780
+Median Salary
+Mechanical Engineers
+Perform engineering duties in planning and designing tools, engines, machines, and other mechanically functioning equipment. Oversee installation, operation, maintenance, and repair of equipment such as centralized heat, gas, water, and steam systems.
+$91,500
+Median Salary
+Electrical Engineering Technologists
+Assist electrical engineers in such activities as process control, electrical power distribution, or instrumentation design. May prepare layouts of electrical transmission or distribution systems, supervise the flow of work, estimate project costs, or participate in research studies.
+$64,550
+Median Salary
+Alumni Careers
+BAE Careers
+Booz Allen Hamilton
+General Electric
+Huntington Ingalls
+Lockheed Martin
+NASA
+Cost
+Cost Estimator
+Tuition is charged per credit hour. Amounts shown are tuition only and do not include mandatory fees, technology-delivered course fees, course-specific fees, books, housing, meal plans, or other costs. Campus-based students may take technology-delivered or online courses. Tuition is based on student classification. Fees for technology-delivered courses and other costs are listed on the
+ODU tuition and fees page
+.
+Active Duty Military Rate
+$250
+/ Cost Per-Credit
+Virginia Resident
+$281
+/ Cost Per-Credit
+Technology Delivered Courses Outside Virginia and/or the United States
+$453
+/ Cost Per-Credit
+Non-Resident
+$972
+/ Cost Per-Credit
+Ways to Save
+Here are a few ways for you to save on the cost of attending ODU.
+For more information visit University Student Financial Aid
+.
+Scholarships
+The Department of Electrical and Computer Engineering maintains updated scholarship information on the
+Undergraduate Resources webpage
+.
+Take the
+Next Step
+Start Application
+Request Info
+Visit Campus
+Life at ODU
+Contact
+Gretchen Gregor
+Academic Coord & Prog Mgr
+757-683-4379
+ggregor@odu.edu
+KAUFMAN HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Lee Belfore
+Associate Professor
+757-683-3746
+lbelfore@odu.edu
+231-D KAUFMAN HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Contact
+Undergraduate Admissions
+757-683-3685
+office
+757-683-3255
+fax
+admissions@odu.edu
+1004 Rollins Hall
+Norfolk, VA
+23529
+Contact
+International Admissions
+757-683-3701
+office
+757-683-3651
+fax
+intladm@odu.edu
+2006 Dragas Hall
+Norfolk, VA
+23529
+Related Programs
+Computer Engineering (B.S.COM.E.)
+Physics, Dual Degree in Physics & Electrical Engineering (B.S. & B.S.E.E.)
+Electrical & Computer Engineering (Engineering & M.S.)
+Electrical & Computer Engineering (Engineering, B.S. & Ph.D.)
+Engineering Major (B.S.) and Biomedical Engineering (M.E./M.S.)
+Engineering Major (B.S.) and Biomedical Engineering (Ph.D.)
+Computer Engineering (Minor)
+Biomedical Engineering (Minor)

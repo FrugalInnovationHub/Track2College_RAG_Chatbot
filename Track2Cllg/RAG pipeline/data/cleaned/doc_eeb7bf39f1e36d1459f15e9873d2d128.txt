@@ -1,0 +1,859 @@
+======= Hero Section =======
+Your browser does not support HTML5 video.
+School of Chemistry, Environmental, and Geosciences
+End Hero
+======= About LSSU Start =======
+Home
+Academics
+Colleges and Schools
+College of Arts and Sciences
+School of Chemistry, Environmental, and Geosciences
+All School Programs
+Chemistry
+School of Chemistry, Environmental, and Geosciences
+Overview
+Faculty and Staff
+School Instrumentation and Facilities
+Masc Lab
+Primary Instruments
+Applications
+Courses
+Consortium Members
+User Access
+All School Programs
+Chemistry - BS, A
+Chemical Instrumentation
+Biochemistry - BS
+Cannabis Chemistry - BS
+Cannabis Production - C
+Cannabis Science - A
+Forensic Chemistry - BS
+Pre-Pharmacy – transfer program
+Microscopy and Microanalysis – C
+Environmental Science - BS
+Geology - BS
+Integrated Science - BS
+Cannabis Center for Excellence
+School of Criminal Justice child site Menu
+About Lssu page
+Visit campus page
+Traditions
+Diversity
+History
+Public safety campus safety
+Snowman Burning
+Banished Words
+Admitted Students
+AP, IB, and CLEP Credit
+Contact Admissions
+Dual/Concurrent Enrollment
+Early College Program
+Gear Up
+How to Apply
+Undergraduate Admissions
+Re-Admit Student Admissions
+Transfer Student Admissions
+Canadian Student Admissions
+International Students Admissions
+Orientation Admissions
+Summer Camps
+Summer Camps Contact & Faqs
+Summer Camps High School Camps
+Summer Camps Kids Camp
+Summer Camps Sports Camps
+Tuition Admissions
+Visit Campus Admissions
+Cost of Attendance Financial Aid Page
+FAFSA Financial Aid Page
+Financial Aid overview Page
+Financial Aid Faculty & Staff Page
+Financial Aid Net Price Calculator Page
+Financial Aid Retaining Aid Eligibility Page
+Financial Aid Student Disclosures-Gainful Page
+Financial Aid Forms & Handouts Page
+Regional Centers Page
+Financial Aid FAQs and Resources Page
+Escanaba Regional Center Page
+Prison Education Program Regional Center Page
+Academic Services Page
+Testing Services Page
+Faculty Cover Sheet Page
+Appointment Request Page
+Faq Page
+Testing services faq for student Page
+Testing services Testing Policies Page
+Testing services Accommodated Testing Information For Faculty Page
+Testing services Course Placement Chart Page
+ALEKS PPL Math Placement Testing Page
+ALEKS PPL for Current Students Page
+ASC Student Employment Page
+Supplemental Instruction Page
+Tutoring Services Page
+ALEKS Math Online Course Page
+Math Center Page
+Writing Center Inner Page
+Writing Center Page
+Resources for Faculty and Staff Page
+Student Responsibilities Page
+Our Mission Statement & Policy Page
+Seamore's Closet Page
+Resources for Students Page
+Online Career Resources Page
+Fall Career Fair Page
+College Central Network - Online Job Posting Site Page
+Career Services Students Page
+International and Canadian Students Page
+Semester Important Dates Page
+My Degree Plan - Frequently Asked Questions Page
+Registrar Page
+Registrar Contact Us Page
+My Degree Plan Page
+Graduation Procedures Page
+Commencement Page
+Chosen Name Policy Page
+Policies Page
+My Degree Plan - Faculty Instructions Page
+FERPA (Family Educational Rights & Privacy Act) Page
+Printable Forms Page
+Transcript Ordering Information Page
+Michigan Transfer Agreement Page
+Veterans Educational Benefits and Services Page
+Study Abroad Page
+Financial Aid for Study Abroad Page
+Application Page
+Mission & Benefits Page
+Ontario Hall Residential Handbook Page
+Honors Program Page
+Ontario Hall Housing Page
+Next Semester's Honors Courses Page
+Honors Contracts Page
+Summer Courses Page
+Grant Awardees Page
+Fall 2022 Grant Awardees Page
+Fall 2020 Grant Awardees Page
+Summer Courses FAQ Page
+Undergraduate Research Committee Members Page
+Undergraduate Research Committee Page
+Campus Life Page
+First Generation at LSSU Page
+Get Involved Page
+Laker Media Page
+Laker Success Page
+Student Government Page
+University Recreation Page
+Early Alert Page
+Laker Success Resources Page
+Laker Success Blog Page
+Laker Success Intramural Activities Page
+Tuition and Fees Page
+2023-2024 Student Fees Page
+Admissions Admissions Page
+Payment Options Page
+Excess Aid Refunds Page
+Wellness Assessment Page
+Disc Golf Page
+Climbing Wall Page
+Concussion Awareness Page
+Aquatics Page
+Regional Outdoor Center Page
+Contact Us / Hours of Operation Page
+Seamore Shuttle Page
+Student Handbook (Code of Conduct) Page
+Life in the Sault Page
+Stay Informed Page
+Advising a Student Organization Page
+Faculty & Staff Resources Page
+Family & Friend Resources Page
+Health Care Center Staff Page
+Counseling Services Page
+Health Care Center Page
+Accessibility Services Page
+Accessibility Services Registration Form Page
+Career Services Page
+Consumer Information
+Health Care Center Services Page
+Policies and Forms Page
+Eligibility and Insurance Page
+Health Safety services Public Safety Page
+Public Safety Controlled Substances Page
+Public Safety Emergency Notifications Page
+Public Safety Campus Parking Policy and Information Page
+Public Safety Citation Appeal Page
+Public Safety Residence Hall Safety Page
+Public Safety Sexual Assault Page
+Public Safety Behavioral Concerns Team Page
+Public Safety Important Phone Numbers Page
+Fix It Repair Request Form Page
+What to Bring to Campus Page
+Housing Residence Contact Us Page
+Housing Page
+Become a Resident Advisor Page
+Osborn Hall Page
+Living Areas and Residency Policy Page
+Upperclass Housing Page
+Living Learning Communities: Row Houses Page
+Residence Page
+Room and Board Rates Page
+Academic Success Center Page
+Summer Housing Page
+Living Learning Communities Page
+Student Employment Opportunities Page
+Catering at Lake Superior State University Page
+Campus Dining Page
+Health and Wellness Page
+Constitution of the Students Page
+Emotional Support Animals Page
+Navigator (University Housing Resident Handbook) Page
+Applications and Handbooks Page
+Appointments and After Hour Care Page
+Immigration Information Page
+International Student Forms Page
+International Student Responsibilities Page
+Athletics Page
+Norris Events Center Page
+Norris Events Center Hours of Operation Page
+Norris Events Center Oozeball 2023 Page
+Norris Facility Rentals and Reservations Page
+Learn To Swim Page
+Learn to Swim Levels Page
+Norris Contact Us Page
+Norris Membership and Daily Use Fees Page
+Scholarships Page
+Incoming Student Scholarships Page
+Scholarship Renewal Requirements Page
+Seamore Birthday Parties Page
+2024-2025 Incoming Freshmen Scholarships Page
+2024-2025 Transfer Student Scholarships Page
+Scholarship Policy and Award Guidelines Page
+Fostering Futures Scholarship Page
+Michigan Competitive Scholarship Page
+School of Chemistry, Environmental, and Geosciences Page
+School of Chemistry, Environmental, and Geosciences Integrated Science Page
+All School Programs Page
+Bio-Chemistry Pre-Professional Page
+School of Chemistry Faculty and Staff Page
+School of criminal-justice Faculty and Staff Page
+School of Nursing contact us Page
+School of nursing Faculty and Staff Page
+School of nursing Default page template Page
+Cannabis Science Page
+Cannabis Chemistry in the Media Page
+Chemistry Page
+Chemistry- BS, A
+Chemistry Research
+<li class="nav-item" role="presentation">
+ <button class="nav-link" id="advising-undergrad-tab" data-bs-toggle="tab" data-bs-target="#advising-undergrad" type="button" role="tab" aria-controls="advising-undergrad" aria-selected="false" data-id="advising-undergrad"></button>
+ </li>
+Welcome to the Chemistry Department
+Program Overview
+The Chemistry Department at LSSU offers our undergraduate students hands-on laboratory opportunities. Students can choose to specialize in ACS-accredited Chemistry, Biochemistry, Forensic Chemistry or Chemistry-Secondary Education. Our undergraduates examine how chemistry impacts every day life while preparing students for the job market, graduate school or professional programs.
+The school of Physical Sciences is comprised of the Department of Chemistry and Environmental Sciences and the Department of Geology and Physics.
+Our Mission and Vision
+The School prepares physical and environmental scientists to address regional, state, national, and global problems. This is accomplished as we:
+Provide students with a sound foundation in the fundamentals of their selected scientific discipline
+Provide students with up-to-date research knowledge in their scientific discipline
+Provide students with opportunities to demonstrate growth and achievement in their selected scientific discipline
+see program catalog
+2 / 2
+Why Study Chemistry at LSSU?
+Small class sizes (upper level classes typically have 6-15 students)
+Faculty and undergraduate research, supporting several research students each year and summer
+Close faculty-student interactions
+Modern instrumentation and facilities, rivaling larger institutions in the region
+$
+84,680
+Median salary for chemist (Bureau of Labor and Statistics)
+>
+90
+%
+Placement
+>
+30
+%
+of graduates continue on to professional or graduate programs
+Undergraduate Research
+All of our seniors have the opportunity to conduct a capstone research project on an area of interest to them and relevance to their professional focus. Students work closely with a faculty mentor to design a project, conduct their research, and analyze their results. Each senior presents a poster at a Friday forum, and a short talk at our Research Symposium.
+Learning Beyond the Classroom
+Join the Chemistry & Environmental Sciences Club
+Meets weekly in Huron Hall
+Engages students in social, professional, and service activities
+Provides opportunities for networking/presenting at conferences
+Volunteering for environmental cleanups and monitoring
+For information on the Chemistry & Environmental Sciences club, visit their
+Facebook Page
+!
+Living Learning community
+Live in historic Huron Hall with other Chemistry and Environmental Science students
+Conveniently located to the library and Crawford Hall
+Features large bedrooms, full kitchen, study lounge, projector
+Contact Professor Southwell for more info
+Bachelors Major Degree Requirements
+Chemistry, B.S.
+ACS Certified : Yes
+Chemistry, B.S. Degree Audit 2023
+Chemistry.B.S.Degree Audit 2022
+Chemistry, B.S. Degree Audit 2019
+Associates Major Degree Audits
+Chemistry, A.S
+Chemistry, A.S.
+ACS Certified: No
+Chemistry, A.S.Degree Audit 2022
+Chemistry, A.S. Degree Audit 2019
+Chemistry, A.S. Degree Audit 2016
+Chemistry, A.S. Degree Audit 2012
+Minor Degree Audits
+Chemistry Minor
+Chemistry Minor Degree Audit 2022
+Chemistry Minor Degree Audit, 2016
+Chemistry Minor Degree Audit, 2012
+Chemistry-Secondary Teaching Minor
+Chemistry – Secondary Teaching Minor Degree Audit, 2016
+Chemistry related links
+SciFinder
+SciFinder Registration
+SciFinder Off campus access
+Safety Data Sheets
+American Chemical Society
+Chemistry Degree Audit forms
+LSSU periodic table
+Chemistry Advising
+Chemistry Electronic Journals
+Scholarship Opportunities for Chemistry Majors
+Graduate Schools
+Chemistry Departments
+Michigan Guidance on CBD Industrial HEMP
+Here is more information on planning for
+graduate school.
+Career Paths
+Following the completion of their bachelors degrees, many of our students choose to pursue a graduate degree (M.S. or Ph.D.), which is often required for a career in chemistry or environmental research. Our students have an excellent record of admission into some of the top graduate programs in the country. A faculty advisor will help you to select a program and prepare your application materials, and maximize your chance at being admitted to your program of choice.
+Other students graduate from LSSU and go directly into the workforce. Our graduates work for a variety of federal, state/provincial, and local government agencies, industry, private consulting, and education institutions.
+Graduate and Professional Schools:
+Michigan State University
+Ferris State University
+Wayne State University
+University of Pittsburgh
+University of Minnesota
+Iowa State University
+Indiana University
+Purdue University
+Lewis University
+University of Arizona
+University of Oregon
+Ball State University
+University of Wisconsin at Madison
+University of Wisconsin at Milwaukee
+Clarkson University
+Texas A & M University
+University of Illinois at Chicago
+University of Pisa International
+Northwestern Health Sciences University
+MIT
+University of California at Berkeley
+Johns Hopkins University
+The Ohio State University
+Jobs at various companies / institutions:
+Cambium Analytical
+Wayne State University
+SOS Analytical
+Spectrum Health
+Bristol Meyers Squibb
+Ice Mountain Water
+MPI Research
+Beaumont Hospital
+Michigan Blood
+City of Detroit
+Indianapolis-Marion County Forensic Services Agency
+American Institute of Toxicology
+Ontario Ministry of Natural Resources and Forestry
+Nestle
+Neogen
+Grand Rapids Police Department
+Texas Department of Public Safety
+Latent Print Unit Michigan State Police Grayling
+Breckenridge Pharmaceutical, Inc
+City of Midland
+Mark Anthony Brewing
+Fisheries and Oceans Canada
+Protein Science Corporation
+Northeast Laboratory Services
+Carroll County Health Department
+Eurofins Lancaster Laboratories
+Perrigo
+Chemistry Research By Faculty
+Below is a list of our faculty members accompanied by their professional interests and research projects. Faculty recruit undergraduates to assist them with research in the laboratory. Students interested in graduate programs or pre-professional programs are encouraged to find a faculty research adviser to gain experience in the lab. Research is funded internally and externally.
+Here are some research highlights regarding the faculty:
+Faculty have over $2.5 million in current research funding between LSSU and their collaborators
+Faculty collaborate with other universities and corporations
+Faculty have authored publications including those with undergraduate co-authors
+Faculty and students have given several presentations at conferences in the last 12 months
+The Cannabis Center of Excellence finished instrumentation installation
+2/5
+Faculty And Student Accomplishments
+Our chemistry students choose to do laboratory research or do an REU at another institution. Our faculty are active in research and work closely with students to prepare them for their post-graduation career options. Students also present at conferences as well publish in peer-reviewed journals.
+Recent Publications
+Bold
+indicates LSSU faculty.
+Italics
+denotes LSSU undergraduate student.
+Fiolek, T.; Magyar, C. L.; Wall, T. J.; Davies, S. B.; Campbell, M. V.; Savich, C. J.; Tepe, J. J.;
+Mosey, R. A.
+Dihydroquinazolines Enhance 20S Proteasome Activity and Induce Degradation of α-Synuclein, an Intrinsically Disordered Protein Associated with Neurodegeneration. Bioorg. Med. Chem. Lett.
+2021
+, in press.
+Campbell, M. V.;
+Iretskii, A. V.; Mosey, R. A.
+One-Pot Tandem Assembly of Amides, Amines, and Ketones: Synthesis of C4-Quaternary 3,4- and 1,4-Dihydroquinazolines J. Org. Chem.
+2020
+, 85, 11211-11225.
+Kurtikyan, T. S., Hayrapetyan,V. A., Hovhannisyan, A. A., Martirosyan, G. G., Hovhannisyan, G. S.,
+Iretskii, A. V.
+, and Ford, P. C. Nitric Oxide Dioxygenation by O
+2
+Adducts of Manganese Porphyrins. Inorg. Chem.
+2020,
+59, 17224-17233 .
+Lane, M.J, Rediske, R.R, McNair, J.N, Briggs, S, Rhodes, G, Dreelin, E, Sivy, T, Flood, M, Brian Scull, Szlag, D,
+Southwell, B.J
+, Isaacs, N.M, Pike, S., A comparison of E. coli concentration estimates quantified by the EPA and a Michigan laboratory network using EPA Draft Method C, Journal of Microbiological Methods,
+2020,
+179.
+Magyar, C. L.; Wall, T. J.; Davies, S. B.; Campbell, M. V.; Barna, H. A.; Smith, S. R.; Savich, C. J.;
+Mosey, R. A.
+Triflic Anhydride Mediated Synthesis of 3,4-Dihydroquinazolines: A Three-Component One-Pot Tandem Procedure. Org. Biomol. Chem.
+2019
+, 17, 7995-8000.
+Article highlighted in Synfacts,
+2019
+, 15, 1238
+Aw, T.G, Sivaganesan, M., Briggs, S., Dreelin, E., Aslan, A., Dorevitch, S, Shrestha, A., Isaacs, N, Kinzelman, J., Kleinheinz, G., Noble, R., Rediske, R., Scull, B., Rosenberg, S., Weberman, B., Sivy, T.,
+Southwell, B.J
+, Siefring, S., Oshima, K., Haugland, R. Evaluation of multiple laboratory performance and variability in analysis of recreational freshwaters by a rapid Escherichia coli qPCR method (Draft Method C), Water Research,
+2019,
+156, 465-474.
+Sivaganesan, M, Aw, T.G., Briggs, S., Dreelin, E., Aslan, A., Dorevitch, S., Shrestha, A., Isaacs, Kinzelman, J., Kleinheinz, G., Noble, R., Rediske, R., Scull, B., Rosenberg, S., Weberman, B., Sivy, T.,
+Southwell, B.J
+, Siefring, S., Oshima, K., Haugland, R. Standardized data quality acceptance criteria for a rapid Escherichia coli qPCR method (Draft Method C) for water quality monitoring at recreational beaches, Water Research,
+2019,
+156, 456-464.
+Recent Presentations
+Bold
+indicates LSSU faculty.
+Italics
+denotes LSSU undergraduate student.
+Webber, D., Wickens, J.
+,
+Werner, R. M
+. Cloning of the oprin gene from the North American opossum (Didelphis virginiana) as a potential inhibitor of Western diamondback rattlesnake (C. atrox) venom metalloproteinases. Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, March 25, 2017.
+Wall, T
+.;
+Magyar, C.
+; Hutchens, M.;
+Mosey, R. A
+. “Expanding Diversity About the 3,4-Dihydroquinazoline Scaffold: Gaining Access to an Emerging Class of Antimicrobial Compounds” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, March 25, 2017.
+Magyar, C
+.;
+Wall, T
+.;
+Mosey, R. A
+. “Development of a Multicomponent Synthesis of Diverse 3,4-Dihydroquinazolines” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, March 25, 2017.
+Mosey, R. A
+. “Partially Saturated Amidine-Containing Heterocycles: Synthesis and Pharmaceutical Applications” Invited Presentation, Northern Michigan University, Marquette, MI, February 20, 2017.
+Hubbell, G. E.
+;
+Ellsworth, A. A.
+;
+Iretski, A. V
+.;
+Mosey, R. A.
+“Diastereoselective Formation of Bicyclic Annulation Products from the Interaction of 2-Imidazolines with Serine Derivatives” Poster Presentation, West Michigan Regional Undergraduate Science Research Conference, Van Andel Institute, Grand Rapids, MI, November 5, 2016.
+Korcal, K.
+;
+Wall, T.
+;
+Magyar, C.
+;
+Mosey, R. A.
+; Hutchens, M. “Biofilm Inhibition and Destruction Using Newly Synthesized Compounds” Poster Presentation, Michigan Branch of the American Society for Microbiology, Lake Superior State University, Sault Sainte Marie, MI, October 22, 2016.
+Hutchens, M.;
+Magyar, C.
+;
+Wall, Tyler
+;
+Mosey, R. A.
+“Anti-Staphylococcal Activity of 3,4- Dihydroquinazolines” Poster Presentation, Michigan Branch of the American Society for Microbiology, Lake Superior State University, Sault Sainte Marie, MI, October 22, 2016.
+Hubbell, G. E.**; Ellsworth, A. A.**; Iretskii, A. V.; Mosey, R. A. “Diastereoselective Formation of Bicyclic Annulation Products from the Interaction of Amino Acid Derivatives and 2-Imidazolines” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, April 2, 2016.
+Werner, R. M
+. Adventures in carbon-carbon bond formation: From diazomethane to chiral auxiliaries. Grand Valley State University, December 8,
+2016
+.
+Ford, P. C., Bernt, C., Chui, M., Jones, Z., Scott, S., Bottari, G., Barta, K., Maneesuwan, H., Brunner, F.,
+Iretski, A. V
+. Studies of the reductive disassembly of lignocellulose to value-added chemicals. 249 th ACS National Meeting, Denver, CO, March 22-26, 2015.
+Ellsworth, A. A
+.;
+Theisen, C. C.
+;
+Mosey, R. A.
+“Direct Conversion of Amides to 1,2-Disubstituted 2-Imidazolines” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, April 11, 2015.
+Ellsworth, A. A
+.;
+Theisen, C. C.
+;
+Mosey, R. A.
+“Multicomponent Reaction to Produce Diversely Substituted 2-Imidazolines” Poster Presentation, 249 th ACS National Meeting, Denver, CO, March 23, 2015.
+Ellsworth, A. A.
+;
+Mosey, R. A.
+“Multicomponent Reaction to Produce Diversely Substituted 2-Imidazolines” Poster Presentation, Midwestern Symposium on Undergraduate Research in Chemistry, Michigan State University, East Lansing, MI, October 11, 2014.
+Gravatt, C. S.
+;
+Mosey, R. A.
+“The Synthesis of a Novel Self-Immolative Lysine-Based Surfactant” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, March 29, 2014.
+Ellsworth, A. A.
+;
+Mosey, R. A.
+“Imidazoline Synthesis to Investigate the Extent of Heterocycle-Biomolecule Complex Formation” Poster Presentation, Upper Peninsula American Chemical Society Student Research Symposium, Northern Michigan University, Marquette, MI, March 29, 2014.
+Werner, R. M
+. Hands-on NMR activities for undergraduates. Bi-annual Conference of Chemical Educators (BCCE) National Conference, Grand Valley State University, August 3, 2014.
+Chui, M.,
+Hamann, D. M.
+, Tran, T., Brunner, F.M.,
+Iretski, A.V.
+, Boscolo, M., Scott, S.L., Ford, P.C. Tuning the reductive disassembly of lignocellulosic biomass and model compounds using doped porous metal oxides. 248 th ACS National Meeting, San Francisco, CA, August 10-14, 2014.
+Ford, P. C., Barta, K.,
+Iretski, A.V.
+, Scott, S.L. Studies of the reductive disassembly of lignin and lignocellulose using Earth-abundant catalysts. 248 th ACS National Meeting, San Francisco, CA, August 10-14, 2014.
+Gravatt, C. S.
+;
+Mosey, R. A.
+“Mobilization of Petroleum Hydrocarbons in Soil: Progress Towards the Synthesis and Property Characterization of a Novel Self-Immolative Lysine-Based Surfactant” Oral Presentation, 23 rd Annual Argonne Symposium, Lemont, IL, November 1, 2013.
+Barta, K., Matson, T.D.,
+Iretski, A.V.,
+Ford, P. C. One-Pot Catalytic Conversion of Organosolv Lignin, Cellulose and of Woody Biomass to Liquid Fuels. Frontiers in Chemistry, Armenia, August 25-29, 2013.
+Hamann, D. M.
+, Chui, M.,
+Iretski, A.V.,
+Ford, P. C. Valorization of Biomass Using Porous Metal Oxide (PMO) Catalysts. Midwestern Symposium on Undergraduate Research in Chemistry, Lansing MI, October 2013.
+Active Funding
+2020 – 2021: Pilot Scale Evaluation of Digital PCR for the Detection of SARS COV2 in Wastewater, Michigan Department of Environment, Great Lakes, and Energy.
+2020 – 2023: Hemp Tribal Research Initiative for Michigan (Hemp TRIM), National Institute of Food & Agriculture, USDA
+2018 – 2021: qPCR Methods for Beaches, Michigan Department of Environmental Quality
+2016 – 2019: “MRI: Acquisition of a 400 MHz NMR Spectrometer for Use in Research and Research Training,” National Science Foundation, Major Research Instrumentation Award.
+2015 – 2025: Cyanotoxin Monitoring Intergovernmental Agreement, Oregon Department of Environmental Quality
+2013 – 2014: Cyanotoxin Monitoring Intergovernmental Agreement, Oregon Health Authority.
+2012 – Present: Tribal Water Quality Monitoring, Bay Mills Indian Community
+2012 – Present: Tribal Water Quality Monitoring, Sault Ste Marie Tribe of Chippewa Indians
+2012 – Present: Chippewa County Michigan Beach Water Quality Monitoring, Chippewa County Health Department
+<div class="tab-pane fade" id="advising-undergrad" role="tabpanel" aria-labelledby="advising-undergrad-tab">
+ <div class="cus_tab_content_wrap">
+ <div class="about-lssu-content-right">
+ <h2>Advising for After Undergrad</h2>
+ <h4>Advising</h4>
+ <p>Academic Advisors are a great resource and should be used early and often in your academic career. Ultimately, it is your responsibility, not your advisor’s, to ensure that all courses have been taken so that you may graduate on time from LSSU. By working closely with your academic advisor, you can avoid potential scheduling and graduation pitfalls.</p>
+<p>Prior to each semester registration, you will need to meet with your academic advisor. If you don’t know who this is, simply go to your My.LSSU account and under student information, your advisor will be listed. Prior to visiting your advisor, print a degree audit sheet for your current degree or the degree you might be interested in pursuing. If you have taken classes at LSSU, or have transfer/AP credits on your transcript, fill these in on your degree audit.</p>
+ </div>
+ <hr class="yellow-line">
+ 
+ <div class="admissions-registration-content our_services_class why_choose_chemistry">
+ <h4>Registration Dates:</h4>
+ <div class="registration_wrap d-flex">
+ <div class="register-common">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/06/icon_pin-11.png" alt="" class="img-fluid">
+ <p>1st week of November for the Spring Semester</p>
+ </div>
+ <div class="register-common">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/06/icon_pin-11.png" alt="" class="img-fluid">
+ <p>Last week of March for Fall/Summer Semester</p>
+ </div>
+ </div>
+ </div>
+ 
+ <div class="admissions-registration-content our_services_class why_choose_chemistry">
+ <h4>Pre-Med/Pre-Pharmacy Advising</h4>
+ <p>Our Biochemistry Degree is specifically designed to prepare students for admission to Medical and Pharmacy Schools, and other professional degree programs. However, students should be aware that each school sets its own admissions requirements, so it is important to work closely with an advisor to ensure that you meet all the admissions requirements of your program of choice. Medical Schools often require a 4 year degree for admissions, but you can apply to many pharmacy schools after 2-3 years of preparatory coursework at LSSU.</p>
+ </div>
+ 
+ <div class="about-lssu-content-right">
+ <h4>Advisors by Program</h4>
+ <div class="row g-4">
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/07/airetski.jpg" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>Alexei Iretski</h6>
+ <p>Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:airetski@lssu.edu"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2045"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2045</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/07/rmosey1.jpg" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>R. Adam Mosey</h6>
+ <p>Chemistry, Cannabis Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:rmosey@lssu.edu"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2284"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2284</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/06/Image-51.png" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>Dr. Clause</h6>
+ <p>Forensic Chemistry, Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:#"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2045"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2045</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/07/NguyenMoseyThu.jpg" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>Thu Nguyen</h6>
+ <p>Biochemistry, Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:tnguyenmosey@lssu.edu"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2165"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2165</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/07/bsouthwell.jpg" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>Benjamin Southwell</h6>
+ <p>Cannabis Chemistry, Forensic Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:bsouthwell@lssu.edu"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2076"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2076</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ <div class="col-12 col-sm-6 col-md-6 col-lg-6 col-xl-6 col-xxl-6 meet_our_staff_common_box">
+ <div class="meet_our_staff_content">
+ <div class="meet_our_staff_image">
+ <img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/sites/4/2024/07/MarkZierden.jpg" alt="" class="img-fluid">
+ </div>
+ <div class="employee_directory text-center">
+ <h6>Mark Zierden</h6>
+ <p>Biochemistry, Chemistry</p>
+ <a href="#" class="staff-btn" target="_self">More Details +</a>
+ <ul class="d-flex">
+ <li><a href="mailto:mzierden@lssu.edu"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-2.png" alt="email icon" class="img-fluid"> Send Email</a></li>
+ <li><a href="tel:(906)-635-2089"><img src="https://www.lssu.edu/school-of-chemistry/wp-content/uploads/2024/04/mail-1.png" alt="phone icon" class="img-fluid"> (906)-635-2089</a></li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+ 
+ 
+ <div class="about-lssu-content-right financial_literacy laker-success-resources admissions_requirements">
+ <h4>Admissions Requirements</h4>
+ <p>Many pharmacy schools also use a centralized application service, <a href="http://www.pharmcas.org/">PharmCAS</a>. You will also need to take the Pharmacy College Admission Test (PCAT). PCAT scores range from 200-600 with a median score of ~400. The 90th percentile is typically a 430. Individual pharmacy schools often require that you score above a particular level, so it is important to review the admissions requirements of the schools that you are interested in attending.</p>
+<p>Many Pre-Professional students also belong to the LSSU Pre-Professional Society. Visit us on <a href="https://www.facebook.com/groups/51942664023/">Facebook</a>.</p>
+ <h5>Regional Pharmacy School Admissions Requirements:</h5>
+ <ul>
+ <li><a href="https://ferris.edu/HTMLS/colleges/pharmacy/admissions/homepage.htm" target="_self">Ferris State University</a></li>
+ <li><a href="https://pharmacy.umich.edu/prospective-students/admissions/pharmd-program-admissions" target="_self">University of Michigan</a></li>
+ <li><a href="http://www.pharmacy.utoronto.ca/pharmd/admissions" target="_self">University of Toronto</a></li>
+ <li><a href="#" target="_self">University of Waterloo</a></li>
+ <li><a href="http://pharmacy.osu.edu/futurestudents/?subsec=pharmdadmissions" target="_self">Ohio State University</a></li>
+ <li><a href="https://pharmacy.wisc.edu/programs/pharmd/" target="_self">University of Wisconsin</a></li>
+ <li><a href="http://www.cphs.wayne.edu/program/pharmd-phd-admission.php" target="_self">Wayne State University</a></li>
+ <li><a href="http://www.pharmacy.umn.edu/pharmd/admissions/prerequisites/index.htm" target="_self">University of Minnesota</a></li>
+ </ul>
+ </div>
+ 
+ 
+ <div class="about-lssu-content-right financial_literacy laker-success-resources admissions_requirements">
+ <h4>Graduate School in Chemistry</h4>
+ <p>The chemistry department at LSSU gives students the necessary coursework and laboratory experience to prepare them for graduate programs and professional schools.</p>
+ 
+ <h5>Why Choose Graduate School?</h5>
+ <p>Chemistry graduate students in Ph.D. programs typically do not pay for graduate school. Tuition fees are often waived and the student is given an annual stipend (average stipend is ~$15,000).</p>
+<p>A Ph.D. program in chemistry usually takes 5 or 6 years, but this depends on the student and the project being undertaken. Most programs require 1-2 years of course work followed by a few years of laboratory research.</p>
+<p>A Master’s program is typically 2 years. There are some programs that are based on coursework, however, most schools require research. Not all master’s degrees provide a stipend.</p>
+ <hr class="yellow-line">
+ 
+ <h5>What is required?</h5>
+ <p>The general <a href="http://www.gre.org/">GRE</a>‘s are commonly required for applications for graduate school. Some programs require the subject test as well, either in chemistry, or biochemistry. Registration for GRE tests are often before the fall of senior year.</p>
+<p>Application deadlines for Ph.D. programs are often in December or January. Here is more information on planning for <a href="https://www.acs.org/content/acs/en/education/students/graduate/gradschool-old.html">graduate school.</a></p>
+ 
+ </div>
+ <hr class="yellow-line">
+ 
+ <div class="about-lssu-content-right financial_literacy laker-success-resources healthcare-services">
+ <h4>Our graduates have continued on to the following schools:</h4>
+ <div class="row g-4">
+ <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 jobs_list">
+ <ul>
+ <li>Massachusetts Institute of Technology</li>
+ <li>University of Pittsburgh</li>
+ <li>University of California Berkeley</li>
+ <li>Purdue University</li>
+ <li>Ohio State University</li>
+ <li>University of Illinois at Chicago</li>
+ <li>Johns Hopkins University</li>
+ <li>Indiana University</li>
+ <li>Texas A & M University</li>
+ <li>Clarkson Unviersity</li>
+ <li>Ball State University</li>
+ <li>University of Pisa International</li>
+ </ul>
+ </div>
+ <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-6 col-xxl-6 jobs_list">
+ <ul>
+ <li>Michigan State University</li>
+ <li>University of Wisconsin Madison</li>
+ <li>Ferris State University</li>
+ <li>Wayne State University</li>
+ <li>University of Minnesota</li>
+ <li>Utrecht University</li>
+ <li>University of Wisconsin Milwaukee</li>
+ <li>Lewis University</li>
+ <li>University of Arizona</li>
+ <li>University of Oregon</li>
+ <li>Iowa State University</li>
+ </ul>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+Study Abroad Opportunities Page
+Cannabis Chemistry Page
+Chemistry Prospective Students Page
+Chemistry Research Page
+Degree Audits and Links Page
+Chemical Instrumentation Page
+Scholarships and Job Opportunities Page
+Advising for After Undergrad Page
+Environmental Science Page
+Forensic Chemistry Page
+Cannabis Production - C Page
+Geology Page
+Geology Faculty Page
+Geology Degree Audits and Schedules Page
+Geology Current Students Page
+Geology Facilities Page
+Geology Research Page
+Geology Awards & Donations Page
+School of Criminal Justice Page
+School of Criminal Justice All Academic Programs Page
+School of Criminal Justice Facilities Page
+School of Criminal Justice Scholarships Page
+School of Criminal Justice Senior Research Page
+School of Criminal Justice Page
+School of Criminal Justice Cybersecurity Page
+School of Criminal Justice Student Achievement Data Page
+School of Criminal Justice MCOLES Page
+Fire Science Facilities Page
+Fire Science Senior Projects Page
+Fire Science Alumni Page
+Fire Science Generalist Cert Page
+Paramedic Technology Page
+School of Criminal Justice Emergency Management Page
+School of Criminal Justice Fire Science Generalist Non-Cert Page
+School of Criminal Justice Paramedics Training Page
+School of Nursing Page
+School of Nursing contact us Page
+School of Nursing Fields of Study Plans of Study Page
+School of Nursing Online BSN Completion Page
+School of Nursing Give to School of Nursing Page
+School of Nursing Application Process Page
+Rural Nurse Residency Program Page
+School of Nursing Student Resources Page
+School of Nursing 50th Anniversary Page
+School of Nursing Advisory Board Page
+Health & Safety Services overview Page
+School Of Arts, Letters, and Social Sciences Page
+School Of Arts, Letters, and Social Sciences All Academic Programs Page
+School Of Arts, Letters, and Social Sciences Creative Writing Page
+School Of Arts, Letters, and Social Sciences English Education Page
+School Of Arts, Letters, and Social Sciences Secondary Education Page
+School Of Arts, Letters, and Social Sciences General Studies Page
+School Of Arts, Letters, and Social Sciences Individualized Studies Page
+School Of Arts, Letters, and Social Sciences Social Science Page
+School Of Arts, Letters, and Social Sciences Political Science Page
+School Of Arts, Letters, and Social Sciences Pre-Law Page
+School Of Arts, Letters, and Social Sciences Social Science - Secondary Teaching Page
+Lukenda School Of Business Page
+Lukenda School Of Business Alumni Page
+Lukenda School Of Business Entrepreneurship Page
+Lukenda School Of Business Cannabis Business Page
+Lukenda School Of Business e-Marketing Page
+Lukenda School Of Business Master Of Business Administration Page
+Lukenda School Of Business Why MBA at LSSU Page
+Lukenda School Of Business Degree Plan & Courses Page
+Lukenda School Of Business overview Page
+Lukenda School Of Business Foundational Knowledge Page
+Lukenda School Of Business Program Offers Page
+Lukenda School Of Business Cost & Scholarships Page
+Lukenda School Of Business Admission Requirements Page
+Lukenda School Of Business International Students Page
+Lukenda School Of Business Additional Considerations Page
+Lukenda School Of Business Technical Accounting Page
+Lukenda School Of Business Professional Advisory Board Page
+School of Education Page
+School of Education Reports Page
+School of Education CAEP Accreditation Reporting Page
+School of Education Resources for Future Teachers Page
+School of Education Early Childhood Education Page
+School of Education Elementary Education Page
+School of Chemistry Pre-Pharmacy – transfer program Page
+School of Chemistry School Instrumentation and Facilities Page
+School of kinesiology Page
+School of kinesiology Faculty and Staff Page
+School of kinesiology Labs & Facilities Page
+School of kinesiology (kinesiology) Page
+Add/Drop Courses and Withdrawal Information Page Right side
+Right to Appeal Page Right side
+Satisfactory Academic Progress Right side
+Anchor Award Page Right side
+Plan A Visit Page Right side
+Title IX Page Right side
+Frequently Asked Questions housing Right side
+Building Rules Pge Right side
+Request Information Right side
+Fire Science Student Achievement Data Right side
+Common program template Right side
+Loan template Right side
+Direct Loan Exit Counseling template Right side
+Federal Direct Subsidized/Unsubsidized Loan template Right side
+Cohort Default Rate Loan template Right side
+======= About LSSU page =======
+======= Snowman Burning page =======
+======= Admissions all pages =======
+======= School of Criminal Justice full width section page =======
+======= Meet Our Staff section Financial Aid/Cost of Attendance page =======
+======= Faculty & Staff School of Chemistry, Environmental, and Geosciences page =======
+======= Faculty & Staff School of kinesiology page =======

@@ -1,0 +1,385 @@
+//
+<div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+ <div class="modal-dialog modal-dialog-centered" role="document">
+ <div class="modal-content" style="background-color:#69b3e7;">
+ <div class="modal-header" style="border-bottom:none;background-color:#69b3e7;border-radius: 6px;">
+ <button type="button" class="close" data-dismiss="modal" aria-hidden="true">x</button>
+ 
+
+<a href="https://www.ncaa.com/march-madness-live/game/217"><img alt="" width="100%" src="~/media/EC2443BE9BC54127B4679E4A70F6ED9B.ashx" /></a>
+
+ </div>
+ <div class="modal-body" style="width:100%;padding:0px;">
+ 
+
+<a class="btn super-btn btn-lg blue-jeans-d" href="https://www.ncaa.com/march-madness-live/game/217" style="color: #ffffff;width:100%;">
+<p style="color: #ffffff;text-align:center;font-weight:400;font-size:20px;text-transform: uppercase;
+margin-bottom: 0px;">WATCH GAME</p>
+</a> 
+ 
+
+ </div>
+ </div>
+ </div>
+</div>
+//
+//8D1A6B65E713440B8C6C08AAF5A7720C//
+BROOKLYN
+Located steps from the Brooklyn Bridge and Barclays Center — experience one of the world’s hottest destinations.
+/.box9
+//<a href="" target="_blank">
+<img alt="" width="100%" src="~/media/FB59717F6CCD4541884B2DD5D1409955.ashx. | ~/media/6CA35A35077D4F039BC7AA69C4979B44.ashx" /></a>//
+// 
+<video playsinline autoplay muted loop id="bgvid">
+ <source src="http://www.liu.edu/content/video/LIU-Home-2021_3-2.mp4" type="video/mp4">
+</video>//
+POST
+Set on 350+ picturesque acres along Long Island’s stunning Gold Coast — a truly beautiful campus destination.
+/.box9
+//<a href="http://liu.edu/global" target="_blank">
+<img alt="" width="100%" src="~/media/46B897B5A2964C18881601018A226BD1-A24FAA6362AC4A7691E013DD452A0374.ashx" /></a>//
+GLOBAL
+8 countries. 8 semesters. Learn around the globe with the strength of a top research university.
+/.box9
+PHARMACY
+NYC’s first College of Pharmacy, proudly located on LIU’s vibrant Brooklyn Campus.
+/.box9
+VETERINARY MEDICINE
+Lewyt College of Veterinary Medicine — located on LIU’s Post Campus, one of only five veterinary colleges in the Northeast.
+/.box9
+Upcoming Events
+Tear-off calendar date block
+Dec
+12
+LIU Post Shark Saturday
+LIU Post Campus
+TIME
+Dec 12
+ @
+ 9:30am EST
+Tear-off calendar date block
+Dec
+12
+Smokey Robinson: Legacy of Love Tour
+TIME
+Dec 12
+ @
+ 7:30pm EST
+Tear-off calendar date block
+Jan
+31
+Open House | LIU Post
+LIU Post Campus
+TIME
+Sun, Jan 31, 2027
+ @
+ 9am EST
+View all events...
+//<img alt="" src="~/media/43CAA217916D4B739EF89A87BEEA1792.ashx" width="100%" />//
+Howard Murad
+Founder
+Murad Skincare
+Thomas Buonaiuto
+President & CEO
+Empire National Bank
+Irene Natividad
+Founder & President
+Global Summit of Women
+John Kanas
+Senior Advisor and Vice Chairman
+Carlyle Global Financial Services Partners
+Howard Lorber
+President & CEO
+Vector Group
+Bill Nuti
+President
+NCR Corporation
+Brian Kilmeade
+News Anchor/Author
+Fox & Friends
+John Collins
+CEO
+On Location
+Dieter Weinand
+Executive VP: Primary Care
+Sanofi
+Raymond Dalio
+Founder & CIO
+Bridgewater Associates
+Jorge Pérez
+Chairman and CEO
+The Related Group
+Michael Gutnick
+Executive VP & CFO
+Memorial Sloan-Kettering Cancer Center
+Kenneth Aretsky
+Owner
+Aretsky's Patroon
+Rosemary Roser
+President
+CFO Interactive
+Robert Arning
+Foundation Chair and Client Care Executive
+KPMG
+Kristin Dolan
+CEO
+AMC Networks
+Peter Gibson
+Managing Partner
+Gibson Advisors
+Lynda Lopez
+Journalist & Reporter
+WPIX, WWOR-TV, WCBS-AM
+Alan Hahn
+Sports Analyst & Talk Show Host
+New York Knicks
+Derrick Davis
+Broadway Performer
+The Lion King
+J. Michael Stanley
+Managing Director
+Rosenthal & Rosenthal
+David Kline
+CTO
+News Corp
+James Flanagan
+Vice Chairman
+Pricewaterhouse Coopers
+Al Kahn
+Chairman & CEO
+CraneKahn LLC
+Sarabeth Levine
+Owner
+Sarabeth's
+Fred Gaudelli
+Executve Producer
+NBC's Sunday Night Football
+Ian Ginsberg
+President
+C.O. Bigelow
+Howard Murad
+Founder
+Murad Skincare
+Thomas Buonaiuto
+President & CEO
+Empire National Bank
+Irene Natividad
+Founder & President
+Global Summit of Women
+John Kanas
+Senior Advisor and Vice Chairman
+Carlyle Global Financial Services Partners
+Howard Lorber
+President & CEO
+Vector Group
+Bill Nuti
+President
+NCR Corporation
+Brian Kilmeade
+News Anchor/Author
+Fox & Friends
+John Collins
+CEO
+On Location
+Dieter Weinand
+Executive VP: Primary Care
+Sanofi
+Raymond Dalio
+Founder & CIO
+Bridgewater Associates
+Jorge Pérez
+Chairman and CEO
+The Related Group
+Michael Gutnick
+Executive VP & CFO
+Memorial Sloan-Kettering Cancer Center
+Kenneth Aretsky
+Owner
+Aretsky's Patroon
+Rosemary Roser
+President
+CFO Interactive
+Robert Arning
+Foundation Chair and Client Care Executive
+KPMG
+Kristin Dolan
+CEO
+AMC Networks
+Peter Gibson
+Managing Partner
+Gibson Advisors
+Lynda Lopez
+Journalist & Reporter
+WPIX, WWOR-TV, WCBS-AM
+Alan Hahn
+Sports Analyst & Talk Show Host
+New York Knicks
+Derrick Davis
+Broadway Performer
+The Lion King
+J. Michael Stanley
+Managing Director
+Rosenthal & Rosenthal
+David Kline
+CTO
+News Corp
+James Flanagan
+Vice Chairman
+Pricewaterhouse Coopers
+Al Kahn
+Chairman & CEO
+CraneKahn LLC
+Sarabeth Levine
+Owner
+Sarabeth's
+Fred Gaudelli
+Executve Producer
+NBC's Sunday Night Football
+Ian Ginsberg
+President
+C.O. Bigelow
+Howard Murad
+Founder
+Murad Skincare
+Thomas Buonaiuto
+President & CEO
+Empire National Bank
+Irene Natividad
+Founder & President
+Global Summit of Women
+John Kanas
+Senior Advisor and Vice Chairman
+Carlyle Global Financial Services Partners
+Howard Lorber
+President & CEO
+Vector Group
+Bill Nuti
+President
+NCR Corporation
+Brian Kilmeade
+News Anchor/Author
+Fox & Friends
+//row//
+//col-md-12//
+//content-modules//
+TRENDING STORIES
+Cherkaoui Named to Global Research Advisory Board
+/.box
+/.col 3
+LIU Premieres New Foreigner Musical
+/.box
+/.col 3
+Athletics Seeks Seventh Straight Best of LI Win
+/.box
+/.col 3
+Football Leads NEC Title Race With Undefeated 3-0 Start
+/.box
+/.col 3
+Historian Chronicles the Legacy of Brooklyn Paramount
+/.box
+/.col 3
+Pioneering Researcher Tapped to Lead Immunology Journal
+/.box
+/.col 3
+World Renowned Cancer Expert Leads International Research Platform
+/.box
+/.col 3
+$175,000 Gift Establishes Feline Care Center at Lewyt College
+/.box
+/.col 3
+MORE NEWS
+LIU MAGAZINE
+Wrapper for slides
+Ranked Top 7% in Research Activity
+Named a College of Distinction
+A Best Business School
+The Nation's 1st Accountancy School
+Top 30 Theatre Program
+Accelerating the Exceptional
+A Nationally Ranked University with Innovative Programs and Cutting-Edge Research.
+// <a class="btn super-btn btn-md sunflower-d" href="#!" style="border-radius:20px !important;color:#1b2849;padding: 5px;font-weight: 600 !important;font-size:16px;font-family: 'Open Sans', sans-serif;">EXPLORE</a> <div class="col-md-3">
+ <h3 style="font-size: 3rem;text-transform: uppercase;font-weight: 900;">Learn about LIU <span class="fa fa-chevron-right" style="color:#ffffff;"> </span></h3>
+<p class="inner-desc">Discover a top 7% research activity institute.</p>
+ </div>//
+VISIT LIU
+Experience LIU’s beautiful campuses for yourself.
+VIRTUAL TOUR
+Over 150 distinct degree programs to prepare for your future.
+APPLY
+Awarding nearly $100 Million in scholarships & grants yearly.
+//<div class="col-sm-6">
+<span class="fade btn super-btn btn-lg white-d margin-bottom" style="text-shadow: none; width: 100%; white-space: normal; margin-top: 20%;">
+<div class="col-sm-12">
+
+</div>
+</span></div>//
+LIU STUDENTS
+ACCELERATING THE EXCEPTIONAL
+LIU STUDENTS
+ACCELERATING THE EXCEPTIONAL
+//<p style="text-align:center;" class="ultra-bold">Brooklyn Campus</p>//
+For 100 years, Long Island University has been where ambition meets opportunity. With 150+ academic programs, top-ranked research, NCAA Division I athletics, and two iconic campuses, LIU empowers students to lead, innovate, and thrive in a diverse, dynamic community. A century of excellence—and a future without limits.
+ABOUT THE CENTENNIAL
+GIVE
+// 7CD8854AD3EC4133A53343EE9FD41BA9 //
+//<p style="text-align:center;" class="ultra-bold">Brooklyn Campus</p>//
+//<p style="text-align:center;" class="ultra-bold">Post Campus</p>//
+LIU is an EO/AA/ADA educator and employer and does not discriminate on the basis of race, color, national and ethnic origin, or religion, sex, sexual orientation, gender identity or expression, age, physical or mental disability, marital or veteran status in administration of its educational policies, admissions policies, scholarship and loan programs, and athletic and other school-administered programs. LIU admits students of any race, color, national, and ethnic origin to all the rights, privileges, programs and activities generally accorded or made available to its students.
+Post Campus
+720 Northern Blvd.
+Brookville, NY 11548
+516-299-2900
+Brooklyn Campus
+1 University Plaza
+Brooklyn, NY 11201
+718-488-1011
+Choose Your Campus
+Brooklyn
+Post
+Global
+Pharmacy
+Veterinary Medicine
+Registration & Financial Aid
+Student Handbooks
+Non-Discrimination Resources
+Information Technology
+Brooklyn Public Safety
+Post Public Safety
+University Policies
+Human Resources
+Employment Opportunities
+Donate
+myLIU
+A-Z Index
+Directory
+Accessibility
+Choose Your Campus
+Brooklyn
+Post
+Global
+Pharmacy
+Veterinary Medicine
+LIU is an EO/AA/ADA educator and employer and does not discriminate on the basis of race, color, national and ethnic origin, or religion, sex, sexual orientation, gender identity or expression, age, physical or mental disability, marital or veteran status in administration of its educational policies, admissions policies, scholarship and loan programs, and athletic and other school-administered programs. LIU admits students of any race, color, national, and ethnic origin to all the rights, privileges, programs and activities generally accorded or made available to its students.
+jQuery (necessary for Bootstrap's JavaScript plugins)
+Fonts
+START 657-813-8235 Google Account #
+Google Analytics LIU Main Google Account - UA
+Global site tag (gtag.js) - Google Analytics
+Google Analytics LIU Main Google Account - GA4
+Google tag (gtag.js)
+Global site tag (gtag.js) - Google Ads: 869155021
+Event snippet for LIU Page view conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button.
+START 602-274-8976 Google Account #
+Global site tag (gtag.js) LIUpostpr@gmail.com - Google Analytics
+Global site tag (gtag.js) - Google Ads: 407654725
+Event snippet for LIU Page View conversion page
+Event snippet for LIU Page View conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button.
+END 602-274-8976 Google Account #
+Start Quantcast Tag
+End Quantcast tag
+//Hidden Overflow//
+//Body Slider//
+//Calendar Widget//
+//Main Menu - Mouse Over effect//

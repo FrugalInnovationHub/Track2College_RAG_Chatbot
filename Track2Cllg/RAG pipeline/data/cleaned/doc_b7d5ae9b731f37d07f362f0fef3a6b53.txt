@@ -1,0 +1,175 @@
+APPLY to ULM
+local horizontal menu starts here
+local horizontal menu ends here
+*/ BEGIN WEBSITE MAINTENANCE NOTICE \*
+<div style="background-color:#646469;width:100%;min-height:40px;display:block;padding:12px 20px;color:#fff;box-sizing:border-box;">
+ 
+ <div style="margin:0 auto;font-size:1.2em;text-align:center;font-weight:bold;">NOTICE OF ADMISSIONS WEBSITE MAINTENANCE<br /><br />******************************<br /><br />Thursday, August 8, 2024, starting at 9:00 pm CT until Friday, August 9, 2024 at 7:00 am CT<br /><br />Applications, Admissions Accounts, and Information Requests may be unavailable during these times.<br /><br />ULM appreciates your patience while updating its Admissions website.
+ </div>
+ 
+ </div><br />
+*/ END WEBSITE MAINTENANCE NOTICE \*
+*/ BEGIN WEBSITE DOWN NOTICE \*
+<div style="background-color:#646469;width:100%;min-height:40px;display:block;padding:12px 20px;color:#fff;box-sizing:border-box;">
+ 
+ <div style="margin:0 auto;font-size:1.2em;text-align:center;font-weight:bold;">ADMISSIONS WEBSITE OFFLINE<br /><br />******************************<br /><br />ULM is experiencing connectivity issues with our Admission website and are working to fix it ASAP. We apologize for any inconvenience and appreciate your patience as we work to resolve this issue.<br /><br />Access to Applications, Admissions Accounts, and Information Requests are currently unavailable.
+ </div>
+
+ 
+ </div><br />
+*/ END WEBSITE Down NOTICE \*
+*/ BEGIN PROMO IMAGE SECTION \*
+*/ END PROMO IMAGE SECTION \*
+*/ BEGIN HOLIDAY CLOSURE NOTICE \*
+<div style="background-color:#018406;width:100%;min-height:40px;display:block;padding:12px 20px;color:#fff;box-sizing:border-box;">
+ 
+ <div style="margin:0 auto;font-size:1.2em;text-align:center;font-weight:bold;">NOTICE OF UNIVERSITY HOLIDAY CLOSURE<br /><br />******************************<br /><br />ULM will close for the holidays between<br /><br />Thursday, December 19, 2024 at 5:00pm CT until Monday, January 6, 2025 at 7:30am CT<br /><br />During this time, you can still apply for admission,<br /><br />log in to your Admissions Account, or Request Information.<br /><br />Processing of any Admissions Applications will be limited during this holiday closure.<br /><br /><br />The University of Louisiana Monroe wishes you and your family happiness and joy this holiday season.
+ </div>
+ 
+ </div>
+*/ END HOLIDAY CLOSURE NOTICE \*
+added for the promo be a warhawk
+more promo info 
+<div class="mBlock3" style="border:0;margin-top:0;">
+ <div class="contBlockWrapper">
+ 
+ 
+ <div class="contBlockPromo">
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ <p style="margin-top:20px;">Stay on track with ULM’s admissions and enrollment timeline to be eligible to win prizes (total value $5000). It’s our <a href="#" title="find out more..." ><strong>#BeAWarhawk &amp; Win Giveaway!</strong></a></p>
+ 
+ 
+ 
+ 
+ 
+ </div>
+ 
+ 
+ <div class="contBlockRightPromo"><a href="#" title="link to giveaway details" ><img src="/beawarhawk/be_a_warhawk_updated_april.jpg" alt="be a warhawk graphic" /></a></div>
+ 
+ 
+ 
+ 
+ </div>
+
+ </div>
+promo ends here
+Be a Warhawk.
+Create an Account & Apply
+Apply Now
+Already have an Account?
+Log in & Submit an Application
+Log In
+Not Ready?
+We want to hear from you...
+Request Info
+Admissions Information
+admissions buttons asset below
+FRESHMEN
+TRANSFER
+INTERNATIONAL
+ONLINE
+GRADUATE STUDENTS
+OTHER APPLICANTS
+admissions buttons asset ends
+added in to feature viewbook
+<div class="contBlockWrapper">
+ 
+ 
+ <div class="contBlock">
+ 
+ <p><strong>THE UNIVERSITY OF LOUISIANA MONROE</strong> has been the setting of students in pursuit of excellence. Its campus spans over 200 acres of pecan groves, green fields, and beautiful Bayou DeSiard. Find out more.</p>
+<p><a href="documents/ulm-viewbook.pdf" title="link to Viewbook" >Check out the ULM Viewbook</a></p>
+ 
+ 
+ </div>
+ <div class="contBlockRight"><a href="documents/ulm-viewbook.pdf" title="link to Viewbook" ><img src="images/viewbook.png" alt="cover of view book" /></a></div>
+ 
+ </div>
+added for fasfa info
+Helpful Link:
+Have you filled out your
+FAFSA
+?
+tab items start below
+Application Procedures
+Admissions Dates
+Account Creation
+Submit Application
+Additional Documents
+Questions?
+begins tabs section
+Apply Today to Become a Part of the Warhawk Family!
+Fall 2026 term opens July 1, 2025!
+For specific admissions dates and program specific information, see below:
+Review the
+application deadlines
+to determine which academic terms are available.
+Some programs have restricted entry terms and early deadlines (
+view list
+).
+Create an Account
+Applicants will need to
+create a ULM Admissions Account
+,
+which is needed to
+access and/or check the status of your application
+. Please keep the username/password you create for future reference. If you already
+ have created a ULM Admissions Account, simply
+login to your account
+and apply.
+Please Note:
+Doctor of Pharmacy (PharmD) Professional Program applicants
+,
+apply here first
+Submit an Application
+The admissions application takes less than 10 minutes to complete. You will need to
+ provide demographic and personal information, academic plans, and any high schools
+ and/or colleges or universities you have attended. All information you provide is
+ encrypted and transmitted to ULM in a secure manner.
+There is a $20 application fee for
+undergraduate U.S. applicants
+; $30 application fee for
+undergraduate International students
+; and a $40 application fee for all
+Graduate students
+. Application fees are waived for active U.S. military personnel and U.S. military
+ veterans. ULM accepts MasterCard, VISA, Discover, and American Express.
+All application fees are non-refundable.
+Document Submission
+After you submit your application, you may be required to provide ULM with additional
+ academic documents (known as Supplemental Items), such as test scores or transcripts.
+You can check the status of these Supplemental Items by logging into your ULM Admissions Account at <a href="https://www.ulm.edu/MyApplication" title="Login to your ULM Admissions Account" target="_blank">ulm.edu/MyApplication</a>
+Undergraduate
+Supplemental Items can be submitted by fax:
+318-342-1915
+; by email:
+docman@ulm.edu
+; or by mail:
+The University of Louisiana Monroe, Office of Admissions, 700 University Ave., Monroe,
+ LA 71209
+.
+Graduate
+Supplemental Items
+can be submitted
+by email:
+gradschooldocs@ulm.edu
+; or by mail:
+The University of Louisiana Monroe, Graduate School, 700 University Ave., Monroe,
+ LA 71209
+.
+Need Help? Have Questions?
+If you need help with your application or have any questions about the admissions
+ process, please contact us at
+1-800-372-5127 or 318-342-7777 between 7:30am - 5:00pm CT Mon-Thurs, and 7:30am -
+ 11:30am CT Fridays,
+or contact Ace's Place anytime at
+ulm.edu/askace
+. We'll get back to you ASAP!
+ends tab section

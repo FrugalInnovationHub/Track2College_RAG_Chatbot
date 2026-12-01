@@ -1,0 +1,244 @@
+Sociology
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Arts
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_18803377615b340ba606569 (end)
+#section_6687705725b340ba606565 (end)
+.widget-area (end)
+#element_9353162275b340ba60656b (end)
+Bachelor of Arts in Sociology
+Online and On-Campus Programs
+With a degree in sociology from Adams State University, you’re prepared for challenging careers that involve working directly with local communities. With the guidance of an engaged and attentive faculty, the program blends academic and practical knowledge.
+<i class="fas fa-film"></i>
+Meet Jasmina Martinez
+In the classroom or online, you’ll learn the major sociological theories underlying social life and society. Then you’ll apply that knowledge during one or more semester-long internships in a community agency specializing either in criminal justice or human services.
+Internships
+The
+internships
+are designed to provide marketable skills and experiences that enhance employment and graduate school possibilities. Sociology graduates are employed in a variety of work settings; a sampling of job titles includes Colorado state trooper, child protective services caseworker, family preservation specialist, probation officer, local law enforcement officer, corrections counselor, social services coordinator for the elderly, administrative liaison for children and families, forensic social worker, community corrections officer, caseworker for troubled youth, and victim’s advocate. Upon graduation, you’ll have hands-on, marketable skills and experiences that position you for jobs in a variety of work settings and graduate studies.
+Our Online Program has received awards from Learn.org, Study.com, and OnlineU.
+#block_3796394535b340ba609a28 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_10578677635b340ba60a2d1 (end)
+Sociology Dept
+Online Sociology
+Degree Maps
+Degree Requirements
+Learning Outcomes
+State Authorization for Distance Learning
+NC-SARA
+Professional Licensure
+#block_15722773065b340ba60a2d3 (end)
+.col-sm-3 (end)
+.row (end)
+#element_5665781615b340ba60656c (end)
+#section_15806396485b340ba60656a (end)
+.tb-loader (end)
+.parallax-figure (end)
+Sociology Program Highlights
+.tb-headline (end)
+#element_12262722675b340ba60656e (end)
+What makes us stand out?
+The Department of Sociology has newly renovated facilities, supportive faculty, semester-long internships in a community agency specializing either in human services or criminal justice. These internships are specifically designed to provide marketable skills and experiences that enhance employment and graduate school possibilities.
+#block_11246005175b340ba60d211 (end)
+.col-sm-9 (end)
+#block_2133686895babbc18a2d1f (end)
+.col-sm-3 (end)
+.row (end)
+#element_14141895795b340ba60656f (end)
+#section_15571331305b340ba60656d (end)
+Sociology Program Outcomes
+.tb-headline (end)
+#element_6345776485b340ba606571 (end)
+.col-sm-1 (end)
+47
+%
+Graduates have pursued or obtained an advanced degree
+.tb-milestone (end)
+#block_6543831685b86db2f04b5b (end)
+.col-sm-5 (end)
+83
+%
+Graduates are employed in a job or career directly related to their major
+.tb-milestone (end)
+#block_6191351025b86db34b8bf0 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_12010394755b340ba606572 (end)
+#element_8424977455b340ba606573 (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 100px"></i>
+Graduate Schools
+We can help you get into top graduate schools across the country. Below is a list of some of the graduate school our alumni have attended.
+University of Denver
+Sturm College of Law
+University of New Mexico
+University of Colorado — Colorado Springs
+Kansas State University
+California State University — Fullerton
+University of Tennessee
+Portland State University
+Adams State University
+.content (end)
+.tb-icon-box (end)
+#block_19484394125b340ba6163d6 (end)
+.col-sm-5 (end)
+<i class="fas fa-briefcase" style="width: 100px"></i>
+Careers Opportunities Include
+Child Protective Services Caseworker
+Colorado State Trooper
+Family Preservation Specialist
+Probation Officer
+Forensics Social Worker
+Caseworker
+Victim’s Advocate
+Mental Health Counselor
+Non-profit Manager
+.content (end)
+.tb-icon-box (end)
+#block_16726228525b340ba616c0f (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_15831649025b340ba606574 (end)
+#section_11159021495b340ba606570 (end)
+Sociology Conference
+The Annual Undergraduate Sociology Conference gives students the opportunity to present semester long research projects.
+#block_7781372295b340ba618269 (end)
+.col-sm-4 (end)
+Learning Outcomes
+Our goal is to develop graduates with specialized knowledge, skills, and practical experiences.
+#block_9187692955b340ba618d76 (end)
+.col-sm-4 (end)
+Sociology Online Programs
+The online based programs provide the experience of a traditional class with the flexibility of a web-based environment.
+#block_8619217565b340ba61988e (end)
+.col-sm-4 (end)
+.row (end)
+#element_18397030325b340ba606576 (end)
+#section_11196839925b340ba606575 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Sociology Program Faculty
+.tb-headline (end)
+#element_11709232705b340ba606578 (end)
+Heidi Schneider, Ph.D.
+Department Chair Professor of Sociology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_1029010958615dc58bab7c0 (end)
+.col-md-020 (end)
+Stephanie Hilwig, Ph.D.
+Professor of Sociology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_17925765035b340ba61b950 (end)
+.col-md-020 (end)
+Michael Stewart, Ph.D.
+Professor of Sociology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_3419648335b340ba61ccf8 (end)
+.col-md-020 (end)
+Billy Ulibarri, Ph.D.
+Professor of Sociology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_19459432695b340ba61d6a3 (end)
+.col-md-020 (end)
+Nick Van De Voorde, Ph.D.
+Professor of Sociology
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_9216565015b86cab4b4768 (end)
+.col-md-020 (end)
+.row (end)
+#element_19739506365b340ba606579 (end)
+#section_16559117095b340ba606577 (end)
+Sociology Program Curriculum
+.tb-headline (end)
+#element_21194640435b340ba60657b (end)
+Explore Some of Our Courses
+SOC 245: Criminology (3 hours)
+This course is an introduction to the field of criminology with special emphasis on theories of crime, kinds of criminals, victimology, and the criminal justice system. Special topics examined include gangs, white collar crimes, property crimes, victimless crimes, and organized crime.
+SOC 251: Social Problems (3 hours)
+This course is designed to provide the student with a survey of selected contemporary social problems. Social problems addressed in the class may include poverty, addiction and substance abuse, mental health, violence with a focus on family violence, crime, teen sexuality and pregnancy, and health care issues. The causes, severity, and consequences of the selected social problems are explored. In addition, strategies for alleviating social problems are presented.
+<i class="fas fa-book before"></i>
+Academic Catalog
+#block_5603664295b340ba61ea26 (end)
+.col-sm-7 (end)
+#block_470290545b340ba61f7a7 (end)
+.col-sm-5 (end)
+.row (end)
+#element_13856269685b340ba60657c (end)
+#section_19949249815b340ba60657a (end)
+#block_6738732315b8700ba89810 (end)
+.col-sm-4 (end)
+I am proud to be a member of the Colorado State Patrol because I love my job. It is ever evolving and impactful. Each day I go to work, I know I will have the opportunity to save lives and even impact the criminal element.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Adam Jennings
+Major in Sociology with emphasis in Criminology,
+C.A.S.T. Award
+.author (end)
+.tb-testimonial (end)
+#block_18153106935b8700ba89fe9 (end)
+.col-sm-8 (end)
+.row (end)
+#element_12837385915b8700ba84ad2 (end)
+I love helping people. It is really rewarding. I can make my own schedule and determine when I’ll see my clients. I’m the one developing my clients’ treatment plans. I link my clients to community resources, so I’m in the community all day. There’s never a dull day.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Simone Jackson
+Major in Sociology with emphasis in Social Work, SLV Behavioral Health Group
+.author (end)
+.tb-testimonial (end)
+#block_14994819465b86fc35d3395 (end)
+.col-sm-8 (end)
+#block_16371325815b86fc35d2f39 (end)
+.col-sm-4 (end)
+.row (end)
+#element_15376095285b86fc35ceda4 (end)
+#block_15373757815b86fa726e57b (end)
+.col-sm-4 (end)
+I give kids a voice. In certain situations, they are too afraid to speak up about what’s going on, or they are trying to get out of a bad situation, involving when they are being abused or neglected, but they don’t know how.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Jared Valdez
+Major in Sociology with emphasis in Criminology , Department of Human Services
+.author (end)
+.tb-testimonial (end)
+#block_15848145515b86fa726f94f (end)
+.col-sm-8 (end)
+.row (end)
+#element_13029123865b86fa726738b (end)
+Higher education is intimidating. However, I related to, connected to, and fell in love with Sociology. The classes and professors instilled a passion for learning that drove me to investigate social events. I was encouraged, motivated, and supported to participate and apply to graduate school.
+.tb-divider (end)
+<i class="fas fa-user"></i>
+Alejandro Tovar Sosa
+Bachelor of Arts, Sociology with emphasis in Criminology and Social Work, Ph.D. Student at the University of New Mexico Department of Sociology & Criminology
+.author (end)
+.tb-testimonial (end)
+#block_99676079865973647d40c4 (end)
+.col-md-6 (end)
+#block_146498351365972ea23e21e (end)
+.col-md-6 (end)
+.row (end)
+#element_22344413765972e7b69854 (end)
+#section_11237545215b86fa7267388 (end)

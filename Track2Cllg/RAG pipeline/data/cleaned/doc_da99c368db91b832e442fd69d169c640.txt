@@ -1,0 +1,140 @@
+Main Content
+skip to content target
+/////////////////////// MAIN COLUMN ///////////////////////
+/////////////////////// CONTENT ITEMS ///////////////////////
+page heading
+Take Your Next Steps
+end page heading
+three-column body content
+Apply Now
+Take your next big step. Apply to Missouri S&T today and help shape the future.
+Start your application
+Visit S&T
+Learn more about the university and what it’s like to be a Miner by scheduling a campus visit.
+Schedule a visit
+Contact My Counselor
+Have questions? Your admissions counselor is here to help you every step of the way.
+Talk to a Counselor
+end three-column body content
+page heading
+Admissions Details
+end page heading
+Freshman
+Transfer
+International
+Graduate
+the link box layout
+Pre-College and Summer Camps
+end the link box layout
+the link box layout
+Military and Veterans
+end the link box layout
+the link box layout
+Distance and Online Students
+end the link box layout
+the link box layout
+Dual Enrollment
+end the link box layout
+the link box layout
+Former Students Returning
+end the link box layout
+the link box layout
+Non-Traditional Students
+end the link box layout
+the link box layout
+section link
+Admissions
+Other Applicant Types
+end the link box layout
+start: topic: text/html
+Admitted Students
+There are a few things you have to do to complete your transition to college.
+Follow these next steps after admission
+end: topic: text/html
+Splitter detected page layout 376426
+Horizontal Separator
+End Horizontal Separator
+Degree Programs
+Real-World Ready Education
+Missouri S&T offers diverse areas of study, from computing and engineering to arts, sciences, and business. And with our interdisciplinary, cutting-edge, research, you'll be able to put your education to work, no matter your major.
+Find your degree
+non-wrapping body content
+Meet Missouri S&T
+end non-wrapping body content
+non-wrapping body content
+We are more than our numbers, but they are still pretty impressive.
+end non-wrapping body content
+start: big stats: text/html
+1
+#
+Best Value Public University in Missouri
+3
+#
+Public University for Career Placement
+Best
+Return on Investment Among Public Universities
+8
+#
+Best Salaries in the Nation
+content
+column always 12
+row
+end: big stats: text/html
+Splitter detected page layout 376426
+Horizontal Separator
+End Horizontal Separator
+standard video
+end standard video
+Splitter detected page layout 376426
+Horizontal Separator
+End Horizontal Separator
+non-wrapping body content
+Be More
+as a Miner
+end non-wrapping body content
+Studying ’til the cows come home
+Madalyn Haff, a first-year student at Missouri S&T from Cabool, Missouri, says she knew when considering different universities...
+Seeing the environment through a different lens
+After getting a chance to photograph the rainforests of Ecuador, Missouri S&T undergraduate Zach Beers will change his equipment...
+From the lab to the fire line: Two S&T students chase the heat
+Before dawn or in the middle of a busy day, Matik Heskin and Adam Boland might drop everything at a moment’s notice. 
+
+One...
+A cleaner coat: S&T students launch paint sustainability startup ‘MicroHues’
+Adrianna Sasser and Karly Butts didn’t expect a class project at Missouri S&T to turn into a business. Now, the two are...
+Splitter detected page layout 376426
+Horizontal Separator
+End Horizontal Separator
+non-wrapping body content
+It All Happens in
+Rolla, Missouri
+end non-wrapping body content
+the link box layout
+Academic Programs
+end the link box layout
+the link box layout
+Financial Aid
+end the link box layout
+the link box layout
+Campus Life
+end the link box layout
+the link box layout
+Costs and Fees
+end the link box layout
+the link box layout
+Visit S&T
+end the link box layout
+the link box layout
+Admissions
+end the link box layout
+start: admissions cta overlay: text/html
+Apply
+Visit
+Inquire
+end: admissions cta overlay: text/html
+content
+column always 12
+row
+main column end
+/////////////////////// SIDEBAR COLUMN ///////////////////////
+main row end

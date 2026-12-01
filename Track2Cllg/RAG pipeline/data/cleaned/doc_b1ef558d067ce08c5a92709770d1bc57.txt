@@ -1,0 +1,25 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Communication and New Media
+In This Section
+Home
+Communication and New Media
+Mass communication and digital media are changing the ways that people generate, disseminate, receive, and use ideas. The Communication & New Media major accounts for these changes by offering a curriculum that is focused, fundamental, and flexible. (And let’s not forget challenging and fun!) We offer four concentrations: Digital Filmmaking, Journalism, Media Studies, and Strategic Communication.
+Our coursework provides the skills necessary to communicate effectively using state-of-the-art technologies. Students graduate prepared for careers in industries as diverse as film, television, radio, advertising, public relations/social media, and web development.
+Learn More
+Want to really get to know us?
+Take a look at our
+blog
+, where students and professors alike share what’s going on in the program. You can also check us out on social media:
+START Lightbox Javascript
+END Lightbox Javascript

@@ -1,0 +1,146 @@
+Computer Science
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_6956992335b2ad1dbb5445 (end)
+#section_3642316835b2ad1dbb5441 (end)
+.widget-area (end)
+#element_21286073035b2ad1dbb5448 (end)
+Computer Science at Adams State University
+Get hands-on experience with cutting-edge technology while you study computer science at Adams State University. Earning a B.S. in Mathematical Sciences with a Computer Science emphasis prepares you to work in a challenging, creative, and intellectually stimulating field with outstanding opportunities for employment and advancement.
+While learning the essentials of information technology, computer programming and security, you’ll acquire valuable problem-solving techniques, including how to develop mathematical models and develop effective user friendly software.
+Graduates of this program become software engineers, game programmers, mobile application developers, web developers, systems administrators, and more.
+#block_14569025185b2ad1dbb8d74 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_96645405b2ad1dbb9811 (end)
+Degree Maps
+Degree Requirements
+Math Learning Outcomes
+#block_9205833525b2ad1dbb9814 (end)
+.col-sm-3 (end)
+.row (end)
+#element_19489883235b2ad1dbb5449 (end)
+#section_19920207505b2ad1dbb5447 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Computer Science Program Highlights
+.tb-headline (end)
+#element_8007354255b2ad1dbb544b (end)
+Artificial Intelligence and Social and Emotional Robotics
+Adams State University students have the unique opportunity to develop artificial intelligence and social-emotional programming for robots through a three-year grant of more than a half-million dollars from the Department of Defense Army Research Office (ARO). Their work will tie together with similar projects underway across the world, through scholarly collaborations developed by Dr. Matthew Ikle, professor of mathematics.
+#block_16509019545b2ad1dbbd18f (end)
+.col-sm-9 (end)
+$
+501,159
+Grant dollars for the Artificial Intelligence and Social and Emotional Robotics program.
+.tb-milestone (end)
+#block_1374234345b2ad1dbbde4e (end)
+.col-sm-3 (end)
+.row (end)
+#element_16243747615b2ad1dbb544c (end)
+#section_1906924095b2ad1dbb544a (end)
+Computer Science Program Outcomes
+.tb-headline (end)
+#element_1611143985b2ad1dbb544e (end)
+.col-sm-1 (end)
+$50,000 – $70,000
+Starting salary range for computer science graduates in 2018
+.tb-milestone (end)
+#block_11385865395b2ad1dbc24ee (end)
+.col-sm-5 (end)
+72
+%
+Computer Science graduates finding employment within six months after graduation (Forbes, 2015)
+.tb-milestone (end)
+#block_7580889055b2ad1dbc37d4 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_1397233235b2ad1dbb544f (end)
+In our project-centric computer science curriculum you will be a creative problem solver working side by side with faculty in ongoing projects such as robotic emotional perception, Artificial General Intelligence (AGI), deep learning and your own senior project. Recent senior projects include a Deep Learning Fish classification system, a Capture the flag game simulation, a Robotic cat toy collector, a mobile color matching application for artists and a support vector machine learning system.
+When you graduate from the Adams State computer science program you will be ready to apply state of the art technology and expertise to the ever broadening scope of computer applications. You will have hands-on experience in specific application domains you have chosen so you will be able to point your computer science career in the direction that most interests you.
+#element_17409718345b2ad1dbb5450 (end)
+.col-sm-1 (end)
+<i class="fas fa-graduation-cap" style="width: 100px"></i>
+Employers of Adams State Computer Science Graduates
+The NSA
+Quark
+Kaiser Permanente Health Research Institute
+Applied Research Associates
+Stub Hub
+Colorado School of Mines
+Perficient Inc.
+Coors Glass
+.content (end)
+.tb-icon-box (end)
+#block_5620980255b2ad1dbc7bb4 (end)
+.col-sm-5 (end)
+<i class="fab fa-black-tie" style="width: 100px"></i>
+Computer Science Careers
+Software Engineer
+Game Programmer
+Mobile Application Developer
+Web Developer
+Systems Administrator
+Science Educator
+.content (end)
+.tb-icon-box (end)
+#block_5328910655b2ad1dbc8b26 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_11159347915b2ad1dbb5451 (end)
+#section_17869961825b2ad1dbb544d (end)
+ACME
+Adams State Computer Science, Mathematics and Engineering Club
+Competes annually in Mathematics and Programming competitions
+Contact Dr. Matt Nehring
+#block_1248801035b2ad1dbcb810 (end)
+.col-sm-4 (end)
+SLV STEAM Shop
+On-campus makerspace available to students featuring advanced fabrication equipment such as 3D printers, Laser cutters, digital electronics tools, and computer controlled metal milling. Contact Dr. Matt Nehring.
+#block_21349745115b2ad1dbcc489 (end)
+.col-sm-4 (end)
+Porter Scholars
+Competitive Scholarship
+#block_20487390195b993cd644a11 (end)
+.col-sm-4 (end)
+.row (end)
+#element_14827723895b2ad1dbb5453 (end)
+#section_13600065975b2ad1dbb5452 (end)
+.tb-loader (end)
+.parallax-figure (end)
+Computer Science Program Faculty
+.tb-headline (end)
+#element_6429702685b2ad1dbb5455 (end)
+Matt Nehring, Ph.D.
+Program Chair of Computer Science
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_802699865b2ad1dbcf4e3 (end)
+.col-md-4 (end)
+Kazi Arefin, Ph.D.
+Assistant Professor of Computer Science
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_19406543475b2ad1dbd03a1 (end)
+.col-md-4 (end)
+Ahmed Shafee, Ph.D.
+Assistant Professor of Computer Science
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+.tb-team-member (end)
+#block_571384686123b263c3243 (end)
+.col-md-4 (end)
+.row (end)
+#element_6470707825b2ad1dbb5456 (end)
+#section_62945685b2ad1dbb5454 (end)

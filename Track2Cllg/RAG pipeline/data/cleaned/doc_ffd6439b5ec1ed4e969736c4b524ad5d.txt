@@ -1,0 +1,248 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major • Minor
+Chemistry
+Grasp how the world functions at its core
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Chemistry
+<div id="contentFullscreen">
+Intro Content
+The intricacies of this world are not accidental. Explore how matter functions and how to use it responsibly. A Geneva degree will reveal that the closer we look at what God has made, the more wonderful we find it to be.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+ACS Approved
+Approved by the American Chemical Society for the past sixty years
+Paid summer research
+Chemistry majors gain lab experience can get paid summer research projects
+Work in cooperation with US Department of Energy
+Geneva students have the opportunity to work on projects in conjunction with the US Department of Energy
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Organic Chemistry
+It’s all about carbon: learn about carbon’s essential role in the world. Then, go to the lab to study the breakdown of fuels, plastics, and molecules
+Chemical Research
+Select a passion or problem to study and engage in your own lab research
+Physical Chemistry and Thermodynamics
+Physical Chemistry and Thermodynamics Study real-world applications of thermodynamics in physical processes, chemical systems, and gases
+Biochemistry
+Look at the intersection of biology and chemistry through cells, biological reactions, enzymes, and more
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Daniel J. Cross
+Associate Professor of Physics
+Phil Holladay
+Professor of Mathematics
+Kerry McMahon
+Associate Professor of Chemistry
+Arletta Cruzan
+Adjunct Lecturer of Chemistry
+John Stahl
+Professor Emeritus of Chemistry
+Michael Huster
+Lecturer in Physics, Observatory Director
+Kelson Oram
+Assistant Professor of Chemistry
+Melinda Stephens
+Provost, Professor of Chemistry
+Anthony Comer
+Professor of Engineering and Chair, Department of Engineering
+Rodney C. Austin
+Professor of Chemistry and Chair, Department of Chemistry, Math, & Physics
+Cody Work
+Assistant Professor of Chemistry
+Emily Work
+Assistant Professor of Chemistry
+Daniel J. Cross
+Associate Professor of Physics
+Phil Holladay
+Professor of Mathematics
+Kerry McMahon
+Associate Professor of Chemistry
+Arletta Cruzan
+Adjunct Lecturer of Chemistry
+John Stahl
+Professor Emeritus of Chemistry
+Michael Huster
+Lecturer in Physics, Observatory Director
+Kelson Oram
+Assistant Professor of Chemistry
+Melinda Stephens
+Provost, Professor of Chemistry
+Anthony Comer
+Professor of Engineering and Chair, Department of Engineering
+Rodney C. Austin
+Professor of Chemistry and Chair, Department of Chemistry, Math, & Physics
+Cody Work
+Assistant Professor of Chemistry
+Emily Work
+Assistant Professor of Chemistry
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+Chemistry is the study of molecules, a part of the created universe that is central to nearly all areas of science and engineering.
+The chemistry department helps students develop:
+logical, quantitative thinking
+general problem-solving
+powers of observation and manipulation in the laboratory
+Chemistry majors will gain knowledge within their discipline while becoming aware of the tremendous responsibility and the sense of awe that comes with understanding and managing the material aspect of God's creation.
+Students will be proficient in the chemistry knowledge and skills outlined by the American Chemical Society Committee on Professional Training (ACS-CPT).
+Students will be competent in information retrieval and literacy, and in analyzing ideas and information in the chemical sciences.
+Students will be able to solve problems of the chemical nature through appropriate hypothesis formulation, experimental design and valid interpretation of results.
+Students will be able to communicate clearly and accurately in written and oral forms such as laboratory notebooks, reports, and presentations. They will be able to evaluate the communications of others based on the same criteria.
+Students will understand a career in chemistry as an appropriate Christian vocation in which their faith provides perspective as they evaluate the benefits and risk to our society brought about by scientific innovation and act accordingly as a responsible citizen and steward of God's creation.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+100%
+In recent years, 100% of Geneva students passed the Chemistry Comprehensive Exam and averaged 9 points above national norms
+100 %
+of chemistry graduates who sought work in their field were successful within six months of graduation or less
+“I have been challenged by my professors and friends to grow in my faith. At Geneva, I have realized that my relationship with the Lord is an intentional choice I make every day.”
+Nick, chemistry graduate
+Be prepared for careers such as...
+Forensic Chemist
+Laboratory Specialist
+Oceanographer
+Geochemist
+Further your impact...
+Join other Geneva chemistry graduates in attending graduate programs at Johns Hopkins University, University of Pittsburgh, Penn State University, and more
+Pursue a career in government agencies like the FBI, EPA, or FDA
+Continue your studies in a healthcare-related program, such as medical school, veterinary school, pharmaceuticals, and more
+Tell Me More
+Discover more about our
+Chemistry
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Biochemistry
+BS
+Major
+Physics
+BS
+Major • Minor
+Chemical Engineering
+BSE
+Major
+end Related Programs
+Featured Stories
+Chemistry
+Featured Stories
+John Hill: Observing the Heavens From a World-Class Observatory
+From backyard telescope building to one of the world’s most powerful observatories, John Hill '79 built a career exploring the heavens while integrating rigorous science with deep faith.
+Charles R. Fuget: A Legacy of Scientific Leadership and Educational Impact
+Charles "Chuck" Fuget ’51, PhD, former chemistry professor and physics department chair, influenced institutions and individuals far beyond Geneva’s campus through his excellence in STEM and leadership in higher education.
+Gary Havranek: A Lifetime Investment in College and City
+Doctor Gary Havranek ‘79 has always called Beaver County home. His life and career as an eye doctor have been grounded in the people and places of western Pennsylvania, especially Beaver Falls and Geneva College.
+Stephen Noell: Microbial Wonders in the Antarctic Unknown
+Stephen Noell '15 explores where few others have gone, discovering the wonders of God's creation in the microbial life on a volcano in Antarctica.
+Abigail de Jong: Studying God's Artistry in Every Leaf
+The studies of visual arts and environmental science collide in newly installed exhibit by Abigail de Jong '25 in S&E.
+The exhibit represents each species of tree found on Geneva's campus, crafted as collagraphs and photograms.
+Melinda Stephens: Applying a Scientific Mind to Academic Leadership
+Melinda Stephens '93, PhD, is known by some at Geneva as a chemistry professor, by others as the chief academic officer and provost. She is a leader in the national chemistry community, a parent to current and future Geneva alum, and a creative problem-solver in all things.
+Geneva College Hosts STEM Symposium for Undergraduate Research
+Geneva College hosts the STEM Symposium for Undergraduate Research from 6:30-8 p.m. on Wednesday, April 6, 2022, in Old Main. Chemistry Professor John Stahl, PhD, will speak on “Lessons Learned in Research: Observations from Conducting Chemistry Research for over 40 Years,” followed by a student poster session.
+Geneva College Professors Present at Conferences
+Drs. Aiken, Belcastro, Heisey, and Schmalz attended the biennial conference of the International Christian Community of Teacher Educators
+Henry Awarded Top Five at Undergraduate Chemistry Symposium
+Belle Henry, 2018 biochemistry graduate, was recognized for her research presentation at the 32nd American Chemical Society Student Members Annual Symposium at Duquesne University in April 2018. Her poster was among the top five undergraduate posters at the symposium.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

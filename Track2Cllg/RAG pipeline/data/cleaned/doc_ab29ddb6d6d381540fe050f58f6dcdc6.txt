@@ -1,0 +1,179 @@
+1. Location
+Fort Wayne
+Crown Point
+Indianapolis
+Lafayette
+Gas City
+Online
+Hybrid
+2. Degree Level
+Bachelors
+Masters
+Associate
+Doctorate
+Licensure
+Certificate
+3. Area(s) of interest/Pathways
+Allied Health Pathway
+Business and Leadership Pathway
+Creative Arts and Digital Media Pathway
+Education, Human Services and Community Care Pathway
+Humanities, Faith and Liberal Arts Pathway
+Nursing Pathway
+Sciences and Medical Studies Pathway
+GTM Container placement set to manual
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+GTM Container placement set to manual
+Google Tag Manager (noscript)
+Admissions
+In this section
+Undergraduate Admissions
+Application Instructions
+Accepted Students
+Admissions Events
+Commit
+International Student
+Spanish Resources
+Transfer
+Graduate Admissions
+Meet the Admissions Team
+In this section
+Undergraduate Admissions
+Application Instructions
+Accepted Students
+Admissions Events
+Commit
+International Student
+Spanish Resources
+Transfer
+Graduate Admissions
+Meet the Admissions Team
+Discover
+greater.
+College is a journey of discovery. At the University of Saint Francis, you’ll be supported and inspired to seek truth and find purpose in every aspect of life. Rooted in Catholic identity and a rich academic tradition, our university offers high-quality academics, personalized support, hands-on learning, real-world professional opportunities, and lifelong value.
+Undergraduate Admissions
+Discover a university that feels like home. Whether you’re starting your education or looking to transfer, you can explore more than 60 career-focused degree programs in a supportive learning environment. Experience the warmth of our faith-based community and see why Saint Francis is the right fit for you. The University of Saint Francis has locations across Indiana, including Crown Point, Lafayette, Fort Wayne, and Gas City.
+Learn More
+Apply Now
+Common App
+Explore Program Options
+Graduate Admissions
+Discover greater possibilities for your career. Saint Francis graduate programs offer online and in-person opportunities to advance your career in the fields of education, healthcare and business.
+Learn More
+Apply Now
+Explore Program Options
+Take the Next Steps
+A University of Saint Francis education transforms you—academically, personally, and spiritually.
+Rooted in Catholic values, we prepare you for a meaningful career and a life of purpose.
+Apply Now
+Request Info
+Visit
+Confirmation Deposit
+Meet the Admissions team
+Ben Nesler
+Admissions Counselor, Fort Wayne
+bnesler@sf.edu
+Erika Rockey
+Director of Undergraduate Admissions, Fort Wayne
+erockey@sf.edu
+Heidi Wenk-Meltzer
+Admissions Counselor, Crown Point and Lafayette
+hwenk@sf.edu
+Madison Wharton
+Graduate and Transfer Coordinator, Fort Wayne, Gas City and Indianapolis
+mwharton@sf.edu
+Tracey Boothman
+Director of Adult and Distance Admissions, Fort Wayne, Gas City and Indianapolis
+tboothman@sf.edu
+Carrie Compton
+Director of Enrollment Communications
+ccompton@sf.edu
+Julie Evans
+Admissions Counselor, Crown Point and Lafayette
+jevans@sf.edu
+Denise Jacome
+Admissions Counselor, Fort Wayne (Hablo español!)
+djacome@sf.edu
+Ben Nesler
+Admissions Counselor, Fort Wayne
+bnesler@sf.edu
+Erika Rockey
+Director of Undergraduate Admissions, Fort Wayne
+erockey@sf.edu
+Heidi Wenk-Meltzer
+Admissions Counselor, Crown Point and Lafayette
+hwenk@sf.edu
+Madison Wharton
+Graduate and Transfer Coordinator, Fort Wayne, Gas City and Indianapolis
+mwharton@sf.edu
+Tracey Boothman
+Director of Adult and Distance Admissions, Fort Wayne, Gas City and Indianapolis
+tboothman@sf.edu
+Carrie Compton
+Director of Enrollment Communications
+ccompton@sf.edu
+Julie Evans
+Admissions Counselor, Crown Point and Lafayette
+jevans@sf.edu
+Denise Jacome
+Admissions Counselor, Fort Wayne (Hablo español!)
+djacome@sf.edu
+Ben Nesler
+Admissions Counselor, Fort Wayne
+bnesler@sf.edu
+Erika Rockey
+Director of Undergraduate Admissions, Fort Wayne
+erockey@sf.edu
+Heidi Wenk-Meltzer
+Admissions Counselor, Crown Point and Lafayette
+hwenk@sf.edu
+Madison Wharton
+Graduate and Transfer Coordinator, Fort Wayne, Gas City and Indianapolis
+mwharton@sf.edu
+<script>
+ if ($('.wp-block-bravery-directory__items').length) {
+ $('.wp-block-bravery-directory__items').slick({
+ dots: false,
+ /* appendDots: '.homeslider_outer .dots',*/
+ arrows: true,
+ prevArrow: $('.slider_prev'),
+ nextArrow: $('.slider_next'),
+ autoplay: false,
+ slidesToShow: 4,
+ slidesToScroll: 1,
+ autoplaySpeed: 5000,
+ speed: 500
+ });
+
+ }
+ </script>
+Contact Us
+Office of
+Admissions
+Welcome Center
+San Damiano Hall (North Campus)
+Phone: 260-399-8000
+Text: 260-217-0854
+Email:
+admis@sf.edu
+Hours
+Monday – Friday:
+8:30 a.m. – 5 p.m.
+Social
+Facebook
+Twitter
+Instagram
+LinkedIn
+Keep exploring
+Why Saint Francis?
+Find Your Program
+Career-Focused Academics
+An Affordable, Valuable Education
+Learn more about what makes life at Saint Francis so
+special
+.
+Apply Now
+Schedule a Visit
+Request Info
+^

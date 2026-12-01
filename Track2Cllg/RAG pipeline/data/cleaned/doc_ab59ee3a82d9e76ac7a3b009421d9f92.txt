@@ -1,0 +1,86 @@
+Get your video!
+OU Search Ignore Start Here
+OU Search Ignore End Here
+Cost & Aid at Aquinas College
+HIGH VALUE. AFFORDABLE.
+A Great Return On Your Investment
+You hear a lot about student debt in the news these days and, understandably, you
+ might be concerned. We are too. That’s why we work with our students so they take
+ on less debt in four years than they earn in their first year of work. The average
+ net cost at Aquinas is about $4k below the average you'd pay elsewhere.
+May 1 - State of Michigan
+FAFSA
+priority deadline.
+Our school code is 002239
+.
+May 1 -
+Enrollment Deposit
+preferred deadline.
+NET PRICE CALCULATOR
+FAFSA Updates
+FORMS & POLICIES
+$50K
+Average Starting Salary
+$30K
+Average Student Debt
+100%
+New Students Receive Financial Aid
+$26M
+Awarded Last Year
+Tuition & Fees
+Aquinas is known for making
+your college experience affordable
+for students and families.
+Aquinas Assurance
+Low-income families can send their high school graduates to Aquinas with
+no out-of-pocket payments toward standard tuition or fees
+.
+Applying for Aid
+Let us help you find an affordable path to your future. We’re here to
+help you through every step of the financial aid and application process
+.
+Types of Aid
+We connect you with
+scholarship and aid opportunities
+, so you take on no more debt in four years than you’ll earn in your first year of
+ work.
+The Aquinas College Scholarship
+Find out how much you’ll receive
+We work hard to ensure an Aquinas College education is affordable for ALL families.
+Calculate your Aid
+“Having access to scholarships has allowed me to worry less about the financial side
+ of school and focus on my studies.”
+Jeileny Tenorio
+- ’21
+We’re Here to Help
+Our financial aid counselors are the best listeners. Feel free to contact them with
+ your questions.
+Phone: (616) 632-2893
+Email:
+financialaid@aquinas.edu
+CONTACT FINANCIAL AID
+OU Search Ignore Start Here
+OU Search Ignore End Here
+OU Search Ignore Start Here
+By using this site, you agree to our privacy policy.
+Read the privacy policy.
+Accept
+OU Search Ignore End Here
+OU Search Ignore Start Here
+Data Sort Tables JS
+<script>
+ $(document).ready(function() {
+ $('#directory-list').DataTable( {
+ "pageLength": 25,
+ "order": [[ 1, "asc" ]]
+ } );
+ } );
+</script>
+OU Search Ignore End Here
+OU Search Ignore Start Here
+Insert google analytics here
+Insert Slate analytics here
+Activity name for this tag: GAM_MI_AQUINASCOLLEGE_08112023_Conversion
+Meta Pixel Code
+End Meta Pixel Code
+OU Search Ignore End Here

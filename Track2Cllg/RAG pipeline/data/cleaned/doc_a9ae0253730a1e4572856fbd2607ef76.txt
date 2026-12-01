@@ -1,0 +1,182 @@
+Nursing
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+Bachelor of Science in Nursing
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_389892925b632a3c0e56d (end)
+#section_14856401525b632a3c0e564 (end)
+.widget-area (end)
+#element_10187718955b632a3c0e570 (end)
+Nursing at Adams State University
+Prepare for a successful and rewarding career in nursing with a degree from Adams State University. Through a combination of engaging coursework, hands-on training, and accessible faculty who are mentors and advisors, you’ll acquire the professionalism and skills required to deliver high-quality health care.
+Your education will focus on nursing standards, patient safety, cultural diversity, community service, and rural healthcare, with a state-of-the-art simulation lab that provides amazingly realistic training scenarios. At every stage, you’ll be guided by engaged and attentive faculty offering individual attention. You can also get involved in the National Student Nurses’ Association, an organization that offers educational resources, leadership opportunities and guidance to future nurses.
+Upon graduation, you’ll be prepared to take the NCLEX-RN exam and join the nursing profession with an eye toward lifelong learning and continuous self-reflection leading to personal and professional growth.
+Nursing Program Inquiry
+#block_16222684075b632a3c1b4a2 (end)
+.col-sm-9 (end)
+.widget-area (end)
+#block_17443069355b632a3c1d8a8 (end)
+Apply to the BSN Program
+Request Nursing Info
+Nursing Department
+Degree Maps
+Degree Requirements
+State Authorization for Distance Learning
+NC-SARA
+Professional Licensure
+#block_16748178965b632a3c1d8ad (end)
+.col-sm-3 (end)
+.row (end)
+#element_21210936245b632a3c0e571 (end)
+#section_18079380615b632a3c0e56f (end)
+.tb-loader (end)
+.parallax-figure (end)
+Nursing Program Highlights
+.tb-headline (end)
+#element_18982417115b632a3c0e573 (end)
+CCNE Accredited
+The baccalaureate degree program in nursing at Adams State University is accredited by the Commission on Collegiate Nursing Education (
+http://www.ccneaccreditation.org
+)
+#block_5600852075b632a3c24999 (end)
+.col-sm-9 (end)
+#block_108323237067c72d5381d94 (end)
+.col-sm-3 (end)
+.row (end)
+#element_18900022105b632a3c0e574 (end)
+#section_20751289945b632a3c0e572 (end)
+Nursing Program Outcomes
+.tb-headline (end)
+#element_11974480505b632a3c0e576 (end)
+.col-sm-1 (end)
+95
+%
+Graduates are employed within 90 days of graduation
+.tb-milestone (end)
+#block_18492572965b632a3c2d8d6 (end)
+.col-sm-5 (end)
+95
+%
+Graduates felt they were adequately prepared to practice as a nurse generalist upon graduation
+.tb-milestone (end)
+#block_4413958345b632a3c30074 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_17504905255b632a3c0e577 (end)
+The Nursing Program strives to prepare students to enter nursing practice upon graduation.  The use of state of the art simulation as a bridge between theory and clinical gives nursing students get a true “hands on” experience.  They are able to apply their skills and gain confidence in patient care.
+#element_15114034225b632a3c0e578 (end)
+.col-sm-1 (end)
+<i class="fas fa-file-medical-alt" style="width: 100px"></i>
+100% of students
+were satisfied that the simulation experience increased their clinical skills and/or confidence in delivering patient care.
+.content (end)
+.tb-icon-box (end)
+#block_20201979175b632a3c3642b (end)
+.col-sm-5 (end)
+<i class="fas fa-syringe" style="width: 100px"></i>
+Careers
+The Bachelors of Science in nursing prepares students to be a nurse generalist. Once the student passes the NCLEX and enters the profession they are able to branch off into multiple specialties including:
+Pediatrics
+Oncology
+Neonatology
+Obstetrics
+Geriatrics
+And many more
+.content (end)
+.tb-icon-box (end)
+#block_4909429245b632a3c37c57 (end)
+.col-sm-5 (end)
+.col-sm-1 (end)
+.row (end)
+#element_19754546055b632a3c0e579 (end)
+#section_2915924635b632a3c0e575 (end)
+National Student Nurses
+#block_13525340775b632a3c3db8c (end)
+.col-sm-4 (end)
+Pre-Requisites and Advising
+Make an appointment to see an advisor!
+#block_6156859785b632a3c40e07 (end)
+.col-sm-4 (end)
+Contact Us!
+Learn more about this program.
+#block_1440011105b632a3c429cd (end)
+.col-sm-4 (end)
+.row (end)
+#element_4115706935b632a3c0e57b (end)
+#section_5232815295b632a3c0e57a (end)
+.tb-loader (end)
+.parallax-figure (end)
+Nursing Program Faculty
+.tb-headline (end)
+#element_11116690295b632a3c0e595 (end)
+Kim Chacon
+MS, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Director and Associate Professor
+.member-text (end)
+.tb-team-member (end)
+#block_14808943135b632a3c4b8ca (end)
+Christine Anderson
+BSN, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Clinical Placement Coordinator
+.member-text (end)
+.tb-team-member (end)
+#block_21236087335b842fcb697b5 (end)
+.col-md-4 (end)
+Alice Burch
+DNP, MSN-Ed, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Adjunct Professor
+.member-text (end)
+.tb-team-member (end)
+#block_10189460275b632a3c49f7e (end)
+Oluwatoyin Akinlade
+MSN-Ed, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Assistant Professor
+.member-text (end)
+.tb-team-member (end)
+#block_10246879686843059b027c8 (end)
+Jamie King, MSN-Ed, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Assistant Professor
+.member-text (end)
+.tb-team-member (end)
+#block_40499466843060a501a1 (end)
+.col-md-4 (end)
+Fallon Crowther
+MSN-Ed, BSN, RN
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Associate Professor
+.member-text (end)
+.tb-team-member (end)
+#block_421755705b842fd3db969 (end)
+Kristina Cook
+.member-identity (end)
+.member-info (end)
+.member-image (end)
+Administrative Assistant
+.member-text (end)
+.tb-team-member (end)
+#block_8633676385b842fe009f4b (end)
+.col-md-4 (end)
+.row (end)
+#element_1063112935b632a3c0e597 (end)
+#section_694650165b632a3c0e592 (end)

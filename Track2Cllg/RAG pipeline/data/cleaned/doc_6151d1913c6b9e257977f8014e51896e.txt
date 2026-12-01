@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/01/Laura-Chaney-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/01/Laura-Chaney-scaled.jpg", local=false
+Laura Chaney
+Professor of Theatre & Director of Center for the Arts

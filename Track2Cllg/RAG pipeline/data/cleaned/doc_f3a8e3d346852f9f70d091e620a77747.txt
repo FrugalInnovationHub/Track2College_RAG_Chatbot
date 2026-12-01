@@ -1,0 +1,53 @@
+Google Tag Manager (noscript) for 3E
+End Google Tag Manager (noscript)
+[if lt IE 8]>
+ <div class="alert alert-danger text-center collapse-height">
+ <strong>Sorry, this website is not supported in Internet Explorer 7. Please upgrade or use a different browser such as Safari, FireFox, or Chrome.</strong>
+ </div>
+ <![endif]
+Future Students
+Current Students
+Alumni & Friends
+Faculty & Staff
+Visitors
+Contemporary Art and Theater
+In This Section
+Home
+Contemporary Art and Theater
+The Department of Contemporary Art and Theater at Shepherd University has adopted a contemporary approach to teaching and is constantly evolving to accurately reflect contemporary practices. The curriculum includes courses that focus on professional development and career opportunities as well as provide travel opportunities for students to experience art in the U.S. and abroad. In addition,
+The Department of Contemporary Art and Theater is
+fully accredited by the
+National Association of Schools of Art and Design
+(NASAD) and home of the 2017 West Virginia Teacher of the Year, Sonya Evanisko.
+Sonya Evanisko, West Virginia Professor of the Year 2016
+Learn More
+Molly Henry, graphic design
+View Work
+Nevada Tribble, sculpture
+Learn More
+Sara Gentile, Dominic Rohr, and Tory Walls, graphic design
+Melany Alomia, photography
+Learn More
+Featured Students
+Congratulations to
+Molly Henry
+. Her Avoiding Gluten app was selected in the
+2019 Flux Student Design Competition
+in the UX/UI Category.
+Congratulations to
+Sara Gentile
+,
+Dominic Rohr
+, and Tory Walls for winning first place in AIGA Blue Ridge Mockup! Competition for #MeTooFrederick.
+Congratulations to
+Nevada Tribble
+who installed
+Compound Vision,
+a public work sculpture, at the Popodicon Pollinator Garden, Shepherd University, Shepherdstown, WV.
+Congratulations to
+Melany Alomia
+who is featured in the 2018 Shepherd University’s
+Sparks Journal
+of Undergraduate Research and Creative Works. Sparks Journal is an editorially reviewed multidisciplined publication that aims to showcase outstanding student works for a worldwide audience.
+START Lightbox Javascript
+END Lightbox Javascript

@@ -1,0 +1,39 @@
+Apply to UAA
+Toggle video
+ <a id="video-toggle" class="video-toggle">
+ <span class="fa fa-picture-o" aria-hidden="true"></span>
+ <span class="show-for-sr">hide/show video</span>
+ </a>
+👉 Undergraduate applicants, use waiver code
+UAASP27
+when you apply and pay no application fee for Spring 2027!
+Join Seawolf Nation
+University of Alaska Anchorage students find new inspiration in the world around them. Seize
+ the moment and explore over
+100 degree and certificate programs
+, take a
+tour of campus
+, discover
+events
+and see what it’s like to live and learn at UAA.
+Academic Programs
+Events
+How to Apply
+Transcripts
+Deadlines
+Parents & Families
+High School Counselors
+UA Scholars
+Just Take a Class
+Costs & Financial Aid
+UAA works to ensure earning your degree is affordable. Learn more about the cost and
+ financial aid opportunities!
+Tuition & Fees
+Cost Calculator
+Scholarships
+Financial Aid
+Connect with Us
+What's next?
+Once you've applied and are in the process of being admitted, check out your
+next steps
+in getting ready for UAA.

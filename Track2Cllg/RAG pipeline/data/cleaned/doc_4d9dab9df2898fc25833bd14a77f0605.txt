@@ -1,0 +1,216 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major • Minor
+Social Services
+Develop the competencies to meet the needs of people and communities
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Social Services
+<div id="contentFullscreen">
+Intro Content
+Serving people is practical as well as spiritual. God asks us to take the time to understand the environments and systems that affect people and learn how to best serve them and their communities. Geneva's social services program educates you about the issues and strategies you will need to know to become a capable servant and compassionate professional.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Understand Human Systems
+Interact effectively with individuals, families, and communities
+Theory, Practice & Personal
+Master social service knowledge, skills, and characteristics needed to work in the field
+Christian Perspective
+on human behavior, focusing on humans as image-bearers of God
+Cultural Competencies
+Learn to serve diverse populations, including the vulnerable, underserved, and at-risk
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Social Services: Foundations & Calling
+Develop the groundwork for a successful career in social services as you discuss the field’s basic principles in light of your personal calling
+Social Welfare Agencies & Policies
+Explore the history and policies of social agencies that work with special populations, such as the elderly, children, and those in poverty
+Special Populations
+Discuss the experiences of those at-risk to become future offenders or victims and learn how to biblically engage with these populations
+Agency Field Experience
+Put your passion for service into practice through supervised field experience within a social service agency
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Mildred Johnson
+Professor of Criminal Justice
+Stephanie Schindel
+Associate Professor of Psychology and Social Services, Chair, Department of Psychology and Social Services
+Megan Tritt
+Associate Professor of Psychology and Social Services
+Mildred Johnson
+Professor of Criminal Justice
+Stephanie Schindel
+Associate Professor of Psychology and Social Services, Chair, Department of Psychology and Social Services
+Megan Tritt
+Associate Professor of Psychology and Social Services
+Mildred Johnson
+Professor of Criminal Justice
+Stephanie Schindel
+Associate Professor of Psychology and Social Services, Chair, Department of Psychology and Social Services
+Megan Tritt
+Associate Professor of Psychology and Social Services
+Mildred Johnson
+Professor of Criminal Justice
+Stephanie Schindel
+Associate Professor of Psychology and Social Services, Chair, Department of Psychology and Social Services
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The mission of the Department of Psychology and Social Services is to provide a learning environment that encourages and challenges students to master the content and skills needed to work with and to serve a diverse community of people in a variety of settings.
+This is achieved by integrating and assessing the disciplines of psychology, social services, criminal justice, and biopsychology from a biblical worldview.
+The strength of Geneva’s social services program lies in the integration of the biblical perspective with classical and modern theoretical positions, as well as practical approaches.
+Students experience application of behavioral, cognitive, and social concepts that are personally rewarding, and the program provides a rich variety of classroom, laboratory and field experience. Students receive practical research and field experience under the guidance of faculty members with a wealth of professional experience.
+The next step in advancing your education...
+<h4>March 5-16, 2026</h4>
+Students who complete the Social Services program at Geneva College are eligible to receive select course waivers in the regular standing track of the Dordt University Master of Social Work (MSW) program through this educational partnership. Eligibility is subject to admission requirements and the partnership agreement.
+Learn More
+The learning objectives for social services majors are:
+Students will articulate an understanding of the interactive nature of human systems, within micro, mezzo, and macro levels of social services.
+Students will recognize human diversity issues, and students will be able to articulate sociocultural concepts and models used to explain and/or address human diversity issues, within a Christian worldview.
+Students will demonstrate an understanding of human services theory, practice, and personal characteristics indicative of an entry level social services worker.
+Students will have a clear understanding of calling and vocation for themselves and have a plan for pursuing their calling.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+23%
+The BLS projects substance abuse/behavioral counseling to grow by 23% from 2020 to 2030
+100%
+of Human Services majors graduate with a minimum of 360 hours field experience
+"Faith is really important—we work with people who are at their breaking point, people who are really struggling. Our faith is what we hold on to."
+Kathryn, social services grad
+Be prepared for careers such as...
+Adoption Case Worker
+Child Protective Services Worker
+Mental Health/Drug and Alcohol Abuse Case Manager
+Client Advocate
+Senior Services Worker
+Further your impact...
+Pursue a master’s in social work or counseling
+Work within family-based services such as child protective services, foster care, and adoption
+Work as a case manager in behavioral health
+Tell Me More
+Discover more about our
+Social Services
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Psychology
+BS
+Major • Minor
+Sociology
+BS
+Major • Minor
+Community Development
+BA
+Major
+end Related Programs
+Featured Stories
+Social Services
+Featured Stories
+Cammie Crouse: Becoming a Beaver Falls Police Officer
+Cammie Crouse ’25 never expected to become a police officer in Beaver Falls, but God used her Geneva education, family connections, and unexpected opportunities to lead her there.
+Answering the Call: The Value of a Social Services Degree
+Why does Geneva offer a degree in social services rather than social work? What are the distinctives of our program? Professors Megan Tritt, DSW, LCSW, and Stephanie Schindel, dept. chair, answer these questions and more about Geneva's social services program.
+Mildred Johnson: A National Leader in Active Bystander Training
+Mildred Johnson, PhD, carries her excellence in thought-leadership and experience to the classroom as a criminal justice professor.
+7 Surprising Career Doors Opened with a Master's in Counseling
+As you consider your graduate school options, you may find yourself drawn to a master's degree in counseling. This particular degree lets you dig a little deeper into the study of counseling and how to support people through their struggles. Yet, you may be wondering if investing in a counseling master's program is worth it. What can you do with a master's degree in counseling? Here is a closer look at some of the careers that could be opened to you with this particular graduate degree.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

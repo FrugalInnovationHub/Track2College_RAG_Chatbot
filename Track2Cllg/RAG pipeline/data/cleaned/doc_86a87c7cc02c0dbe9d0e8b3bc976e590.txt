@@ -1,0 +1,31 @@
+Admissions
+Admissions & Aid
+Here, you're home.
+Home is more than a place. It’s the feeling of safety and freedom you get from close relationships. Here, at West Virginia Wesleyan College, you can discover your passion. Here, you’re free to be authentic. Here, you’re nurtured and protected while you question, learn and grow. Here, you belong. Because here, you’re home.
+row will need a negative margin to meet first content
+one column will have to be pushed down a certain amount
+all col 1
+Undergraduate Admissions
+Wesleyan seeks students with inquiring and creative minds who will profit from a liberal arts program in an atmosphere of freedom with responsibility. Admission decisions are made by the Office of Undergraduate Admissions on an individual basis.  Tests are optional, so only a free application and transcripts are required.
+Learn More
+Graduate Admissions
+All applicants must complete an Application for Graduate Admission available online. The completed application and all undergraduate and graduate transcripts, required test scores, and any additional materials required by the specific program should be submitted to the Graduate Admissions Office, WVWC, 59 College Avenue, Buckhannon, WV 26201.
+Learn More
+all col 2
+sub_title block goes here
+International Student Admissions
+copy block goes here
+Founded in 1890, Wesleyan is one of 228 national liberal arts colleges. Over 40 programs of study are offered and the student faculty ratio is 13:1.
+link block goes here
+Learn More
+sub_title block goes here
+Transfer Admissions
+copy block goes here
+West Virginia Wesleyan is happy to work with students who are transferring from other accredited two- and four-year institutions.
+link block goes here
+Learn More
+Resources
+Visit WVWC
+Financial Aid & Scholarships
+Go D.O. Early Scholars Program
+.entry-content

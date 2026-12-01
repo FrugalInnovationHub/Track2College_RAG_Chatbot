@@ -1,0 +1,70 @@
+UNT will close at noon on Wednesday, Nov. 25 for Thanksgiving Break. We will reopen
+ on Monday, Nov. 30 at 8 a.m.
+For answers to frequently asked questions, please visit
+Scrappy Says
+or email our team directly at
+onestop@mail.unt.edu
+.
+<style>.green-callout {
+ border-style: solid;
+ border-width: 1px;
+ border-color: #e6e6e6;
+ padding: 1.55rem;
+ background: #f6f6f6;
+ color: #333333;
+ margin-bottom: 1.8rem;
+ max-width:1440px; 
+ margin-left:auto;
+ margin-right:auto;
+ margin-top:2rem;
+}
+</style>
+<div class="green-callout">
+<div>
+<p><strong>Although the UNT campuses are currently closed due to inclement weather, the One Stop team remains available to support students by <a title="UNT One Stop" href="https://www.unt.edu/onestop/">phone</a> and through <a title="Scrappy Says" href="https://scrappysays.unt.edu/s/">Scrappy Says</a>. Many services are also accessible online through the <a href="https://my.unt.edu/">myUNT student portal</a>.</strong></p>
+</div>
+</div>
+Fund your Education
+The UNT Financial Aid & Scholarships team is dedicated to assisting students and families
+ throughout the financial aid process. UNT offers financial assistance or merit-based
+ scholarships for qualified students and a variety of other tools that families can
+ use to make higher education possible.
+Start your financial aid process by applying to the Free Application for Federal Student
+ Aid (FAFSA)
+.
+$450 MILLION
+in scholarships and financial aid awarded annually
+70%
+of UNT students receive scholarships or financial aid
+Fall 2027 Important Dates
+To ensure consideration of aid awards for the Fall term, this timeline is your guide
+ to FAFSA and TASFA processing. Visit
+Priority Deadlines and Dates
+for more information on deadlines for Spring and Summer.
+<div class="date">
+<h4 class="date-heading">February 15</h4>
+<hr class="hr-yellow" />
+<p><a href="/apply-aid.html">Complete financial aid application</a><span> by February 15 for consideration of all forms of aid for Fall 2024.</span></p>
+</div>
+October 1
+2027-2028 FAFSA and TASFA
+are available.  Apply as soon as possible!
+January 15
+Priority Deadline:
+Complete 2027-2028 financial aid application
+by January 15 to meet Priority Deadline to be considered for all forms of financial
+ aid.
+February 15
+Complete all "To Do List" items in
+myUNT
+and monitor your
+EagleConnect
+email for status updates regarding your financial aid application.
+April 15
+Continue to monitor "To Do List" items in
+myUNT
+and
+EagleConnect
+email for important updates.  Review and accept financial aid offers to ensure timely
+ disbursement for Fall 2027.
+Paying for College

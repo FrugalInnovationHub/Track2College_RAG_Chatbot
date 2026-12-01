@@ -1,0 +1,5 @@
+f--field f--image
+Perl Egendorf
+f--field f--cta-title
+Professor Egendorf studies urban soils and their intersections with food justice, environmental justice, and climate justice.
+f--field f--description

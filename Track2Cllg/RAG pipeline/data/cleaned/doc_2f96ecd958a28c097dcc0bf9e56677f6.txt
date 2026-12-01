@@ -1,0 +1,3 @@
+Remote video URL
+This video loads after you accept video cookies.
+Cookie Settings

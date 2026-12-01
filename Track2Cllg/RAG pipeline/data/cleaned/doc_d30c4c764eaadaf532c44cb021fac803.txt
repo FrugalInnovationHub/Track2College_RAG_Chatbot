@@ -1,0 +1,255 @@
+Computer Science | St. Lawrence University
+Skip to main site navigation
+Skip to main content
+Return to the St. Lawrence University Homepage
+Search St. Lawrence
+Search by keyword
+Academics
+Majors and Minors
+Pre-Professional and Dual-Degree Programs
+Choosing a Major
+First-Year Program
+Sophomore Success Initiative
+Study Abroad
+Center for the Environment
+Research
+Digital Scholarship
+Academic Support
+Library
+Meet Our Faculty
+Academic Calendar
+Admissions & Aid
+Visit Us
+Request Information
+Applying to St. Lawrence
+Financial Aid & Scholarships
+Tuition and Fees
+Connect With Our Students
+Admissions Counselors
+Information for High School Counselors
+Deposit Now
+Student Life
+Explore Our Campus
+Discover the North Country
+Get Involved
+SLU Thrives
+Housing
+Dining
+Traditions and Special Events
+Resources for International Students
+Health, Well-Being & Safety
+Athletics & Recreation
+Intercollegiate Athletics
+Intramural and Club Sports
+Fitness
+Outdoor Recreation
+Athletic Facilities
+Careers & Outcomes
+No. 1 Alumni Network
+Our Career Commitment
+Planning Your Career
+Internships
+Outcomes
+Signature Career Programs
+About
+Fast Facts
+Mission and History
+President Kathryn A. Morris
+Intercultural Engagement, Inclusion, and Belonging
+Sustainability
+St. Lawrence in the Community
+Regional Accommodations
+Maps, Directions, and Parking
+Contact Us
+Request Information
+Apply
+Visit Us
+Resources For
+Current Students
+Faculty and Staff
+Alumni
+Parents & Families
+Make a Gift
+Directory
+Computer Science
+Academics
+Computer Science
+About Our Program
+Housed within the Department of Mathematics, Computer Science, and Statistics, the computer science major is deeply rooted in the liberal arts experience. It will provide you with valuable technical skills in computer networking, software engineering, web programming, and artificial intelligence that can be applied across interdisciplinary topics and kickstart any career path.
+Program Offerings
+Major
+Minor
+Department
+Math, Computer Science, and Statistics Department
+(315) 229-5227
+Send an email
+Learning Experiences to Prepare for Your Career
+Computer scientists solve problems that help people and companies in every industry. We prepare students so that they are eager to lead the teams that tackle them. Here are some of the ways you’ll collaborate with classmates and professors so you’re prepared for a team-oriented industry.
+Learning Experiences
+Faculty Spotlight
+Internships & Campus Jobs
+Off-Campus Study
+Clubs & Organizations
+Learning Experiences
+Paid Summer Research
+Gain experience conducting hands-on, intensive research with a faculty mentor in a topic area of your choice through the University Fellowship Program. Research can take place on campus, across the country, and around the world. You’ll make unexpected connections and be equipped to make unprecedented discoveries.
+Conferences and Programming Contests
+Attend regional conferences and put your collaborative skills to the test with your classmates as you compete against teams from other colleges and universities. A popular competition is the annual
+Consortium for Computing Sciences in Colleges Northeast Regional.
+Senior Year Experience
+As a capstone to your education, you will have opportunities to work closely with a faculty member as you conduct original research on a topic of your choice.
+Festival of Science
+St. Lawrence comes together each April to learn about and celebrate the research students conduct on campus everyday. Share your research during a community day focused on what you and your peers have accomplished.
+Peterson Quantitative Resource Center
+Encouraging and developing quantitative reasoning, skills, and applications, the QRC provides walk-in peer tutoring for students across all majors. You can gain help (or help others!) preparing for a quiz or exam, analyzing data, calculating and interpreting statistics, using quantitative software, designing an experiment, or anything else that would support your academic success.
+Faculty Spotlight
+Meet Professor Lisa Torrey
+Associate Professor of Computer Science Lisa Torrey combines her love of problem-solving and creativity to make computer science accessible, engaging, and exciting for all students. Her courses inspire intellectual curiosity and civic responsibility in order to equip students with the skills to thrive in a rapidly evolving digital world.
+What’s your favorite class to teach, and why?
+I love teaching Introduction to Computer Programming. For many students, it’s their first encounter with coding, and it feels like learning magic. They discover how to make a computer follow their commands, but only if they express those commands correctly. Watching them realize the power of programming is incredibly rewarding.
+What surprises students most about you?
+Probably that I’m not just a computer scientist— I am deeply engaged in work on campus to promote student voting in national elections. As part of the Vote Everywhere team, I help students navigate the processes of registering to vote and casting a ballot. I see becoming a voter as a crucial aspect of becoming an adult in this country.
+What’s a favorite alumni success story?
+I’m inspired by the team of no less than eight St. Lawrence graduates working at the software company Veoci based in New Haven, Conn. The company has been so impressed with our graduates that they’ve been recruiting our students for the past seven years!
+Internships & Campus Jobs
+Internships
+In the past, our majors have explored career possibilities with startups, financial institutions, non-profit organizations, and government agencies during semester breaks and off-campus study, including:
+Dow Jones
+IT Solutions Consulting
+The Hotchkiss School
+Crossbeam data escrow service
+St. Lawrence Summer Research Fellowship
+Nature Up North
+Student Conservation Association
+Navajo National Monument - National Park Service
+Esri
+Campus Jobs
+Many of our students hold hands-on positions right on campus that enhance their classroom learning. In addition to faculty-mentored research, students also serve as:
+Peer tutors
+PQRC mentors
+Teaching assistants
+GIS lab technicians
+IT Helpdesk support
+Off-Campus Study
+Global Perspectives
+In addition to seven St. Lawrence-run programs found in places like France, Kenya, London, and Spain, you can choose from more than 30 affiliate programs in over 20 countries to challenge your perspective and expand your worldview. Popular destinations for computer science majors include Trinidad and Tobago, Australia, New York City, and the United Kingdom.
+Clubs & Organizations
+Q-Club
+Short for Quantitative Club, this departmental student organization will give you the chance to share research, internship, and summer program experiences, listen to faculty give talks on related areas of interest, and even connect with alumni who study and work in quantitative fields. Pizza and drinks provided.
+Among the 150+ other clubs and organizations at St. Lawrence, computer science majors have enjoyed opportunities to participate in activities to round out their collegiate experience, including:
+Esports (varsity and club teams)
+Sports Analytics Club
+Quantitative Club
+The Hub
+The Thelomathesian Society
+International House
+Ives Society
+Laurentian Singers
+Why St. Lawrence for Computer Science?
+Day 1
+Any student can get into and take introductory computer science classes as early as their first semester
+68%
+of computer science majors completed at least one internship before they graduated
+Enhanced Research Infrastructure
+Our high-performance computer and microarray scanner is an IBM System x3850 that contains:
+64 Intel Xeon 2.2GHz Processors
+one terabyte of RAM
+1.2 terabytes of hard drive
+Red Hat Enterprise Linux
+96%
+of computer science majors are satisfied with their first post-grad job
+Meet Prof. Harcourt
+From coding wallet-sized computers to decoding the latest slang, Professor Ed Harcourt is always learning—sometimes from his students! Whether he’s sparking innovation in the lab or picking up new lingo during student hours, he’s all about discovery.
+Read the Story
+More Program Information
+Program Requirements & Courses
+Explore computer science major requirements, as well as electives and combined study options.
+Major and Minor Requirements
+Course Descriptions
+Complementary and Related Programs
+Many of our students use computer science as a lens to enhance their education in other fields. If you are interested in studying computer science, you may be interested in pairing it with another major.
+Popular Double Majors with This Program
+Art and Art History
+Business in the Liberal Arts
+Caribbean, Latin American, and Latino Studies
+Data Science
+Economics
+German Studies
+Mathematics
+Physics
+Psychology
+Statistics
+Other Programs You May Be Interested In
+4+1 Data Science M.S. with University of San Francisco
+4+1 Data Analytics with Clarkson University
+Engineering Combined Programs
+Computer Science Faculty
+Learn from our computer science faculty whose research interests include computer architecture, programming languages, software engineering, SystemC, multimedia, home networks, and human computer interaction.
+01
+of
+See previous profile
+See next profile
+Choong-Soo Lee
+Associate Professor Mathematics
+Math, Computer Science, and Statistics Department
+Dr. Ed Harcourt
+Charles A. Dana Professor
+Math, Computer Science, and Statistics Department
+Lisa Torrey
+Rutherford Professorship, Associate Professor of Computer Science
+Math, Computer Science, and Statistics Department
+Dr. Kevin A. Angstadt
+Associate Professor
+Math, Computer Science, and Statistics Department
+See all
+Our Tools and Facilities
+Thanks to a recent National Science Foundation grant, you can have access to our high-performance computer and a microarray scanner. We also maintain three lab facilities with 55 desktop computers which are open to all students during the week, and students in computer science courses have after-hours key-card access.
+Beyond the Classroom
+Celebrate Pi Day at our annual Piathlon. Challenge yourself with the Problem of the Week. Eat pizza and listen to short talks at Q-Club. Apply to do summer research with a faculty member. We’re proud that our students enjoy their coursework and seek even more opportunities to collaborate with their professors and peers.
+Get More Information
+We’re excited to learn more about you, tell you more about our interdisciplinary academic programs, show you around our beautiful campus, and help you navigate your college search.
+Visit Us
+Request Information
+Financial Aid and Scholarships
+Apply to St. Lawrence
+We’re looking for curious students who are eager to make a difference. We take a holistic approach to reviewing applications and consider all aspects of your application and what we learn about you.
+How to Apply
+Apply Early Decision
+Apply Now
+Return to the St. Lawrence University Homepage
+23 Romoda Dr.
+Canton, NY 13617
+800-285-1856
+Contact Us
+Maps, Directions, and Parking
+Events
+Faculty Directory
+Department Directory
+News
+Libraries
+Bookstore
+NCPR
+Canaras Conference Center
+Helpful Links
+Title IX
+Consumer Information
+Well-Being Resources
+Employment
+The Brewer Bookstore carries SLU apparel, books, gifts, and other items.
+Shop the Bookstore
+Follow us on Facebook
+ Facebook
+Subscribe to us on YouTube
+ Youtube
+Follow us on Twitter
+ X (Twitter)
+Connect with us on LinkedIn
+ LinkedIn
+Follow us on Instagram
+ Instagram
+TikTok
+© 2026 St. Lawrence University
+Privacy
+Accessibility
+Copyright
+Login

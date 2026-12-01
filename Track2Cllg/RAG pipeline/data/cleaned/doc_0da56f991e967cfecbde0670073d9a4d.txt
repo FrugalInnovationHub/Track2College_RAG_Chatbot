@@ -1,0 +1,103 @@
+Title
+Together,
+We'll
+Make
+History.
+#END Title
+<a class="btn btn-arrow btn-arrow--circle btn-arrow--circle--down smooth-scroll" href="#homeIntro">
+ <svg class="icon-arrow-long" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="-2 -2 46 22" stroke-width="2" fill="none">
+ <path class="line" d="M 42 9 L 0 9" />
+ <path class="arrow" d="M 32 0 L 42 9 L 32 18" />
+</svg> <span class="screen-reader-text">Scroll to Main Content</span>
+ </a>
+Video
+Video footage: A student utilizes a prosthetic arm in the lab; Masked students converse at a table; A masked instructor stands and speaks to students
+Pause Background Video
+#END video
+#END Hero section
+Life as a Hopkins student means discovering new ways to express yourself, sharing ideas with friends and classmates, and collaborating on solutions to the big challenges facing today’s society.
+Here you’ll have the relationships and resources to explore what you care about most—and then dig deeper to make a difference in the world around you.
+Fact Cards
+#1
+in the U.S. for Research Investment
+5,600
+Undergraduates in Our Mid-Size, Close-Knit Community
+350+
+Registered Student Organizations
+98%
+Students With at Least One Research or Internship Experience
+Explore the Facts
+#END Fact Cards
+#END Intro section
+Title and Intro
+IF YOU COULD GRADUATE FROM HOPKINS DEBT-FREE,
+WHAT WOULD YOU DO NEXT?
+#END Title and Intro
+Crosshair grid
+FREE TUITION
+for families making up to $200K
+$0
+parent cost for families making up to $100K
+DEBT-FREE
+$0 student loan expectation for everyone
+#END Crosshair grid
+Learn What This Means for You
+#END Financial section
+Freedom to Explore & Connect
+In an academic environment as dynamic as our students, you’ll have the support to engage in meaningful opportunities for turning your ideas into action.
+Learning at Hopkins
+From day one, you’ll have a network of people looking out for your success and helping you make the most of your time here.
+Mentorship & Advising
+With hundreds of student clubs and organizations, you’ll have plenty of opportunities to build a community and have experiences that will shape your college journey.
+Clubs & Organizations
+#END Hopkins Insider Section
+Our Homewood Campus Is a Community
+That Turns Ideas Into Action & Action Into Impact
+Start animation
+1
+of 7
+2
+of 7
+3
+of 7
+4
+of 7
+5
+of 7
+6
+of 7
+7
+of 7
+Pause Slider
+#END Home slider section
+Experience Life at Hopkins
+In-Person & Virtual Events
+Cards
+Virtual Information Session
+Our admissions team covers everything from academics and student life to building your strongest application.
+Specialized Virtual Events
+Get details on specific parts of the application process or student experience.
+Visit Campus
+Get an inside perspective on what it’s like to live and study on the Homewood campus from the students who know it best.
+Events In Your Area
+Join us at an event near you to learn more about our community and get application tips.
+#END Cards
+#END tours & events section
+Deadlines list
+Application Deadlines
+Early Decision I
+Nov. 1
+Early Decision II
+Jan. 2
+Regular Decision
+Jan. 2
+Transfer
+Mar. 1
+Learn How to Apply
+#END Deadlines list
+Application copy
+BEFORE YOU APPLY
+We know there’s a lot to consider when it comes to your college search. We want you and your family to have everything you need to approach this next step with confidence. Explore our College Planning Guide, which has advice for your journey, financial planning resources, and video tips for crafting your strongest application.
+View College Planning Guide
+#END Application copy
+#END Application Section

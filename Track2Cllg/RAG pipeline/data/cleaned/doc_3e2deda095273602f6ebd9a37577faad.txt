@@ -1,0 +1,448 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Theatre, BA
+Take Center Stage at NEC! Whether you dream of performing, directing, or working behind the scenes, our hands-on Theatre BA program immerses you in all aspects of theatre production. Your spotlight awaits—are you ready?
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Art and Design Division
+End Title
+List
+Title
+Dean of Art and Design
+End Title
+Text
+Darryl Furtkamp
+dfurtkamp@nec.edu
+603.428.2363
+End Text
+End List
+End Dynamic Contacts
+Dynamic Contacts
+Title
+The Rosamond Page Putnam Center for the Performing Arts
+End Title
+List
+Text
+10 Weare Road
+Henniker, NH
+Box Office: 603.428.2382
+Get Tickets
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Past Productions
+About the Putnam Center
+Why Earn Your Degree in Theatre?
+What Can You Do with a Degree in Theatre?
+Accomplished Alumni
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Theatre BA Overview
+Together, we’ll explore every element of the theatre to understand it completely. We dig into every facet of the theatre to better understand ourselves. We challenge each other in every corner of the theatre to better understand each other.
+In doing this, every story we tell, every character we play, every set we build, every light we shine, and every world we create elevates us. We rise up and never look back. If we achieve greatness, then we raise the bar, because in challenging ourselves, we learn even more.
+Welcome to the ensemble. We say ensemble because that’s at the heart of how our
+Theatre BA
+program operates. No one member of the group is greater or more important than the other. It’s our work together, and the support of the company, that makes a New England College theatre production rise to the level of excellence that we expect. Join NEC Theatre. Where work and play are the same thing.
+End Content
+Footer
+Apply Today
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+BA in Theatre Highlights
+Immersive
+Future-Focused
+Hands-On
+Get involved in theatre productions from your first semester on campus.
+Create your own audition package or technical portfolio.
+Numerous opportunities to apply what you learn to a theatrical setting.
+End Content
+End Dynamic Text
+Dynamic Slider
+Title
+Past Productions
+End Title
+Swiper
+wrapper
+Slide > Figure
+"Proof"
+End Slide > Figure
+Slide
+Slide > Figure
+"The Burial at Thebes"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Reckless"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"The Terrible Parents"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"A Midsummer Night's Dream"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Angels in America: Perestroika"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Inspired by..."
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Images"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"The Importance of Being Earnest"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Equus"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"The Dining Room"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Crimes of the Heart"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Compositions"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"All in the Timing"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"The Bog of Cats"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Inter Plays"
+End Slide > Figure
+End Slide
+Slide
+Slide > Figure
+"Proof"
+End Slide > Figure
+End Slide
+Slide > Figure
+"The Burial at Thebes"
+End Slide > Figure
+end wrapper
+End Swiper
+pagination
+end pagination
+nav button
+end nav button
+End Dynamic Slider
+Dynamic Text
+Content
+About the Rosamond Page Putnam Center for the Performing Arts
+Opened in spring 2020, this state-of-the-art facility was made possible by a generous $3 million gift from Tom and Barbara Putnam, the Putnam family, and the Putnam Foundation. NEC has enjoyed a 60-plus-year relationship with the Putnam family.
+Rosamond “Ros” Putnam spent most of her life in Keene, New Hampshire, pouring her heart and soul into performing in and supporting local theatre throughout southern New Hampshire. The Putnam Center serves as a permanent memorial to her lifelong commitment to theatre and the arts.
+The Putnam Center boasts more than 18,000 square feet—including a 350-seat theatre, lobby, box office, control room, dressing rooms, and mezzanine—encompassing three floors. It is home to NEC’s theatre program and offers an inspiring space for students to practice their craft.
+Explore Our Theatre
+End Content
+Footer
+Learn More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Degree in Theatre?
+Earning a BA in Theatre can prepare you for a career inside and outside the fine arts. The skills you can cultivate through an undergraduate curriculum translate to the theatre’s numerous creative and technical pursuits. At the same time, these competencies can be readily applied to other fields that rely on creative thinking for success, such as education and marketing. Additionally, a degree in theatre can deepen your ability for self-expression and communication, competencies that are essential for leadership roles, regardless of the profession.
+BA in Theatre Learning Outcomes
+In NEC’s BA in Theatre, students can benefit from:
+Involvement in theatre productions from their first semester on campus.
+Participation in the production of three annual shows: a major fall production, an important winter staged reading, and a spring production.
+Participation in the learning, using every technique and tool and applying them to the work at hand.
+Participation in an immersion program with our summer professional company, The Open Door Theatre, the summer after junior year.
+Creation of their own portfolio. Students focused on acting will create an audition package. Technical students will create a portfolio of their work.
+More details about out program can be found in the
+Theatre Department Handbook.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Degree in Theatre?
+A Theatre BA can lead you to a career that relates to theatrical productions in many ways. This includes the creative aspects, such as acting and directing, and the crucial behind-the-scenes work, such as artistic direction and sound design. The skills developed by an undergraduate theatre program are also transferrable to roles in other career paths, such as teaching, business, and community outreach.
+Artistic Director
+$58,140*
+Actor
+*70,910*
+Director
+$85,320**
+*Approximate salary data from Payscale as of October 2023
+**Salary data from the U.S. Bureau of Labor Statistics as of May 2022
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Accomplished Alumni
+Many NEC alumni have been recognized in the field of theatre and entertainment. Some of our prominent alumni include:
+Chris Flaherty ’97
+serves as Lighting Director and Special Projects Team at WMUR TV. He has earned two Emmy Award nominations and an Emmy Award for Set Design and Construction, 2019 Boston Chapter.
+Cris Graves ’93
+is an Emmy Award-winning filmmaker who has worked in film, television, and online. Her credits include
+The Amazing Race
+,
+Whale Wars
+, and
+Living Undocumented
+.
+Jayscott Crosley ’93
+is a Program and Administrative Associate at Harvard University. As a stage manager and member of Actors’ Equity, he has worked in several Boston-area theatres. He was also the Founding President and Artistic Director of Black Rabbit Theatre Company in San Diego.
+Megan Euler ’90
+is a theatre faculty member at Metropolitan State University of Denver.
+Adam Pagdon ’89
+is a theatre and television artist in Brooklyn, NY, where he performed in the sold-out run of
+Want & Need
+. His other credits include
+The Pee Wee Herman Show
+on Broadway; Comedy Central’s
+Crank Yankers
+; Disney Channel’s
+Gaspard & Lisa
+; puppet wrangling for Nick Jr.’s
+Lazytown
+; live Muppet appearance on
+Martha Stewart
+,
+Live with Regis & Kathy Lee
+, and the
+Today
+show.
+Jay Kulick ’85
+is a six-time Emmy Award-winning camera operator.
+Luc Nicknair ’83
+worked on films including
+Batman
+.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Learn More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Theatre, BA
+Location(s):
+Henniker Campus
+Requirements
+(46 credits)
+TH 1211 - Acting I - For Majors and Minors
+Close
+TH 1220 - Theatre I
+Close
+TH 1310 - Stagecraft I
+Close
+TH 1320 - Stagecraft II
+Close
+TH 2210 - Acting II
+Close
+TH 2430 - Survey of Western Drama
+Close
+TH 2440 - Production Analysis
+Close
+TH 2530 - Speech and the First Folio
+Close
+TH 3240 - Directing
+Close
+TH 3320 - The Design Process
+Close
+TH 3420 - Play Analysis
+Close
+TH 3950 (EN 3950) - Shakespeare
+Close
+TH 4230 - Advanced Topics in Theatre
+Close
+TH 4510 - Theatre Capstone
+Close
+TH 4920 - Summer Professional Immersion Experience
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Colleen Harris
+End Title
+Content
+Visiting Assistant Professor of Theatre and Performing Arts
+Email:
+charris@nec.edu
+Phone: 603.428.2402
+Expertise and Achievements
+As a professional actor, Colleen has been seen on stages large and small, including Equity productions in New York City, regional LORT A theatres, cruise ships, and international cultural centers. She has directed shows at universities, circuses, and Off-Broadway theatres, and has composed music for departmental productions of three universities. Her devised work has been commissioned by the University of Maryland and the Smithsonian National Portrait Gallery. She previously taught at Loyola University; Lincoln Land Community College; and the University of South Carolina, Beaufort. She currently serves on the staff of the Michael Chekhov Association, on the board of Theatre Now New York, and as the voice instructor for the New England Center for Circus Arts.
+Educational Background
+MFA in Acting, American Conservatory Theatre
+BA in Theatre Performance, University of Evansville
+Research Interests
+As a theatre-maker, Colleen focuses on work that embraces the special qualities of theatre, bringing lifelikeness and immediacy to the audience. She pursues opportunities to collaborate with communities outside of the professional theatre and has brought theatre to unexpected places like museums and posts offices as a result. She is currently working on a devised theatre piece exploring aging and illness, which has toured Brazil and will be produced in Portugal in 2024. As an actor, she regularly works on new plays in collaboration with the playwright, helping to shape the work along the way.
+Bio
+Colleen Harris is an actor, singer, teacher, composer, and director whose work with theaters, circuses, and museums has been seen in venues of all sizes across the country. After receiving her master’s degree in Acting from the American Conservatory Theater, she began exploring storytelling as the foundation of communal art. She collaborated on projects for the College of Marin in California and the University of Maryland, where she composed and taught music and coached students on heightened text for six productions over 10 years. She co-created and composed the music for American Voices, an immersive theatrical experience commissioned by the Smithsonian’s National Portrait Gallery in Washington, DC. Other collaborations with circus group Girls on Trapeze and theater troupe Infinite Stage allowed Colleen’s knack for storytelling to address complex topics like immigration, grief, women’s issues, and religion. Colleen believes our most idiosyncratic and personal stories bring us all together, and she is passionate about exploring these stories through music and text with performers of all ages, abilities, and experience levels.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the Theater BA program?
+NEC’s Theatre BA program typically takes about four years to complete.
+How is the BA in Theatre program structured?
+NEC’s BA in Theatre degree consists of 120 credits, as follows:
+Theatre Core Courses (46 credits)
+Liberal Arts & Sciences Core Curriculum (42 credits)
+Electives (32 credits)
+What are the benefits of BA Theatre programs?
+BA Theatre programs, such as the one offered by NEC, enable students to cultivate a broad range of skills that are essential for a wide range of jobs inside and outside the theatre. These skills can also help individuals fortify the competencies needed to excel in high-level roles, such as leadership.
+How do I enroll in the Theatre BA program?
+You can enroll in NEC’s BA in Theatre program by applying to the program directly on its website. NEC doesn’t charge an application fee, nor does it require standardized test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+The skills and experience you can gain by earning a BA degree in Theatre from NEC can turn you into more than a mere player on the world’s stage. Learn how we can help you prepare to pursue a fulfilling career.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

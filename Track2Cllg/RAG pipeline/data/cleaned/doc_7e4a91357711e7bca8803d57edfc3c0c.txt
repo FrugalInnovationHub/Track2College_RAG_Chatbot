@@ -1,0 +1,5 @@
+f--field f--image
+Gregory Colman
+f--field f--cta-title
+Professor Colman’s research focuses on health and labor economics, such as the effects on the economy of government programs such as cigarette tax
+f--field f--description

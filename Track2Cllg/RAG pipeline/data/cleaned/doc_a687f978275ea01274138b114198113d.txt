@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/01/Ganga-Fernando-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/01/Ganga-Fernando-scaled.jpg", local=false
+Dr. Ganga Fernando
+Professor of Chemistry

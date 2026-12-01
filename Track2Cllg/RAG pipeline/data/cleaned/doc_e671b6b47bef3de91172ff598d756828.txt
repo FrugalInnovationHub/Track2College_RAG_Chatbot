@@ -1,0 +1,142 @@
+3- page title, breadcrumbs, text(optional), hero image(shows behind main nav)
+Art
+The goal of the Art Department is to raise students to a level of self-sufficiency, independent critical thinking, and proficiency in the creation and discussion of works of art in order that they might sustain a lively, generative, and relevant practice outside of the College environment.
+END: Page header
+page feature
+Page Content
+In This Section
+﻿
+Close
+﻿
+WYSIWYG
+About the Major
+At Hamilton, art students create, learn, and display their talents in the new Kennedy Center for Theatre and the Studio Arts. Across the street is the Wellin Museum, another acclaimed facility that hosts professional exhibits. As part of this exciting, rigorous, interdisciplinary art-making community, students explore the meaning art holds in their own lives and how art communicates ideas to others.
+Students Will Learn To:
+Construct meaning using visual information
+Demonstrate a knowledge of the basic tools and techniques of new and traditional media
+Analyze their studio processes by diagramming the stages in creative thinking
+Use critique to formulate and build personal direction
+Generate a public exhibition
+END: WYSIWYG
+Courses
+A Sampling of Courses
+Introduction to Ceramics
+Handbuilding techniques will be employed to explore the sculptural possibilities of clay. A developed visual and conceptual vocabulary will accompany the technical aspects of ceramics through studio practice and class critique.
+Explore these select courses:
+Introduction to Animation
+An introduction to the history, tools and language of basic animation styles. This course will trace the history of experiments in animated imagery from 19th Century photography through 20th Century film into 21st Century digital works. The class will cover basic techniques in Photoshop, Adobe Premier, and illustration and animation software interfaces.
+Advanced Drawing
+Study of advanced elements in imaginative and representational drawing with emphasis on color and mixed media.
+Advanced Photography: Alternative Processes
+Advanced study of photography through the investigation of alternative processes. Emphasis on the use of various historic and non-traditional processes, including photograms, pinhole cameras, cyanotype printing, and polaroid transfers, as well as emerging digital techniques including digital negatives and solarplate photogravure printing. Continued exploration of personal vision.
+Advanced Three Dimensional and Material Studies
+Advanced study of materials such as clay, wood, plaster, steel, and plastic utilizing processes such as moulding, casting, fabrication, carving and construction.
+All Courses
+﻿
+Requirements
+﻿
+END: Courses
+Faculty Cards
+Meet Our Faculty
+Robert Knight
+﻿
+Chair, Professor of Art
+rbknight@hamilton.edu
+Areas of Expertise
+photography, history of photography, video capture and editing, Adobe premiere, art foundations curriculum, and 2D and 4D fundamentals
+Bhen Alan
+﻿
+Assistant Professor of Art
+malan@hamilton.edu
+Areas of Expertise
+Painting, drawing, printmaking, weaving, performance
+Amy Brener
+﻿
+Assistant Professor of Art
+abrener@hamilton.edu
+Areas of Expertise
+Sculpture, drawing, and digital media
+Kerry Downey
+﻿
+Visiting Assistant Professor of Art
+kdowney@hamilton.edu
+Areas of Expertise
+Video, performance, installation, painting, drawing, printmaking
+Katharine Kuharic
+﻿
+Professor of Art
+kkuharic@hamilton.edu
+Areas of Expertise
+painting and drawing
+Rebecca Murtaugh
+﻿
+Kevin W. Kennedy Professor of Art
+rmurtaug@hamilton.edu
+Areas of Expertise
+Sculpture, ceramics
+Taylor Clock
+﻿
+Lecturer in Art
+tclock@hamilton.edu
+Areas of Expertise
+Analog and digital photography workflows, studio lighting, image and society
+/ .faculty_cards_initial
+/ .faculty_cards
+/ .fs-cell
+/ .fs-row
+/ .faculty_list_body
+/ js-faculty-list faculty_list
+END: Faculty Cards
+/ .full_width_callouts
+Faces & Spaces
+Jade Joyce takes you through the Kennedy Center for Theatre and the Studio Arts.
+Watch
+﻿
+Kennedy Center Details
+﻿
+Virtual Tour of Kennedy Center
+﻿
+Students talk about their artwork on display at the Wellin Museum of Art during the senior art show.
+Watch
+﻿
+Virtual Tour of Wellin Museum
+﻿
+WYSIWYG
+Careers After Hamilton
+Hamilton graduates who concentrated in art are pursuing careers in a variety of fields, including:
+Editorial Assistant, Random House
+Director, High Museum of Art
+Visual Designer, Fidelity Investment
+Director, Credit Suisse
+Landscape Design, Living Green
+Technical Director, Pixar Animation Studios
+Photographer, United Nations
+Major Gifts Officer, Grand Teton National Park Foundation
+Owner/Founder, Vermont Glass Workshop
+END: WYSIWYG
+Explore Hamilton Stories
+Finding Her Focus: Sofia Santana ’26
+﻿
+Sofia Santana ’26 came to Hamilton from Fort Lauderdale, Fla., with a plan. Now a senior, she has accomplished many of her goals, but her path has taken some unexpected — and exciting — turns.
+From Collecting Skills to Curating Careers
+﻿
+Professor of Art Robert Knight and Michael Shapiro ’71, director emeritus of Atlanta’s High Museum of Art, first taught From Collecting to Curating five years ago, but it has returned this year with a twist. The course is divided into three parts with one new goal: to curate an exhibition at the Munson in Utica, N.Y.
+2022 Contact Info
+Contact
+Department Name
+Art Department
+Contact Name
+Rob Knight, Chair
+Office Location
+198 College Hill Road
+Clinton, NY 13323
+Phone
+315-859-4269
+Email
+art@hamilton.edu
+URL
+Department-Maintained Website
+Social
+Facebook
+Instagram
+END: 2022 Contact Info

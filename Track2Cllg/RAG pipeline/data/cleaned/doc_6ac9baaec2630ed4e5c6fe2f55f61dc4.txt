@@ -1,0 +1,26 @@
+VanderCook College of Music
+Contact Us!
+Welcome to VanderCook!
+Where the most
+Inspired Musicians
+become the most
+Inspiring Music Teachers
+VanderCook College of Music is
+nationally
+rated in the Top 5 of Music School Central’s “Best Hidden Gem Music Education Schools” and is regarded as the best independent music education program designated “exemplary” by the Illinois State Board of Education.  If you would like to receive information regarding any of VanderCook’s programs, please complete the form below.
+VanderCook College of Music
+3140 South Federal Street
+Chicago, IL 60616-3731
+(312) 225-6288
+[if lte IE 8]>
+
+<script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/v2-legacy.js"></script>
+
+<![endif]
+Student Resources
+2026-2027 College Catalog
+Download College Catalog
+Viewbook
+Download Viewbook
+.entry-content .clear
+#post-##

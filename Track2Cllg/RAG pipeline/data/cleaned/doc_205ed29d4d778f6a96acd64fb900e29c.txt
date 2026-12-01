@@ -1,0 +1,45 @@
+We use essential cookies to make our site work. With your consent, we may also use non-essential cookies to improve user experience and analyze website traffic. By clicking “Accept,” you agree to our website's cookie use as described in our
+Cookie Policy
+and
+Privacy Policy
+. You can change your cookie settings at any time by clicking “
+Preferences
+.”
+Preferences
+Decline
+Accept
+Ask Admissions
+Have a pre-admissions question about a program, applying for financial aid, or something else? Let us know and we’ll reply ASAP.
+Apply Now
+Ready to apply for admission? You’re just a few clicks away…
+Apply Now
+Schedule a Call with an Enrollment Coach
+Schedule a call with our enrollment team and we’ll call you at the time that works best for you.
+Schedule a Call
+Call or Text Us
+Weekdays 9am-5pm EST
+478-363-8495
+Admissions Process
+END get_row_layout (flexible content)
+Georgia Military College is an Open Admissions institution.  What does this mean to you? Simply that applicants are eligible for admission once they have completed a high school diploma or GED.  There are no SAT/ACT requirements for admissions.
+Our process is simple, and your dedicated enrollment coach will walk you through the process.  Gaining admission into your desired degree does not have to be a daunting task.  We will be with you every step of the way.  It is as simple as 1…2…3!
+You will need to submit all transcripts from previously attended institutions to ensure that you maximize your transfer of credits. You may also be required to obtain a letter of non-attendance if you feel the national database is in error regarding schools you may have attended.
+END get_row_layout (flexible content)
+Apply
+Applying is quick and easy.  Simply create your personalized account and complete our basic application.  The process is quick and easy, and it will take you less than 15 minutes.  As always, if you need any assistance, reach out to us, and we will be happy to walk you through the process.
+Submit Your Transcripts
+You will need to submit all transcripts from previously attended institutions to ensure that you maximize your transfer of credits. You may also be required to obtain a letter of non-attendance if you feel the national database is in error regarding schools you may have attended. For first time freshmen, you will need to submit your high school transcripts.  For transfer students, we will let you know if we need your high school transcript or not.
+Get Registered
+Once admitted, you will be scheduled for a personal advising session with your new coach.  We will plan your academic program around your life and ensure that we turn you into a college graduate!
+END get_row_layout (flexible content)
+END while_have_rows (flexible content)
+END if_have_rows (flexible content)
+END .flexible
+.page-content END
+.footer END
+.page-wrapper END
+GTM Container placement set to footer
+Google Tag Manager (noscript)
+End Google Tag Manager (noscript)
+Start of HubSpot Embed Code
+End of HubSpot Embed Code

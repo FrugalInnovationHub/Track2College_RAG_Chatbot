@@ -1,0 +1,86 @@
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Apply for Fall/Spring 2027
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Schedule a Tour
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Request Information
+Breadcrumbs
+Home
+Admissions & Aid
+Undergraduate Admissions
+END: Breadcrumbs
+Why St. John’s
+St. John’s College is a community of 1,000 students engaged in a rigorous exploration of great books and big ideas. We share a
+common curriculum
+centered on reading and discussing some of the most important thinkers over the last 3,000 years, including Plato, Shakespeare, Euclid, Nietzsche, Einstein, Austen, and Du Bois—to name just a few. Every class is a small, interdisciplinary discussion about the books led by the best teaching faculty in the world. Students take classes in philosophy, classics, literature, politics, history and law, biology, physics and astronomy, mathematics, music theory, psychology, poetry, and more, drawing connections between disciplines. They graduate with a Bachelor of Arts degree recognized as a
+triple major in philosophy, literature, and the natural sciences
+. With a 7:1 student-to-faculty ratio, the college regularly ranks among the best for undergraduate teaching, causing St. John’s to be featured on
+podcasts
+, in the
+national news
+, and as one of the forty-four
+“Colleges That Change Lives
+.” This is an experience open to all: with generous merit scholarships and need-based financial aid, St. John’s is one of the most affordable colleges in the country for students of all backgrounds who love reading and discussing the greatest ideas in history.
+END: Breadcrumb and Intro Container
+Sub Nav Container
+END: Sub Nav Container
+Image Callout
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Apply to Undergraduate Admissions
+Life at St. John’s is active and engaging. Undergraduate students gain critical thinking skills to innovate and succeed in a changing world.
+Apply to Undergraduate
+Image Callout
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+January Freshman Program
+If you have taken a gap year, are graduating early, or unhappy at your current college, the January Freshman Program may be for you.
+Apply to January Freshman Program
+Image Callout
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Request Information
+Would you like to know more about St. John's College? Submit an inquiry form for more information.
+Undergraduate Inquiry Form
+Image Callout
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Admitted Students
+Welcome to our Class of 2026! Find important information, check out the exciting events planned for you this year, see FAQs, and learn more about next steps.
+Admitted Students Information
+Image Callout
+Sidebar
+Undergraduate
+Annapolis
+annapolis.admissions@sjc.edu
+410-626-2522
+Santa Fe
+santafe.admissions@sjc.edu
+505-984-6060
+Graduate
+Annapolis
+annapolis.gradadmissions@sjc.edu
+410-626-2522
+Santa Fe
+santafe.giadmissions@sjc.edu
+505-984-6112
+END: Sidebar
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Common Application
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+St. John’s Application
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Coalition Application
+[if IE 9]><video style="display: none;"><![endif]
+[if IE 9]></video><![endif]
+Discussion-Based Application
+Feature
+Annapolis Virtual Tour
+Santa Fe Virtual Tour
+St. John's College JavaScript Conversion; Goal ID: 'admissions'

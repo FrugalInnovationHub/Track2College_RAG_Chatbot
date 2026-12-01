@@ -1,0 +1,79 @@
+Fulfill your purpose and pursue your passions through graduate study at Concordia-Chicago.
+Embark on an educational journey developed to help you meet your personal goals and make strides in your professional career.
+VIEW: ~/Views/CUC/Blocks/SectionBlock.cshtml
+Important Admission Deadlines
+VIEW: ~/Views/CUC/Blocks/HtmlBlock.cshtml
+Semester
+Start Dates
+Graduate Programs
+Doctoral Programs
+International Student (F1)
+Spring 1
+January 11, 2027
+January 8, 2027
+January 4, 2027
+November 20, 2026
+Spring 2
+March 15, 2027
+March 12, 2027
+March 5, 2027
+--
+Summer 1
+May 10, 2027
+May 7, 2027
+April 30, 2027
+March 19, 2027
+Summer 2
+July 6, 2027
+July 2, 2027
+June 25, 2027
+(N/A)
+Fall I
+August 30, 2027
+August 27, 2027
+August 20, 2027
+July 9, 2027
+Fall II
+October 25, 2027
+October 22, 2027
+(N/A)
+END VIEW: ~/Views/CUC/Blocks/HtmlBlock.cshtml
+END VIEW: ~/Views/CUC/Blocks/SectionBlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+How to Apply
+Select the program that suits your aspirations and fill out an online application.
+Apply now
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Application Materials
+Review our specific admission requirements for each graduate program.
+Master's Programs
+MBA Programs
+Doctoral Programs
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+International Students
+Learn what you need to apply for graduate admission as an international student.
+International Student Requirements
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Active-Duty Military and Veterans
+Prepare for your next chapter in a life of impact and service with an application to Concordia-Chicago.
+Active-Duty Military and Veteran Requirements
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/SectionBlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+Submit any materials related to admission to:
+Concordia University Chicago
+Office of Graduate Admission and Student Services
+7400 Augusta Street
+Addison Hall, Office 158
+River Forest, IL 60305
+Contact Us
+END VIEW: ~/Views/CUC/Blocks/CTABlock.cshtml
+VIEW: ~/Views/CUC/Blocks/CollapsibleTextBlock.cshtml
+Academic Calendar
+Browse and learn about important milestones throughout the academic year.
+View Calendar
+END VIEW: ~/Views/CUC/Blocks/CollapsibleTextBlock.cshtml
+END VIEW: ~/Views/CUC/Blocks/SectionBlock.cshtml

@@ -1,0 +1,103 @@
+Hero Carousel
+Additional required wrapper
+Slides
+Welcome to Student Financial Aid
+A college education is one of the most important investments you will ever make—an investment in yourself and your future. At SIUE, we believe finances should not be a barrier to getting a high-quality education.
+The Office of Student Financial Aid is available to help you navigate the many
+grant
+,
+scholarship
+,
+loan
+,
+student employment
+, and
+assistantship opportunities
+available to help make paying for college as affordable as possible.
+File Your FAFSA
+If we need pagination
+If we need navigation buttons
+End Hero Carousel
+Start Media Cards Block
+Types of Aid
+Financial aid is available in the following categories.
+View External Financial Aid Resources
+and find information regarding refunds.
+img here
+Scholarships, Awards, and Grants
+Scholarships
+img here
+Federal and Private Loans
+Explore Loan Opportunities
+img here
+Diversifying Higher Education Faculty in Illinois (DFI)
+Learn More About DFI
+img here
+Workforce Innovation and Opportunity Act (WIOA)
+See if WIOA Could Work For You
+End Media Cards Block
+Have Questions?
+Find the answers to all of your financial aid questions by joining an
+upcoming virtual event
+. Learn more about accepting your financial aid or review the steps for filing your FAFSA.
+FAQ
+Find the answers to all of your financial aid questions.
+View FAQ
+Step by Step
+Review the steps for filing your FAFSA and accepting your financial aid.
+View the Steps
+Cost
+Calculate an estimated average Cost of Attendance for an academic year.
+Find the Cost
+Financial Aid Timeline
+Review financial aid and scholarship key dates and deadlines.
+View Dates
+Satisfactory Academic Progress (SAP)
+Are you meeting all requirements to be eligible for aid programs?
+Check Your Eligibility
+Forms
+Image used on mobile
+Access verification forms and Satisfactory Academic Progress (SAP) appeal forms.
+View All Forms
+Contact Us
+Need more information?
+Office of Student Financial Aid
+Phone:
+618-650-3880
+| Email:
+finaid@siue.edu
+In-Office Visits: 8 a.m.- 4:30 p.m., Monday-Friday
+Please contact the Bursar for
+questions regarding refunds
+.
+Back to Top Button
+End Back to Top Button
+Shadow Box (Media)
+Media is dynamically added
+End Shadow Box (Media)
+Body Ends here
+Footer
+© 2026
+SIUE
+, Edwardsville, IL 62026
+Accessibility
+Contact SIUE
+Privacy Notice
+|
+Consumer Disclosures
+Complaints
+Equal Opportunity Employer
+Employment
+Emergency Notification (e-Lert)
+Start Administrative Code compliance for e1-b: https://www.ilga.gov/commission/jcar/admincode/023/023010300000300R.html
+Southern Illinois University Edwardsville is authorized to operate as a postsecondary educational institution by the
+Illinois Board of Higher Education
+.
+End Footer
+Start Floating Footer Bar
+Current Students
+Faculty & Staff
+Alumni
+Community & Business Partners
+Veterans
+End Floating Footer Bar

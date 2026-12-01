@@ -1,0 +1,2 @@
+“For my research I participated in CrisisFACTS, an annual competition where participants must create a system that automatically answers questions that could theoretically be asked by first responders during a disaster. This experience has been an incredibly educational one. I have gained a lot of practice writing in Python and have learned a lot about information retrieval, an area in computer science most often used in things like search engines!”
+Jack Cheverton ’25

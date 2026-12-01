@@ -1,0 +1,3 @@
+DEBUG media.twig: source="https://cottey.edu/wp-content/uploads/2024/01/Julie-Tietz-scaled.jpg", media_source="https://cottey.edu/wp-content/uploads/2024/01/Julie-Tietz-scaled.jpg", local=false
+Dr. Julie Tietz
+Professor of Psychology

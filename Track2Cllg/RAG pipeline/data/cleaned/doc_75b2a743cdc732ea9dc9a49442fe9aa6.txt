@@ -1,0 +1,195 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major • Minor
+Sociology
+Explore how individuals, groups, and communities interact and navigate life
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Sociology
+<div id="contentFullscreen">
+Intro Content
+The communities we grow up in shape us. What we believe about faith, money, or power is deeply linked to the places that form us. Geneva's sociology program provides a biblically rooted foundation for understanding society, structures, and relationships as you prepare for a career in any part of society.
+Geneva prepares you to make a meaningful impact in your career, community and life.
+Program Facts
+Hands-On Work
+Opportunities to engage with city residents and officials through Beaver Falls Community Development Corporation
+Experience City House
+a unique living-learning community in downtown Beaver Falls
+Add a Major or Minor
+Take advantage of the flexibility of the program by adding an additional credentials
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Intro to Community Development
+Learn how to interact with the broader community so you can serve and support others
+Sociology of Cities & Mill Towns
+Discover the effects a city has on its people and culture and examine the qualities of thriving
+Social Change
+Study the ways society and social changes have affected eras of history, especially the civil rights movement
+Poverty/Inequality
+Discuss the causes of the U.S.’s wealth gap and the ways families, jobs, schools, and communities have been impacted
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Keith Martel
+Professor of Higher Education, Sociology, & Humanities, Coordinator of Sociology and Community Development programs
+Wendy Whelpley
+Executive Director of the Beaver Falls Community Development Corporation and the Director of Geneva’s City House
+Henry Suhr
+Part-time Instructor of Sociology
+‹
+›
+end carousel
+Tabbed Region
+Program Overview
+Learning Objectives
+The goals of the sociology major are:
+To develop students who understand the uniqueness of the human person created in the image of God as the starting point for community development.
+To produce professionally excellent people to work various of public, non-profit or faith-based agencies or organizations.
+To root students in foundational theory as a basis for their personal philosophy and approach to community development.
+To contribute to the ongoing revitalization of the region within which Geneva College is located.
+The sociology major has a direct connection to the flourishing Beaver Falls Community Development Corporation to accomplish these goals.
+The learning objectives for sociology majors are:
+Students will explore the nature of power in the social structure and understand how it can affect both individuals and communities.
+Students will commit to an approach that sees health as a long-term investment in a community as a way of nurturing their own well-being.
+Students will be able to appreciate the wide array of people and cultures that make communities rich in assets.
+Students will address both the nature of the built environment and the centrality of social structures as foundational to the healthy functioning of a community.
+Students will be challenged to see communities differently as being places of assets and abundance and will celebrate and build from the richness present in the community.
+end Tabbed Region
+Career Outcomes
+Graduates who aspire to have an impact in their communities and their careers through a Geneva Education gain expertise in this field enhanced by academics rooted in Christian values and ethics in Geneva’s program.
+17%
+the BLS expects a 17% increase in job openings for social and human service professionals over the next 10 years.
+$86K
+Research sociologists earn roughly $86,000 every year (U.S. BLS).
+“The Social Justice class was fascinating because we had all types of authorities in the criminal justice field come in and share stories. I knew this is what I wanted to do for the rest of my life.”
+Marcus, sociology student
+Be prepared for careers such as...
+Human Rights Worker
+Counselor
+Juvenile Court Worker
+Child and Youth Advocate
+Social Research and Analyst
+Further your impact...
+Travel and serve overseas with Peace Corps
+Start your own nonprofit organization
+Research and publish work within your field
+Tell Me More
+Discover more about our
+Sociology
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Community Development
+BA
+Major
+Social Services
+BS
+Major • Minor
+Psychology
+BS
+Major • Minor
+end Related Programs
+Featured Stories
+Sociology
+Featured Stories
+Simone Freeman-Irwin - Sociology
+"I chose Geneva College because I knew that a Christian education was central to my future."
+5 Fascinating Facts About Community Development You May Not Have Known
+Pursuing a degree in community development allows you to work on improving your local community. The changes you make can boost your own quality of life, as well as the lives of your loved ones and neighbors. When you study community development, you can expect to gain considerable knowledge and skills that can help you contribute to your community. While you might have some idea of what a community development degree program offers, here are five facts you might not be aware of.
+Geneva College Announces New Scholarship for Central Valley HS Grads
+Geneva College announces establishment of The Wolves Club of Monaca Endowed Scholarship to benefit graduates of Central Valley High School who attend Geneva.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

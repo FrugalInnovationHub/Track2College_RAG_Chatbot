@@ -1,0 +1,286 @@
+MARQUEE
+Scholarships & Financial Aid
+END MARQUEE
+SECTION 1
+SECTION HEADER
+News and Announcements
+Although changes due to the OB3 bill and regulations have caused some disruptions,
+ most students’ financial aid offers have been made. To learn more about the OB3 changes,
+ please review information in
+this chart
+and in
+the FAQs
+.
+Students’ financial aid files that are complete by no later than August 5 are most
+ likely to have financial aid offers and/or disbursements ready by the first day of
+ classes (August 24, 2026). Check your financial aid tile in CIS for any checklists
+ or information requests that need to be completed.
+END SECTION HEADER
+REGION 1
+ACCORDION
+The Reconciliation Bill of 2025 (Public Law 119-21) was signed into law on July 4,
+ 2025; this is also known as the One Big Beautiful Bill (OB3), or sometimes as the
+ Working Family Tax Cut Act (WFTCA). Among its many components are changes to (or related
+ to) the federal financial aid programs;
+for purposes of changes to financial aid programs and administration
+at
+the U, we use OB3
+to refer to the law and its implementing regulation and guidance
+. In order to provide information and to help address questions and concerns regarding
+ these changes, we are providing our current understanding of the provisions of the
+ bill and regulations related to financial aid. Because details are still emerging
+ and evolving—including the U.S. Department of Education’s publication of final regulations
+ (on May 1, 2026) with at least one pending court case challenging a section of the
+ regulations—we will update our understanding as clarifying information is released.
+ Below is a high-level summary of the changes, an FAQ, and a more-detailed chart that
+ compares the current rules to OB3 changes. Of note is that the majority of provisions
+ are effective beginning with the 2026-27 school year, although there are some exceptions.
+ The summaries, FAQ, and chart are for information purposes only and should be considered
+ tentative; this information is not advice because details are still emerging and evolving.
+ACCORDION
+Changes to annual
+and
+aggregate borrowing limits
+for Unsubsidized loans and affects Graduate and Professional students; Undergraduate
+ annual and aggregate borrowing limits remain the same.
+Introduces
+new lifetime borrowing  limit
+cumulative across all federal student loan programs (excludes ParentPLUS)
+Introduces
+new annual
+and
+aggregate borrowing limits
+on ParentPLUS loans
+Eliminates GradPLUS
+program
+Introduces
+new requirements to reduce annual borrowing amounts
+for students enrolled less than full-time
+An
+expansive range of changes to student loan repayment
+terms, options, and plans
+More details: cURRENT VS NEW RULES
+faq
+Introduces overaward concept for Pell Grants
+and, thus, requires Pell Grant be reduced for students who also have institutional
+ aid up to or exceeding student’s Title IV Cost of Attendance
+Allows Pell Grant eligibility for short-term academic programs (total length of program
+ is less than 15 weeks); also known as “
+Workforce Pell
+”
+No such short-term programs currently known to exist at the U
+Eliminates Pell Grant eligibility for students whose Student Aid Index (SAI) is more
+ than twice the amount of the maximum Pell Grant award for that year – also referred
+ to as “
+eliminates Pell Grants for families with large assets
+”
+More details: cURRENT VS NEW RULES
+faq
+Exempts reporting certain net assets in calculation of financial need
+;
+(i.e., no longer report on FAFSA the net asset value of family farm and/or family-owned
+ small business)
+Any
+foreign income must be included
+in the AGI reported on the FAFSA
+more details: cURRENT VS NEW RULES
+faq
+Introduces
+new accountability measure
+:  Any academic program
+whose
+graduates
+fail the “low earnings outcomes” measure for 2 out of 3 years
+, future students enrolling in that program will not have
+eligibility
+for the Federal Direct Student Loan programs (Subsidized and Unsubsidized)
+more details: cURRENT VS NEW RULES
+faq
+END ACCORDION
+The 2026-2027 FAFSA (Free Application for Federal Student Aid) is open and available
+ for all students and contributors.  It is important to complete and submit it as soon
+ as possible; below are some steps we suggest to increase the likelihood of timely
+ and accurate financial aid offers for the 2026-2027 aid year.
+ACCORDION
+In order to be eligible for federal financial aid, successful submission of the FAFSA
+ is required.  If you plan to enroll in college for the Fall 2026 semester, Spring
+ 2027 semester or Summer 2027 semester, you are able to submit the 2026-2027 FAFSA
+ now.
+To submit the 2026-2027 FAFSA, please visit:
+https://studentaid.gov/h/apply-for-aid/fafsa
+Each individual who contributes information on the FAFSA will need their own Federal
+ Student Aid Identifier (FSA ID) in order to access the FAFSA. If you're a dependent
+ student, that means that both you and at least one parent will each need your own
+ FSA ID.
+If someone submitting information on the FAFSA does not have an FSA ID, that individual
+ will need to first
+create an account
+on the StudentAid.gov website. This includes establishing an FSA ID, which creates
+ a unique username and password. Click
+here
+to learn more about how to create your FSA ID.
+If you don’t know or have forgotten your FSA ID, click
+here
+to regain access to your FSA ID.
+You'll have to enter your Social Security number (unless you're a
+citizen of the Freely Associated States
+) to create your StudentAid.gov account. Parents don't necessarily need to have a
+ Social Security Number (SSN), but they must enter their SSN if they have one. If someone
+ does not have an SSN, they can still obtain an FSA ID. If you are still unable to
+ obtain an FSA ID or submit the FAFSA online,
+please see guidance here.
+Dependent students must fill out the FAFSA as well as at least one parent (also called
+ a contributor of information on the FAFSA). There are a number of questions you can
+ ask yourself to
+determine your dependency status
+, such as:
+Are you 24 or older?
+Are you pursuing a master's or doctoral degree?
+Are you a veteran or currently serving on active duty in the U.S. armed forces?
+Were you an orphan, ward of the state or in foster care before the age of 13?
+Are you married?
+If you answered yes to any of the above questions, you could be considered an independent
+ student (meaning you do not need to have a parent contribute to the FAFSA). If your
+ answer is no, you are a dependent student and are required to provide contributor
+ information.
+Dependent students must fill out the FAFSA with the help of at least one contributor.
+ If your contributors are married and filed taxes jointly, only one contributor needs
+ to contribute to the form (although they need to report information for both parents).
+ If your parents are married and filed taxes separately, then both will need to contribute
+ to the FAFSA.
+Note that students and contributors fill out separate sections of the FAFSA. Please
+ exercise caution and diligence to ensure you are working on the right section to avoid
+ errors. The FSA website suggests having the student complete and save their section
+ first before contributors begin completing their section.
+Having all your important documents organized ahead of time can help make for a smoother
+ FAFSA application. The FAFSA will ask for your and your contributor's contact details,
+ as well as details about your finances. Among the information you may need:
+Official 2024 tax return that was submitted to the IRS
+Current balances of any bank accounts
+Net worth of investments, businesses and farms
+Child support records
+As part of completing the FAFSA, you and your contributor(s) must consent to transferring
+ federal tax information directly into the form using the
+Financial Aid Direct Data Exchange
+. Refusing this automatic transfer will disqualify you from receiving federal student
+ aid, even if a contributor enters tax information into the form manually.
+To learn more about what it means to provide this consent and approval on the FAFSA
+ form, click
+here
+.
+The new FAFSA asks significantly fewer questions than forms in previous years. While
+ the form is shorter, it is important to answer all questions accurately and completely. 
+ The student aid website says it should take
+less than an hour
+to complete, but set aside extra time to make sure you understand each question and
+ provide accurate answers.
+Before you hit submit, review everything to ensure all your answers are accurate and
+ complete. Errors could result in delays, which could impact your financial aid awards.
+ Be sure to list the University of Utah (federal school code 003675) so that your information
+ is sent to us.
+After you submit the FAFSA, you will receive your Student Aid Report, which will summarize
+ your FAFSA details and estimate your eligibility for financial aid.
+END ACCORDION
+Following a multi-year pause on repayments, student loan interest resumed accrual
+ beginning September 1, 2023 and payments began starting in October 2023.
+Although the
+one-time student debt relief plan was blocked
+by the Supreme Court in June 2023, there are
+other student loan forgiveness and cancellation options
+.
+Financial Need Analysis (FNA) forms and Housing Verification forms are able to be
+ sent to our office for review and processing.  The student should use our
+Forms
+page and upload the document as a
+Financial Need Analysis
+document.
+Our office is not able to accept forms via email.
+During the document review process, our office will contact the student's UMail account
+ with any necessary clarification about their request.  The completed form will be
+ sent to the student's UMail account for the student to review and submit to the outside
+ agency. Due to FERPA and HEA Privacy laws, our office only sends completed forms to
+ the student's UMail account.
+Please note that processing times for all FNA and Housing Verification Forms vary
+ depending on the availability of the requested data. Please note the following processing
+ deadlines for specific agencies below:
+Office of Navajo Nations Student Financial Assistance (ONNSFA) FNAs due June 25, 2026
+In order to meet this deadline, please submit your ONNSFA FNA by the end of the day
+ on Friday, June 19, 2026.  Any ONNSFA FNAs received after this date will be processed,
+ however, our office is not able to guarantee meeting the June 25, 2026 deadline.
+Native Forward Scholars Fund FNAs due July 15, 2026
+In order to meet this deadline, please submit your Native Forward Scholars Fund FNA
+ to our office by the end of the day on Wednesday, July 8, 2026.  Any FNA requests
+ received after this date will be processed, however, our office is not able to guarantee
+ meeting the July 15, 2026 deadline.
+END ACCORDION
+GRID LAYOUT
+Apply for Aid
+Get more information about completing the Free Application for Federal Student Aid
+ (FAFSA) and applying for scholarships.
+Learn More
+about Applying for Aid
+New Student Next Steps
+Find out more information about your next steps in the financial aid and scholarship
+ process.
+Learn More
+about New Student Next Steps
+Forms
+Quickly locate important forms and submit information to the University Office of
+ Scholarships and Financial Aid.
+Learn More
+about Forms
+Contact Us
+Have additional questions about your financial aid or application? Our staff is available
+ to assist you through phone, e-mail or in person visit.
+Learn More
+about Contacting Us
+PANEL
+Upcoming Dates & Deadlines
+Fall 2026 course registration begins:
+April 5, 2026
+First Day of Fall 2026 semester:
+August 24, 2026
+Last day to add/drop Fall 2026 full-term length courses:
+September 4, 2026
+Fall 2026 tuition deadline:
+September 4, 2026
+END PANEL
+GRID LAYOUT
+Apply for Scholarships
+→
+GRID LAYOUT
+Freshman Students
+Transfer Students
+current students
+WUE
+Native student scholarship
+Scholarship Universe
+END REGION 1
+SECTION FOOTER
+END SECTION FOOTER
+END SECTION 1
+SECTION 2
+SECTION HEADER
+How Much Does it Cost?
+END SECTION HEADER
+REGION 1
+CUSTOM COLUMNS
+GRID LAYOUT
+NET PRICE CALCULATOR
+TUITION & FEES ESTIMATOR
+Cost of Attendance
+END CUSTOM COLUMNS
+END REGION 1
+SECTION FOOTER
+The University of Utah is an Equal Opportunity and Affirmative Action institution.
+ For detailed information or to request a reasonable accommodation, visit
+utah.edu/nondiscrimination
+.
+END SECTION FOOTER
+END SECTION 2
+SECTION 3
+END SECTION 3
+SECTION 4
+END SECTION 4
+SECTION 5
+END SECTION 5

@@ -1,0 +1,399 @@
+Component: Home Banner
+Container
+Inner
+Content
+Title
+ <h1 class="home_banner__title">
+ 
+ </h1>
+ End Title
+Text
+Bachelor’s Degree in Criminal Justice, BA
+The bachelor’s degree in Criminal Justice at NEC provides a strong academic foundation complemented by a variety of in-class and on-site experiential opportunities.
+End Text
+Footer
+Apply Now
+End Footer
+End Content
+End Inner
+End Container
+End Component: Home Banner
+Component: Dinamic Section
+Container
+container
+Box
+Sidebar
+Sticky
+Request More Information
+Dynamic Contacts
+Title
+Contact the Criminal Justice Department
+End Title
+List
+Title
+Interim Dean of Humanities and Education; Professor, Creative Writing
+End Title
+Text
+Maura MacNeil
+mmacneil@nec.edu
+603.428.2304
+End Text
+End List
+End Dynamic Contacts
+Dynamic Nav Sections
+Title
+On This Page
+End Title
+Mobile Btn
+On This Page
+End Mobile Btn
+List
+Program Overview
+Program Highlights
+Why Earn Your Criminal Justice BA Degree?
+What Can You Do with a Bachelor’s Degree in Criminal Justice?
+Student Spotlight: Natalia Gonzalez, Biology and Criminal Justice ʼ27
+Criminal Justice Professor Rick Hubbard’s Article Published by the FBI
+Why Choose NEC?
+Recognition and Rankings
+Degree Requirements
+Faculty
+Frequently Asked Questions
+Start Your Application
+End List
+End Dynamic Nav Sections
+End Sticky
+End Sidebar
+Inner
+Dynamic Text
+Content
+Bachelor’s Degree in Criminal Justice Program Overview
+The Bachelor of Arts (BA) in Criminal Justice program at New England College (NEC) provides you with not only an education but also an opportunity to explore how criminal justice operates with real-world experiences. All classes are taught by attorneys and law enforcement professionals with experience in the criminal justice field. Small classes allow students to develop individual relationships with faculty and explore areas where academic knowledge meets real-world practice.
+In our bachelor’s degree in Criminal Justice, you will interact with law enforcement, corrections, and legal community members and visit local courts, law enforcement agencies, and correctional facilities. You can also participate in several law enforcement simulations designed to enhance your understanding of the criminal justice system.
+The combination of a solid academic base, a strong liberal arts foundation, and hands-on experience will position you well for one of the many exciting career opportunities in criminal justice.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Criminal Justice BA Program Highlights
+Expertise
+Connections
+Opportunities
+Study under experienced lawyers and law enforcement professionals with field experience.
+Small class sizes allow for deeper engagement with faculty.
+Engagement with components of the legal justice system prepares students to explore different career paths.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Why Earn Your Criminal Justice BA Degree?
+A bachelor’s degree in Criminal Justice allows students to gain a deeper understanding of the criminal justice system. This understanding stems from a hands-on approach to exploring key criminal justice concepts and opportunities to engage with active professionals. Examples of this are as follows:
+Internships:
+Internships are individually designed based on your career interests. Past internships have included placements in local and regional police departments, prosecutor’s offices, juvenile centers, the New Hampshire State Prison, probation departments, law offices, and victim assistance programs.
+Criminal Investigations:
+Explore techniques for the collection and preservation of physical evidence, crime scene photography, blood spatter analysis, lifting and storing fingerprints, crime scene reconstruction, and the investigative processes applicable to specific crimes.
+Contemporary Law Enforcement:
+In addition to exploring contemporary law enforcement practices and challenges, you will participate in a two-day law enforcement hiring seminar conducted by independent law enforcement personnel. The seminar includes an exploration of the hiring process, including the police officer entry exam, the background investigation process, the polygraph examination, and practice procedures for the oral board/interview phases. Students participate directly in a minimum of two simulated law enforcement oral boards/interviews.
+Issues in Professional Practice (Senior Seminar):
+Prepare for the challenges and responsibilities of working as a criminal justice professional, including the transition from student to employment and opportunities within the field, by preparing résumés, interviewing professionals, and presenting the results of a research project on a contemporary criminal justice issue. In addition, during spring break, students travel to the Washington, D.C., area. On past trips, students have been the guests of the FBI and DEA at Quantico, the U.S. Secret Service, the U.S. Supreme Court and a local trial court, the U.S. Capitol Police, local police departments, and the Adult Detention Center in Manassas, Virginia.
+Bachelor’s Degree in Criminal Justice Learning Outcomes
+Gain experience in criminal justice environments through internships.
+Explore crime scene and law enforcement procedures.
+Become familiar with various crime patterns and responses to criminal behavior.
+Examine core concepts that drive criminal justice and criminal law.
+Hone the analytical, research, and problem-solving skills essential for the field.
+Learn about the practical side of transitioning from student to professional.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+What Can You Do with a Bachelor’s Degree in Criminal Justice?
+Correctional officer
+$47,920*
+Attorney
+$127,990*
+Probation/parole officer
+$60,250*
+*Salary data from the U.S. Bureau of Labor Statistics (BLS) as of May 2021
+End Content
+End Dynamic Text
+Dynamic Blockquote
+The Senior Seminar trip to Washington, D.C., was an amazing experience that you cannot get at any other institution.
+Kyle James Gilbert
+Criminal Justice BA, 2019
+End Dynamic Blockquote
+Dynamic Media
+Media
+Image
+End Image
+Body
+text
+end text
+End Body
+End Media
+End Dynamic Media
+Dynamic Text
+Content
+Student Spotlight: Natalia Gonzalez, Biology and Criminal Justice ʼ27
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Criminal Justice Professor Rick Hubbard’s Article Published by the FBI
+Hubbard teaches courses such as Criminal Justice Ethics, Criminal Procedure, and Introduction to Criminal Justice, alongside specialized topics including undercover operations and federal crimes. His scholarship examines complex issues in sentencing, search and seizure, and juvenile justice, with publications in outlets like ACJS Today and Critical Issues in Justice and Politics. Beyond the classroom, he is an engaged campus leader, serving as co-advisor to the Criminal Justice Club, faculty advisor to the Student Senate, and a faculty advisor to the men’s soccer program.
+His most recent article, “Police Use of Pole Cameras and the Fourth Amendment,” has been published on the FBI’s Law Enforcement Bulletin website.
+End Content
+Footer
+Read the Article
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Why Choose NEC?
+New England College (NEC) is a private, nonprofit college founded in 1946 to serve the needs of servicepeople attending college on the GI Bill after World War II and is accredited by the New England Commission of Higher Education. Today, NEC is an innovative, military-friendly institution and one of the
+top five liberal arts colleges in New Hampshire
+.
+NEC offers 60 associate and bachelor’s degrees, as well as more than 20 master’s degrees and two doctoral degree programs, all delivered by dedicated faculty focused on giving students opportunities to live what they learn. With access to many clubs, outdoor activities, natural areas, internships, and professor-led trips, NEC students have many ways to meet new people and try new things.
+At NEC, the world is your classroom.
+End Content
+Footer
+Find Out More
+End Footer
+End Dynamic Text
+Dynamic Text
+Content
+Recognition and Rankings
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in the state, as acknowledged by
+US News & World Report
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in New Hampshire
+New England College in New Hampshire has earned recognition as a leading college in NH, as acknowledged by
+EduRank
+, a credible source for evaluating higher education programs.
+NEC Ranked Top College in New Hampshire
+New England College in New Hampshire has earned recognition as one of the best ten colleges in NH, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+NEC Ranked Leading College in the Northeast
+New England College in New Hampshire has earned recognition as one of the best colleges in the Northeast, as acknowledged by
+Research.com
+, a credible source for evaluating higher education programs.
+End Content
+End Dynamic Text
+Dynamic Download Course
+Title
+Degree Requirements
+End Title
+Download Course Requirements
+Criminal Justice, BA
+Location(s):
+Henniker Campus
+Requirements
+(48 credits)
+Students must complete each of the listed Core Courses and two of the electives described below. Students must pass Introduction to Criminal Justice with a grade of C‐ or higher in order to be eligible to take courses above the 1000 level. A student may not earn more than two grades below a C‐ within the core requirements for the major.
+Criminal Justice Core Courses
+(40 credits)
+CJ 1110 - Introduction to Criminal Justice
+Close
+CJ 1130 - Criminology
+Close
+CJ 2010 - Corrections
+Close
+CJ 2130 - Criminal Procedure
+Close
+PS 2310 - Statistics for the Social Sciences
+Close
+CJ 2320 (PA 2320) - Criminal Justice Ethics
+Close
+CJ 3140 - Criminal Law
+Close
+CJ 3210 - Police in Society
+Close
+CJ 4010 - Senior Seminar: Career Preparation and Development
+Close
+CJ 4020 - Senior Seminar: Research Component
+Close
+Criminal Justice Electives
+(8 credits)
+Students may choose any two electives from the following list:
+CJ 1210 (HSS 1210) - Critical Infrastructure Protection
+Close
+CJ 1220 - Writing for the CJ Profession
+Close
+CJ 1230 (HSS 1230) - Introduction to Homeland Security
+Close
+CJ 2110 - Criminal Justice Administration
+Close
+CJ 2120 - Gangs in America
+Close
+CJ 2220 (HSS 2220) - Women and Terrorism
+Close
+CJ 2240 (HSS 2240) - Emergency Management
+Close
+CJ 2250 - Drugs and the Criminal Justice System
+Close
+CJ 2460 - Juvenile Justice
+Close
+CJ 2510 (HSS 2510) - Security Management
+Close
+CJ 2550 - Foundations of Law
+Close
+CJ 2950 - Seminar in Criminal Justice
+Close
+CJ 3040 (HSS 3040) - Human Trafficking
+Close
+CJ 3150 - Victimology
+Close
+CJ 3170 (PS 3170) - Forensic Psychology
+Close
+CJ 3180 - Criminal Investigations
+Close
+PO 3240 (HSS 3240) - Regional Politics and Terrorism
+Close
+CJ 3260 - Organized Crime
+Close
+CJ 3520 (HSS 3520) - Emergency Management Law
+Close
+CJ 3910 (HSEP 3910) (PO 3910) - Terrorism
+Close
+CJ 3990 - Topics in Criminal Justice
+Close
+PO 4310 (CJ 4310) - Constitutional Law
+Close
+CJ 4910 - Internship
+Close
+Liberal Arts & Sciences Core Curriculum, Bachelor's Degree
+LAS 1000 - First-Year Seminar
+Close
+WR 1010 - Composition
+or approved LAS Writing course.
+WR 1010 - Composition
+Close
+MT 1100 - Quantitative Reasoning
+(MT courses numbered higher than 1100 are acceptable)
+MT 1100 - Quantitative Reasoning
+Close
+LAS 1 (LAS 1110) - The Natural Environment - Understanding Our Place in the Natural World
+Close
+LAS 2 (LAS 1120) - The Civic Environment - Democratic Values
+Close
+LAS 3 (LAS 2110) - Creative Arts
+Close
+LAS 4 (LAS 2120) - Social Sciences
+Close
+LAS 5 (LAS 2130) - Natural and Biological Sciences
+Close
+LAS 6 (LAS 2140) - Humanities
+Close
+LAS 7 (LAS 3110) - Global Perspectives
+Close
+LAS Elective
+Credits: 4 (One additional course that meets any LAS requirement or combination of two 2-credit approved electives.)
+Electives
+Select additional electives to reach 120 credits for a Bachelor's degree.
+Close
+Dynamic Accordion
+Title
+Faculty
+End Title
+List
+Title
+Frank Jones
+End Title
+Content
+Associate Professor of the Practice, Criminal Justice
+Office: Spaulding 108, Henniker Campus
+Phone:
+603.428.2395
+Email:
+fjones@nec.edu
+Expertise, Awards, and Achievements
+Expertise:
+Community policing and problem solving
+Law enforcement hiring processes
+Law enforcement professional development
+Use of force and tactics
+Organizational management and design
+Awards:
+NEC ONESHIP Award, 2020
+NEC Adjunct Professor of the Year, 2015
+NEC KGA Collegium Professor of the Year, 2009
+NEC Advisor of the Year (Criminal Justice Club), 2005–2006
+Member, Board of Directors for Concord Regional Crimeline
+Educational Background
+Command Training Institute, Session 243, Babson College
+New Hampshire Police Standards and Training Academy
+MA in Criminal Justice, University of Massachusetts Lowell
+BA in Sociology, Nathaniel Hawthorne College
+Research Interests
+Mass incarceration of offenders
+Community corrections
+Police and community relations
+Bio
+Frank Jones joined NEC in 2005, following a long and successful career in law enforcement for the State of New Hampshire. During his career as a law enforcement officer, Frank served as a supervisor, detective, and chief of police. He also served as an instructor and staff officer for the New Hampshire Police Academy. He continues to serve in a law enforcement capacity on a part-time basis in the Lakes Region of New Hampshire. Frank has accumulated thousands of hours of in-service training and certifications in areas that include drug investigations, outlaw motorcycle gang investigations, sex assault crimes, evidence identification, collection and preservation, and more. He is a past president of the Hillsborough County Law Enforcement Association. Frank served two five-year terms on the New Hampshire Juvenile Parole Board following the recruitment and selection process by two different New Hampshire governors and members of the Executive Council.
+First teaching as an adjunct professor at NEC, Frank was appointed as a full-time faculty member in 2019 for the Criminal Justice Department. Frank teaches Introduction to Criminal Justice, Police in Society, and the capstone Senior Seminar course, and he coordinates off-campus travel to the greater Washington, DC, area for criminal justice students and faculty. He has worked with his criminal justice colleagues to design an associate degree program and to help develop curriculum to keep the Criminal Justice program contemporaneous. He has worked to develop partnerships with several different law enforcement agencies at the Federal, State, County and local levels that has helped alumni from NEC get their careers started. He also serves as a co-advisor to the NEC Criminal Justice Club and the Alpha Phi Sigma National Honor Society for Criminal Justice, a member of the NEC Judicial Board (Appeals), and as an advisor to many students. He is the current Vice-Chair to the NEC Academic Standards Committee. Frank has also served as a Faculty Mentor and has participated in many different community-based functions at the college and in the Henniker area.
+Frank has produced written articles for
+POLICEONE
+, focusing on the advantages of college-educated law enforcement personnel. He has been successful with the review and commentary of textbooks for publishers such as Oxford University Press and Cengage/Pearson. He enjoys doing research on a variety of topics connected to the criminal justice field.
+Outside of these professional engagements, Frank enjoys spending time with his family, reading, hiking, camping in the North Woods, and being with his dog. He resides in Bow, New Hampshire.
+End Content
+Title
+Richard Hubbard
+End Title
+Content
+Associate Professor, Criminal Justice
+Office: Spaulding 105A, Henniker Campus
+Phone:
+603.428.2451
+Email:
+rhubbard@nec.edu
+Recent Press
+“Juvenile Life Without Parole—Where Are We Now?” in
+ACJS Today
+, Academy of Criminal Justice Sciences, November 2019
+“The Search and Seizure Implications for Motor Vehicle Stops Due to the Decriminalization of Marijuana” in
+Critical Issues in Justice and Politics
+, March 2019
+“Criminal History That Repeats…and Punishes…Severely: How Career Drug Offenders Relive Their Past Under the Federal Sentencing Guidelines” in
+Critical Issues in Justice and Politics
+, June 2009
+Educational Background
+JD, Antonin Scalia School of Law, George Mason University
+BA, Plymouth State University
+Bio
+Rick Hubbard regularly teaches Criminal Justice Ethics, Criminal Procedure, and Introduction to Criminal Justice. Other courses have included Undercover Operations and Use of Informants; Federal Crimes and Procedure; Judicial Processes; and Gender, Race, and Crime. He has been a member of the New Hampshire Bar for 35 years. His practice included a concentration in federal criminal defense. His professional career includes employment with the Legal Counsel Office of the Federal Bureau of Investigation, FBI Headquarters, Washington, D.C. At NEC, he serves as a co-advisor to the Criminal Justice Club and is the faculty advisor to the NEC Student Senate. In addition, he is on the NEC Men’s Soccer coaching staff as faculty advisor.
+End Content
+End List
+End Dynamic Accordion
+Dynamic Text
+Content
+Frequently Asked Questions
+How long does it take to complete the Bachelor’s Degree in Criminal Justice program?
+NEC’s bachelor’s degree in Criminal Justice typically takes four years to complete.
+How is NEC’s Bachelor’s Degree in Criminal Justice program structured?
+The bachelor’s degree in Criminal Justice program at NEC is an on-campus program designed to be completed in four years. The program consists of 120 credits, as follows:
+40 credits: Criminal Justice Core Courses
+8 credits: Criminal Justice Electives
+42 credits: Liberal Arts & Sciences Core Curriculum
+30 credits: General Electives
+What are the benefits of a Criminal Justice BA program?
+Earning a Criminal Justice BA degree prepares you to pursue a career in a field that carries an impact on society. Its broad scope can also make it possible to focus on a specific aspect of criminal justice that’s most relevant to your interests, such as law enforcement or criminal law.
+How do I enroll in NEC’s Bachelor’s Degree in Criminal Justice program?
+Prospective students can enroll in NEC’s Criminal Justice BA program by visiting the NEC website and submitting an application. NEC does not charge an application fee and does not require the submission of test scores.
+End Content
+End Dynamic Text
+Dynamic Text
+Content
+Start Your Application
+Criminal justice is a field of several moving parts. NEC’s bachelor’s degree in Criminal Justice can not only help you determine which part may be best for you but also prepare you to excel in whatever aspect of the field you choose. Learn how we can get you ready to make a difference in society.
+End Content
+Footer
+Apply Now
+End Footer
+End Dynamic Text
+End Inner
+End Box
+end container
+End Container
+End Component: Dinamic Section

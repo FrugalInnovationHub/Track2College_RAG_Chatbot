@@ -1,0 +1,93 @@
+Undergraduate Admissions
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+No matter who you are, you’ll find a home at Adams State University
+.tb-text-block (end)
+.tb-text-block-wrap (end)
+.tb-text-blocks
+.jumbotron-outer (end)
+#element_1516325686605a14caa36fc (end)
+#section_870914603605a14d849499 (end)
+Apply
+#block_1618603355605a12651f2b5 (end)
+.col-sm-3 (end)
+Contact Us
+#block_423230993605a1276d8d0b (end)
+.col-sm-3 (end)
+Request Info
+#block_1857506809605a128bd0f1a (end)
+.col-sm-3 (end)
+Visit
+#block_445868891605a129b565e0 (end)
+.col-sm-3 (end)
+.row (end)
+#element_782296047605a12386548e (end)
+#section_563053853605a11ab91490 (end)
+.widget-area (end)
+#block_585902341605a18bf52eab (end)
+.col-sm-12 (end)
+.row (end)
+#element_2078906538605a186e0b759 (end)
+Superior Academics
+Adams State offers over 20 academic programs with more than 60 emphasis areas as well as a variety of pre-professional programs.
+Outstanding Faculty
+At Adams State, small classes are the norm with two-thirds of all classes having 20 or fewer students. We pride ourselves on superior instruction with professors that go out of their way to ensure your success.
+Great Value
+Adams State is proud to offer one of the lowest tuition rates in Colorado among four-year colleges. In addition, financial aid and scholarship opportunities make us a great value.
+#block_235515569605a13e74e83e (end)
+.col-md-8 (end)
+.widget-area (end)
+#block_1085433130605a13ca8b552 (end)
+.col-md-4 (end)
+.row (end)
+#element_1399237420605a1371b71a4 (end)
+#section_1802048045605a11626abc6 (end)
+16:1
+.tb-milestone (end)
+#block_1034821734605a1a6a00bf9 (end)
+Average student-faculty ratio
+#block_1921219351605a1b4538dd4 (end)
+.col-sm-020 (end)
+41
+%
+.tb-milestone (end)
+#block_402099258605a1a72922be (end)
+First in their family to attend college
+#block_827064986605a1dba6b912 (end)
+.col-sm-020 (end)
+<i class="fas fa-graduation-cap" style="width: 75px"></i>
+.tb-icon-box (end)
+#block_136004157605a1ade0bbb0 (end)
+Undergraduates 1,737
+Graduates 1,303
+#block_440958340605a1b98be844 (end)
+.col-sm-020 (end)
+35
+%
+.tb-milestone (end)
+#block_1420296497605a1a76f3585 (end)
+Hispanic Students
+#block_1395239529605a1ecf577fd (end)
+.col-sm-020 (end)
+52
+%
+.tb-milestone (end)
+#block_1986045622605a1a7c9f0cd (end)
+Students of Color
+#block_1315449171605a1deece61e (end)
+.col-sm-020 (end)
+.row (end)
+#element_2034369310605a1a48259af (end)
+#section_85227343605a1a433cd82 (end)
+Value and Affordability
+#block_1443336792605a20799d46f (end)
+.col-md-4 (end)
+Virtual Tour of Adams State
+#block_277186074605a215323442 (end)
+.col-md-4 (end)
+Local Region and Outdoor Adventure
+#block_1305833670605a212094a87 (end)
+.col-md-4 (end)
+.row (end)
+#element_1298834579605a2069e3e7b (end)
+#section_1823394283605a2065ce467 (end)

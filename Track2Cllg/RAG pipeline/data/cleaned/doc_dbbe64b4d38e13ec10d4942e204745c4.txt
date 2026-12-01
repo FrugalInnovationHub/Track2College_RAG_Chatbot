@@ -1,0 +1,146 @@
+Bachelor of Science in Computer Science
+Computer Science (B.S.C.S.)
+College of Sciences
+Department of Computer Science
+Request Info
+Apply
+Degree Level
+Undergraduate
+Degree Type
+Bachelor's
+Delivery Modes
+Online
+On-Campus
+About this Program
+Old Dominion University offers a Bachelor of Science degree in Computer Science that can prepare you to thrive in software development, computer science, and other related professions or graduate programs. Gain exposure to the basis of computer science in mathematics, logic, and engineering, as well as the experimental and design aspects of the computer science discipline. Explore more specialized topics such as network and database administration, information security analysis, and more. BSCS program graduates are equipped to apply their knowledge to related computing domains and ready to meet new technical challenges in the field.
+FORM: HEAD SECTION
+THIS SCRIPT NEEDS TO BE LOADED FIRST BEFORE wforms.js
+FORM: BODY SECTION
+Request for Information
+Earn your degree online with ODUGlobal
+Program Highlights
+Students acquire a strong foundation in computer science for careers in the professional workforce, academic research, and entrepreneurship. Courses are provided in both live (face to face) and online formats, providing flexibility and exposure to modern communication and collaborative environments.
+ODU Computer Science majors are the problem solvers of the future. Leveraging a unique academic computational infrastructure, students learn emerging software development approaches through theory-centric and application-centric coursework. The capstone course sequence is mentored by multi-disciplinary groups of faculty and industry experts. Accelerated linked programs (BS to MS) and undergraduate research are popular paths, with multiple scholarships aimed at diverse populations. The educational focal points are community, communication, career, and student success.
+Featured Courses
+Full Course Catalog
+CS 418
+View full course description for
+Web Programming
+Laboratory work required. Overview of Internet and World Wide Web; web servers and security, HTTP protocol; web…
+CS 418
+Web Programming
+Laboratory work required. Overview of Internet and World Wide Web; web servers and security, HTTP protocol; web application and design; server side scripts and database integration, and programming for the Web. Prerequisites: A grade of C or better in CS 312 and CS 330.
+CS 432
+View full course description for
+Web Science
+Provides an overview of the World Wide Web and associated decentralized information structures, focusing mainly on the…
+CS 432
+Web Science
+Provides an overview of the World Wide Web and associated decentralized information structures, focusing mainly on the computing aspects of the Web: how it works, how it is used, and how it can be analyzed. Students will examine a number of topics including: web architecture, web characterization and analysis, web archiving, Web 2.0, social networks, collective intelligence, search engines, web mining, information diffusion on the web, and the Semantic Web. Prerequisites: A grade of C or better in any one of: CS 250, CS 251, CS 253, CS 260, CS 261, CS 263, or DASC 255.
+CS 480
+View full course description for
+Introduction to Artificial Intelligence
+Laboratory work required. Introduction to concepts, principles, challenges, and research in major areas of AI. Areas of…
+CS 480
+Introduction to Artificial Intelligence
+Laboratory work required. Introduction to concepts, principles, challenges, and research in major areas of AI. Areas of discussion include: natural language and vision processing, machine learning, machine logic and reasoning, robotics, expert and mundane systems. Prerequisites: A grade of C or better in any one of: CS 250, CS 251, CS 253, CS 260, CS 261, CS 263, or DASC 255.
+Full Course Catalog
+Requirements
+What are the requirements to apply for Bachelor of Science in Computer Science at ODU?
+Students entering the Bachelor of Science program in Bachelor of Science in Computer Science should meet the minimum university requirements for
+Undergraduate Admission
+.
+More Program and Degree Requirements
+Transfer
+At ODU, we understand that as a transfer student you have unique needs that require a wide array of campus resources. The Center for Advising Administration and Academic Partnerships aims to create a transfer inclusive culture that supports the successful...
+Transfer Info
+Careers
+Check out these ideas from
+ODU's Center for Career & Leadership Development
+and the
+Occupational Information Network (O*NET)
+. A median salary is a midpoint of what people typically earn—half of those surveyed earned above the median salary, and half earned below.
+Computer Programmers
+Create, modify, and test the code, forms, and script that allow computer applications to run. Work from specifications drawn up by software developers or other individuals. May assist software developers by analyzing user needs and designing software solutions. May develop and write computer programs to store, locate, and retrieve specific documents, data, and information.
+$87,530
+Median Salary
+Web Administrators
+Manage web environment design, deployment, development and maintenance activities. Perform testing and quality assurance of web sites and web applications.
+$91,080
+Median Salary
+Software Developers, Applications
+Develop, create, and modify general computer applications software or specialized utility programs. Analyze user needs and develop software solutions. Design software or customize software for client use with the aim of optimizing operational efficiency. May analyze and design databases within an application area, working individually or coordinating database development as part of a team. May supervise computer programmers.
+$106,710
+Median Salary
+Network and Computer Systems Administrators
+Install, configure, and support an organization's local area network (LAN), wide area network (WAN), and Internet systems or a segment of a network system. Monitor network to ensure network availability to all system users and may perform necessary maintenance to support network availability. May monitor and test Web site performance to ensure Web sites operate correctly and without interruption. May assist in network modeling, analysis, planning, and coordination between network and data communications hardware and software. May supervise computer user support specialists and computer network support specialists. May administer network security measures.
+$86,340
+Median Salary
+Alumni Careers
+Google
+IBM
+Facebook
+Amazon
+ADP
+Newport News Shipbuilding
+Cost
+Cost Estimator
+Tuition is charged per credit hour. Amounts shown are tuition only and do not include mandatory fees, technology-delivered course fees, course-specific fees, books, housing, meal plans, or other costs. Campus-based students may take technology-delivered or online courses. Tuition is based on student classification. Fees for technology-delivered courses and other costs are listed on the
+ODU tuition and fees page
+.
+Active Duty Military Rate
+$250
+/ Cost Per-Credit
+Virginia Resident
+$281
+/ Cost Per-Credit
+Technology Delivered Courses Outside Virginia and/or the United States
+$453
+/ Cost Per-Credit
+Non-Resident
+$972
+/ Cost Per-Credit
+Ways to Save
+Here are a few ways for you to save on the cost of attending ODU.
+For more information visit University Student Financial Aid
+.
+Financial Aid
+M-MARC U*STAR, paid undergraduate research positions, employment as part of our systems administration staff, professional paid internships
+Take the
+Next Step
+Start Application
+Request Info
+Visit Campus
+Life at ODU
+Contact
+Soad Ibrahim
+Chief Departmental Advisor
+sfibrahi@odu.edu
+2115C MONARCH HALL
+NORFOLK,
+ NORFOLK, VA 23529
+Contact
+Undergraduate Admissions
+757-683-3685
+office
+757-683-3255
+fax
+admissions@odu.edu
+1004 Rollins Hall
+Norfolk, VA
+23529
+Contact
+International Admissions
+757-683-3701
+office
+757-683-3651
+fax
+intladm@odu.edu
+2006 Dragas Hall
+Norfolk, VA
+23529
+Related Programs
+Computer Science (B.S.C.S. & M.S.)
+Computer Engineering (B.S.COM.E.)
+Computer Science (Minor)
+Web Programming (Minor)

@@ -1,0 +1,10 @@
+.entry-header
+Office of Financial Services
+The Office of Financial Services is located in the Hauge Administration Building. To better serve our students and staff, we provide a one-stop shop for all financial needs, assisting in streamlining processes, improving communication, and reducing barriers to collaboration.
+Students
+Are you a PLU student? Find help with our Student Financial Services.
+Go Now
+Faculty and Staff
+Are you a PLU employee? Find help with our Faculty/Staff Financial Services.
+Go Now
+.entry-content

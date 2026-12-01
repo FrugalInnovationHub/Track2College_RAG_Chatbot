@@ -1,0 +1,105 @@
+*** MASTHEAD START ****
+This website uses features that are not well-supported by your browser. Please consider upgrading to a browser and version that fully supports
+CSS Grid
+and the
+CSS Flexible Box Layout Module
+.
+
+Department of Mathematics
+For search bar and, in future, YouTube channel.
+<form method="post" action="https://math.dartmouth.edu/cgi-bin/htsearch"> 
+ <input type="hidden" name="method" value="All">
+ <input type="hidden" name="format" value="long">
+ <input type="hidden" name="sort" value="score">
+ <input type="hidden" name="config" value="htdig">
+ <input type="hidden" name="restrict" value="">
+ <input type="hidden" name="exclude" value="">
+ <input class="search" type="text" placeholder="Search..." name="words" value="">
+ <button type="submit"><i class="fas fa-search"></i></button>
+ </form>
+new search
+end mastlinks
+Menu
+end masthead
+************* MAIN NAVIGATION ***********
+script src='/include/jquery-3.3.1.min.js'></script
+*****************END MAIN NAV**************
+Comment out this block when empty
+Department Announcements
+We are currently accepting
+grader applications
+for winter!
+Welcome to Dartmouth Mathematics
+View Course Information
+The Majors in Mathematics and Mathematical Data Science
+Diversity, Equity, & Inclusion
+The Jack Byrne Scholars Program
+Open Faculty and Postdoctoral Positions
+View Recent Publications
+Faculty News
+Professor Pomerance Quoted in Scientific American Riemann Hypothesis Article
+Professor Emeritus
+Carl Pomerance
+is quoted in the November 24, 2026 Scientific American article
+What does the Riemann hypothesis proof mean for encryption?
+Outreach
+Math Department and AWM Essay Contests
+For the twelfth year in a row our department is pleased to sponsor the Essay Contest
+Biographies of Contemporary Women in Mathematics
+, modeled on the
+national AWM Essay Contest
+and open to
+all
+middle and high school students in the Upper Valley and to
+all
+Dartmouth undergraduates. (Click/tap image for larger version.)
+Undergraduate News
+Ben Singer ’27 receives Byrne Prize in Mathematics
+We are pleased to announce that the
+John J. Byrne Jr. Prize in Mathematics
+has been awarded to
+Ben Singer ’27
+! This prize was established in 2019 and is awarded to the top Dartmouth graduating mathematics major interested in continuing mathematics at the graduate level.
+More news
+Recent Publications
+Zeta functions of $K3$ categories over finite fields
+Asher Auel, Jack Petok
+Research in Number Theory
+Fredholm $\Delta$-filtrations of Fredholm groups
+Ahmad Reza Haj Saeedi Sadegh, Jody Trout
+Topology and its Applications
+On the non-abelian Hodge locus I
+Philip Engel, Salim Tayou
+Selecta Mathematica
+More publications
+Upcoming Events:
+Thursday, February 11
+3:15 p.m.
+Math Colloquium
+Wednesday, February 17
+7 p.m.
+⋆ Kemeny Lecture ⋆
+TBD
+Thursday, February 18
+3:15 p.m.
+Math Colloquium
+Weekly Calendar
+|
+Subscribe
+|
+Edit
+Subscribe to Math events in your calendar:
+https://math.dartmouth.edu/dartmath.ics
+webcal://math.dartmouth.edu/dartmath.ics
+Powered by
+GNU
+/
+Linux
+Department of Mathematics
+29 N. Main Street
+6188 Kemeny Hall
+Hanover NH 03755-3551
+Dartmouth Campus Map
+603.646.2415
+deptaa@math.dartmouth.edu
+end homepage-wrapper

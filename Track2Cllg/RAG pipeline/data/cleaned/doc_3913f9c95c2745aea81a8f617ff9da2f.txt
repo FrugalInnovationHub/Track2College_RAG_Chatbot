@@ -1,0 +1,215 @@
+Skip to Acquia Web Governance PageAssist
+latest jQuery direct from google's CDN Keep // for secure https links
+<script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+MOBILE SPECIFIC METAS =================================
+Custom mobile header theme color
+FONTS =================================================
+<link href="//fonts.googleapis.com/css?family=Nunito:400,400i,700,700i,900" rel="stylesheet"/>
+Font Awesome 5
+<link crossorigin="anonymous" href="//use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-DNOHZ68U8hZfKXOrtjWvjxusGo9WQnrNx2sqG0tfsghAvtVlRW3tvkXWZh58N9jp" rel="stylesheet"/>
+CSS ===================================================
+FAVICON ================================================
+latest jQuery direct from google's CDN Keep // for secure https links
+ICO BAR Include Here
+Ico Bar
+APPLY
+Undergraduate
+Online Degree
+Graduate
+GIVE
+VISIT
+end Ico Bar
+end navMenuContainer
+Academics Hero
+BS
+Major
+Cybersecurity
+Gain the technical expertise needed to protect sensitive data and systems.
+Apply
+Request Information
+End Academics Hero
+Home
+Academics
+Degree Programs
+Cybersecurity
+<div id="contentFullscreen">
+Intro Content
+The Bachelor of Science (BS) in Cybersecurity degree program at Geneva College teaches you vital  skills such as programming, ethical hacking, and data management to succeed in the digital world. Through immersive, hands-on classes rooted in biblical principles, each guided by seasoned cybersecurity experts, you graduate prepared to make a meaningful impact in any organization.
+Geneva’s Bachelor’s in Cybersecurity prepares you to launch a rewarding career and foster a secure digital environment.
+Program Facts
+Become a Trusted Professional
+Apply forensic methods to recover data and investigate hacking and intrusions
+Theory Into Practice
+Use what you learn in the classroom in labs and hands-on applications
+Learn from Professionals
+Courses led by professors with extensive global experience in the cybersecurity field
+flexrow
+End Program Facts
+Key Courses Quad
+Key Courses
+Faithful Hacking
+Prepare for system reconnaissance, scanning, and exploitation as you investigate viruses, attacks, defenses, ethical processes, cryptographic methods, and more
+Cybersecurity
+Learn about cryptography, penetration testing, intrusion detection, system hardening, and security plan development
+Computer Forensics
+Apply forensic methods to analyze various operating systems, memory systems, smartphone devices, and the reverse-engineering of malware
+Intrusion Detection & Protection
+Practice the methods by which security professionals detect and respond to isolated or persistent threats
+View Example Course Map
+End Key Courses
+Key Faculty
+Experienced & Accomplished Faculty
+end faculty region
+Gordon Richards
+Professor of Computer Science and Director, Master in Cybersecurity Program
+Scott Madeira
+Associate Professor of Computer Science and Chair, Department of Computer Science and Cybersecurity
+Tom Sands
+Associate Professor of Computer Science
+‹
+›
+end carousel
+Tabbed Region
+Cybersecurity Program Overview
+The Cybersecurity program readies you to step into the dynamic, rewarding domain of digital defense through immersive experiences. Your courses span exciting topics such as cyber law, forensics, intrusion detection, disaster recovery, and project management.
+Each practical lab, theoretical exploration, and project ensures you become an ethically conscious cybersecurity expert equipped to safeguard sensitive information across a spectrum of environments.
+The Bachelor of Science in Cybersecurity program at Geneva College prepares you for a dynamic career in a rapidly expanding industry. Start your technology journey by applying today!
+Program-Level Learning Outcome:
+Upon completion of the program, graduates will demonstrate proficiency in the following skills:
+Faith Integration
+–
+graduates are able to identify ethical issues related to cybersecurity and articulate a Christian response to those issues
+Domain Application
+– graduates are able to carry out problem analysis, synthesis, and evaluation utilizing the appropriate techniques and principles to develop cybersecurity-related solutions
+General Domain Knowledge
+– graduates demonstrate the conceptual knowledge of foundational areas of cybersecurity
+Focused Domain Knowledge
+– graduates demonstrate the ability to synthesize conceptual knowledge in critical aspects of cybersecurity
+end Tabbed Region
+Career Outcomes
+Cybersecurity majors acquire essential skills that protect the precious data of computer networks and systems. With more companies relying on technology to store data amidst the rise of cybercrime, the value of a cybersecurity degree increases.
+According to the U.S. Bureau of Labor Statistics, information security analysts earn a median annual wage of $102,600—more than twice that of all U.S. workers.
+35%
+The U.S. Bureau of Labor Statistics projects the need for information security analytics to grow by 35% into 2031.
+Learn More
+Experience
+Geneva cybersecurity professor Dr. Paul Poteete has worked in executive leadership roles in financial, military, retail, and technology organizations, and taught in six universities and colleges.
+Learn More
+19,500
+About 19,500 job openings are projected each year by the Bureau of Labor Statistics
+"One of the advantages of students at Geneva, is that they are coming from an organization that believes in absolute right and wrong. Information security is a great place to be from a job opportunity perspective, and individuals with ethics based on solid moral values make a great staff.”
+- Paul Poteete, Cybersecurity Professor
+Prepare for Cybersecurity Careers
+With a cybersecurity bachelor’s degree, you have the freedom to pursue endless careers across the private and public sectors of our economy, with many employed in the following professions:
+Cryptographer
+Cybercrime Investigator
+Cybersecurity Manager
+Digital Forensics Analyst
+Federal Government Cybersecurity Specialist
+Healthcare Cybersecurity Specialist
+Information Security Analyst
+Network Security Engineer
+Vulnerability Tester
+Further Your Impact...
+Work with healthcare companies and hospitals to protect people’s information
+Help government agencies like the FBI, Department of Defense, or Homeland Security
+Become a leader in the study of cryptography
+Your BS in Cybersecurity provides an excellent foundation for graduate study. To best support you, Geneva College offers a direct pathway to earning your master’s through the
+MS in Cybersecurity program
+.
+Tell Me More
+Discover more about our
+Cybersecurity
+Complete the following information to connect with an admissions counselor.
+TUG RFI
+End TUG RFI
+Related Programs
+Featured Programs
+Related Programs
+Computer Science
+BS
+Major • Minor
+Computer Information Systems
+BS
+Major
+Computer Science / Cybersecurity 3+1
+BS
+Major
+end Related Programs
+Featured Stories
+Cybersecurity
+Featured Stories
+Geneva College’s Chris Treib Shares Cybersecurity Expertise at Cyburgh 2026
+As cybersecurity threats evolve with AI, Geneva’s Chris Treib shared why stronger human relationships may be one of the strongest defenses at Cyburgh 2026.
+Cedarville-Geneva Partnership Strengthens Cybersecurity, Health Education for Students
+Students and professionals pursuing a career in health care, higher education or cybersecurity now have a clearer path as the result of three new agreements between Cedarville University and Geneva College.
+Guardians of the Digital Frontier
+In an era dominated by technology, the demand for cybersecurity professionals has increased significantly. Read here to learn about the M.S. in Cybersecurity program at Geneva!
+The Value of Christian Principles in Cybersecurity Education
+Paul Poteete, PhD, professor at Geneva College and prominent scholar of Cybersecurity, writes on the value of Christian principles in cybersecurity education.
+Cyber-Stewardship
+Dr. Paul Poteete is putting a new spin on hacking. Read about Dr. Poteete's research and how he is bringing that into the Cybersecurity program at Geneva.
+Geneva College Hosts STEM Symposium for Undergraduate Research
+Geneva College hosts the STEM Symposium for Undergraduate Research from 6:30-8 p.m. on Wednesday, April 6, 2022, in Old Main. Chemistry Professor John Stahl, PhD, will speak on “Lessons Learned in Research: Observations from Conducting Chemistry Research for over 40 Years,” followed by a student poster session.
+‹
+›
+end carousel
+end Stories
+Take the next step...
+There is a place for you at Geneva College.
+Apply Today
+end div pageContent
+end pageContentFull
+End div contentContainer
+end contentSpace div
+Footer Include Here
+Contact Us
+Campus Map
+end footer left
+General Information
+Foundational Concepts
+Nondiscrimination Policy
+Title IX
+Employment
+Attribution
+Offices & Departments
+Registrar
+Student Accounts
+Admissions
+Crossroads
+Academic Programs
+Student Resources
+McCartney Library
+Campus Bookstore
+Academic Policies
+Online Course Login
+myGeneva Student Portal
+<div class="footerGroup">
+<div class="toggleHead hidToggle">ALUMNI &amp; FRIENDS</div>
+<ul class="hidFootLinks">
+<li><a href="/alumni/index">Alumni Relations</a></li>
+<li><a href="/alumni/online-services/class-notes/">Alumni Class Notes</a></li>
+<li><a href="/alumni/events/index">Alumni Events</a></li>
+<li><a href="/give/index">Give</a></li>
+</ul>
+</div>
+end footerRight
+end row
+end footer container
+end footer gradient
+© Geneva College | All rights reserved
+RESPONSIVE MENU ==============================================
+Hidden Modal Search
+<a href="#modalsearch">Search Geneva.edu</a>
+Hit enter to search or ESC to close
+end Hidden Modal Search
+ADDITIONAL STYLES AND SCRIPTS ==========================
+standard scripts include
+START OPEN GRAPH TAGS
+END OPEN GRAPH TAGS
+end .bg-blur wrap
+Offcanvas Menu Include Here
+include External Jquery last
+Final JS files Include Here
+PageAssist
+Discover your personalization options

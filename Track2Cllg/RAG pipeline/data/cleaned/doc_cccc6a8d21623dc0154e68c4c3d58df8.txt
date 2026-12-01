@@ -1,0 +1,5 @@
+f--field f--image
+Charlotte Becket
+f--field f--cta-title
+Professor Becket's interests include kinetic sculptures and installations that create projected imagery produced through analogue methods.
+f--field f--description

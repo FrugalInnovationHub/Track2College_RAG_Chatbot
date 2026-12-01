@@ -1,0 +1,13 @@
+Mobile Dropdown Button
+Skip secondary navigation
+Admission
+Choosing a college is a big decision. How will you find the one that is right for you?
+As you explore your options, we invite you to discover why the University of Mount Saint Vincent is the ideal place to launch your dreams.
+The Mount is a vibrant community of students, advisors, professors, and administrators that is focused on ensuring your success. As a leading liberal arts institution in the Catholic tradition, we believe in the education of the whole person. Our superb faculty will challenge the way you think and they will help you to master your full potential as a creative, disciplined thinker and problem solver. A strong core curriculum, broad array of majors and minors, and robust selection of pre-professional programs have earned us national recognition for quality higher education.
+You’ll tap into your passions in the classroom, and also beyond it as a member of our clubs and organizations, over a dozen NCAA Division III varsity teams, intramural and club sports, student activities, student government, campus ministry, study abroad, and leadership development opportunities.
+Our 70-acre campus offers the best of both worlds: rolling hills, classic architecture, modern buildings, and spacious fields overlooking the Hudson River, with the greatest city in the world right in your backyard. Mount students take advantage of the finest internships, practicum placements, and social and cultural experiences that only New York City can offer.
+Virtual Tour
+Launch Experience
+Explore our viewbook to learn more about the Right Place on the River.
+SnapWidget
+University of Mount Saint Vincent JavaScript Conversion; Goal ID: 'admission-events'
