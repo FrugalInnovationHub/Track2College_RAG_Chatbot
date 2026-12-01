@@ -1,0 +1,17 @@
+requests
+beautifulsoup4
+lxml
+pdfminer.six
+reportlab
+openai>=1.0.0
+python-dotenv
+openpyxl
+pandas
+aiohttp
+certifi
+beautifulsoup4
+lxml
+pypdf
+playwright
+playwright-stealth
+yarl

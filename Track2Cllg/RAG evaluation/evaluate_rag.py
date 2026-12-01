@@ -1,8 +1,16 @@
 
 import os
+from pathlib import Path
 __import__('pysqlite3')
 import sys
 sys.modules['sqlite3'] = sys.modules.pop('pysqlite3')
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+RAG_PIPELINE_DIR = PROJECT_ROOT / "RAG pipeline"
+if str(RAG_PIPELINE_DIR) not in sys.path:
+    sys.path.insert(0, str(RAG_PIPELINE_DIR))
 
 import torch
 import warnings
@@ -186,8 +194,9 @@ def evaluate_pipeline():
     
     # Save results
     results_df = results.to_pandas()
-    results_df.to_csv("rag_evaluation_results.csv", index=False)
-    print("Results saved to rag_evaluation_results.csv")
+    results_path = Path(__file__).resolve().parent / "rag_evaluation_results.csv"
+    results_df.to_csv(results_path, index=False)
+    print(f"Results saved to {results_path}")
 
 if __name__ == "__main__":
     evaluate_pipeline()
@@ -485,8 +494,8 @@ if __name__ == "__main__":
 #             else:
 #                 print(f"{col}: ALL NaN VALUES")
 
-#     results_df.to_csv("rag_evaluation_results.csv", index=False)
-#     print("\nSaved results to rag_evaluation_results.csv")
+#     results_df.to_csv(Path(__file__).resolve().parent / "rag_evaluation_results.csv", index=False)
+#     print("\nSaved results to RAG evaluation/rag_evaluation_results.csv")
 
 # # =========================================================
 # # Entry point
