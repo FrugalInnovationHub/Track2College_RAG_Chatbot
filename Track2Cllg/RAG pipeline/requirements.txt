@@ -10,19 +10,18 @@ torch --index-url https://download.pytorch.org/whl/cpu
 sentence-transformers
 transformers
 
-# HTTP + async utils
-requests>=2.32.2
-aiohttp
-certifi
-yarl
-python-dotenv==1.0.1
-
 # Web scraping
 beautifulsoup4
 lxml
 pypdf
 playwright
 
+# HTTP + async utils
+requests>=2.32.2
+aiohttp
+certifi
+yarl
+python-dotenv==1.0.1
 # Chunking
 tiktoken
 
