@@ -1,5 +1,9 @@
+import logging
+
 import torch
 from transformers import AutoModelForCausalLM, AutoTokenizer, BitsAndBytesConfig
+
+logger = logging.getLogger(__name__)
  
 model_id = "mistralai/Mistral-7B-Instruct-v0.3"
 
@@ -10,14 +14,14 @@ bnb_config = BitsAndBytesConfig(
     bnb_4bit_compute_dtype=torch.float16
 )
 
-print("Loading tokenizer...")
+logger.info("Loading tokenizer")
 tokenizer = AutoTokenizer.from_pretrained(model_id, use_fast=True)
 
 # set pad token on tokenizer
 if tokenizer.pad_token is None:
     tokenizer.pad_token = tokenizer.eos_token
 
-print("Loading model...")
+logger.info("Loading model")
 model = AutoModelForCausalLM.from_pretrained(
     model_id,
     quantization_config=bnb_config,
@@ -34,4 +38,4 @@ model.config.pad_token_id = pad_id
 if hasattr(model, "generation_config") and model.generation_config is not None:
     model.generation_config.pad_token_id = pad_id
 
-print("Model loaded successfully!")
+logger.info("Model loaded successfully")

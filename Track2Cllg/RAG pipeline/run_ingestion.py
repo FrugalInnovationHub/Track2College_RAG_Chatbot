@@ -7,6 +7,7 @@ python "RAG pipeline/run_ingestion.py"
 """
 import sys
 import json
+import logging
 import os
 from pathlib import Path
 from dotenv import load_dotenv
@@ -22,42 +23,44 @@ from ingestion.clean import clean_new_docs
 from ingestion.chunk import chunk_new_docs
 from ingestion.embed import embed_new_chunks
 
+logger = logging.getLogger(__name__)
+
 def run_ingestion():
-    print("=== INGESTION START (skip scraping) ===")
+    logger.info("Ingestion started (skipping scraping)")
 
     raw_txt = list((PROJECT_DIR / "outputs_aiohttp").glob("*.txt"))
-    print(f"[info] Found {len(raw_txt)} .txt files in outputs_aiohttp/")
+    logger.info("Found %d text files in outputs_aiohttp", len(raw_txt))
     if not raw_txt:
-        print("[stop] No .txt files found in outputs_aiohttp/ — run scraper first")
+        logger.error("No text files found in outputs_aiohttp; run the scraper first")
         return
 
     # ── Step 1: Clean ──────────────────────────────────────────────
-    print("\n[Step 1] Cleaning docs...")
+    logger.info("Step 1: cleaning documents")
     clean_new_docs()
 
     cleaned_files = list((RAG_PIPELINE_DIR / "data" / "cleaned").glob("*.txt"))
-    print(f"[info] data/cleaned/ has {len(cleaned_files)} files")
+    logger.info("data/cleaned contains %d files", len(cleaned_files))
     if not cleaned_files:
-        print("[stop] No cleaned files produced — check clean.py logs above")
+        logger.error("No cleaned files produced")
         return
 
     # ── Step 2: Chunk ──────────────────────────────────────────────
-    print("\n[Step 2] Chunking docs...")
+    logger.info("Step 2: chunking documents")
     chunk_new_docs()
 
     chunk_file = RAG_PIPELINE_DIR / "chunk_metadata.json"
     if not chunk_file.exists():
-        print("[stop] chunk_metadata.json was not created")
+        logger.error("chunk_metadata.json was not created")
         return
 
     chunks = json.loads(chunk_file.read_text())
-    print(f"[info] chunk_metadata.json has {len(chunks)} chunks")
+    logger.info("chunk_metadata.json contains %d chunks", len(chunks))
     if not chunks:
-        print("[stop] chunk_metadata.json is empty — check chunk.py logs above")
+        logger.error("chunk_metadata.json is empty")
         return
 
     # ── Step 3: Embed ──────────────────────────────────────────────
-    print("\n[Step 3] Embedding and storing in Qdrant...")
+    logger.info("Step 3: embedding and storing in Qdrant")
     embed_new_chunks()
 
     # ── Final verify ───────────────────────────────────────────────
@@ -68,11 +71,12 @@ def run_ingestion():
             api_key=os.getenv("QDRANT_API_KEY") or None,
         )
         count = client.count(collection_name="track2college_docs", exact=True).count
-        print(f"\n[✓] Qdrant 'track2college_docs' → {count} documents stored")
+        logger.info("Qdrant collection track2college_docs contains %d documents", count)
     except Exception as e:
-        print(f"\n[warning] Could not verify Qdrant count: {e}")
+        logger.warning("Could not verify Qdrant count", exc_info=True)
 
-    print("\n=== INGESTION COMPLETE ===")
+    logger.info("Ingestion complete")
 
 if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     run_ingestion()

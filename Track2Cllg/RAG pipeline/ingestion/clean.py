@@ -2,9 +2,12 @@ import os
 import json
 import re
 import hashlib
+import logging
 import shutil
 import tempfile
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 DOCUMENT_FIELDS = ("institution_name", "state", "institution_type", "page_title", "content_category", "degree_level", "canonical_url", "source_url", "source_authority")
 
@@ -81,7 +84,7 @@ def clean_new_docs():
                         "final_url": item.get("final_url"),
                     }
         except (json.JSONDecodeError, KeyError) as e:
-            print(f"[warning] Could not fully parse {METADATA_FILE}: {e}")
+            logger.warning("Could not fully parse %s", METADATA_FILE, exc_info=True)
 
     # Load existing cleaned_metadata to update in-place
     cleaned_metadata = []
@@ -99,11 +102,11 @@ def clean_new_docs():
     skipped_count = 0
 
     if not RAW_DIR.exists():
-        print(f"[error] Raw directory not found: {RAW_DIR}")
+        logger.error("Raw directory not found: %s", RAW_DIR)
         return
 
     txt_files = sorted(RAW_DIR.glob("*.txt"))
-    print(f"[clean] Found {len(txt_files)} .txt files in {RAW_DIR}")
+    logger.info("Found %d text files in %s", len(txt_files), RAW_DIR)
 
     for file_path in txt_files:
         fname = file_path.name
@@ -150,11 +153,14 @@ def clean_new_docs():
 
     _atomic_json(CLEANED_METADATA_FILE, cleaned_metadata)
 
-    print(
-        f"[clean] Done — {new_items_count} new, {updated_items_count} updated, "
-        f"{skipped_count} skipped (empty) → {CLEANED_METADATA_FILE}"
+    logger.info(
+        "Cleaning complete: %d new, %d updated, %d skipped (empty); metadata: %s",
+        new_items_count,
+        updated_items_count,
+        skipped_count,
+        CLEANED_METADATA_FILE,
     )
-    print(f"[clean] Total entries in cleaned_metadata: {len(cleaned_metadata)}")
+    logger.info("Total cleaned metadata entries: %d", len(cleaned_metadata))
 
 if __name__ == "__main__":
     clean_new_docs()

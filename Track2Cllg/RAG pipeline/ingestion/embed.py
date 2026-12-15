@@ -1,20 +1,27 @@
 import json
 import gc
+import logging
 import os
 import uuid
 from pathlib import Path
 import sys
 import torch
 
+logger = logging.getLogger(__name__)
+
 # Add parent directory to path to import load_model if needed, 
 # but usually run_pipeline.py runs from root so imports work.
 # We will assume this is run from the project root.
+PIPELINE_DIR = Path(__file__).resolve().parents[1]
+if str(PIPELINE_DIR) not in sys.path:
+    sys.path.insert(0, str(PIPELINE_DIR))
+from source_filters import institution_key_from_url
 
 def embed_new_chunks():
     try:
         from qdrant_client import QdrantClient, models
     except ImportError:
-        print("[error] qdrant-client not installed. Run: pip install qdrant-client")
+        logger.error("qdrant-client is not installed")
         return
 
     CHUNK_METADATA_FILE = Path(__file__).resolve().parents[1] / "chunk_metadata.json"
@@ -23,10 +30,10 @@ def embed_new_chunks():
     COLLECTION_NAME = "track2college_docs"
 
     if not CHUNK_METADATA_FILE.exists():
-        print(f"[skip] No chunk metadata found at {CHUNK_METADATA_FILE}")
+        logger.warning("No chunk metadata found at %s", CHUNK_METADATA_FILE)
         return
 
-    print("[embed] Loading model for embedding: sentence-transformers/multi-qa-mpnet-base-cos-v1")
+    logger.info("Loading embedding model sentence-transformers/multi-qa-mpnet-base-cos-v1")
     from transformers import AutoTokenizer, AutoModel
     
     model_id = "sentence-transformers/multi-qa-mpnet-base-cos-v1"
@@ -37,20 +44,20 @@ def embed_new_chunks():
     device = "cuda" if torch.cuda.is_available() else "cpu"
     model.to(device)
 
-    print(f"[embed] Connecting to Qdrant at {QDRANT_URL or 'http://localhost:6333'}...")
+    logger.info("Connecting to Qdrant at %s", QDRANT_URL or "http://localhost:6333")
     try:
         client_kwargs = {"url": QDRANT_URL or "http://localhost:6333"}
         if QDRANT_API_KEY:
             client_kwargs["api_key"] = QDRANT_API_KEY
         client = QdrantClient(**client_kwargs)
     except Exception as e:
-        print(f"[error] Failed to connect to Qdrant: {e}")
+        logger.exception("Failed to connect to Qdrant")
         return
 
     with open(CHUNK_METADATA_FILE, "r", encoding="utf-8") as f:
         chunks = json.load(f)
 
-    print(f"[embed] Processing {len(chunks)} chunks...")
+    logger.info("Processing %d chunks", len(chunks))
 
     # Keep model batches small while sending larger batches to Qdrant.
     EMBED_BATCH_SIZE = 16
@@ -85,7 +92,7 @@ def embed_new_chunks():
         except Exception as index_err:
             message = str(index_err).lower()
             if "already exists" not in message and "duplicate" not in message:
-                print(f"[warning] failed to create doc_id payload index: {index_err}")
+                logger.warning("Failed to create doc_id payload index: %s", index_err)
             else:
                 doc_id_index_ready = True
                 return
@@ -96,7 +103,7 @@ def embed_new_chunks():
         _ensure_doc_id_index()
         doc_ids = sorted({chunk["doc_id"] for chunk in chunks})
         if doc_ids:
-            print(f"[embed] Removing previous vectors for {len(doc_ids)} documents...")
+            logger.info("Removing previous vectors for %d documents", len(doc_ids))
         for start in range(0, len(doc_ids), DELETE_BATCH_SIZE):
             doc_ids_to_clean = doc_ids[start : start + DELETE_BATCH_SIZE]
             try:
@@ -114,13 +121,25 @@ def embed_new_chunks():
                 )
             except Exception as del_err:
                 if "doesn't exist" not in str(del_err).lower():
-                    print(f"[warning] failed to delete old document vectors: {del_err}")
+                    logger.warning("Failed to delete old document vectors: %s", del_err)
 
     for i in range(0, len(chunks), EMBED_BATCH_SIZE):
         batch = chunks[i : i + EMBED_BATCH_SIZE]
         batch_texts = [c['text'] for c in batch]
         batch_ids = [c['chunk_id'] for c in batch]
-        batch_metadatas = [{"doc_id": c['doc_id'], "url": c['url'], "source": c['source']} for c in batch]
+        batch_metadatas = [
+            {
+                "doc_id": chunk["doc_id"],
+                "url": chunk.get("url") or "",
+                "source": chunk.get("source") or "",
+                "institution_name": chunk.get("institution_name") or "",
+                "institution_key": chunk.get("institution_key")
+                or institution_key_from_url(chunk.get("url") or ""),
+                "institution_type": chunk.get("institution_type") or "",
+                "state": chunk.get("state") or "",
+            }
+            for chunk in batch
+        ]
 
         # Tokenize and embed
         inputs = tokenizer(
@@ -154,7 +173,7 @@ def embed_new_chunks():
         if not collection_ready:
             vector_size = len(batch_embeddings[0]) if batch_embeddings else 0
             if vector_size == 0:
-                print("[warning] Empty embedding batch; skipping")
+                logger.warning("Empty embedding batch; skipping")
                 continue
             if not client.collection_exists(COLLECTION_NAME):
                 client.create_collection(
@@ -176,6 +195,10 @@ def embed_new_chunks():
                 "doc_id": meta["doc_id"],
                 "url": meta["url"],
                 "source": meta["source"],
+                "institution_name": meta["institution_name"],
+                "institution_key": meta["institution_key"],
+                "institution_type": meta["institution_type"],
+                "state": meta["state"],
                 "text": text,
             }
             points.append(
@@ -203,7 +226,7 @@ def embed_new_chunks():
             gc.collect()
 
         if (i // EMBED_BATCH_SIZE) % 10 == 0:
-            print(f"   Upserted {total_upserted} / {len(chunks)} chunks...")
+            logger.info("Upserted %d / %d chunks", total_upserted, len(chunks))
 
     if pending_points:
         client.upsert(
@@ -215,7 +238,11 @@ def embed_new_chunks():
         pending_points.clear()
         gc.collect()
 
-    print(f"[embed] Successfully embedded {total_upserted} chunks into Qdrant collection '{COLLECTION_NAME}'")
+    logger.info(
+        "Successfully embedded %d chunks into Qdrant collection %r",
+        total_upserted,
+        COLLECTION_NAME,
+    )
 
 if __name__ == "__main__":
     embed_new_chunks()

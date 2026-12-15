@@ -1,6 +1,7 @@
 # Santa Clara University - Majors/Admission requirements
 Majors:
 https://www.scu.edu/engineering/academic-programs/general-engineering
+https://www.scu.edu/academics/undergraduate-programs/
 
 Admission requirements:
 https://www.scu.edu/admission/undergraduate
@@ -101,6 +102,9 @@ https://financialaid.berkeley.edu
 https://admissions.berkeley.edu/contact-us
 
 # San Jose State University - Majors/Admission requirements
+
+Majors:
+https://www.sjsu.edu/enrollmentmanagement/docs/fall-2026/Fall2026-SJSU-Majors.pdf
 
 Admission requirements:
 https://www.sjsu.edu/faso

@@ -1,9 +1,12 @@
 ﻿import json
+import logging
 import re
 import shutil
 import tempfile
 from pathlib import Path
 import tiktoken
+
+logger = logging.getLogger(__name__)
 
 # =========================
 # Paths
@@ -25,7 +28,20 @@ MIN_TOKENS = 50
 ENCODING_NAME = "cl100k_base"  # GPT-4 / GPT-3.5 compatible
 tokenizer = tiktoken.get_encoding(ENCODING_NAME)
 
-CHUNK_FIELDS = ("section_heading", "topic", "subtopic", "program_name", "applicant_type", "policy_name", "scholarship_name", "academic_year", "effective_date")
+CHUNK_FIELDS = (
+    "section_heading",
+    "topic",
+    "subtopic",
+    "program_name",
+    "applicant_type",
+    "policy_name",
+    "scholarship_name",
+    "academic_year",
+    "effective_date",
+    "institution_name",
+    "institution_type",
+    "state",
+)
 
 def _backup_write(path: Path, data) -> None:
     if path.exists() and not path.with_suffix(path.suffix + ".bak").exists():
@@ -108,7 +124,7 @@ def chunk_text(text: str):
 # =========================
 def chunk_new_docs():
     if not CLEANED_METADATA_FILE.exists():
-        print(f"[skip] No cleaned metadata found at {CLEANED_METADATA_FILE}")
+        logger.warning("No cleaned metadata found at %s", CLEANED_METADATA_FILE)
         return
 
     with open(CLEANED_METADATA_FILE, "r", encoding="utf-8") as f:
@@ -164,9 +180,11 @@ def chunk_new_docs():
 
     _backup_write(CHUNK_METADATA_FILE, chunk_metadata)
 
-    print(
-        f"[chunk] Generated {len(chunk_metadata)} chunks "
-        f"from {len(cleaned_docs)} docs â†’ {CHUNK_METADATA_FILE}"
+    logger.info(
+        "Generated %d chunks from %d docs into %s",
+        len(chunk_metadata),
+        len(cleaned_docs),
+        CHUNK_METADATA_FILE,
     )
 
 # =========================

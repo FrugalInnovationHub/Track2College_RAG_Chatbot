@@ -1,6 +1,12 @@
 import unittest
 
-from source_filters import filter_sources_for_query, should_omit_sources_section
+from source_filters import (
+    extract_institution_phrase,
+    filter_sources_for_query,
+    institution_key_from_url,
+    institution_matches_metadata,
+    should_omit_sources_section,
+)
 
 
 class SourceFilterTests(unittest.TestCase):
@@ -56,6 +62,84 @@ class SourceFilterTests(unittest.TestCase):
             ["https://admission.ucla.edu/apply"],
         )
 
+    def test_does_not_match_another_uc_campus_by_shared_system_name(self) -> None:
+        query = "What are the University of California Los Angeles deadlines?"
+
+        self.assertTrue(
+            institution_matches_metadata(
+                query,
+                {"institution_key": "ucla.edu"},
+            )
+        )
+        self.assertFalse(
+            institution_matches_metadata(
+                query,
+                {"institution_key": "ucsd.edu"},
+            )
+        )
+
+    def test_matches_acronym_to_full_institution_metadata(self) -> None:
+        self.assertTrue(
+            institution_matches_metadata(
+                "What are UCLA transfer deadlines?",
+                {"institution_name": "University of California Los Angeles"},
+            )
+        )
+
+    def test_matches_uc_campus_name_to_its_domain(self) -> None:
+        self.assertTrue(
+            institution_matches_metadata(
+                "What are admissions deadlines at UC Irvine?",
+                {"url": "https://admissions.uci.edu/"},
+            )
+        )
+
+    def test_sjsu_query_with_contractions_matches_domain(self) -> None:
+        question = "what're major's offered by san jose state university?"
+
+        self.assertEqual(
+            extract_institution_phrase(question),
+            "san jose state university",
+        )
+        self.assertTrue(
+            institution_matches_metadata(
+                question,
+                {"url": "https://www.sjsu.edu/faso"},
+            )
+        )
+
+    def test_mixed_case_university_name_is_extracted_after_query_filler(self) -> None:
+        question = "what're admission requirements for Western michigan university?"
+
+        self.assertEqual(
+            extract_institution_phrase(question),
+            "western michigan university",
+        )
+        self.assertTrue(
+            institution_matches_metadata(
+                question,
+                {"institution_name": "Western Michigan University"},
+            )
+        )
+
+    def test_lowercase_university_query_matches_its_domain(self) -> None:
+        question = "what are the santa clara university transfer deadlines?"
+        source = "https://www.scu.edu/admission/"
+
+        self.assertEqual(extract_institution_phrase(question), "santa clara university")
+        self.assertEqual(filter_sources_for_query(question, [source]), [source])
+
+    def test_fafsa_is_not_mistaken_for_a_university(self) -> None:
+        question = "What are the FAFSA requirements for college?"
+
+        self.assertEqual(extract_institution_phrase(question), "")
+
+    def test_derives_institution_key_from_edu_subdomain(self) -> None:
+        self.assertEqual(
+            institution_key_from_url("https://admission.scu.edu/apply"),
+            "scu.edu",
+        )
+
     def test_detects_short_university_acronym_query(self) -> None:
         query = "what're courses offered by SCU?"
         sources = [
@@ -65,6 +149,12 @@ class SourceFilterTests(unittest.TestCase):
         ]
 
         self.assertTrue(should_omit_sources_section(query, sources))
+        self.assertFalse(
+            should_omit_sources_section(
+                query,
+                ["https://www.scu.edu/academics/undergraduate-programs/"],
+            )
+        )
 
 
 if __name__ == "__main__":

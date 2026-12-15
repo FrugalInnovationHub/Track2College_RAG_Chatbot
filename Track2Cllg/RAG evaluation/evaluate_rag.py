@@ -1,5 +1,6 @@
 
 import os
+import logging
 from pathlib import Path
 __import__('pysqlite3')
 import sys
@@ -21,6 +22,8 @@ from langchain_community.llms import HuggingFacePipeline
 from transformers import pipeline
 from ragas.llms import LangchainLLMWrapper
 from langchain_community.embeddings import HuggingFaceEmbeddings
+
+logger = logging.getLogger(__name__)
 
 # Import local modules
 import load_model
@@ -69,7 +72,7 @@ class MistralInstructLLM(LLM):
 
 def setup_ragas_llm():
     """Configures the local Mistral model for RAGAS."""
-    print("Setting up local LLM for RAGAS...")
+    logger.info("Setting up local LLM for RAGAS")
     
     # Create text-generation pipeline
     pipe = pipeline(
@@ -110,7 +113,7 @@ def get_test_data():
     ]
 
 def evaluate_pipeline():
-    print("Starting RAG Evaluation...")
+    logger.info("Starting RAG evaluation")
     
     # 1. Setup Wrapper LLM/Embeddings
     # Ragas needs an LLM for 'faithfulness' and 'answer_relevancy' (as critic)
@@ -118,7 +121,7 @@ def evaluate_pipeline():
     
     # Setup embeddings for metrics that need it (answer_relevancy)
     # Using a lightweight local embedding model instead of OpenAI
-    print("Loading embedding model for metrics...")
+    logger.info("Loading embedding model for metrics")
     embeddings = HuggingFaceEmbeddings(model_name="sentence-transformers/all-MiniLM-L6-v2")
 
     # 2. Collect Data
@@ -131,12 +134,12 @@ def evaluate_pipeline():
     
     test_data = get_test_data()
     
-    print(f"Running generation for {len(test_data)} test questions...")
+    logger.info("Generating answers for %d test questions", len(test_data))
     for item in test_data:
         q = item["question"]
         gt = item["ground_truth"]
         
-        print(f"Processing: {q}")
+        logger.info("Processing evaluation sample")
         # Call our RAG pipeline
         # Note: query.generate_answer now returns (answer, sources, contexts)
         ans, sources, contexts = query.generate_answer(q, return_context=True)
@@ -161,7 +164,7 @@ def evaluate_pipeline():
     # Note: 'context_precision' and 'context_recall' generally don't utilize the LLM as judge, 
     # but 'faithfulness' and 'answer_relevancy' do.
     
-    print("Calculating metrics... (this may take time on local GPU)")
+    logger.info("Calculating evaluation metrics")
     
     # Configure metrics with our local LLM and Embeddings
     # We need to manually inject them into the metrics if not using default OpenAI
@@ -196,9 +199,10 @@ def evaluate_pipeline():
     results_df = results.to_pandas()
     results_path = Path(__file__).resolve().parent / "rag_evaluation_results.csv"
     results_df.to_csv(results_path, index=False)
-    print(f"Results saved to {results_path}")
+    logger.info("Saved evaluation results to %s", results_path)
 
 if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     evaluate_pipeline()
 
 

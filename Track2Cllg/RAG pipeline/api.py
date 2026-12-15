@@ -2,6 +2,8 @@ from collections import deque
 from datetime import datetime, timezone
 from threading import Lock
 from typing import Deque, Dict, List, Optional
+import json
+import logging
 import os
 import requests
 import secrets
@@ -11,6 +13,7 @@ import uuid
 
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 import uvicorn
 
@@ -19,6 +22,8 @@ RAG_PIPELINE_DIR = os.path.dirname(os.path.abspath(__file__))
 PROJECT_DIR = os.path.dirname(RAG_PIPELINE_DIR)
 sys.path.insert(0, RAG_PIPELINE_DIR)
 sys.path.insert(0, PROJECT_DIR)
+
+logger = logging.getLogger(__name__)
 
 
 def _load_dotenv(dotenv_path: str) -> None:
@@ -102,13 +107,14 @@ get_answer = None
 try:
     from query import (
         generate_answer,
+        generate_answer_stream,
         get_answer, 
         _answer_text_only,
         _extract_followup_questions,
         _resolve_followup_query,
     )
-except ImportError as error:
-    print(f"Error importing query module: {error}")
+except ImportError:
+    logger.exception("Could not import the query module")
     sys.exit(1)
 
 app = FastAPI(
@@ -377,6 +383,13 @@ def _generate_answer_backend(query_text: str, conversation_history: Optional[Lis
     return generate_answer(query_text, conversation_history=conversation_history)
 
 
+def _generate_answer_stream_backend(
+    query_text: str,
+    conversation_history: Optional[List[Dict[str, str]]] = None,
+):
+    return generate_answer_stream(query_text, conversation_history=conversation_history)
+
+
 def _get_answer_backend(question: str) -> str:
     answer, _ = _generate_answer_backend(question, conversation_history=[])
     return answer
@@ -437,8 +450,12 @@ async def chat(request: ChatRequest) -> ChatResponse:
             resolved_query,
             conversation_history=memory_snapshot,
         )
-    except Exception as error:
-        raise HTTPException(status_code=500, detail=f"Chat generation failed: {error}")
+    except Exception:
+        logger.exception("Chat generation failed")
+        raise HTTPException(
+            status_code=500,
+            detail="Sorry, chat generation is temporarily unavailable. Please try again.",
+        )
 
     elapsed_ms = int((time.perf_counter() - start_time) * 1000)
     with _session_lock:
@@ -460,6 +477,85 @@ async def chat(request: ChatRequest) -> ChatResponse:
         response_time_ms=elapsed_ms,
         timestamp_utc=datetime.now(timezone.utc).isoformat(),
     )  
+
+
+def _sse_event(event: str, payload: Dict) -> str:
+    return f"event: {event}\ndata: {json.dumps(payload, ensure_ascii=False)}\n\n"
+
+
+@app.post(
+    "/chat/stream",
+    response_class=StreamingResponse,
+    summary="Stream a chat response",
+    description=(
+        "Accepts the same JSON body as POST /chat and streams Server-Sent Events: "
+        "`start` has `session_id`; each `token` has answer-text `text`; `complete` "
+        "contains the same fields as POST /chat. If generation fails, an `error` "
+        "event contains `message` and the stream closes."
+    ),
+)
+async def chat_stream(request: ChatRequest) -> StreamingResponse:
+    query_text = request.query.strip()
+    if not query_text:
+        raise HTTPException(status_code=400, detail="Query cannot be empty")
+
+    session_id = _get_or_create_session_id(request.session_id)
+    session_memory = _get_session_memory(session_id)
+    memory_snapshot = list(session_memory)
+    start_time = time.perf_counter()
+    resolved_query = _resolve_followup_query(query_text, memory_snapshot)
+
+    def event_stream():
+        yield _sse_event("start", {"session_id": session_id})
+        try:
+            for event, value in _generate_answer_stream_backend(
+                resolved_query,
+                conversation_history=memory_snapshot,
+            ):
+                if event == "token":
+                    yield _sse_event("token", {"text": value})
+                    continue
+                if event != "complete":
+                    raise RuntimeError(f"Unknown chat stream event: {event}")
+
+                answer, sources = value
+                elapsed_ms = int((time.perf_counter() - start_time) * 1000)
+                with _session_lock:
+                    session_memory.append({
+                        "user": resolved_query,
+                        "bot": _answer_text_only(answer),
+                        "followups": _extract_followup_questions(answer),
+                    })
+
+                yield _sse_event(
+                    "complete",
+                    {
+                        "session_id": session_id,
+                        "answer": answer,
+                        "sources": sources,
+                        "raw_response": answer,
+                        "response_time_ms": elapsed_ms,
+                        "timestamp_utc": datetime.now(timezone.utc).isoformat(),
+                    },
+                )
+                return
+            raise RuntimeError("Chat stream ended without a completion event")
+        except Exception:
+            logger.exception("Streaming chat generation failed")
+            yield _sse_event(
+                "error",
+                {"message": "Sorry, chat generation is temporarily unavailable. Please try again."},
+            )
+
+    return StreamingResponse(
+        event_stream(),
+        media_type="text/event-stream",
+        headers={
+            "Cache-Control": "no-cache, no-transform",
+            "X-Accel-Buffering": "no",
+            "Connection": "keep-alive",
+        },
+    )
 
 
 @app.delete("/chat/{session_id}")
@@ -490,6 +586,7 @@ async def analyze(
     except HTTPException:
         raise
     except Exception:
+        logger.exception("Analyze request failed")
         raise HTTPException(status_code=500, detail="Internal server error")
 
 if __name__ == "__main__":

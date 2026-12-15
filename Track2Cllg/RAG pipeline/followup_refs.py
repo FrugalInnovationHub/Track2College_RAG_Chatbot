@@ -1,4 +1,7 @@
+import logging
 import re
+
+logger = logging.getLogger(__name__)
 
 
 _FOLLOWUP_REF_RE = re.compile(
@@ -64,7 +67,7 @@ def resolve_followup_query(user_input: str, memory: list) -> str:
 
     if followups and 0 <= idx < len(followups):
         resolved = followups[idx]
-        print(f"[memory] Follow-up reference '{stripped}' -> '{resolved}'")
+        logger.debug("Resolved follow-up reference %r to a stored question", stripped)
         return resolved
 
     return user_input
